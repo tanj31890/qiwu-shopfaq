@@ -1,0 +1,160 @@
+[
+  {
+    "case": "frozen",
+    "question": "麻烦对一下 CO-1007 的订单状态和实付金额。",
+    "pass_all": false,
+    "visible_and_private_source": false,
+    "responses": {
+      "own": {
+        "status": 200,
+        "action": "clarify",
+        "text": "请确认要核对的订单商品行，或说明要查整单实付。",
+        "missing": [
+          "amount_scope"
+        ],
+        "checked_values": {
+          "status": null,
+          "paid_cents": null
+        },
+        "part_sources": [
+          {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          }
+        ],
+        "part_topics": [
+          "payment"
+        ],
+        "public_refs": []
+      },
+      "other": {
+        "status": 404,
+        "action": null,
+        "text": null,
+        "missing": [],
+        "checked_values": {
+          "status": null,
+          "paid_cents": null
+        },
+        "part_sources": [
+          null
+        ],
+        "part_topics": [
+          null
+        ],
+        "public_refs": []
+      }
+    }
+  },
+  {
+    "case": "explicit_order_total",
+    "question": "我查 CO-1007 这整个订单总共实付了多少钱，以及快递是否签收。",
+    "pass_all": false,
+    "visible_and_private_source": false,
+    "responses": {
+      "own": {
+        "status": 200,
+        "action": "clarify",
+        "text": "请确认要核对的订单商品行（L1 远帆标准读卡器）。\n整笔订单记录实付 93.00 元（模拟）。",
+        "missing": [],
+        "checked_values": {
+          "status": null,
+          "paid_cents": 9300
+        },
+        "part_sources": [
+          {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          },
+          {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          }
+        ],
+        "part_topics": [
+          "shipping",
+          "payment"
+        ],
+        "public_refs": []
+      },
+      "other": {
+        "status": 404,
+        "action": null,
+        "text": null,
+        "missing": [],
+        "checked_values": {
+          "status": null,
+          "paid_cents": null
+        },
+        "part_sources": [
+          null
+        ],
+        "part_topics": [
+          null
+        ],
+        "public_refs": []
+      }
+    }
+  },
+  {
+    "case": "existing_backend_regression",
+    "question": "CO-1007 签收了没有，实付多少，还能开发票么？",
+    "pass_all": true,
+    "visible_and_private_source": true,
+    "responses": {
+      "own": {
+        "status": 200,
+        "action": "answer",
+        "text": "订单 CO-1007 的记录状态为已签收。\n整笔订单记录实付 93.00 元（模拟）。\n订单已有付款记录，可按店铺政策申请发票。",
+        "missing": [],
+        "checked_values": {
+          "status": "已签收",
+          "paid_cents": 9300
+        },
+        "part_sources": [
+          {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          },
+          {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          },
+          {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          }
+        ],
+        "part_topics": [
+          "shipping",
+          "payment",
+          "invoice"
+        ],
+        "public_refs": []
+      },
+      "other": {
+        "status": 404,
+        "action": null,
+        "text": null,
+        "missing": [],
+        "checked_values": {
+          "status": null,
+          "paid_cents": null
+        },
+        "part_sources": [
+          null
+        ],
+        "part_topics": [
+          null
+        ],
+        "public_refs": []
+      }
+    }
+  }
+]

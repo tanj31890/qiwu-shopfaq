@@ -1,0 +1,354 @@
+[
+  {
+    "case": "colour_retracted",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "exterior_color"
+      ],
+      "messages": [
+        "请确认机身颜色。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [
+        "PUBLIC/canon-r50-body-only-white"
+      ],
+      "missing": [],
+      "messages": [
+        "Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only."
+      ],
+      "menus": []
+    },
+    "ok": true
+  },
+  {
+    "case": "configuration_pending",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "configuration"
+      ],
+      "messages": [
+        "请确认称重时是否包括电池和存储卡。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [
+        "PUBLIC/canon-r50-body-battery-card-black"
+      ],
+      "missing": [],
+      "messages": [
+        "Canon EOS R50 的Body including battery and card, Black为 Approx. 375 g。口径：Color-specific; including battery and card."
+      ],
+      "menus": []
+    },
+    "ok": true
+  },
+  {
+    "case": "both_absent",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "exterior_color",
+        "configuration"
+      ],
+      "messages": [
+        "请确认机身颜色和称重时是否包括电池和存储卡。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "查看更多同来源字段（共4项）",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "资料不足以确认所问属性。"
+      ],
+      "menus": [
+        "另开厂商资料，选择商品"
+      ]
+    },
+    "ok": true
+  },
+  {
+    "case": "physical",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "仅凭型号无法确认这件实物的实际测量值。请提供对应实物的现场测量记录；如需核对重量，请称重后记录单位。"
+      ],
+      "menus": []
+    },
+    "follow": {},
+    "ok": true
+  },
+  {
+    "case": "parcel",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "order_id"
+      ],
+      "messages": [
+        "请在店铺用已授权的顾客会话选择本人订单，核对此项记录。"
+      ],
+      "menus": []
+    },
+    "follow": {},
+    "ok": true
+  },
+  {
+    "case": "signed_page_no_textual_owner",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "exterior_color"
+      ],
+      "messages": [
+        "请确认机身颜色。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [
+        "PUBLIC/canon-r50-body-only-white"
+      ],
+      "missing": [],
+      "messages": [
+        "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only."
+      ],
+      "menus": [
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "unbound_natural": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。"
+      ],
+      "menus": []
+    },
+    "changed_history": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "当前选择未能验证。请重新打开该商品的厂商资料目录。"
+      ],
+      "menus": []
+    },
+    "cross_route": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "当前选择未能验证。请重新打开该商品的厂商资料目录。"
+      ],
+      "menus": []
+    },
+    "ok": true
+  },
+  {
+    "case": "colour_retracted",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "exterior_color"
+      ],
+      "messages": [
+        "请确认机身颜色。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [
+        "PUBLIC/canon-r50-body-only-white"
+      ],
+      "missing": [],
+      "messages": [
+        "Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only."
+      ],
+      "menus": []
+    },
+    "ok": true
+  },
+  {
+    "case": "configuration_pending",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "configuration"
+      ],
+      "messages": [
+        "请确认称重时是否包括电池和存储卡。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [
+        "PUBLIC/canon-r50-body-battery-card-black"
+      ],
+      "missing": [],
+      "messages": [
+        "Canon EOS R50 的Body including battery and card, Black为 Approx. 375 g。口径：Color-specific; including battery and card."
+      ],
+      "menus": []
+    },
+    "ok": true
+  },
+  {
+    "case": "both_absent",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "exterior_color",
+        "configuration"
+      ],
+      "messages": [
+        "请确认机身颜色和称重时是否包括电池和存储卡。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "查看更多同来源字段（共4项）",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "资料不足以确认所问属性。"
+      ],
+      "menus": [
+        "另开厂商资料，选择商品"
+      ]
+    },
+    "ok": true
+  },
+  {
+    "case": "physical",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "仅凭型号无法确认这件实物的实际测量值。请提供对应实物的现场测量记录；如需核对重量，请称重后记录单位。"
+      ],
+      "menus": []
+    },
+    "follow": {},
+    "ok": true
+  },
+  {
+    "case": "parcel",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "order_id"
+      ],
+      "messages": [
+        "请在店铺用已授权的顾客会话选择本人订单，核对此项记录。"
+      ],
+      "menus": []
+    },
+    "follow": {},
+    "ok": true
+  },
+  {
+    "case": "signed_page_no_textual_owner",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "exterior_color"
+      ],
+      "messages": [
+        "请确认机身颜色。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [
+        "PUBLIC/canon-r50-body-only-white"
+      ],
+      "missing": [],
+      "messages": [
+        "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only."
+      ],
+      "menus": [
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "unbound_natural": {
+      "refs": [],
+      "missing": [
+        "product_id"
+      ],
+      "messages": [
+        "请先确认具体商品。"
+      ],
+      "menus": []
+    },
+    "changed_history": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "当前选择未能验证。请重新打开该商品的厂商资料目录。"
+      ],
+      "menus": []
+    },
+    "cross_route": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "当前选择未能验证。请重新打开该商品的厂商资料目录。"
+      ],
+      "menus": []
+    },
+    "ok": true
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "endpoint": "本机正式商城 8768",
+  "product": "Nivél 可调高度无线台灯",
+  "model": {
+    "enabled": true,
+    "model": "BAAI/bge-reranker-v2-m3",
+    "ready": true
+  },
+  "database_hashes_unchanged_at_switch": 4,
+  "tests": [
+    {
+      "question": "第四个问题是什么",
+      "answer": "你当时的原话是「你知道什么」。",
+      "method": "facts",
+      "source": "本商品咨询记录",
+      "passed": true
+    },
+    {
+      "question": "请把上一条我发给你的话原样念一遍",
+      "answer": "你当时的原话是「第四个问题是什么」。",
+      "method": "model",
+      "source": "本商品咨询记录",
+      "passed": true
+    },
+    {
+      "question": "上个问题是什么",
+      "answer": "你当时的原话是「第四个问题是什么」。",
+      "method": "model",
+      "source": "本商品咨询记录",
+      "passed": true
+    },
+    {
+      "question": "把我上一条输入逐字念出来",
+      "answer": "你当时的原话是「第四个问题是什么」。",
+      "method": "model",
+      "source": "本商品咨询记录",
+      "passed": true
+    },
+    {
+      "question": "我方才给你发的那句话，原文是什么？",
+      "answer": "你当时的原话是「第四个问题是什么」。",
+      "method": "model",
+      "source": "本商品咨询记录",
+      "passed": true
+    },
+    {
+      "question": "刚刚我打的那句能原封不动读给我吗？",
+      "answer": "你当时的原话是「第四个问题是什么」。",
+      "method": "model",
+      "source": "本商品咨询记录",
+      "passed": true
+    },
+    {
+      "question": "上个问题先放着，这灯的灯罩什么颜色？",
+      "answer": "关于「Nivél 可调高度无线台灯」，灯罩饰面为 陶土色。",
+      "method": null,
+      "source": "商城订单成交记录",
+      "passed": true
+    },
+    {
+      "question": "按说明要怎么充电",
+      "answer": "灯光模块底面有 USB-C 充电口。用随附的 USB-A 转 USB-C 线和 5 V／2 A 适配器充电。说明书标注典型充电时间约 8 小时。",
+      "method": null,
+      "source": "品牌使用说明书",
+      "passed": true
+    },
+    {
+      "question": "什么时候不能退货",
+      "answer": "商城须确认收货后才能申请退货。订单取消、规格不属于本单或该规格剩余可申请数量为 0 时，无法提交。商城没有为这笔订单设置固定的退货截止日。这件商品已收货，当前还可申请 1 件，提交后由管理员审核。批准后再按申请指引寄回。订单记录的确认收货时间为 2026-12-05 22:36。",
+      "method": null,
+      "source": "商城退换申请规则与本商品行记录",
+      "passed": true
+    }
+  ],
+  "browser_after_final_restart": {
+    "browser": "Firefox 1440",
+    "order": "顾客一已购台灯",
+    "checks": [
+      {
+        "question": "按说明要怎么充电",
+        "rendered": [
+          "灯光模块底面有 USB-C 充电口。用随附的 USB-A 转 USB-C 线和 5 V／2 A 适配器充电。说明书标注典型充电时间约 8 小时。\n\n依据 · 品牌使用说明书"
+        ]
+      },
+      {
+        "question": "你上条发给我的话是什么？",
+        "rendered": [
+          "灯光模块底面有 USB-C 充电口。用随附的 USB-A 转 USB-C 线和 5 V／2 A 适配器充电。说明书标注典型充电时间约 8 小时。\n\n依据 · 品牌使用说明书"
+        ]
+      },
+      {
+        "question": "上个问题是什么",
+        "rendered": [
+          "你当时的原话是「你上条发给我的话是什么？」。\n\n依据 · 本商品咨询记录"
+        ]
+      },
+      {
+        "question": "上个问题先放着，这灯的灯罩什么颜色？",
+        "rendered": [
+          "关于「Nivél 可调高度无线台灯」，灯罩饰面为 陶土色。\n\n依据 · 商城订单成交记录"
+        ]
+      }
+    ],
+    "exact_assistant_parts_and_sources_equal": true
+  }
+}

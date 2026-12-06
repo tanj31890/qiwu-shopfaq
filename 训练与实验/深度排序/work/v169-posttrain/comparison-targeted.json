@@ -1,0 +1,71 @@
+{
+  "checkpoint_sha256": {
+    "continuation": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+    "v169": "19e771c1512c4313ba1d66150d8d0ab49977f34a6eeac2295a123d9c78e6f34f"
+  },
+  "families": 16,
+  "field_improvements": [
+    {
+      "baseline": "标签过敏原",
+      "continuation": "可能含有提示",
+      "family": "XZQ931",
+      "question": "包装提示生产线上可能沾到哪种食材？",
+      "target": "可能含有提示"
+    }
+  ],
+  "field_regressions": [],
+  "lower_95_delta": 0.0,
+  "paired_delta": 1,
+  "panel": {
+    "labels.json": "2662131d6bed0209e4ad6d4aeec68fc3435762f79a6ed21570c2f8a5e50ccd26",
+    "public.json": "0d3b9576252ae49e2d177b8daf0643ba820ddc156f64b6554678910d08dc51a5"
+  },
+  "public_activation": false,
+  "scoped_assistant": {
+    "continuation": {
+      "ambiguous_fields": 4,
+      "clicks": 120,
+      "correct": 100,
+      "explicit_override_on_ambiguous": 0,
+      "field_mrr": 1.0,
+      "field_rows": 16,
+      "field_top1": 16,
+      "field_top2": 16,
+      "missing_rejected": 20,
+      "supported": 100,
+      "wrong": 0
+    },
+    "v169": {
+      "ambiguous_fields": 4,
+      "clicks": 120,
+      "correct": 100,
+      "explicit_override_on_ambiguous": 0,
+      "field_mrr": 0.96875,
+      "field_rows": 16,
+      "field_top1": 15,
+      "field_top2": 16,
+      "missing_rejected": 20,
+      "supported": 100,
+      "wrong": 0
+    }
+  },
+  "shared_misses": [],
+  "unthresholded_model": {
+    "continuation": {
+      "field_mrr": 0.78125,
+      "field_rows": 16,
+      "field_top1": 9,
+      "field_top2": 16,
+      "supported_clicks": 100,
+      "supported_evidence_top1": 99
+    },
+    "v169": {
+      "field_mrr": 0.7708333333333334,
+      "field_rows": 16,
+      "field_top1": 9,
+      "field_top2": 15,
+      "supported_clicks": 100,
+      "supported_evidence_top1": 85
+    }
+  }
+}

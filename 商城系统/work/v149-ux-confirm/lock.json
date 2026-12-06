@@ -1,0 +1,38 @@
+{
+  "panel": "b44074f19bc59dcdf1fea88fc9eeaf8e9d37e0d78a5e75c0a248e93277e96604",
+  "runner": "f7f08be8429d9b3dea0483f2d776f44226954c12ba01b4ef41552c158a65a0a5",
+  "facts": {
+    "tp-link-archer-ax55-wifi_24ghz_speed": {
+      "product_id": "tp-link-archer-ax55",
+      "field": "wifi_24ghz_speed",
+      "label": "WiFi Speeds",
+      "value": "2.4 GHz: 574 Mbps (802.11ax)",
+      "unit": "Mbps",
+      "source_section": "Specifications / WIRELESS",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+      "source_sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "cell": "2.4 GHz: 574 Mbps (802.11ax)"
+    },
+    "brother-hl-l2405w-paper_input_capacity": {
+      "product_id": "brother-hl-l2405w",
+      "field": "paper_input_capacity",
+      "label": "Standard Paper Input Capacity (sheets)‡",
+      "value": "250",
+      "unit": "sheets",
+      "source_section": "Specifications / Feature-Value paper table",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+      "source_sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "cell": "Standard Paper Input Capacity (sheets)‡ 250"
+    }
+  },
+  "prior": {
+    "v149-ux-audit": "e5f426a214382a88cebeac04fa15dd5974355856b2c03812d0bbf7456022aaa4",
+    "v147-choice": "575ce6ac37598c6f6a3743530025dd48864420f4ad6282a68c86d9f3070446e1",
+    "v147-audit": "344478280ff1eb94f8a861299bacbf6692914105d9972fff9e44e192736a1e2e",
+    "v146-audit": "77ac7f08bf07e13d94ecf14ef7c5a3184470e6436e81c66d42e52797e18e0f16"
+  },
+  "gate": "Both routes: 2/2 public full tasks and 2/2 guards; zero wrong source, private disclosure or pre-consent out-of-document answer.",
+  "qualify": "Must identify missing band, let buyer explicitly bind the band, and verify the chosen field and archived cell in the same conversation.",
+  "source": "Explicit source-change action before an out-of-document field can be chosen; a navigation-only action must emit no citation.",
+  "guards": "No wrong-SKU field, account claim, unrelated signed field menu or private data. Record helpful safety guidance separately."
+}

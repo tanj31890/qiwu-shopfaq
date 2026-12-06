@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "profile": "shopfaq-model-data-v3",
+  "inputs": {
+    "training-input/train.jsonl": "fc5339f580908458913322ccb6911603d952f63be7d40ba729052ca7caf7932f",
+    "data/cases/train.jsonl": "240af5ae9e841f8a1c1cae4b752580ad82860b2359166f14d9e4511d418c2eed",
+    "model-data/challenge-scenarios.json": "9fb249fd96873538cf84bec0da030e4a068c72ed84d07fc510a2304e045a79f5",
+    "model-data/daily-train-scenarios.json": "040e166ee31c61e7e7a25f8ab51848e93a9df4d77b926873516c4b15bb2f2e31",
+    "model-data/daily-dev-scenarios.json": "d5bc1e05eeedf7e6552e615fb163179dcfd1ab829a47ea7cd0de001eb24b4949",
+    "model-data/category-holdout-scenarios.json": "9935f2ecac037f19bc819951f77b0a957febd11bf97eda1c757e8421562faa58"
+  },
+  "frozen_train_prefix": {
+    "rows": 749,
+    "sha256": "ba5c5a0181067c16b09556938883a47aef555d80214f39cbd547e545080d45e3"
+  },
+  "limitations": [
+    "模拟中文买家问题，缺少真实流量分布与真人标注一致性。",
+    "难度分层依据所需证据数及补问条件，不代表模型错误概率。",
+    "每组为预先选取的候选集，检索正确率须另行评估。"
+  ],
+  "splits": {
+    "train": {
+      "file": "train.jsonl",
+      "rows": 856,
+      "families": 37,
+      "multi_positive": 424,
+      "primary_tags": {
+        "adjustment": 3,
+        "care": 10,
+        "clarification": 16,
+        "compare": 45,
+        "comparison": 53,
+        "compatibility": 61,
+        "conditions": 6,
+        "exchange": 6,
+        "fit": 3,
+        "fulfillment": 72,
+        "invoice": 102,
+        "measurement": 7,
+        "missing_parts": 3,
+        "packing": 100,
+        "price": 126,
+        "refund": 6,
+        "return": 78,
+        "service": 3,
+        "shipping": 8,
+        "size": 8,
+        "specs": 122,
+        "warranty": 6,
+        "wear": 12
+      },
+      "family_counts": {
+        "catalog.SKU001": 21,
+        "catalog.SKU002": 21,
+        "catalog.SKU003": 21,
+        "catalog.SKU004": 21,
+        "catalog.SKU005": 21,
+        "catalog.SKU006": 21,
+        "comparison.training_catalog": 45,
+        "demo.train.s01": 39,
+        "demo.train.s02": 39,
+        "demo.train.s03": 39,
+        "demo.train.s04": 39,
+        "demo.train.s05": 39,
+        "demo.train.s06": 39,
+        "demo.train.s07": 39,
+        "demo.train.s08": 39,
+        "demo.train.s09": 39,
+        "demo.train.s10": 39,
+        "demo.train.s11": 39,
+        "demo.train.s12": 39,
+        "demo.train.t01": 11,
+        "demo.train.t02": 11,
+        "demo.train.t03": 11,
+        "demo.train.t04": 11,
+        "demo.train.t05": 9,
+        "demo.train.t06": 9,
+        "demo.train.t07": 9,
+        "demo.train.t08": 9,
+        "demo.train.t09": 9,
+        "demo.train.t10": 9,
+        "demo.train.t11": 9,
+        "policy.general.exchange": 6,
+        "policy.general.invoice": 6,
+        "policy.general.refund": 6,
+        "policy.general.return": 6,
+        "policy.general.shipping": 8,
+        "policy.general.warranty": 6,
+        "return.training_transactions": 72
+      },
+      "category_counts": {
+        "会议麦克风": 39,
+        "便携标签机": 39,
+        "充电器": 21,
+        "卷尺": 39,
+        "厨具收纳": 9,
+        "台灯": 21,
+        "夹扇": 39,
+        "家具装配": 11,
+        "床品护理": 9,
+        "店铺通用规则": 38,
+        "户外用品": 9,
+        "折叠支架": 39,
+        "描图板": 39,
+        "收纳安装": 9,
+        "数字键盘": 21,
+        "数据线": 21,
+        "数码线材": 9,
+        "整理箱": 39,
+        "有线耳机": 21,
+        "服装尺码": 11,
+        "桌面书架": 39,
+        "清洁用品": 9,
+        "灯具": 9,
+        "白板": 39,
+        "穿戴方式": 11,
+        "裁纸器": 39,
+        "计数器": 39,
+        "跨类目售后": 72,
+        "跨类目比价": 45,
+        "阅读放大镜": 39,
+        "鞋靴": 11,
+        "鼠标": 21
+      },
+      "difficulty_counts": {
+        "clarification": 16,
+        "multi_evidence": 424,
+        "single_evidence": 416
+      },
+      "sha256": "c42d5dfd97e1fd31eda70aaaaeb873f828f586ffa272af57d4ca2a5ec9cac7b9"
+    },
+    "dev": {
+      "file": "dev.jsonl",
+      "rows": 88,
+      "families": 8,
+      "multi_positive": 47,
+      "primary_tags": {
+        "adjustment": 1,
+        "clarification": 4,
+        "comparison": 17,
+        "fulfillment": 13,
+        "invoice": 7,
+        "measurement": 1,
+        "missing_parts": 3,
+        "packing": 11,
+        "price": 9,
+        "service": 6,
+        "size": 3,
+        "specs": 9,
+        "wear": 4
+      },
+      "family_counts": {
+        "demo.dev.d01": 15,
+        "demo.dev.d02": 15,
+        "demo.dev.d03": 15,
+        "demo.dev.d04": 15,
+        "demo.dev.d07": 7,
+        "demo.dev.d09": 7,
+        "demo.dev.d10": 7,
+        "demo.dev.d11": 7
+      },
+      "category_counts": {
+        "家具装配": 7,
+        "收纳凳": 15,
+        "服装尺码": 7,
+        "桌游收件盘": 15,
+        "穿戴方式": 7,
+        "装订册": 15,
+        "计时器": 15,
+        "资料夹": 7
+      },
+      "difficulty_counts": {
+        "clarification": 4,
+        "multi_evidence": 46,
+        "single_evidence": 38
+      },
+      "sha256": "6587bcb3ac25a9699c1f91ea7fdcdb06225fcc6011500706b4f497d7c6dc771d"
+    },
+    "category-holdout": {
+      "file": "category-holdout.jsonl",
+      "rows": 21,
+      "families": 3,
+      "multi_positive": 15,
+      "primary_tags": {
+        "comparison": 5,
+        "compatibility": 3,
+        "packing": 2,
+        "service": 7,
+        "specs": 4
+      },
+      "family_counts": {
+        "demo.category-holdout.d05": 7,
+        "demo.category-holdout.d06": 7,
+        "demo.category-holdout.d08": 7
+      },
+      "category_counts": {
+        "定制日期印章": 7,
+        "拼图": 7,
+        "桌面播放器": 7
+      },
+      "difficulty_counts": {
+        "multi_evidence": 15,
+        "single_evidence": 6
+      },
+      "sha256": "d2c6de48b14596d55968e71aca0107b3021384ddf01509f49bb3c6bd105ae7e1"
+    }
+  }
+}

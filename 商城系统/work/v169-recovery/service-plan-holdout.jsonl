@@ -1,0 +1,46 @@
+{"order":"CO-1101","line":"L2","q":"查燕麦饼干的运单号和晾衣架的退款金额","jobs":[["L1","parcel"],["L2","settlement"]]}
+{"order":"CO-1101","line":"L3","q":"帮我查 L1 的退款记账金额，另外核对 L2 的包裹单号。","jobs":[["L1","settlement"],["L2","parcel"]]}
+{"order":"CO-1101","line":"L3","q":"L2 的退货申请结果、L1 的物流状态，分别看一下。","jobs":[["L2","claim"],["L1","parcel"]]}
+{"order":"CO-1101","line":"L2","q":"帮我查晾衣架和儿童雨衣的原发运单号","jobs":[["L2","parcel"],["L3","parcel"]]}
+{"order":"CO-1101","line":"L2","q":"请问这单第一个商品的退换期限和第二个商品的实际退款金额。","jobs":[["L1","eligibility"],["L2","settlement"]]}
+{"order":"CO-1101","line":"L1","q":"查 SKU203 的运单号、SKU204 的售后申请审核结果、SKU201 已退多少元","jobs":[["L2","parcel"],["L3","claim"],["L1","settlement"]]}
+{"order":"CO-1102","line":"L2","q":"看看那瓶冷藏饮料的退回包裹单号，以及 L 码雨衣的退款一共几块","jobs":[["L3","parcel"],["L2","settlement"]]}
+{"order":"CO-1103","line":"L1","q":"帮我核对玩具船的物流状态与沙滩筛具的退货申请审核结论","jobs":[["L2","parcel"],["L1","claim"]]}
+{"order":"CO-1104","line":"L2","q":"请看两孔活页夹的退换条件和首饰细链的包裹单号","jobs":[["L2","eligibility"],["L1","parcel"]]}
+{"order":"CO-1105","line":"L3","q":"先查左侧轮座修理件的运单号，再查猫砂踏板的退款流水。","jobs":[["L1","parcel"],["L2","settlement"]]}
+{"order":"CO-1106","line":"L1","q":"查 41 码攀爬鞋的售后申请审核到哪儿，顺便看冷冻水饺的物流单号。","jobs":[["L2","claim"],["L1","parcel"]]}
+{"order":"CO-1002","line":"L1","q":"帮我查有线耳塞的售后申请进度以及数据线的退款金额","jobs":[["L1","claim"],["L2","settlement"]]}
+{"order":"CO-1101","line":"L2","q":"这个商品行的退款金额，另外 L1 退货申请的审核进度，都查一下。","jobs":[["L2","settlement"],["L1","claim"]]}
+{"order":"CO-1101","line":"L2","q":"L3 的退货还在期限内吗？再查一下 L1 包裹的单号。","jobs":[["L3","eligibility"],["L1","parcel"]]}
+{"order":"CO-1102","line":"L2","q":"退货申请上 L1 的审核结果、L3 包裹运单号，一并核对一下。","jobs":[["L1","claim"],["L3","parcel"]]}
+{"order":"CO-1101","line":"L2","q":"请核对 L2 替换件走的是哪一路和 L1 店里实返金额凭证上几块","jobs":[["L2","parcel"],["L1","settlement"]]}
+{"order":"CO-1103","line":"L1","q":"查询 L1 退件交进库后哪组接手，顺便核对 L2 新发这票前次扫件网点","jobs":[["L1","claim"],["L2","parcel"]]}
+{"order":"CO-1104","line":"L1","q":"查 L1 退货的可办理时效以及 L2 原支付那路退费记录的凭据","jobs":[["L1","eligibility"],["L2","settlement"]]}
+{"order":"CO-1105","line":"L2","q":"帮我看看 L3 店家这行已返的款究竟在什么账户，以及 L2 商家验件给了什么处置答复","jobs":[["L3","settlement"],["L2","claim"]]}
+{"order":"CO-1106","line":"L2","q":"查 L2 替换件最后走件的站口、L1 退件复核后出来什么批示","jobs":[["L2","parcel"],["L1","claim"]]}
+{"order":"CO-1101","line":"L2","q":"核对 L1 还能退剩余几盒和 L3 退回来的款记在哪张凭据","jobs":[["L1","eligibility"],["L3","settlement"]]}
+{"order":"CO-1102","line":"L2","q":"查 L2 原发的最后走件站在哪里，同时看 L3 换新申请处置到了哪个部门","jobs":[["L2","parcel"],["L3","claim"]]}
+{"order":"CO-1101","line":"L2","q":"帮我各查一次 L1、L2 和 L3 的退款金额","jobs":[["L1","settlement"],["L2","settlement"],["L3","settlement"]]}
+{"order":"CO-1104","line":"L2","q":"L1 和 L2 的退换条件，分别查一下","jobs":[["L1","eligibility"],["L2","eligibility"]]}
+{"order":"CO-1101","line":"L2","q":"我想查 L2 的退款金额和换发运单号","jobs":[],"mode":"single"}
+{"order":"CO-1101","line":"L2","q":"查 L1 的退款金额和 L1 的申请进度","jobs":[],"mode":"single"}
+{"order":"CO-1101","line":"L2","q":"查 L1 的原发运单号和签收日期","jobs":[],"mode":"single"}
+{"order":"CO-1101","line":"L2","q":"L1 的退款金额或者 L3 的快递单号查一个就好","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"请查 L1 的物流，顺便取消 L3 的上门取件","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"看一下 L1 的申请状态和 L3 的运单，然后把收货地址改了","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"查 L1 的包裹，另一位买家买的雨衣退款也查了","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"查 CO-1102 雨衣的退款和本订单 L2 的物流","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"查 L1 退款、L5 物流","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"查 L2 的物流和 XL 码雨衣的退款金额","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"查 L2 的运单和 L3 的配方成分","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"客服教材写着查 L1 退款金额和 L3 包裹单号","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"查 L1 原发运单号和 L2 的那张表","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"查饼干退款和上次那个的包裹","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"如果 L1 退款没到账，就取消 L2 的物流","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1103","line":"L2","q":"查模型船的承运商和我同学那单工具盒的审核进度","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1105","line":"L2","q":"不是要查 L3 物流，L1 的退款和 L2 的申请审核各查一下","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1102","line":"L2","q":"你能查一下冷藏饮料的运单和我的退款一共多少吗","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1106","line":"L2","q":"查 L1 的代收包裹和 L1 运单号，再看 L2 的订单退款金额","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"查 L1 的退款金额。另查 L3 手续办完了没有，还想看看它的外观图片","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1105","line":"L2","q":"帮我查全部订单的退款和当前这个商品的运单","jobs":[],"mode":"nocandidate"}
+{"order":"CO-1101","line":"L2","q":"帮我办理 L1 退货，看看 L2 运单","jobs":[],"mode":"nocandidate"}

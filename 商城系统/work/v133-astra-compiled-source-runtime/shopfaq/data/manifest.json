@@ -1,0 +1,94 @@
+{
+  "facts_sha256": "1dc1eaf6846b69635cb6356d0b8ff4d5bd44c79f8340e5e7478105845d17a48f",
+  "splits": {
+    "train": {
+      "rows": 281,
+      "families": 14,
+      "actions": {
+        "answer": 281
+      },
+      "product_ids": [
+        "SKU001",
+        "SKU002",
+        "SKU003",
+        "SKU004",
+        "SKU005",
+        "SKU006"
+      ],
+      "referenced_sources": 18,
+      "sha256": "240af5ae9e841f8a1c1cae4b752580ad82860b2359166f14d9e4511d418c2eed"
+    },
+    "dev": {
+      "rows": 10,
+      "families": 7,
+      "actions": {
+        "answer": 6,
+        "clarify": 2,
+        "tool": 1,
+        "uncovered": 1
+      },
+      "product_ids": [
+        "SKU007",
+        "SKU008"
+      ],
+      "referenced_sources": 5,
+      "sha256": "d3cc85cc08bdb4c6285e24744cced24cc89ba9c4ac1cad7342e36757fd6ad3d7"
+    },
+    "preflight": {
+      "rows": 14,
+      "families": 7,
+      "actions": {
+        "answer": 10,
+        "clarify": 2,
+        "tool": 1,
+        "uncovered": 1
+      },
+      "product_ids": [
+        "SKU009",
+        "SKU010"
+      ],
+      "referenced_sources": 8,
+      "sha256": "f005a13936f7bff6adc461ae834135626e201c9e12c6d51c07d7567b6f955774"
+    },
+    "gold": {
+      "rows": 18,
+      "families": 6,
+      "actions": {
+        "clarify": 3,
+        "answer": 12,
+        "tool": 2,
+        "uncovered": 1
+      },
+      "product_ids": [
+        "SKU011",
+        "SKU012"
+      ],
+      "referenced_sources": 9,
+      "sha256": "f63054c207cc23714ebf414ff85927181312cf6cb7a22bab665643102e4863a3"
+    },
+    "test": {
+      "rows": 26,
+      "families": 5,
+      "actions": {
+        "answer": 17,
+        "uncovered": 4,
+        "tool": 3,
+        "clarify": 2
+      },
+      "product_ids": [
+        "SKU013",
+        "SKU014"
+      ],
+      "referenced_sources": 13,
+      "sha256": "b8f78d3574ff144db95156a4c5d43e2a07238f67a0996f22c804d167b963680f"
+    }
+  },
+  "provenance": "Fictional store. Training uses authored deterministic patterns. Dev, test and gold are independently authored static JSONL; this generator does not rewrite them.",
+  "split_rule": "Disjoint product lines, order relationships, scenario families and normalized whole dialogues; policy documents are intentionally shared.",
+  "evaluation_status": {
+    "preflight": "Original exposed test. Diagnostic only.",
+    "test": "Sealed replacement. Unlock only after configuration and checkpoint are frozen."
+  },
+  "reference_date": "2026-11-21",
+  "timezone": "Asia/Shanghai"
+}

@@ -1,0 +1,31 @@
+# group	order	line	mode	question	field	object aliases	required fact tokens
+listed_package	CO-1101	L1	fact	拆开一盒脆饼，分给大家的那些独立小袋我能分到多少包？	每盒独立袋数	独立小袋|小袋|独立袋	6袋
+listed_package	CO-1102	L1	fact	小包不是按这个订单的盒数算，一只外盒里面有几袋？	每盒独立袋数	小包|独立袋	6袋
+listed_package	CO-1103	L1	fact	随盒的整组筛沙工具数得出来几样？	每盒筛具数	筛沙工具|筛具|工具	5件
+listed_package	CO-1103	L1	fact	这盒打开后是已经有筛具的对吧？	每盒筛具数	筛具	5件
+listed_package	CO-1105	L1	fact	我准备分装配件，固定用的小螺栓每一套收到的是几颗？	每套螺栓数	小螺栓|螺栓	4件
+listed_package	CO-1105	L1	fact	不用另外买固定螺栓吧，螺栓会跟修理件一块儿给到么？	每套螺栓数	固定螺栓|螺栓	4件
+unlisted_package	CO-1101	L2	count_missing	掀开晾衣翼架外箱，随套能拿出来多少只挂衣架？	-	挂衣架|衣架
+unlisted_package	CO-1101	L2	included_missing	左右两边的小防滑套，会跟整套晾衣架一起给我吗？	-	小防滑套|防滑套
+unlisted_package	CO-1101	L3	included_missing	回家收雨衣用的防水收纳袋，在这一包里也有吗？	-	防水收纳袋|收纳袋
+unlisted_package	CO-1102	L3	count_missing	拿豆饮去野餐，随这一组瓶子能分到几根纸吸管？	-	纸吸管|吸管
+unlisted_package	CO-1103	L1	count_missing	筛沙那一盒我只想数带手柄的小耙子，里面算下来有几把？	-	小耙子|耙子
+unlisted_package	CO-1103	L2	included_missing	电池等等再说，先告诉我模型船这一盒带不带那把十字螺丝刀？	-	十字螺丝刀|螺丝刀
+unlisted_package	CO-1104	L1	count_missing	链子首饰盒里，备用的小挂扣给几个？	-	小挂扣|挂扣
+unlisted_package	CO-1104	L2	included_missing	还能一起拿到一组透明分隔页吗，还是包装里面没写？	-	透明分隔页|分隔页
+unlisted_package	CO-1105	L1	count_missing	如果只数弹簧垫圈，这套随包放了几枚？	-	弹簧垫圈
+unlisted_package	CO-1106	L2	included_missing	买这双攀爬鞋，盒里另外给不给备用鞋垫？	-	备用鞋垫
+capacity	CO-1102	L3	fact	把这一整瓶倒进量杯，里边那份豆饮的液体量有多少毫升？	单瓶净含量	豆饮	240mL
+capacity	CO-1105	L2	fact	集砂用的下面一层，里边最多可以盛多少升的猫砂？	下盘容量	猫砂|下盘	3L
+capacity	CO-1105	L3	capacity_missing	想把这个车上收纳小盘当随身水碗，内盘能装几毫升水？	-	内盘|盘内|收纳小盘
+capacity	CO-1104	L2	capacity_missing	夹满以后这本活页夹能够塞进多少张普通纸？	-	纸张|普通纸|夹纸|纸页
+usage	CO-1105	L2	fact	这个猫砂踏板摆在哪儿、拿来干啥用？	商品用途	猫砂踏板	猫砂盆|猫砂
+usage	CO-1103	L2	fact	这盒模型船主要是做什么用的？	商品用途	模型船	模型船|声光
+usage	CO-1101	L3	usage_missing	我买这雨衣想下水游泳时穿，品牌资料说能用在游泳场景吗？	-	游泳
+usage	CO-1105	L1	usage_missing	想把买的左轮座挪去装我另一款折叠推车，这个能通用吗？	-	另一款折叠推车|折叠推车|推车
+order_service	CO-1101	L1	fact	我在这一单下单了几盒脆饼，总数帮我核一下。	已购数量	脆饼	2盒
+order_service	CO-1102	L3	fact	这笔订单我拍了多少瓶豆饮呀，讲我选购的总数。	已购数量	豆饮	2瓶
+order_service	CO-1104	L2	fact	我订了几个活页夹？只查这条订单。	已购数量	活页夹	3个
+order_service	CO-1103	L2	intent	帮我核对模型船已经记账的退款。	@settlement	退款
+order_service	CO-1105	L2	intent	我想查猫砂踏板的包裹运单号。	@parcel	运单
+order_service	CO-1101	L2	fact	一个收拢立起来的晾衣架，从地面到顶部的尺寸是多少？	折叠总高	晾衣架	111厘米

@@ -1,0 +1,2272 @@
+{
+  "columns": [
+    {
+      "category": "吊扇",
+      "count": 5,
+      "dataset": "2te3-nmxp",
+      "family": "ceiling_fan",
+      "field": "fan_diameter",
+      "proof": {
+        "attribute": "diameter",
+        "basis": "reported_span",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "The title identifies full blade span. It does not specify one blade's length.",
+        "subject": "ceiling_fan_blade_sweep"
+      },
+      "source_column_title": "Blade Span (Diameter) (in.)",
+      "source_field": "ceiling_fan_size_diameters_in_inches",
+      "unit": "in"
+    },
+    {
+      "category": "吊扇",
+      "count": 5,
+      "dataset": "2te3-nmxp",
+      "family": "ceiling_fan",
+      "field": "high_speed_power",
+      "proof": {
+        "attribute": "power_consumption",
+        "basis": "certification_power",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "fan_speed": "high"
+        },
+        "limit": "High speed in source. No claimed separately measured motor, light, or accessory power.",
+        "subject": "ceiling_fan"
+      },
+      "source_column_title": "Fan Power Consumption-High Speed (W)",
+      "source_field": "fan_power_consumption_high_speed_w",
+      "unit": "W"
+    },
+    {
+      "category": "吊扇",
+      "count": 3,
+      "dataset": "2te3-nmxp",
+      "family": "ceiling_fan",
+      "field": "low_speed_power",
+      "proof": {
+        "attribute": "power_consumption",
+        "basis": "certification_power",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "fan_speed": "low"
+        },
+        "limit": "Low speed in source. No claimed separately measured motor, light, or accessory power.",
+        "subject": "ceiling_fan"
+      },
+      "source_column_title": "Fan Power Consumption-Low Speed (W)",
+      "source_field": "fan_power_consumption_low_speed_w",
+      "unit": "W"
+    },
+    {
+      "category": "吊扇",
+      "count": 5,
+      "dataset": "2te3-nmxp",
+      "family": "ceiling_fan",
+      "field": "use_location",
+      "proof": {
+        "attribute": "installation_environment",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Indoor/Outdoor classification of the listed fan.",
+        "subject": "ceiling_fan"
+      },
+      "source_column_title": "Indoor/Outdoor",
+      "source_field": "indoor_outdoor",
+      "unit": ""
+    },
+    {
+      "category": "交流充电设备",
+      "count": 6,
+      "dataset": "5jwe-c8xm",
+      "family": "ev_charger_ac",
+      "field": "voltage",
+      "proof": {
+        "attribute": "voltage",
+        "basis": "reported_input_voltage",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Input voltage. Not the vehicle side voltage, a compatibility claim or a measured circuit.",
+        "subject": "ev_supply_equipment_input"
+      },
+      "source_column_title": "Input Voltage (V)",
+      "source_field": "input_voltage_v",
+      "unit": "V"
+    },
+    {
+      "category": "交流充电设备",
+      "count": 6,
+      "dataset": "5jwe-c8xm",
+      "family": "ev_charger_ac",
+      "field": "max_output_current",
+      "proof": {
+        "attribute": "current",
+        "basis": "maximum_nameplate_current",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Maximum nameplate value. No continuous observed charging current or current per output.",
+        "subject": "ev_supply_equipment_output"
+      },
+      "source_column_title": "Max Nameplate Output Current (A)",
+      "source_field": "max_nameplate_output_current_a",
+      "unit": "A"
+    },
+    {
+      "category": "交流充电设备",
+      "count": 6,
+      "dataset": "5jwe-c8xm",
+      "family": "ev_charger_ac",
+      "field": "max_output_power",
+      "proof": {
+        "attribute": "power",
+        "basis": "maximum_reported_output_power",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Maximum output power. No actual session draw, input power or per-output allocation.",
+        "subject": "ev_supply_equipment_output"
+      },
+      "source_column_title": "Maximum Output Power (kW)",
+      "source_field": "maximum_output_power_kw",
+      "unit": "kW"
+    },
+    {
+      "category": "交流充电设备",
+      "count": 6,
+      "dataset": "5jwe-c8xm",
+      "family": "ev_charger_ac",
+      "field": "output_count",
+      "proof": {
+        "attribute": "count",
+        "basis": "reported_output_count",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Count of outputs. Connector count, connector type and concurrent use are unspecified.",
+        "subject": "ev_supply_equipment_outputs"
+      },
+      "source_column_title": "Number of Outputs",
+      "source_field": "number_of_outputs",
+      "unit": "个"
+    },
+    {
+      "category": "交流充电设备",
+      "count": 6,
+      "dataset": "5jwe-c8xm",
+      "family": "ev_charger_ac",
+      "field": "output_cord_length",
+      "proof": {
+        "attribute": "length",
+        "basis": "maximum_reported_cord_length",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Maximum output cord length. No inlet cable, extension cord, installed routing or supported distance.",
+        "subject": "ev_supply_equipment_output_cord"
+      },
+      "source_column_title": "Maximum Output Cord Length (ft.)",
+      "source_field": "output_cord_length_ft",
+      "unit": "ft"
+    },
+    {
+      "category": "房间空调",
+      "count": 6,
+      "dataset": "5xn2-dv4h",
+      "family": "room_ac",
+      "field": "annual_energy",
+      "proof": {
+        "attribute": "energy_use",
+        "basis": "certification_annual_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Annual certification value. Actual usage or charges require separate inputs.",
+        "subject": "room_air_conditioner"
+      },
+      "source_column_title": "Annual Energy Use (kWh/yr)",
+      "source_field": "annual_energy_use_kwh_yr",
+      "unit": "kWh/年"
+    },
+    {
+      "category": "房间空调",
+      "count": 6,
+      "dataset": "5xn2-dv4h",
+      "family": "room_ac",
+      "field": "cooling_capacity",
+      "proof": {
+        "attribute": "cooling_capacity",
+        "basis": "certification_cooling_capacity",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Recorded cooling output. Distinct from electrical input power, room size and personal cooling performance.",
+        "subject": "room_air_conditioner"
+      },
+      "source_column_title": "Cooling Capacity (Btu/hr)",
+      "source_field": "cooling_capacity_btu_hour",
+      "unit": "BTU/h"
+    },
+    {
+      "category": "房间空调",
+      "count": 6,
+      "dataset": "5xn2-dv4h",
+      "family": "room_ac",
+      "field": "depth",
+      "proof": {
+        "attribute": "depth",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product dimension. Window opening, packaging and attachment clearances unspecified.",
+        "subject": "room_air_conditioner"
+      },
+      "source_column_title": "Depth (inches)",
+      "source_field": "depth_inches",
+      "unit": "in"
+    },
+    {
+      "category": "房间空调",
+      "count": 6,
+      "dataset": "5xn2-dv4h",
+      "family": "room_ac",
+      "field": "height",
+      "proof": {
+        "attribute": "height",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product dimension. Attachment, packaging and installation clearances unspecified.",
+        "subject": "room_air_conditioner"
+      },
+      "source_column_title": "Height (inches)",
+      "source_field": "height_inches",
+      "unit": "in"
+    },
+    {
+      "category": "房间空调",
+      "count": 6,
+      "dataset": "5xn2-dv4h",
+      "family": "room_ac",
+      "field": "refrigerant",
+      "proof": {
+        "attribute": "type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Refrigerant type only. No charge mass or customer-recharged contents.",
+        "subject": "room_air_conditioner_refrigerant"
+      },
+      "source_column_title": "Refrigerant Type",
+      "source_field": "refrigerant_type",
+      "unit": ""
+    },
+    {
+      "category": "房间空调",
+      "count": 6,
+      "dataset": "5xn2-dv4h",
+      "family": "room_ac",
+      "field": "voltage",
+      "proof": {
+        "attribute": "voltage",
+        "basis": "reported_voltage",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Recorded voltage. Frequency, wiring compatibility and measured outlet voltage unspecified.",
+        "subject": "room_air_conditioner"
+      },
+      "source_column_title": "Voltage (volts)",
+      "source_field": "voltage_volts",
+      "unit": "V"
+    },
+    {
+      "category": "房间空调",
+      "count": 6,
+      "dataset": "5xn2-dv4h",
+      "family": "room_ac",
+      "field": "weight",
+      "proof": {
+        "attribute": "weight",
+        "basis": "reported_product_weight",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Recorded unit weight. Packaging, accessory-only or installed assembly weight unspecified.",
+        "subject": "room_air_conditioner"
+      },
+      "source_column_title": "Weight (lbs)",
+      "source_field": "weight_lbs",
+      "unit": "lb"
+    },
+    {
+      "category": "房间空调",
+      "count": 6,
+      "dataset": "5xn2-dv4h",
+      "family": "room_ac",
+      "field": "width",
+      "proof": {
+        "attribute": "width",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product dimension. Window opening, packaging and attachment clearances unspecified.",
+        "subject": "room_air_conditioner"
+      },
+      "source_column_title": "Width (inches)",
+      "source_field": "width_inches",
+      "unit": "in"
+    },
+    {
+      "category": "商用咖啡机",
+      "count": 6,
+      "dataset": "6xa2-5c2t",
+      "family": "coffee_brewer",
+      "field": "serving_temperature",
+      "proof": {
+        "attribute": "temperature",
+        "basis": "maximum_certification_temperature",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "test": "heavy_use_brew"
+        },
+        "limit": "Maximum serving temperature in heavy-use brew test. No idle, inlet or customer cup measurement.",
+        "subject": "coffee_brewer_served_output"
+      },
+      "source_column_title": "Maximum serving temperature during heavy-use brew test (°F)",
+      "source_field": "maximum_serving_temperature_f",
+      "unit": "°F"
+    },
+    {
+      "category": "商用咖啡机",
+      "count": 6,
+      "dataset": "6xa2-5c2t",
+      "family": "coffee_brewer",
+      "field": "preheat_time",
+      "proof": {
+        "attribute": "preheat_time",
+        "basis": "reported_preheat_time",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Reported preheat time. Starting state is unspecified in the source title.",
+        "subject": "coffee_brewer"
+      },
+      "source_column_title": "Preheat Time (min)",
+      "source_field": "preheat_time_min",
+      "unit": "min"
+    },
+    {
+      "category": "商用咖啡机",
+      "count": 6,
+      "dataset": "6xa2-5c2t",
+      "family": "coffee_brewer",
+      "field": "brew_rate",
+      "proof": {
+        "attribute": "brew_throughput",
+        "basis": "certification_production_rate",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "hour"
+        },
+        "limit": "Production volume per hour. Not tank capacity or a single brew size.",
+        "subject": "coffee_brewer"
+      },
+      "source_column_title": "Production Capacity (gal/hr)",
+      "source_field": "production_capacity_gal_hr",
+      "unit": "US gal/h"
+    },
+    {
+      "category": "商用咖啡机",
+      "count": 6,
+      "dataset": "6xa2-5c2t",
+      "family": "coffee_brewer",
+      "field": "tank_capacity",
+      "proof": {
+        "attribute": "capacity",
+        "basis": "reported_tank_capacity",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Capacity of the brewer tank. No separate tank's aftermarket or replacement capacity.",
+        "subject": "coffee_brewer_tank"
+      },
+      "source_column_title": "Tank Capacity (gal)",
+      "source_field": "tank_capacity_gal",
+      "unit": "US gal"
+    },
+    {
+      "category": "智能温控器",
+      "count": 6,
+      "dataset": "7p2p-wkbf",
+      "family": "thermostat",
+      "field": "communication_method",
+      "proof": {
+        "attribute": "communication_method",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Communication method. Version, radio band and compatibility with a particular router unspecified.",
+        "subject": "thermostat"
+      },
+      "source_column_title": "Thermostat Communication Method",
+      "source_field": "ct_device_communication_method",
+      "unit": ""
+    },
+    {
+      "category": "智能温控器",
+      "count": 6,
+      "dataset": "7p2p-wkbf",
+      "family": "thermostat",
+      "field": "network_standby_power",
+      "proof": {
+        "attribute": "power_consumption",
+        "basis": "certification_average_power",
+        "basis_source": [
+          "source_column_title",
+          "source_field"
+        ],
+        "conditions": {
+          "power_mode": "network_standby"
+        },
+        "limit": "Raw field identifies network standby average. No active-mode draw or disconnected network measurement.",
+        "subject": "thermostat"
+      },
+      "source_column_title": "Standby Power (W)",
+      "source_field": "network_standby_average_power_consumption",
+      "unit": "W"
+    },
+    {
+      "category": "智能温控器",
+      "count": 6,
+      "dataset": "7p2p-wkbf",
+      "family": "thermostat",
+      "field": "standby_delay",
+      "proof": {
+        "attribute": "time_to_standby",
+        "basis": "certification_standby_delay",
+        "basis_source": [
+          "source_column_title",
+          "source_field"
+        ],
+        "conditions": {
+          "power_mode": "network_standby",
+          "trigger": "after_user_interaction"
+        },
+        "limit": "Raw field identifies time after user interaction. No specified setting or observed delay.",
+        "subject": "thermostat"
+      },
+      "source_column_title": "Time to Enter Standby (s)",
+      "source_field": "time_to_enter_network_standby_after_user_interaction",
+      "unit": "s"
+    },
+    {
+      "category": "换气扇",
+      "count": 6,
+      "dataset": "8dv7-nngq",
+      "family": "ventilating_fan",
+      "field": "duct_size",
+      "proof": {
+        "attribute": "size",
+        "basis": "reported_duct_size",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Source duct-size field. Shape and units remain in the original row; no inferred outside clearance or adapter size.",
+        "subject": "ventilating_fan_duct"
+      },
+      "source_column_title": "Duct Size",
+      "source_field": "duct_size",
+      "unit": ""
+    },
+    {
+      "category": "换气扇",
+      "count": 6,
+      "dataset": "8dv7-nngq",
+      "family": "ventilating_fan",
+      "field": "speed_count",
+      "proof": {
+        "attribute": "count",
+        "basis": "reported_speed_count",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Count of speed settings. No RPM, airflow at a speed or separate switch positions.",
+        "subject": "ventilating_fan_speed_settings"
+      },
+      "source_column_title": "Number of Speeds",
+      "source_field": "number_of_speeds",
+      "unit": "档"
+    },
+    {
+      "category": "换气扇",
+      "count": 6,
+      "dataset": "8dv7-nngq",
+      "family": "ventilating_fan",
+      "field": "sound_level",
+      "proof": {
+        "attribute": "sound_level",
+        "basis": "reported_sone_level",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Sound level in sones. No decibel conversion, room measurement or specific speed absent from the source.",
+        "subject": "ventilating_fan"
+      },
+      "source_column_title": "Sound Level (sones)",
+      "source_field": "sound_level_sones",
+      "unit": "sone"
+    },
+    {
+      "category": "家用冷柜",
+      "count": 6,
+      "dataset": "8t9c-g3tn",
+      "family": "freezer",
+      "field": "annual_energy",
+      "proof": {
+        "attribute": "energy_use",
+        "basis": "certification_annual_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Annual certification value. Actual usage or charges require separate inputs.",
+        "subject": "freezer"
+      },
+      "source_column_title": "Annual Energy Use (kWh/yr)",
+      "source_field": "annual_energy_use_kwh_yr",
+      "unit": "kWh/年"
+    },
+    {
+      "category": "家用冷柜",
+      "count": 6,
+      "dataset": "8t9c-g3tn",
+      "family": "freezer",
+      "field": "capacity",
+      "proof": {
+        "attribute": "capacity",
+        "basis": "reported_total_volume",
+        "basis_source": [
+          "source_column_title",
+          "source_field"
+        ],
+        "conditions": {},
+        "limit": "Raw field identifies total volume. No drawer-specific or usable volume after changes.",
+        "subject": "freezer"
+      },
+      "source_column_title": "Capacity (cu. ft.)",
+      "source_field": "capacity_total_volume_ft3",
+      "unit": "ft³"
+    },
+    {
+      "category": "家用冷柜",
+      "count": 6,
+      "dataset": "8t9c-g3tn",
+      "family": "freezer",
+      "field": "defrost_type",
+      "proof": {
+        "attribute": "defrost_type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Defrost type only. No runtime, schedule or part-specific limit.",
+        "subject": "freezer"
+      },
+      "source_column_title": "Defrost Type",
+      "source_field": "defrost_type",
+      "unit": ""
+    },
+    {
+      "category": "家用冷柜",
+      "count": 2,
+      "dataset": "8t9c-g3tn",
+      "family": "freezer",
+      "field": "refrigerant",
+      "proof": {
+        "attribute": "type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Refrigerant type only. No charge mass or customer-recharged contents.",
+        "subject": "freezer_refrigerant"
+      },
+      "source_column_title": "Refrigerant Type",
+      "source_field": "refrigerant_type",
+      "unit": ""
+    },
+    {
+      "category": "洗衣机",
+      "count": 6,
+      "dataset": "bghd-e2wd",
+      "family": "washer",
+      "field": "annual_energy",
+      "proof": {
+        "attribute": "energy_use",
+        "basis": "certification_annual_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Annual certification value. No specific program or observed usage.",
+        "subject": "washer"
+      },
+      "source_column_title": "Annual Energy Use (kWh/yr)",
+      "source_field": "annual_energy_use_kwh_year",
+      "unit": "kWh/年"
+    },
+    {
+      "category": "洗衣机",
+      "count": 6,
+      "dataset": "bghd-e2wd",
+      "family": "washer",
+      "field": "annual_water",
+      "proof": {
+        "attribute": "water_use",
+        "basis": "certification_annual_water",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Annual certification value. No per-cycle amount or current household water use.",
+        "subject": "washer"
+      },
+      "source_column_title": "Annual Water Use (gallons/yr)",
+      "source_field": "annual_water_use_gallons_year",
+      "unit": "US gal/年"
+    },
+    {
+      "category": "洗衣机",
+      "count": 6,
+      "dataset": "bghd-e2wd",
+      "family": "washer",
+      "field": "load_configuration",
+      "proof": {
+        "attribute": "loading_configuration",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Loading configuration. No door, hatch or accessory dimensions.",
+        "subject": "washer"
+      },
+      "source_column_title": "Load Configuration",
+      "source_field": "load_configuration",
+      "unit": ""
+    },
+    {
+      "category": "洗衣机",
+      "count": 6,
+      "dataset": "bghd-e2wd",
+      "family": "washer",
+      "field": "capacity",
+      "proof": {
+        "attribute": "capacity",
+        "basis": "reported_volume",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Reported volume. No laundry mass, water per cycle or compartments.",
+        "subject": "washer"
+      },
+      "source_column_title": "Volume (cu. ft.)",
+      "source_field": "volume_cubic_feet",
+      "unit": "ft³"
+    },
+    {
+      "category": "洗衣机",
+      "count": 6,
+      "dataset": "bghd-e2wd",
+      "family": "washer",
+      "field": "width",
+      "proof": {
+        "attribute": "width",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product width. Packaging, clearance and separately mounted parts unspecified.",
+        "subject": "washer"
+      },
+      "source_column_title": "Width (inches)",
+      "source_field": "width_inches",
+      "unit": "in"
+    },
+    {
+      "category": "电话机",
+      "count": 6,
+      "dataset": "bpzy-9tg8",
+      "family": "telephone",
+      "field": "configuration",
+      "proof": {
+        "attribute": "configuration",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Phone configuration. No description of individual ports or audio components.",
+        "subject": "telephone"
+      },
+      "source_column_title": "Configuration",
+      "source_field": "configuration",
+      "unit": ""
+    },
+    {
+      "category": "电话机",
+      "count": 1,
+      "dataset": "bpzy-9tg8",
+      "family": "telephone",
+      "field": "resolution",
+      "proof": {
+        "attribute": "resolution",
+        "basis": "reported_display_resolution",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Recorded phone display resolution. No external monitor or signal capability.",
+        "subject": "telephone_display"
+      },
+      "source_column_title": "Display Resolution (pixels)",
+      "source_field": "display_resolution_pixels",
+      "unit": "像素"
+    },
+    {
+      "category": "电话机",
+      "count": 6,
+      "dataset": "bpzy-9tg8",
+      "family": "telephone",
+      "field": "gigabit_ports",
+      "proof": {
+        "attribute": "count",
+        "basis": "reported_gigabit_port_count",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Gigabit Ethernet ports only. No count of all connectors or actual network throughput.",
+        "subject": "telephone_gigabit_ethernet_ports"
+      },
+      "source_column_title": "Gigabit Ethernet Ports",
+      "source_field": "gigabit_ethernet_ports",
+      "unit": "个"
+    },
+    {
+      "category": "电话机",
+      "count": 6,
+      "dataset": "bpzy-9tg8",
+      "family": "telephone",
+      "field": "standby_power",
+      "proof": {
+        "attribute": "power_consumption",
+        "basis": "certification_power",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "power_mode": "standby"
+        },
+        "limit": "Standby power. No active or off-mode power, adapter-only draw or observed consumption.",
+        "subject": "telephone"
+      },
+      "source_column_title": "Standby Power (W)",
+      "source_field": "standby_power_w",
+      "unit": "W"
+    },
+    {
+      "category": "筒灯",
+      "count": 6,
+      "dataset": "ej6d-wb4c",
+      "family": "downlight",
+      "field": "cri",
+      "proof": {
+        "attribute": "color_rendering_index",
+        "basis": "reported_index",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Color Rendering Index. No color temperature or electrical quantity.",
+        "subject": "downlight_emitted_light"
+      },
+      "source_column_title": "Color Quality (CRI)",
+      "source_field": "color_rendering_index_cri",
+      "unit": ""
+    },
+    {
+      "category": "筒灯",
+      "count": 6,
+      "dataset": "ej6d-wb4c",
+      "family": "downlight",
+      "field": "light_output",
+      "proof": {
+        "attribute": "luminous_flux",
+        "basis": "total_light_output",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Total light output. No value for a detachable lamp or one module.",
+        "subject": "downlight"
+      },
+      "source_column_title": "Total Light Output (lumens)",
+      "source_field": "light_output_lumens",
+      "unit": "lm"
+    },
+    {
+      "category": "筒灯",
+      "count": 6,
+      "dataset": "ej6d-wb4c",
+      "family": "downlight",
+      "field": "light_source_life",
+      "proof": {
+        "attribute": "service_life",
+        "basis": "reported_light_source_life",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Light source life. No driver, enclosure, or observed lamp service life.",
+        "subject": "downlight_light_source"
+      },
+      "source_column_title": "Light Source Life (hours)",
+      "source_field": "light_source_life_hours",
+      "unit": "h"
+    },
+    {
+      "category": "筒灯",
+      "count": 6,
+      "dataset": "ej6d-wb4c",
+      "family": "downlight",
+      "field": "input_power",
+      "proof": {
+        "attribute": "input_power",
+        "basis": "total_input_power",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Total device input power. No component-only driver or LED module power.",
+        "subject": "downlight"
+      },
+      "source_column_title": "Total Input Power (Watts)",
+      "source_field": "total_input_power_watts",
+      "unit": "W"
+    },
+    {
+      "category": "空气净化器",
+      "count": 5,
+      "dataset": "gaa3-swy6",
+      "family": "air_cleaner",
+      "field": "annual_energy",
+      "proof": {
+        "attribute": "energy_use",
+        "basis": "certification_annual_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Annual certification value, not observed household energy.",
+        "subject": "air_cleaner"
+      },
+      "source_column_title": "Annual Energy Use (kWh/yr)",
+      "source_field": "annual_energy_use_kwh_yr",
+      "unit": "kWh/年"
+    },
+    {
+      "category": "空气净化器",
+      "count": 5,
+      "dataset": "gaa3-swy6",
+      "family": "air_cleaner",
+      "field": "dust_cadr",
+      "proof": {
+        "attribute": "clean_air_delivery_rate",
+        "basis": "certification_cadr",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "particle": "dust"
+        },
+        "limit": "Dust-free CADR. No smoke CADR or unfiltered fan airflow.",
+        "subject": "air_cleaner"
+      },
+      "source_column_title": "Dust-Free Clean Air Delivery Rate (cfm)",
+      "source_field": "dust_free_clean_air_delivery",
+      "unit": "cfm"
+    },
+    {
+      "category": "空气净化器",
+      "count": 5,
+      "dataset": "gaa3-swy6",
+      "family": "air_cleaner",
+      "field": "filter_type",
+      "proof": {
+        "attribute": "filter_type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "filter_index": 1
+        },
+        "limit": "Filter number one only. No other filter or after-market replacement.",
+        "subject": "air_cleaner_filter"
+      },
+      "source_column_title": "Filter #1 Type",
+      "source_field": "filter_1_type",
+      "unit": ""
+    },
+    {
+      "category": "空气净化器",
+      "count": 5,
+      "dataset": "gaa3-swy6",
+      "family": "air_cleaner",
+      "field": "room_area",
+      "proof": {
+        "attribute": "area",
+        "basis": "reported_room_size",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Room area. No volume, arbitrary room height, or measured installed cleaning performance.",
+        "subject": "air_cleaner_served_room"
+      },
+      "source_column_title": "Room Size (sq.ft.)",
+      "source_field": "room_size_sq_ft",
+      "unit": "ft²"
+    },
+    {
+      "category": "空气净化器",
+      "count": 5,
+      "dataset": "gaa3-swy6",
+      "family": "air_cleaner",
+      "field": "smoke_cadr",
+      "proof": {
+        "attribute": "clean_air_delivery_rate",
+        "basis": "certification_cadr",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "particle": "smoke"
+        },
+        "limit": "Smoke-free CADR. No dust CADR or unfiltered fan airflow.",
+        "subject": "air_cleaner"
+      },
+      "source_column_title": "Smoke-Free Clean Air Delivery Rate (cfm)",
+      "source_field": "smoke_free_clean_air_delivery",
+      "unit": "cfm"
+    },
+    {
+      "category": "不间断电源",
+      "count": 6,
+      "dataset": "ifxy-2uty",
+      "family": "ups",
+      "field": "depth",
+      "proof": {
+        "attribute": "depth",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product dimension. Packaging and installation clearances are unspecified.",
+        "subject": "ups"
+      },
+      "source_column_title": "Depth (mm)",
+      "source_field": "depth_mm",
+      "unit": "mm"
+    },
+    {
+      "category": "不间断电源",
+      "count": 6,
+      "dataset": "ifxy-2uty",
+      "family": "ups",
+      "field": "full_load_runtime",
+      "proof": {
+        "attribute": "runtime",
+        "basis": "certification_runtime",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "load_fraction": 1
+        },
+        "limit": "100% load in the source. No interpolation or specific customer load.",
+        "subject": "ups_energy_storage_system"
+      },
+      "source_column_title": "Energy Storage System Runtime at 100% Load (min.)",
+      "source_field": "energy_storage_system_runtime_at_100_load_min",
+      "unit": "min"
+    },
+    {
+      "category": "不间断电源",
+      "count": 6,
+      "dataset": "ifxy-2uty",
+      "family": "ups",
+      "field": "half_load_runtime",
+      "proof": {
+        "attribute": "runtime",
+        "basis": "certification_runtime",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "load_fraction": 0.5
+        },
+        "limit": "50% load in the source. No interpolation or specific customer load.",
+        "subject": "ups_energy_storage_system"
+      },
+      "source_column_title": "Energy Storage System Runtime at 50% Load (min.)",
+      "source_field": "energy_storage_system_runtime_at_50_load_min",
+      "unit": "min"
+    },
+    {
+      "category": "不间断电源",
+      "count": 6,
+      "dataset": "ifxy-2uty",
+      "family": "ups",
+      "field": "battery_technology",
+      "proof": {
+        "attribute": "technology",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Energy storage system technology, not a capacity or individual-cell specification.",
+        "subject": "ups_energy_storage_system"
+      },
+      "source_column_title": "Energy Storage System Technology",
+      "source_field": "energy_storage_system_technology",
+      "unit": ""
+    },
+    {
+      "category": "不间断电源",
+      "count": 6,
+      "dataset": "ifxy-2uty",
+      "family": "ups",
+      "field": "height",
+      "proof": {
+        "attribute": "height",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product dimension. Mounting hardware, packaging and installation clearances are unspecified.",
+        "subject": "ups"
+      },
+      "source_column_title": "Height (mm)",
+      "source_field": "height_mm",
+      "unit": "mm"
+    },
+    {
+      "category": "不间断电源",
+      "count": 6,
+      "dataset": "ifxy-2uty",
+      "family": "ups",
+      "field": "width",
+      "proof": {
+        "attribute": "width",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product dimension. Packaging and installation clearances are unspecified.",
+        "subject": "ups"
+      },
+      "source_column_title": "Width (mm)",
+      "source_field": "width_mm",
+      "unit": "mm"
+    },
+    {
+      "category": "家用电灶具",
+      "count": 6,
+      "dataset": "m6gi-ng33",
+      "family": "electric_cooking",
+      "field": "annual_energy",
+      "proof": {
+        "attribute": "energy_use",
+        "basis": "certification_annual_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Annual certification value. No energy per zone, cycle or actual installation.",
+        "subject": "electric_cooking_product"
+      },
+      "source_column_title": "Annual Energy Consumption (kWh/year)",
+      "source_field": "annual_energy_consumption_kwh_yr",
+      "unit": "kWh/年"
+    },
+    {
+      "category": "家用电灶具",
+      "count": 6,
+      "dataset": "m6gi-ng33",
+      "family": "electric_cooking",
+      "field": "control_type",
+      "proof": {
+        "attribute": "control_type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Control type. No specific button behavior, layout or control module dimensions.",
+        "subject": "electric_cooking_product_controls"
+      },
+      "source_column_title": "Control Type",
+      "source_field": "control_type",
+      "unit": ""
+    },
+    {
+      "category": "家用电灶具",
+      "count": 6,
+      "dataset": "m6gi-ng33",
+      "family": "electric_cooking",
+      "field": "cooktop_technology",
+      "proof": {
+        "attribute": "technology",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Cooking top technology. No exact component ratings or vessel compatibility.",
+        "subject": "cooking_top"
+      },
+      "source_column_title": "Cooking Top Technology",
+      "source_field": "cooking_top_technology",
+      "unit": ""
+    },
+    {
+      "category": "家用电灶具",
+      "count": 6,
+      "dataset": "m6gi-ng33",
+      "family": "electric_cooking",
+      "field": "depth",
+      "proof": {
+        "attribute": "depth",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product depth. Cutout, packaging and individual zone size unspecified.",
+        "subject": "electric_cooking_product"
+      },
+      "source_column_title": "Depth (inches)",
+      "source_field": "depth_inches",
+      "unit": "in"
+    },
+    {
+      "category": "家用电灶具",
+      "count": 6,
+      "dataset": "m6gi-ng33",
+      "family": "electric_cooking",
+      "field": "height",
+      "proof": {
+        "attribute": "height",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product height. Cutout, packaging and individual zone size unspecified.",
+        "subject": "electric_cooking_product"
+      },
+      "source_column_title": "Height (inches)",
+      "source_field": "height_inches",
+      "unit": "in"
+    },
+    {
+      "category": "家用电灶具",
+      "count": 6,
+      "dataset": "m6gi-ng33",
+      "family": "electric_cooking",
+      "field": "cooking_zones",
+      "proof": {
+        "attribute": "count",
+        "basis": "reported_zone_count",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Count of cooking zones. No diameter, power or simultaneous-use result.",
+        "subject": "cooktop_zones"
+      },
+      "source_column_title": "Number of Cooking Zones",
+      "source_field": "number_of_cooking_zones",
+      "unit": "个"
+    },
+    {
+      "category": "家用电灶具",
+      "count": 6,
+      "dataset": "m6gi-ng33",
+      "family": "electric_cooking",
+      "field": "width",
+      "proof": {
+        "attribute": "width",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product width. Cutout, packaging and individual zone size unspecified.",
+        "subject": "electric_cooking_product"
+      },
+      "source_column_title": "Width (inches)",
+      "source_field": "width_inches",
+      "unit": "in"
+    },
+    {
+      "category": "除湿机",
+      "count": 6,
+      "dataset": "mgiu-hu4z",
+      "family": "dehumidifier",
+      "field": "annual_energy",
+      "proof": {
+        "attribute": "energy_use",
+        "basis": "certification_annual_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Annual certification value. No specific humidity pattern or observed household use.",
+        "subject": "dehumidifier"
+      },
+      "source_column_title": "Annual Energy Consumption (kWh/year)",
+      "source_field": "annual_energy_consumption_kwh_yr",
+      "unit": "kWh/年"
+    },
+    {
+      "category": "除湿机",
+      "count": 6,
+      "dataset": "mgiu-hu4z",
+      "family": "dehumidifier",
+      "field": "dehumidifier_type",
+      "proof": {
+        "attribute": "type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Dehumidifier type only. No dimensions, test setpoint or actual installation values.",
+        "subject": "dehumidifier"
+      },
+      "source_column_title": "Dehumidifier Type",
+      "source_field": "dehumidifier_type",
+      "unit": ""
+    },
+    {
+      "category": "除湿机",
+      "count": 6,
+      "dataset": "mgiu-hu4z",
+      "family": "dehumidifier",
+      "field": "dehumidification_capacity",
+      "proof": {
+        "attribute": "water_removal_rate",
+        "basis": "certification_water_removal_rate",
+        "basis_source": [
+          "source_column_title",
+          "source_field"
+        ],
+        "conditions": {
+          "period": "day",
+          "test_method": "appendix_x1"
+        },
+        "limit": "Appendix X1 appears in the raw field. No unstated temperature, humidity, installed recovery or collection-tank volume.",
+        "subject": "dehumidifier"
+      },
+      "source_column_title": "Dehumidifier Water Removal Capacity (pints/day)",
+      "source_field": "dehumidifier_water_removal_capacity_per_appendix_x1_pints_day",
+      "unit": "US pt/天"
+    },
+    {
+      "category": "除湿机",
+      "count": 6,
+      "dataset": "mgiu-hu4z",
+      "family": "dehumidifier",
+      "field": "refrigerant_charge",
+      "proof": {
+        "attribute": "charge_mass",
+        "basis": "reported_refrigerant_charge",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Certification refrigerant charge. No currently measured or serviced charge.",
+        "subject": "dehumidifier_refrigerant"
+      },
+      "source_column_title": "Refrigerant Charge (ounces)",
+      "source_field": "refrigerant_charge_oz",
+      "unit": "oz"
+    },
+    {
+      "category": "除湿机",
+      "count": 6,
+      "dataset": "mgiu-hu4z",
+      "family": "dehumidifier",
+      "field": "refrigerant",
+      "proof": {
+        "attribute": "type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Refrigerant type only. No charge mass or customer-recharged contents.",
+        "subject": "dehumidifier_refrigerant"
+      },
+      "source_column_title": "Refrigerant Type",
+      "source_field": "refrigerant_type",
+      "unit": ""
+    },
+    {
+      "category": "家用冰箱",
+      "count": 6,
+      "dataset": "p5st-her9",
+      "family": "refrigerator",
+      "field": "annual_energy",
+      "proof": {
+        "attribute": "energy_use",
+        "basis": "certification_annual_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Annual certification value. No real household use or bill.",
+        "subject": "refrigerator"
+      },
+      "source_column_title": "Annual Energy Use (kWh/yr)",
+      "source_field": "annual_energy_use_kwh_yr",
+      "unit": "kWh/年"
+    },
+    {
+      "category": "家用冰箱",
+      "count": 6,
+      "dataset": "p5st-her9",
+      "family": "refrigerator",
+      "field": "capacity",
+      "proof": {
+        "attribute": "capacity",
+        "basis": "reported_total_volume",
+        "basis_source": [
+          "source_column_title",
+          "source_field"
+        ],
+        "conditions": {},
+        "limit": "Total volume is explicit. No shelf, drawer, freezer compartment, or item-by-item capacity.",
+        "subject": "refrigerator"
+      },
+      "source_column_title": "Capacity (Total Volume) (ft3)",
+      "source_field": "capacity_total_volume_ft3",
+      "unit": "ft³"
+    },
+    {
+      "category": "家用冰箱",
+      "count": 6,
+      "dataset": "p5st-her9",
+      "family": "refrigerator",
+      "field": "defrost_type",
+      "proof": {
+        "attribute": "defrost_type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Defrost type only. No runtime, schedule or part-specific limit.",
+        "subject": "refrigerator"
+      },
+      "source_column_title": "Defrost Type",
+      "source_field": "defrost_type",
+      "unit": ""
+    },
+    {
+      "category": "家用冰箱",
+      "count": 6,
+      "dataset": "p5st-her9",
+      "family": "refrigerator",
+      "field": "height",
+      "proof": {
+        "attribute": "height",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product height. Packaging, foot adjustment and installation clearance unspecified.",
+        "subject": "refrigerator"
+      },
+      "source_column_title": "Height (in)",
+      "source_field": "height_in",
+      "unit": "in"
+    },
+    {
+      "category": "家用冰箱",
+      "count": 1,
+      "dataset": "p5st-her9",
+      "family": "refrigerator",
+      "field": "refrigerant",
+      "proof": {
+        "attribute": "type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Refrigerant type only. No charge mass or customer-recharged contents.",
+        "subject": "refrigerator_refrigerant"
+      },
+      "source_column_title": "Refrigerant Type",
+      "source_field": "refrigerant_type",
+      "unit": ""
+    },
+    {
+      "category": "家用冰箱",
+      "count": 6,
+      "dataset": "p5st-her9",
+      "family": "refrigerator",
+      "field": "width",
+      "proof": {
+        "attribute": "width",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product width. Packaging, door clearance and cabinet opening unspecified.",
+        "subject": "refrigerator"
+      },
+      "source_column_title": "Width (in)",
+      "source_field": "width_in",
+      "unit": "in"
+    },
+    {
+      "category": "电视机",
+      "count": 6,
+      "dataset": "pd96-rr3d",
+      "family": "television",
+      "field": "backlight",
+      "proof": {
+        "attribute": "technology",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Backlight type, not backlight wattage or the display panel type.",
+        "subject": "television_backlight"
+      },
+      "source_column_title": "Backlight Technology Type",
+      "source_field": "backlight_technology_type",
+      "unit": ""
+    },
+    {
+      "category": "电视机",
+      "count": 6,
+      "dataset": "pd96-rr3d",
+      "family": "television",
+      "field": "screen_size",
+      "proof": {
+        "attribute": "diagonal_size",
+        "basis": "reported_visible_diagonal",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Diagonal is explicit. Excludes enclosure size or stand dimensions.",
+        "subject": "television_visible_screen"
+      },
+      "source_column_title": "Diagonal Viewable Screen Size (in.)",
+      "source_field": "diagonal_viewable_screen_size_inches",
+      "unit": "in"
+    },
+    {
+      "category": "电视机",
+      "count": 6,
+      "dataset": "pd96-rr3d",
+      "family": "television",
+      "field": "display_type",
+      "proof": {
+        "attribute": "display_type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Display type of the television.",
+        "subject": "television_display"
+      },
+      "source_column_title": "Display Type",
+      "source_field": "display_type",
+      "unit": ""
+    },
+    {
+      "category": "电视机",
+      "count": 6,
+      "dataset": "pd96-rr3d",
+      "family": "television",
+      "field": "on_mode_power",
+      "proof": {
+        "attribute": "power_consumption",
+        "basis": "certification_average_power",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "power_mode": "on"
+        },
+        "limit": "Certification average explicitly stated. Not the instantaneous value, user setting, component, or standby measurement.",
+        "subject": "television"
+      },
+      "source_column_title": "Average On Mode Power Consumption for Certification (watts)",
+      "source_field": "power_consumption_in_on_mode_watts",
+      "unit": "W"
+    },
+    {
+      "category": "洗碗机",
+      "count": 4,
+      "dataset": "q8py-6w3f",
+      "family": "dishwasher",
+      "field": "annual_energy",
+      "proof": {
+        "attribute": "energy_use",
+        "basis": "certification_annual_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Annual certification value. No specific household bill or observed use.",
+        "subject": "dishwasher"
+      },
+      "source_column_title": "Annual Energy Use (kWh/yr)",
+      "source_field": "annual_energy_use_kwh_year",
+      "unit": "kWh/年"
+    },
+    {
+      "category": "洗碗机",
+      "count": 4,
+      "dataset": "q8py-6w3f",
+      "family": "dishwasher",
+      "field": "place_settings",
+      "proof": {
+        "attribute": "place_setting_capacity",
+        "basis": "maximum_place_settings",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Maximum standardized place settings of the certified dishwasher. No rack or basket allocation.",
+        "subject": "dishwasher"
+      },
+      "source_column_title": "Capacity - Maximum Number of Place Settings",
+      "source_field": "capacity_maximum_number_of_place_settings",
+      "unit": "套"
+    },
+    {
+      "category": "洗碗机",
+      "count": 4,
+      "dataset": "q8py-6w3f",
+      "family": "dishwasher",
+      "field": "depth",
+      "proof": {
+        "attribute": "depth",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product depth. Individual rack, cavity and door-open dimensions are unspecified.",
+        "subject": "dishwasher"
+      },
+      "source_column_title": "Depth (inches)",
+      "source_field": "depth_inches",
+      "unit": "in"
+    },
+    {
+      "category": "洗碗机",
+      "count": 4,
+      "dataset": "q8py-6w3f",
+      "family": "dishwasher",
+      "field": "drying_method",
+      "proof": {
+        "attribute": "drying_method",
+        "basis": "reported_method",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Drying method classification. No drying duration.",
+        "subject": "dishwasher"
+      },
+      "source_column_title": "Drying Method",
+      "source_field": "drying_method",
+      "unit": ""
+    },
+    {
+      "category": "洗碗机",
+      "count": 4,
+      "dataset": "q8py-6w3f",
+      "family": "dishwasher",
+      "field": "tub_material",
+      "proof": {
+        "attribute": "material",
+        "basis": "reported_tub_material",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Interior tub material, not cabinet, rack or basket material.",
+        "subject": "dishwasher_tub"
+      },
+      "source_column_title": "Tub Material",
+      "source_field": "tub_material",
+      "unit": ""
+    },
+    {
+      "category": "洗碗机",
+      "count": 4,
+      "dataset": "q8py-6w3f",
+      "family": "dishwasher",
+      "field": "water_per_cycle",
+      "proof": {
+        "attribute": "water_use",
+        "basis": "certification_per_cycle",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "cycle"
+        },
+        "limit": "Per cycle in certification. No tank capacity, faucet output, or named mode absent from the source.",
+        "subject": "dishwasher"
+      },
+      "source_column_title": "Water Use (gallons/cycle)",
+      "source_field": "water_use_gallons_cycle",
+      "unit": "US gal/周期"
+    },
+    {
+      "category": "洗碗机",
+      "count": 4,
+      "dataset": "q8py-6w3f",
+      "family": "dishwasher",
+      "field": "width",
+      "proof": {
+        "attribute": "width",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product width. Individual rack, cavity and installation opening dimensions are unspecified.",
+        "subject": "dishwasher"
+      },
+      "source_column_title": "Width (inches)",
+      "source_field": "width_inches",
+      "unit": "in"
+    },
+    {
+      "category": "显示器",
+      "count": 5,
+      "dataset": "qbg3-d468",
+      "family": "display",
+      "field": "resolution",
+      "proof": {
+        "attribute": "resolution",
+        "basis": "native_pixel_resolution",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Native pixel resolution of the panel, not accepted signal or external-source output.",
+        "subject": "display_screen"
+      },
+      "source_column_title": "Native Resolution (pixels)",
+      "source_field": "native_resolution_pixels",
+      "unit": "像素"
+    },
+    {
+      "category": "显示器",
+      "count": 5,
+      "dataset": "qbg3-d468",
+      "family": "display",
+      "field": "on_mode_power",
+      "proof": {
+        "attribute": "power_consumption",
+        "basis": "certification_power",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "power_mode": "on"
+        },
+        "limit": "On mode for the certified display. No brightness, startup peak, speaker-only or observed power.",
+        "subject": "display_device"
+      },
+      "source_column_title": "On Mode Power (watts)",
+      "source_field": "on_mode_power_watts",
+      "unit": "W"
+    },
+    {
+      "category": "显示器",
+      "count": 5,
+      "dataset": "qbg3-d468",
+      "family": "display",
+      "field": "panel_type",
+      "proof": {
+        "attribute": "panel_type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Display panel technology.",
+        "subject": "display_panel"
+      },
+      "source_column_title": "Panel Type",
+      "source_field": "panel_type",
+      "unit": ""
+    },
+    {
+      "category": "显示器",
+      "count": 5,
+      "dataset": "qbg3-d468",
+      "family": "display",
+      "field": "screen_size",
+      "proof": {
+        "attribute": "screen_size",
+        "basis": "reported_screen_size",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "The column says screen size. Overall enclosure, stand and distinct width or height are unspecified.",
+        "subject": "display_screen"
+      },
+      "source_column_title": "Screen Size (inches)",
+      "source_field": "screen_size_inches",
+      "unit": "in"
+    },
+    {
+      "category": "饮水机",
+      "count": 6,
+      "dataset": "qsc8-7f7k",
+      "family": "water_cooler",
+      "field": "cold_water_rate",
+      "proof": {
+        "attribute": "throughput",
+        "basis": "certification_dispensing_rate",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "hour",
+          "water_stream": "cold"
+        },
+        "limit": "Cold dispenser output capacity. No inlet rate, cup conversion or external pipeline rate.",
+        "subject": "cold_water_dispenser"
+      },
+      "source_column_title": "Cold-Water Dispenser Capacity (gal/hour)",
+      "source_field": "cold_water_dispenser_capacity",
+      "unit": "US gal/h"
+    },
+    {
+      "category": "饮水机",
+      "count": 6,
+      "dataset": "qsc8-7f7k",
+      "family": "water_cooler",
+      "field": "cold_water_temp",
+      "proof": {
+        "attribute": "temperature",
+        "basis": "certification_dispensed_temperature",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "water_stream": "cold"
+        },
+        "limit": "Temperature of dispensed cold water. No inlet, after a hose, or temperature after standing in a cup.",
+        "subject": "dispensed_cold_water"
+      },
+      "source_column_title": "Dispensed Water Temperature - Cold Water (F)",
+      "source_field": "dispensed_water_temperature",
+      "unit": "°F"
+    },
+    {
+      "category": "饮水机",
+      "count": 4,
+      "dataset": "qsc8-7f7k",
+      "family": "water_cooler",
+      "field": "hot_water_temp",
+      "proof": {
+        "attribute": "temperature",
+        "basis": "certification_dispensed_temperature",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "water_stream": "hot"
+        },
+        "limit": "Temperature of dispensed hot water. No inlet, after a hose, or temperature after standing in a cup.",
+        "subject": "dispensed_hot_water"
+      },
+      "source_column_title": "Dispensed Water Temperature - Hot Water (F)",
+      "source_field": "dispensed_water_temperature_1",
+      "unit": "°F"
+    },
+    {
+      "category": "饮水机",
+      "count": 4,
+      "dataset": "qsc8-7f7k",
+      "family": "water_cooler",
+      "field": "hot_water_rate",
+      "proof": {
+        "attribute": "throughput",
+        "basis": "certification_cup_rate",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "cup_volume_fl_oz_us": 6,
+          "period": "hour",
+          "water_stream": "hot"
+        },
+        "limit": "Six-fluid-ounce reference cup basis. No arbitrary cup, tank volume, inlet rate or external pipeline rate.",
+        "subject": "hot_water_dispenser"
+      },
+      "source_column_title": "Hot-Water Dispenser Capacity (exact 6 oz. cups/hour)",
+      "source_field": "hot_water_dispenser_capacity",
+      "unit": "杯/小时（每杯 6 美制液量盎司）"
+    },
+    {
+      "category": "饮水机",
+      "count": 6,
+      "dataset": "qsc8-7f7k",
+      "family": "water_cooler",
+      "field": "water_source",
+      "proof": {
+        "attribute": "water_supply_type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Supply source type, not an outflow temperature or flow rate.",
+        "subject": "water_cooler"
+      },
+      "source_column_title": "Water Source",
+      "source_field": "water_source",
+      "unit": ""
+    },
+    {
+      "category": "计算机",
+      "count": 3,
+      "dataset": "rxdj-2c88",
+      "family": "computer",
+      "field": "screen_size",
+      "proof": {
+        "attribute": "diagonal_size",
+        "basis": "reported_integrated_diagonal",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Integrated display diagonal in the title. No external screen or enclosure size.",
+        "subject": "computer_integrated_display"
+      },
+      "source_column_title": "Integrated Display Diagonal Screen Size (in)",
+      "source_field": "integrated_display_diagonal_screen_size_in",
+      "unit": "in"
+    },
+    {
+      "category": "计算机",
+      "count": 5,
+      "dataset": "rxdj-2c88",
+      "family": "computer",
+      "field": "operating_system",
+      "proof": {
+        "attribute": "operating_system",
+        "basis": "certified_configuration",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Operating system in certified record, not a later customer installation.",
+        "subject": "certified_computer"
+      },
+      "source_column_title": "Operating System Name",
+      "source_field": "operating_system_name",
+      "unit": ""
+    },
+    {
+      "category": "计算机",
+      "count": 5,
+      "dataset": "rxdj-2c88",
+      "family": "computer",
+      "field": "cpu_cores",
+      "proof": {
+        "attribute": "core_count",
+        "basis": "physical_core_count",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Physical cores, not simultaneous threads, logical cores or the current host configuration.",
+        "subject": "certified_computer_cpu"
+      },
+      "source_column_title": "Physical CPU Cores (count)",
+      "source_field": "physical_cpu_cores_count",
+      "unit": "核"
+    },
+    {
+      "category": "计算机",
+      "count": 5,
+      "dataset": "rxdj-2c88",
+      "family": "computer",
+      "field": "ram",
+      "proof": {
+        "attribute": "memory_capacity",
+        "basis": "certified_configuration",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "System memory in certified configuration. No current, upgraded, or physical-slot maximum.",
+        "subject": "certified_computer_system_memory"
+      },
+      "source_column_title": "System Memory (GB)",
+      "source_field": "system_memory_ram_gb",
+      "unit": "GB"
+    },
+    {
+      "category": "计算机",
+      "count": 3,
+      "dataset": "rxdj-2c88",
+      "family": "computer",
+      "field": "battery_capacity",
+      "proof": {
+        "attribute": "energy_capacity",
+        "basis": "total_battery_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Total installed battery energy in watt-hours. No runtime or per-cell capacity.",
+        "subject": "certified_computer_battery"
+      },
+      "source_column_title": "Total Battery Capacity (watt-hours)",
+      "source_field": "total_battery_capacity_watt_hours",
+      "unit": "Wh"
+    },
+    {
+      "category": "打印成像设备",
+      "count": 6,
+      "dataset": "t2v6-g4nf",
+      "family": "imaging_equipment",
+      "field": "auto_duplex",
+      "proof": {
+        "attribute": "duplex_output",
+        "basis": "reported_capability",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "duplex_mode": "automatic"
+        },
+        "limit": "Automatic duplex output capability. No manual duplex or scanner-only mode.",
+        "subject": "imaging_equipment"
+      },
+      "source_column_title": "Automatic Duplex Output Capable",
+      "source_field": "automatic_duplex_output_capable",
+      "unit": ""
+    },
+    {
+      "category": "打印成像设备",
+      "count": 6,
+      "dataset": "t2v6-g4nf",
+      "family": "imaging_equipment",
+      "field": "marking_technology",
+      "proof": {
+        "attribute": "marking_technology",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Marking technology of the listed device.",
+        "subject": "imaging_equipment"
+      },
+      "source_column_title": "Marking Technology",
+      "source_field": "marking_technology",
+      "unit": ""
+    },
+    {
+      "category": "打印成像设备",
+      "count": 5,
+      "dataset": "t2v6-g4nf",
+      "family": "imaging_equipment",
+      "field": "sleep_power",
+      "proof": {
+        "attribute": "power_consumption",
+        "basis": "certification_power",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "power_mode": "sleep"
+        },
+        "limit": "Sleep mode in official column title. Timing and network settings unspecified.",
+        "subject": "imaging_equipment"
+      },
+      "source_column_title": "Power in Sleep (Watts)",
+      "source_field": "power_in_sleep_w",
+      "unit": "W"
+    },
+    {
+      "category": "打印成像设备",
+      "count": 5,
+      "dataset": "t2v6-g4nf",
+      "family": "imaging_equipment",
+      "field": "off_mode_power",
+      "proof": {
+        "attribute": "power_consumption",
+        "basis": "certification_power",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "power_mode": "off"
+        },
+        "limit": "Official title Power in Off is authoritative despite legacy API key power_in_standby_w.",
+        "subject": "imaging_equipment"
+      },
+      "source_column_title": "Power in Off (Watts)",
+      "source_field": "power_in_standby_w",
+      "unit": "W"
+    },
+    {
+      "category": "干衣机",
+      "count": 6,
+      "dataset": "t9u7-4d2j",
+      "family": "dryer",
+      "field": "depth",
+      "proof": {
+        "attribute": "depth",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product depth. Open door, duct and installation clearances unspecified.",
+        "subject": "dryer"
+      },
+      "source_column_title": "Depth (inches)",
+      "source_field": "depth_inches",
+      "unit": "in"
+    },
+    {
+      "category": "干衣机",
+      "count": 6,
+      "dataset": "t9u7-4d2j",
+      "family": "dryer",
+      "field": "drum_capacity",
+      "proof": {
+        "attribute": "capacity",
+        "basis": "reported_drum_volume",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Dryer drum volume. No laundry weight, filter or unit footprint.",
+        "subject": "dryer_drum"
+      },
+      "source_column_title": "Drum Capacity (cu-ft)",
+      "source_field": "drum_capacity_cu_ft",
+      "unit": "ft³"
+    },
+    {
+      "category": "干衣机",
+      "count": 6,
+      "dataset": "t9u7-4d2j",
+      "family": "dryer",
+      "field": "annual_energy",
+      "proof": {
+        "attribute": "energy_use",
+        "basis": "certification_estimated_annual_energy",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "period": "year"
+        },
+        "limit": "Estimated annual certification value. No actual household usage or program-specific energy.",
+        "subject": "dryer"
+      },
+      "source_column_title": "Estimated Annual Energy Use (kWh/yr)",
+      "source_field": "estimated_annual_energy_use_kwh_yr",
+      "unit": "kWh/年"
+    },
+    {
+      "category": "干衣机",
+      "count": 6,
+      "dataset": "t9u7-4d2j",
+      "family": "dryer",
+      "field": "test_cycle_time",
+      "proof": {
+        "attribute": "cycle_time",
+        "basis": "estimated_energy_test_cycle_time",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {
+          "test": "energy_test_cycle"
+        },
+        "limit": "Estimated energy test-cycle time; no named consumer program duration.",
+        "subject": "dryer"
+      },
+      "source_column_title": "Estimated Energy Test Cycle Time (min)",
+      "source_field": "estimated_energy_test_cycle_time_min",
+      "unit": "min"
+    },
+    {
+      "category": "干衣机",
+      "count": 6,
+      "dataset": "t9u7-4d2j",
+      "family": "dryer",
+      "field": "height",
+      "proof": {
+        "attribute": "height",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product height. Pedestal, packaging and installation clearances unspecified.",
+        "subject": "dryer"
+      },
+      "source_column_title": "Height (inches)",
+      "source_field": "height_inches",
+      "unit": "in"
+    },
+    {
+      "category": "干衣机",
+      "count": 6,
+      "dataset": "t9u7-4d2j",
+      "family": "dryer",
+      "field": "venting",
+      "proof": {
+        "attribute": "venting_type",
+        "basis": "reported_classification",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Vented or ventless classification. No duct measurements or connector specification.",
+        "subject": "dryer"
+      },
+      "source_column_title": "Vented or Ventless",
+      "source_field": "vented_or_ventless",
+      "unit": ""
+    },
+    {
+      "category": "干衣机",
+      "count": 6,
+      "dataset": "t9u7-4d2j",
+      "family": "dryer",
+      "field": "width",
+      "proof": {
+        "attribute": "width",
+        "basis": "reported_product_dimension",
+        "basis_source": [
+          "source_column_title"
+        ],
+        "conditions": {},
+        "limit": "Product width. Packaging and installation clearances unspecified.",
+        "subject": "dryer"
+      },
+      "source_column_title": "Width (inches)",
+      "source_field": "width_inches",
+      "unit": "in"
+    }
+  ],
+  "key_fields": [
+    "dataset",
+    "source_field",
+    "source_column_title",
+    "field",
+    "unit"
+  ],
+  "record_type": "certification_columns",
+  "schema_version": 1,
+  "source_catalogue_sha256": "27c986001a96ab779afa50706de4f2e3a61f2081f6a7a94744f9ffaa575a0b7a"
+}

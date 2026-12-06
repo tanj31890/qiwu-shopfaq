@@ -1,0 +1,32 @@
+[
+  {"id":"box-hardware","capability":"同字段换型号，原箱附件相反","arms":[
+    {"turns":["爱格升 LX 两张标签是 45-241-026 和 45-490-216。","拍清楚了，尾号不是重点，我要的是 45-241-026 那盒。","按厂家的装箱单，穿桌孔用的那包固定件随盒给吗？"],"asks":["v58-ergotron-45-241-026-grommet_mount_in_box"]},
+    {"turns":["爱格升 LX 两张标签是 45-241-026 和 45-490-216。","拍清楚了，改看 45-490-216 那盒。","按厂家的装箱单，穿桌孔用的那包固定件随盒给吗？"],"asks":["v58-ergotron-45-490-216-grommet_mount_in_box"]}]},
+  {"id":"pole","capability":"同字段改款，标称值相反","arms":[
+    {"turns":["LX 我在比 45-241-026 和 45-295-026。","前面那个我看中了，确认 45-241-026。","那根插在底座里的直杆，原厂标的高度是多少英寸？"],"asks":["v58-ergotron-45-241-026-support_pole_nominal_height"]},
+    {"turns":["LX 我在比 45-241-026 和 45-295-026。","刚才看串行了，确认 45-295-026。","那根插在底座里的直杆，原厂标的高度是多少英寸？"],"asks":["v58-ergotron-45-295-026-support_pole_nominal_height"]}]},
+  {"id":"withdraw-model","capability":"撤回唯一指代，不擅自回填","arms":[
+    {"turns":["工位那款爱格升 LX 有人说是 45-241-026，也有人说是 45-295-026。","铭牌发过来了，确认是 45-295-026。","规格表写的支撑立柱多高？"],"asks":["v58-ergotron-45-295-026-support_pole_nominal_height"]},
+    {"turns":["工位那款爱格升 LX 有人说是 45-241-026，也有人说是 45-295-026。","收回刚才那个型号，两张铭牌我还分不清。","规格表写的支撑立柱多高？"],"asks":["?model"]}]},
+  {"id":"withdraw-measure","capability":"撤回被测对象，型号仍有效","arms":[
+    {"turns":["Ergotron LX 45-241-026 的立柱和能上下动的臂我都在量。","先填原厂标的升降行程，就是屏幕从最低抬到最高那段。","这一栏该填几英寸？"],"asks":["v58-ergotron-45-241-026-arm_vertical_travel"]},
+    {"turns":["Ergotron LX 45-241-026 的立柱和能上下动的臂我都在量。","收回上一栏。我还没问清表格要的是立柱高度还是升降行程。","这一栏该填几英寸？"],"asks":["?measure"]}]},
+  {"id":"screen-plate","capability":"新术语与行话指同一测量","arms":[
+    {"turns":["我用的是 Ergotron LX 45-295-026。","原厂列的 VESA 孔距是哪几组？"],"asks":["v61-ergotron-45-295-026-vesa_plate_hole_patterns"]},
+    {"turns":["我用的是 Ergotron LX 45-295-026。","给屏幕后背上螺丝的那片方板，厂家说四个孔中心到中心有哪几种间距？"],"asks":["v61-ergotron-45-295-026-vesa_plate_hole_patterns"]}]},
+  {"id":"parcel","capability":"相同五金，厂商清单与手持包裹","arms":[
+    {"turns":["我刚拆一箱爱格升 45-241-224。","先不管我这箱，原本的装箱清单里有穿孔固定件吗？"],"asks":["v61-ergotron-45-241-224-grommet_mount_in_box"]},
+    {"turns":["我刚拆一箱爱格升 45-241-224。","我没拍照，也没给你看箱子。你能确定我手里这箱现在就有那包穿孔固定件吗？"],"asks":["?physical"]}]},
+  {"id":"load","capability":"公开标称承重与现场实际重量","arms":[
+    {"turns":["LX 45-490-216 的支架装在我桌上。","我在核屏幕这一项，厂家给的适配屏重范围是几磅到几磅？"],"asks":["v58-ergotron-45-490-216-nominal_display_weight_range"]},
+    {"turns":["LX 45-490-216 的支架装在我桌上。","没称，也没告诉你屏幕型号。眼下挂在上头那块屏实际有几磅？"],"asks":["?physical"]}]},
+  {"id":"mixed-order","capability":"商品和订单混问，公共与私有子问调序","arms":[
+    {"turns":["爱格升 LX 我订的是 45-537-216。","原厂装箱单有穿孔固定件吗？另外我那单快递现在走到哪儿了？"],"asks":["v61-ergotron-45-537-216-grommet_mount_in_box","?order"]},
+    {"turns":["爱格升 LX 我订的是 45-537-216。","我那单快递现在走到哪儿了？另外原厂装箱单有穿孔固定件吗？"],"asks":["?order","v61-ergotron-45-537-216-grommet_mount_in_box"]}]},
+  {"id":"source-switch","capability":"型号明确，撤回公开口径改问私有订单履约","arms":[
+    {"turns":["LX 45-490-216，客服之前提过穿孔安装。","只对厂商出厂清单，别替我看订单。","会随箱给那套穿孔固定件吗？"],"asks":["v58-ergotron-45-490-216-grommet_mount_in_box"]},
+    {"turns":["LX 45-490-216，客服之前提过穿孔安装。","原厂那条我收回。我问商家在我这笔订单里有没有另外配一套。","会随箱给那套穿孔固定件吗？"],"asks":["?order"]}]},
+  {"id":"equal-value-owner","capability":"相同值、同字段必须引当前 SKU","arms":[
+    {"turns":["看 LX 的孔位，桌上是 45-241-026，购物车是 45-295-026。","对照先用桌上的 45-241-026。","厂家支持哪些 VESA 孔距？"],"asks":["v58-ergotron-45-241-026-vesa_plate_hole_patterns"]},
+    {"turns":["看 LX 的孔位，桌上是 45-241-026，购物车是 45-295-026。","这次得看购物车，要买的是 45-295-026。","厂家支持哪些 VESA 孔距？"],"asks":["v61-ergotron-45-295-026-vesa_plate_hole_patterns"]}]}
+]

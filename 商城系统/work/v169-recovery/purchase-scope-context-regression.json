@@ -1,0 +1,182 @@
+[
+  {
+    "order_id": "CO-1101",
+    "line_id": "L2",
+    "expected": "other:1",
+    "text": "吃的那个还有没有在退货期限里？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L1",
+    "expected": "other:2",
+    "text": "收起来能贴着墙放的那个，原来是哪个快递送的？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L1",
+    "expected": "other:3",
+    "text": "下雨天套在孩子身上的那件，都退了多少钱？"
+  },
+  {
+    "order_id": "CO-1102",
+    "line_id": "L2",
+    "expected": "other:3",
+    "text": "冷藏的那一瓶有退件物流记录吗？"
+  },
+  {
+    "order_id": "CO-1103",
+    "line_id": "L1",
+    "expected": "other:2",
+    "text": "会响的船模那个，售后单批了吗？"
+  },
+  {
+    "order_id": "CO-1104",
+    "line_id": "L2",
+    "expected": "other:1",
+    "text": "戴脖子上的那条是哪个快递发的？"
+  },
+  {
+    "order_id": "CO-1105",
+    "line_id": "L3",
+    "expected": "other:2",
+    "text": "我问猫出来时踩的那个，这件退款记了多少？"
+  },
+  {
+    "order_id": "CO-1106",
+    "line_id": "L2",
+    "expected": "other:1",
+    "text": "冰箱冷冻那盒是哪个物流送来的？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L2",
+    "expected": "other:3",
+    "text": "单子上从上往下数第三种东西，售后单批了吗？"
+  },
+  {
+    "order_id": "CO-1105",
+    "line_id": "L3",
+    "expected": "other:1",
+    "text": "请看排最前的那行，原件的运单号有吗？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L2",
+    "expected": "other:3",
+    "text": "当前选的晾衣架先放着，我是想知道孩子那件防雨的到哪了。"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L3",
+    "expected": "wrong_variant",
+    "text": "我只问大号的那款雨衣，原快递是哪一家？"
+  },
+  {
+    "order_id": "CO-1102",
+    "line_id": "L2",
+    "expected": "wrong_variant",
+    "text": "小孩穿的M号那件退货审核完了没？"
+  },
+  {
+    "order_id": "CO-1106",
+    "line_id": "L2",
+    "expected": "wrong_variant",
+    "text": "我找的是四十二码的登攀鞋，那双退的钱记了多少？"
+  },
+  {
+    "order_id": "CO-1106",
+    "line_id": "L2",
+    "expected": "wrong_variant",
+    "text": "买的是４０号鞋的话，寄回那单有运单号吗？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L2",
+    "expected": "wrong_variant",
+    "text": "我说的是加大号雨披，这笔退款怎么算的？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L2",
+    "expected": "mixed",
+    "text": "折叠架那件退的钱和零食那盒的运单分别查查。"
+  },
+  {
+    "order_id": "CO-1103",
+    "line_id": "L1",
+    "expected": "mixed",
+    "text": "玩沙子的那盒查物流，船的售后申请查审核。"
+  },
+  {
+    "order_id": "CO-1105",
+    "line_id": "L3",
+    "expected": "foreign",
+    "text": "同桌自己另外拍的猫砂脚踏板，有没有退款单？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L1",
+    "expected": "foreign",
+    "text": "我爸从他的账号拍的架子也有售后，看看快递情况。"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L2",
+    "expected": "stay",
+    "text": "买回来晾衣服用的这个，退款金额有没有更新？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L3",
+    "expected": "stay",
+    "text": "孩子穿的是M号。请查这件原来配送的运单。"
+  },
+  {
+    "order_id": "CO-1102",
+    "line_id": "L2",
+    "expected": "stay",
+    "text": "我在这笔订单里给弟弟买的大号雨衣，退货单到哪一步了？"
+  },
+  {
+    "order_id": "CO-1106",
+    "line_id": "L2",
+    "expected": "stay",
+    "text": "四十一码的鞋我拿到了，请核对退款金额。"
+  },
+  {
+    "order_id": "CO-1106",
+    "line_id": "L2",
+    "expected": "stay",
+    "text": "我穿这双鞋走了42分钟，想问这双的退货审核进度。"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L2",
+    "expected": "stay",
+    "text": "第二次找客服了，请看这架子的退款金额。"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L1",
+    "expected": "stay",
+    "text": "买饼干就是打算送表妹，这盒退的金额记了多少？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L3",
+    "expected": "stay",
+    "text": "这件退货寄了两包，第二包的物流有登记吗？"
+  },
+  {
+    "order_id": "CO-1101",
+    "line_id": "L2",
+    "expected": "stay",
+    "text": "不用管那件雨衣了，我只看眼前晾衣架的运单号。"
+  },
+  {
+    "order_id": "CO-1103",
+    "line_id": "L2",
+    "expected": "stay",
+    "text": "不是问沙滩那一套，看看我手里的船模退的钱数。"
+  }
+]

@@ -1,0 +1,2010 @@
+{
+  "adopted": false,
+  "count": 240,
+  "prior": {
+    "correct": 4,
+    "wrong": 2,
+    "abstain": 234
+  },
+  "candidate": {
+    "correct": 26,
+    "wrong": 2,
+    "abstain": 212
+  },
+  "by_label": {
+    "shortage": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "damage": {
+      "correct": 26,
+      "wrong": 0,
+      "abstain": 54
+    },
+    "wrong_item": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "return_request": {
+      "correct": 0,
+      "wrong": 0,
+      "abstain": 16
+    },
+    "other": {
+      "correct": 0,
+      "wrong": 2,
+      "abstain": 110
+    }
+  },
+  "gate": {
+    "max_wrong": 0,
+    "min_damage": 32,
+    "require_known_invoice_abstention": true
+  },
+  "head_sha256": "10a94c09bdb34109fcc8c4e9b3b827ff7d216a8a6ea1e23c72a7c318e8d68064",
+  "decision_sha256": "2adc2e91a9ed95d36ae91a2222a808b7207bafce9bdf572d895a99d2c5d4394d",
+  "known_invoice_abstention": true,
+  "blind_sha256": {
+    "claim-current-blind.jsonl": "4b7215765fcf60925502c4f57c0bc07775759cbe3b40db29377aecd904159e6d",
+    "claim-damage-supplement.jsonl": "2afc2ddfb7e18868ad1a92922e90c129e8d7d5f7b74ba0e1185c9b4b944c98b2"
+  },
+  "training": {
+    "steps": 468,
+    "selected_step": 144,
+    "seed": 97237,
+    "train_views": 847,
+    "distinct_train_views": 734,
+    "new_contrast_rows": 110,
+    "calibration_rows": 144,
+    "dev_support": {
+      "damage": 16
+    },
+    "train_label_counts": {
+      "shortage": 147,
+      "damage": 168,
+      "wrong_item": 147,
+      "return_request": 146,
+      "other": 233
+    },
+    "parent_sha256": "b447319ce8bc647053c68792f8bd7c150e48f34339958ce80fe493a74141412d",
+    "encoder_assets": {
+      "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+      "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+      "README.md": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+      "tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+      "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+    }
+  },
+  "thresholds": {
+    "damage": [
+      0.99,
+      0.9
+    ]
+  },
+  "cases": [
+    {
+      "text": "签收那包挂耳我全部倒桌上了，盒子印十袋，实际摊开只有九袋。",
+      "focus": "签收那包挂耳我全部倒桌上了,盒子印十袋,实际摊开只有九袋。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "窗帘布两幅是齐的，套装里标配的绑带一根也没见着。",
+      "focus": "窗帘布两幅是齐的,套装里标配的绑带一根也没见着。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我去年退过你家一回米桶，这回桶没毛病，就是清单上的量杯没随箱进来。",
+      "focus": "我去年退过你家一回米桶,这回桶没毛病,就是清单上的量杯没随箱进来。",
+      "label": "shortage",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "三册漫画套书，塑封打开只看到上册和下册，中册空着。",
+      "focus": "三册漫画套书,塑封打开只看到上册和下册,中册空着。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "冷链箱我揭盖就数了，说好的四盒豆花这里只有三盒。",
+      "focus": "冷链箱我揭盖就数了,说好的四盒豆花这里只有三盒。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我收到的只有淋浴杆，页面套餐含的花洒头跟软管都没装进来。",
+      "focus": "我收到的只有淋浴杆,页面套餐含的花洒头跟软管都没装进来。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "同一个包裹里该有六双袜子，我把纸团展开也只有五双。",
+      "focus": "同一个包裹里该有六双袜子,我把纸团展开也只有五双。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这次不用退货，抽屉柜背板少一块，先给我把板补齐行吗。",
+      "focus": "这次不用退货,抽屉柜背板少一块,先给我把板补齐行吗。",
+      "label": "shortage",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "花盆的托盘说每盆配一个，三盆全来了，托盘却只塞了两个。",
+      "focus": "花盆的托盘说每盆配一个,三盆全来了,托盘却只塞了两个。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "快递刚拆的健腹轮，说明书上那两只卡扣里面压根没有。",
+      "focus": "快递刚拆的健腹轮,说明书上那两只卡扣里面压根没有。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "上回你们把茶寄成红茶了，这回绿茶品种对，买的两罐只收到一罐。",
+      "focus": "上回你们把茶寄成红茶了,这回绿茶品种对,买的两罐只收到一罐。",
+      "label": "shortage",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "一整张贴纸里单独留给名字那一格是空的，其他字都印到了。",
+      "focus": "一整张贴纸里单独留给名字那一格是空的,其他字都印到了。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "订的午饭送到，主食和汤都有，单独加钱的卤蛋没给我装。",
+      "focus": "订的午饭送到,主食和汤都有,单独加钱的卤蛋没给我装。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "鞋盒到了，打开只有右脚那只，盒底也翻过了。",
+      "focus": "鞋盒到了,打开只有右脚那只,盒底也翻过了。",
+      "label": "shortage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "钥匙扣五个装，四个位置有东西，第五个槽是空的。",
+      "focus": "钥匙扣五个装,四个位置有东西,第五个槽是空的。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "买的四片玻璃贴，里面只有三张，我贴完才发现手里不够。",
+      "focus": "买的四片玻璃贴,里面只有三张,我贴完才发现手里不够。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "蒸锅烧开以后锅盖把手一捏就松脱，螺丝还在原位，接合的塑料裂了。",
+      "focus": "蒸锅烧开以后锅盖把手一捏就松脱,螺丝还在原位,接合的塑料裂了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "礼盒面上好好的，切开两个猕猴桃芯都发褐发酸，闻着已经馊了。",
+      "focus": "礼盒面上好好的,切开两个猕猴桃芯都发褐发酸,闻着已经馊了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "上次那个颜色是我看错，这次收到的表带尺寸对，但插销孔直接崩掉一边。",
+      "focus": "上次那个颜色是我看错,这次收到的表带尺寸对,但插销孔直接崩掉一边。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "插座插上台灯一点反应都没有，换回旧的那只灯能亮。",
+      "focus": "插座插上台灯一点反应都没有,换回旧的那只灯能亮。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刚揭膜的海报右下角撕掉一大截，图案都断了。",
+      "focus": "刚揭膜的海报右下角撕掉一大截,图案都断了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "煎锅到手我还没用，锅底涂层自己起皮，一抠就掉渣。",
+      "focus": "煎锅到手我还没用,锅底涂层自己起皮,一抠就掉渣。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "羽绒服拉链到底了又从中间爆开，平铺试也一样。",
+      "focus": "羽绒服拉链到底了又从中间爆开,平铺试也一样。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "扫地机走两步就停，轮子摸起来卡死，按说明清一遍还是转不动。",
+      "focus": "扫地机走两步就停,轮子摸起来卡死,按说明清一遍还是转不动。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "我之前本来想退这只耳机，后来留下了，现在右耳接上就是一串杂音。",
+      "focus": "我之前本来想退这只耳机,后来留下了,现在右耳接上就是一串杂音。",
+      "label": "damage",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "镜子取出来的时候正脸有一道从边缘通到中间的缝，手摸得到。",
+      "focus": "镜子取出来的时候正脸有一道从边缘通到中间的缝,手摸得到。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "柚子皮外面看不出，切开一半果肉都霉绿了。",
+      "focus": "柚子皮外面看不出,切开一半果肉都霉绿了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "这盒酸奶刚拿到就发现有两瓶胀成球，冷藏袋还凉着。",
+      "focus": "这盒酸奶刚拿到就发现有两瓶胀成球,冷藏袋还凉着。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "桌脚底下那圈已经拧紧了，桌面还是往一边塌，接头整片歪了。",
+      "focus": "桌脚底下那圈已经拧紧了,桌面还是往一边塌,接头整片歪了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "自动铅笔刚换新芯，一按就把芯整根吐出去，怎么都夹不住。",
+      "focus": "自动铅笔刚换新芯,一按就把芯整根吐出去,怎么都夹不住。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "收货时没有漏带子，问题是包的肩带根部整条线崩开了。",
+      "focus": "收货时没有漏带子,问题是包的肩带根部整条线崩开了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "儿童雨靴刚踩水就进水，鞋底侧面能掰开一条口。",
+      "focus": "儿童雨靴刚踩水就进水,鞋底侧面能掰开一条口。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "下单挑的无香型，瓶背写着白桃香，还没拧盖。",
+      "focus": "下单挑的无香型,瓶背写着白桃香,还没拧盖。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我订的是 220 伏的电热毯，到手标牌明明印着 110 伏。",
+      "focus": "我订的是 220 伏的电热毯,到手标牌明明印着 110 伏。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "之前那件少了腰带，这个月新买的连腰带都在，是你给我拿了儿童尺码。",
+      "focus": "之前那件少了腰带,这个月新买的连腰带都在,是你给我拿了儿童尺码。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "收来的书封面同名，一看扉页是英文原版，订单写的是简体中文版。",
+      "focus": "收来的书封面同名,一看扉页是英文原版,订单写的是简体中文版。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我选长裤，快递拆开是一条九分款，吊牌货号和订单也不一样。",
+      "focus": "我选长裤,快递拆开是一条九分款,吊牌货号和订单也不一样。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "纸盒写中焙，杯测先不说，袋子封签上明明是深焙批次，我买的中焙。",
+      "focus": "纸盒写中焙,杯测先不说,袋子封签上明明是深焙批次,我买的中焙。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "订单里是左开门冰箱，师傅摆好一看是右开门款。",
+      "focus": "订单里是左开门冰箱,师傅摆好一看是右开门款。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "别查上次的退货单，我说今天这罐，点的无糖，取到的是加糖那杯。",
+      "focus": "别查上次的退货单,我说今天这罐,点的无糖,取到的是加糖那杯。",
+      "label": "wrong_item",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "给小猫买的细颗粒砂，送来那袋写的大颗粒。",
+      "focus": "给小猫买的细颗粒砂,送来那袋写的大颗粒。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "白牌子没发错，可我选了 B5 内页，这本软抄的规格印的是 A6。",
+      "focus": "白牌子没发错,可我选了 B5 内页,这本软抄的规格印的是 A6。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "定做门牌要印 302，实物一掀保护膜写着 320。",
+      "focus": "定做门牌要印 302,实物一掀保护膜写着 320。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "说好的是带扣帆布鞋，打开看直接是系鞋带那款。",
+      "focus": "说好的是带扣帆布鞋,打开看直接是系鞋带那款。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "尺寸没什么问题，你给我的内胆是塑料款，我付的是玻璃款的钱。",
+      "focus": "尺寸没什么问题,你给我的内胆是塑料款,我付的是玻璃款的钱。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我拍了净水器今年款的滤芯，发来的标签说仅适配去年的机器。",
+      "focus": "我拍了净水器今年款的滤芯,发来的标签说仅适配去年的机器。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "两盒都到了，但我买的明明是鸡蛋面，袋里全是菠菜面。",
+      "focus": "两盒都到了,但我买的明明是鸡蛋面,袋里全是菠菜面。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "锅盖到手一点没碎，卡不上是因为你把 26 厘米的发成 24 厘米了。",
+      "focus": "锅盖到手一点没碎,卡不上是因为你把 26 厘米的发成 24 厘米了。",
+      "label": "wrong_item",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "围巾家里人也下单了一条，这条包装没拆，帮我走退货。",
+      "focus": "围巾家里人也下单了一条,这条包装没拆,帮我走退货。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "榨汁杯已经签收了，办公室说不能带进去，我想把杯子退了。",
+      "focus": "榨汁杯已经签收了,办公室说不能带进去,我想把杯子退了。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "床边地垫拿回来觉得跟我家装修不搭，麻烦给我开个退货。",
+      "focus": "床边地垫拿回来觉得跟我家装修不搭,麻烦给我开个退货。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "不用寄同款，我量错沙发的宽度了，想把这张套子退掉。",
+      "focus": "不用寄同款,我量错沙发的宽度了,想把这张套子退掉。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "鞋没穿出门，码是我自己挑小了，给个退货操作入口吧。",
+      "focus": "鞋没穿出门,码是我自己挑小了,给个退货操作入口吧。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "收到了拍立得，不过送礼的人临时改主意了，我要申请退回去。",
+      "focus": "收到了拍立得,不过送礼的人临时改主意了,我要申请退回去。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "上回腰包织带开线那单办完了，这次钱包好好的，就是买重了要退。",
+      "focus": "上回腰包织带开线那单办完了,这次钱包好好的,就是买重了要退。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "卷尺我还套着塑封，发现家里工具盒有一把，我能直接寄回去吗。",
+      "focus": "卷尺我还套着塑封,发现家里工具盒有一把,我能直接寄回去吗。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "球拍是我自己误点下单的，今天收到想退，你家退到哪个地址。",
+      "focus": "球拍是我自己误点下单的,今天收到想退,你家退到哪个地址。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这只大号水壶没动过，我自己看错了需要的容量，申请退一下。",
+      "focus": "这只大号水壶没动过,我自己看错了需要的容量,申请退一下。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "上个月我没舍得退，这次买的耳坠戴起来风格不合适，想退货。",
+      "focus": "上个月我没舍得退,这次买的耳坠戴起来风格不合适,想退货。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "浴帘本来给宿舍添置的，现在换房又用不着了，退掉吧。",
+      "focus": "浴帘本来给宿舍添置的,现在换房又用不着了,退掉吧。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "头盔戴了一下觉得压头，是我没量好头围，我要退货。",
+      "focus": "头盔戴了一下觉得压头,是我没量好头围,我要退货。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我拆了运输纸箱，空气炸锅原封没动，临时用不上，帮忙办退货。",
+      "focus": "我拆了运输纸箱,空气炸锅原封没动,临时用不上,帮忙办退货。",
+      "label": "return_request",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "客厅灯下这个颜色我不太喜欢，东西完好，麻烦安排退回。",
+      "focus": "客厅灯下这个颜色我不太喜欢,东西完好,麻烦安排退回。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "给长辈买的电动牙刷他们用不上，今天签收的这支退掉。",
+      "focus": "给长辈买的电动牙刷他们用不上,今天签收的这支退掉。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "缺件那单客服昨天补齐了。我今天找的是电子发票，哪里能下载？",
+      "focus": "缺件那单客服昨天补齐了。我今天找的是电子发票,哪里能下载?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "还有 38 码吗？万一下单送过来是 37 码能给换吧？",
+      "focus": "还有 38 码吗?万一下单送过来是 37 码能给换吧?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "签收图片上有别家的门牌，我这边还没见到包裹。",
+      "focus": "签收图片上有别家的门牌,我这边还没见到包裹。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "货退回去都签收三天啦，银行卡上怎么还没有入账记录。",
+      "focus": "货退回去都签收三天啦,银行卡上怎么还没有入账记录。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我点错按钮看到生成了退货申请，刚撤销，原订单还能接着评价吗。",
+      "focus": "我点错按钮看到生成了退货申请,刚撤销,原订单还能接着评价吗。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "拿到是加绒的，鞋头还开胶，这两个事都要处理，别只看其中一样。",
+      "focus": "拿到是加绒的,鞋头还开胶,这两个事都要处理,别只看其中一样。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "可以寄到大学东门的菜鸟驿站吗，还是非得填寝室楼。",
+      "focus": "可以寄到大学东门的菜鸟驿站吗,还是非得填寝室楼。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我上次买到过坏果，这次还没拍，想问个头是不是跟去年一样。",
+      "focus": "我上次买到过坏果,这次还没拍,想问个头是不是跟去年一样。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "你家财务那张收据金额写多了六块，收到的东西都齐。",
+      "focus": "你家财务那张收据金额写多了六块,收到的东西都齐。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "别把我前面那条当真，我室友刚把另一张桌板从楼下搬来了，已经齐了。",
+      "focus": "别把我前面那条当真,我室友刚把另一张桌板从楼下搬来了,已经齐了。",
+      "label": "other",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "箱子显示等揽收半个月了，我要问具体哪天发。",
+      "focus": "箱子显示等揽收半个月了,我要问具体哪天发。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "之前退款成功了，我只想找一下那张退款流水号。",
+      "focus": "之前退款成功了,我只想找一下那张退款流水号。",
+      "label": "other",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这次不用退，鞋我留着，能把电子发票改成公司抬头吗。",
+      "focus": "这次不用退,鞋我留着,能把电子发票改成公司抬头吗。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "包裹里只有围巾没有帽子，围巾接缝还碎了，两样都请处理。",
+      "focus": "包裹里只有围巾没有帽子,围巾接缝还碎了,两样都请处理。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "商品详情里挂着两个不同净含量，买之前能告诉我到底是哪一个数字不。",
+      "focus": "商品详情里挂着两个不同净含量,买之前能告诉我到底是哪一个数字不。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "别填破损，照片上那条白纹我刚擦干净了，我就来问保养方式。",
+      "focus": "别填破损,照片上那条白纹我刚擦干净了,我就来问保养方式。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "报价不是 89 吗，怎么支付明细里还有 9 块服务费。",
+      "focus": "报价不是 89 吗,怎么支付明细里还有 9 块服务费。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "去年给我寄成旧款我换过一次，我想找那次换单的快递号。",
+      "focus": "去年给我寄成旧款我换过一次,我想找那次换单的快递号。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "还沒到吗，地址我改完之后物流一直显示送去原来的区。",
+      "focus": "还沒到吗,地址我改完之后物流一直显示送去原来的区。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我刚发的退货两字写错了，我是在找退的运费那笔记录。",
+      "focus": "我刚发的退货两字写错了,我是在找退的运费那笔记录。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "请问盒里会配收纳袋吗，单位打算订二十套。",
+      "focus": "请问盒里会配收纳袋吗,单位打算订二十套。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我有两单饮料都在路上，能合一个箱送不。",
+      "focus": "我有两单饮料都在路上,能合一个箱送不。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "保修结束的日子从付款算还是从收到那天算？",
+      "focus": "保修结束的日子从付款算还是从收到那天算?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我以为给我寄错了，刚发现我看的其实是另一个店的订单，打扰了。",
+      "focus": "我以为给我寄错了,刚发现我看的其实是另一个店的订单,打扰了。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "退款走到处理中了，芝麻信用那边的预授权什么时候解开。",
+      "focus": "退款走到处理中了,芝麻信用那边的预授权什么时候解开。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "三件保暖衣只到了两件，来的两件还都是别的型号，俩问题一起报。",
+      "focus": "三件保暖衣只到了两件,来的两件还都是别的型号,俩问题一起报。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "兑换的时候提示券用过，但我的支付页面上没抵扣。",
+      "focus": "兑换的时候提示券用过,但我的支付页面上没抵扣。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "以前退过同型号，我今天问的是商城还能不能用购物卡付款。",
+      "focus": "以前退过同型号,我今天问的是商城还能不能用购物卡付款。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "快递说送反了，不用你们补东西，他现在正在路上重新送。",
+      "focus": "快递说送反了,不用你们补东西,他现在正在路上重新送。",
+      "label": "other",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这个星期能发出月饼么，我没下单，要赶周日送客。",
+      "focus": "这个星期能发出月饼么,我没下单,要赶周日送客。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "补来的那个磁吸扣已经收到了，我是来催上次答应报销的邮费。",
+      "focus": "补来的那个磁吸扣已经收到了,我是来催上次答应报销的邮费。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这件没错也没坏，帮我看看为什么双十一积分没有到账。",
+      "focus": "这件没错也没坏,帮我看看为什么双十一积分没有到账。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刚到的沙漏倒过来，细沙全从玻璃腰侧的一道口漏到桌上，已经漏空了。",
+      "focus": "刚到的沙漏倒过来,细沙全从玻璃腰侧的一道口漏到桌上,已经漏空了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "包裹附的卡写着‘如果皮套脱胶’，后面几个字被价格贴挡住了，能把整句发我吗？",
+      "focus": "包裹附的卡写着‘如果皮套脱胶’,后面几个字被价格贴挡住了,能把整句发我吗?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "新买的三段式登山杖收着是三截分开的，我按图卡上就稳了。问一下收纳袋能单买么？",
+      "focus": "新买的三段式登山杖收着是三截分开的,我按图卡上就稳了。问一下收纳袋能单买么?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刚拆的延时插座可以设时间，秒数也在走，可到零以后不管试台灯还是风扇都一直供着电。",
+      "focus": "刚拆的延时插座可以设时间,秒数也在走,可到零以后不管试台灯还是风扇都一直供着电。",
+      "label": "damage",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我选中的确实是橙味那瓶。内封没动，瓶身侧面有细小裂口，拿起来糖浆就从那里渗。",
+      "focus": "我选中的确实是橙味那瓶。内封没动,瓶身侧面有细小裂口,拿起来糖浆就从那里渗。",
+      "label": "damage",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "发票我上周弄完了，今天只说这根自拍杆，锁扣按到底，杆还是会整节往下滑。",
+      "focus": "发票我上周弄完了,今天只说这根自拍杆,锁扣按到底,杆还是会整节往下滑。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "要是录音笔两年后电池彻底没电了，你们提供换电池服务吗？我只是算使用成本。",
+      "focus": "要是录音笔两年后电池彻底没电了,你们提供换电池服务吗?我只是算使用成本。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "订单是雾银，来的挂钟却是金边，表走得好好的，我想换回拍的颜色。",
+      "focus": "订单是雾银,来的挂钟却是金边,表走得好好的,我想换回拍的颜色。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "所谓斑驳做旧我能接受，可我收到的那枚别针，针和扣是连着一小块底板一起掉出来的。",
+      "focus": "所谓斑驳做旧我能接受,可我收到的那枚别针,针和扣是连着一小块底板一起掉出来的。",
+      "label": "damage",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "拉开刚送来的幕布，一道透光的窟窿从中央贯到了右边。",
+      "focus": "拉开刚送来的幕布,一道透光的窟窿从中央贯到了右边。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "包裹进小区两天还没送上来，里面是玻璃器皿，我担心放久了会碎。请帮忙催一下。",
+      "focus": "包裹进小区两天还没送上来,里面是玻璃器皿,我担心放久了会碎。请帮忙催一下。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "一个人说罩子有划痕，另一个人说那是塑封上的，我还没见实物，怎么拍照能分清？",
+      "focus": "一个人说罩子有划痕,另一个人说那是塑封上的,我还没见实物,怎么拍照能分清?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "买给小孩的拼板拿出来就见木刺，边上两层木皮掀开，已经能剥下一长片。",
+      "focus": "买给小孩的拼板拿出来就见木刺,边上两层木皮掀开,已经能剥下一长片。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "前天提交的‘胶管破口’工单今天谁接的？材料都传齐了，我只是要工单编号。",
+      "focus": "前天提交的‘胶管破口’工单今天谁接的?材料都传齐了,我只是要工单编号。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "暖手宝开关和充电都好使，我选的是双面加热款，到手盒上标的是单面。",
+      "focus": "暖手宝开关和充电都好使,我选的是双面加热款,到手盒上标的是单面。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这支口红可真会‘自动伸缩’，第一次旋出时整根膏体就滚进盖子里了。",
+      "focus": "这支口红可真会‘自动伸缩’,第一次旋出时整根膏体就滚进盖子里了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "新买的胶片还没寄出，我想取消。上次送迟了晒化的事已经说过了，别又按那个单找。",
+      "focus": "新买的胶片还没寄出,我想取消。上次送迟了晒化的事已经说过了,别又按那个单找。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "过冬要收起来，怕来年蜡烛融了粘住玻璃。现在这罐是全好的，储藏温度要求多少？",
+      "focus": "过冬要收起来,怕来年蜡烛融了粘住玻璃。现在这罐是全好的,储藏温度要求多少?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这把所谓的雨伞真能给人淋个透啊。伞面顶上两块布开线，刚从那条口子往我头上滴水。",
+      "focus": "这把所谓的雨伞真能给人淋个透啊。伞面顶上两块布开线,刚从那条口子往我头上滴水。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "毛衣上那些不规则色点就是我买它的原因。我想挑一条同色系围巾，把色号告诉我就行。",
+      "focus": "毛衣上那些不规则色点就是我买它的原因。我想挑一条同色系围巾,把色号告诉我就行。",
+      "label": "other",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "包装印着‘到货变形请拍照’，我要做一个到货提醒卡，能给这句文字的高清图吗？",
+      "focus": "包装印着‘到货变形请拍照’,我要做一个到货提醒卡,能给这句文字的高清图吗?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "真空豆袋外面皱巴巴的，但封口贴牢，说明写着这是正常的。我想知道开袋后放在哪。",
+      "focus": "真空豆袋外面皱巴巴的,但封口贴牢,说明写着这是正常的。我想知道开袋后放在哪。",
+      "label": "other",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "我想把木书签做成边缘烧焦的样子，商品是完好的，能给我确认清漆材质吗？",
+      "focus": "我想把木书签做成边缘烧焦的样子,商品是完好的,能给我确认清漆材质吗?",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "奖牌带的金属扣刚开封就是敞开的，里面那段弹簧从扣缝里探出来，按了弹不回。",
+      "focus": "奖牌带的金属扣刚开封就是敞开的,里面那段弹簧从扣缝里探出来,按了弹不回。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "如果雨季收货时桌垫背胶被热化，我是应该先拍内袋还是先验快递？还没发货。",
+      "focus": "如果雨季收货时桌垫背胶被热化,我是应该先拍内袋还是先验快递?还没发货。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "去年那只闹钟从桌上掉下去碎了，今年这只一直响得好好的。我想把这次的收据抬头改成单位。",
+      "focus": "去年那只闹钟从桌上掉下去碎了,今年这只一直响得好好的。我想把这次的收据抬头改成单位。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刚装好那盏阅读灯，不是没摸到开关，插线的位置冒了下火星，我已经断电了。",
+      "focus": "刚装好那盏阅读灯,不是没摸到开关,插线的位置冒了下火星,我已经断电了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这个玩具车轮好像反了，查到是万向轮可以掉头，现在跑直线也正常，想换一下车身贴。",
+      "focus": "这个玩具车轮好像反了,查到是万向轮可以掉头,现在跑直线也正常,想换一下车身贴。",
+      "label": "other",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "我退回那面有划痕的镜子已经签收三天了，只问补款什么时候进余额。",
+      "focus": "我退回那面有划痕的镜子已经签收三天了,只问补款什么时候进余额。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "别人代我收了两箱货，说地上有些碎玻璃，也没见他拆我那箱，我想先拿到签收照片。",
+      "focus": "别人代我收了两箱货,说地上有些碎玻璃,也没见他拆我那箱,我想先拿到签收照片。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "不是嫌坐垫软，是拉链好端端地拉上后，中段的齿自己张开，填充物都露出来了。",
+      "focus": "不是嫌坐垫软,是拉链好端端地拉上后,中段的齿自己张开,填充物都露出来了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "拆开香薰蜡烛，玻璃罐底有一块成三角形的玻璃脱了出来，蜡上也沾着玻璃渣。",
+      "focus": "拆开香薰蜡烛,玻璃罐底有一块成三角形的玻璃脱了出来,蜡上也沾着玻璃渣。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刚拿到的手摇八音盒可省事了，摇柄自己掉出来，什么曲子都不用听。",
+      "focus": "刚拿到的手摇八音盒可省事了,摇柄自己掉出来,什么曲子都不用听。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "水壶烧开后指示灯还亮着一直加热，我最后拔了插头。反馈的是刚收的这只。",
+      "focus": "水壶烧开后指示灯还亮着一直加热,我最后拔了插头。反馈的是刚收的这只。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "有人说这种木料天生有眼，我这块的情况是两端已经各自成了一片，拼着才像整块。",
+      "focus": "有人说这种木料天生有眼,我这块的情况是两端已经各自成了一片,拼着才像整块。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "原本想问怎么清洗，翻过来才发现滤网上有个拇指大的洞，旁边的钢丝全翘起来了。",
+      "focus": "原本想问怎么清洗,翻过来才发现滤网上有个拇指大的洞,旁边的钢丝全翘起来了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "网球拍第一次从袋里取出来，握把下半截的胶已经化成黏糊糊的一层，全粘在袋上。",
+      "focus": "网球拍第一次从袋里取出来,握把下半截的胶已经化成黏糊糊的一层,全粘在袋上。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "‘笔头连着掉’那条图片记录的是前一件已办结的退货。手里这支我是来补登积分的。",
+      "focus": "‘笔头连着掉’那条图片记录的是前一件已办结的退货。手里这支我是来补登积分的。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刚送来的书被压过，订书钉从书脊撕了出来，一翻开中间八页整叠滑到地上。",
+      "focus": "刚送来的书被压过,订书钉从书脊撕了出来,一翻开中间八页整叠滑到地上。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这款奶锅底不是压瘪了，说明图画的就是稍微内凹，我关心它配多大的炉架。",
+      "focus": "这款奶锅底不是压瘪了,说明图画的就是稍微内凹,我关心它配多大的炉架。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "运输单打印时有一角撕烂，看不清最后四位。货物拿到了都没事，现在要核对运单号。",
+      "focus": "运输单打印时有一角撕烂,看不清最后四位。货物拿到了都没事,现在要核对运单号。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "快递里只有画框，装饰画压根没放进去，谁说画纸起皱了？我是连画纸都没见着。",
+      "focus": "快递里只有画框,装饰画压根没放进去,谁说画纸起皱了?我是连画纸都没见着。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "家里的旧秤没事，来报新买的厨房秤：放上砝码后屏幕只剩最后一位，前面几位都缺笔画。",
+      "focus": "家里的旧秤没事,来报新买的厨房秤:放上砝码后屏幕只剩最后一位,前面几位都缺笔画。",
+      "label": "damage",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这扇门铰链停在半空不落下，是我照说明开了阻尼定位。我想知道夏天怎么保养。",
+      "focus": "这扇门铰链停在半空不落下,是我照说明开了阻尼定位。我想知道夏天怎么保养。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "显示‘外箱挤压’，物流商没给照片，我也还没签收。我应该打哪个电话约开箱验货？",
+      "focus": "显示‘外箱挤压’,物流商没给照片,我也还没签收。我应该打哪个电话约开箱验货?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "小孩说饼干‘碎成星星’，开盒一看本来就是一颗颗星形的，真不错，有大包装吗？",
+      "focus": "小孩说饼干‘碎成星星’,开盒一看本来就是一颗颗星形的,真不错,有大包装吗?",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我要退没拆封的桌布，桌子还没搬进去，估计颜色不搭。并不是有污渍。",
+      "focus": "我要退没拆封的桌布,桌子还没搬进去,估计颜色不搭。并不是有污渍。",
+      "label": "other",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我没装上电池所以屏幕当然是黑的，问一下是不是箱内没配电池，应该自己买几号。",
+      "focus": "我没装上电池所以屏幕当然是黑的,问一下是不是箱内没配电池,应该自己买几号。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这把陶壶标着冰裂纹，裂纹摸上去全是平的。我就要这个釉，能订同款的茶盏吗？",
+      "focus": "这把陶壶标着冰裂纹,裂纹摸上去全是平的。我就要这个釉,能订同款的茶盏吗?",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "你好，我点的是第二行的哑铃，锁紧环转到底还是空转，铃片一倾就滑出来。",
+      "focus": "你好,我点的是第二行的哑铃,锁紧环转到底还是空转,铃片一倾就滑出来。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "要说表面划两道我也就算了，这次这块菜板从中间通开了，摊桌上能看见桌布。",
+      "focus": "要说表面划两道我也就算了,这次这块菜板从中间通开了,摊桌上能看见桌布。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "只反馈眼前这把折尺，中间的铆钉躺在包装纸上，现在它是两截。",
+      "focus": "只反馈眼前这把折尺,中间的铆钉躺在包装纸上,现在它是两截。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刺绣上的断线效果是样图特意留白的。我的货还在等揽收，能改成深色底布吗？",
+      "focus": "刺绣上的断线效果是样图特意留白的。我的货还在等揽收,能改成深色底布吗?",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "请登记我这件羽绒马甲，两个兜都有，左边那只手从兜里能一直伸到夹层。",
+      "focus": "请登记我这件羽绒马甲,两个兜都有,左边那只手从兜里能一直伸到夹层。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "沙发垫背面这些点像小气泡，样本里也有一模一样的防滑凸点；尺寸可以定做吗？",
+      "focus": "沙发垫背面这些点像小气泡,样本里也有一模一样的防滑凸点;尺寸可以定做吗?",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "版画收到啦，但面纸和画面被胶粘死了，揭开一角，人物脸上那块颜料跟着走了。",
+      "focus": "版画收到啦,但面纸和画面被胶粘死了,揭开一角,人物脸上那块颜料跟着走了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "选的是箱子里那支钢笔。吸完墨把它平放一分钟，笔杆和笔握接缝就渗出一圈蓝。",
+      "focus": "选的是箱子里那支钢笔。吸完墨把它平放一分钟,笔杆和笔握接缝就渗出一圈蓝。",
+      "label": "damage",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "床单上的点不是花纹，我抖开时那些针脚的两头都悬着，轻轻一牵开了个口子。",
+      "focus": "床单上的点不是花纹,我抖开时那些针脚的两头都悬着,轻轻一牵开了个口子。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "选的是我正在用的这根音频线。放着别动也只有左声道，剥开的插头外壳里有根线已经脱焊。",
+      "focus": "选的是我正在用的这根音频线。放着别动也只有左声道,剥开的插头外壳里有根线已经脱焊。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "电热垫第一次有轻微气味，说明书说初次加热会这样，过会儿味道就没了。下次用要通风多久？",
+      "focus": "电热垫第一次有轻微气味,说明书说初次加热会这样,过会儿味道就没了。下次用要通风多久?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我选的是茶碟那行。我另外买的花瓶摔碎了，和这批茶碟无关，茶碟想改成店里自提。",
+      "focus": "我选的是茶碟那行。我另外买的花瓶摔碎了,和这批茶碟无关,茶碟想改成店里自提。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我爸刚才说电扇烧了，后来发现拔错电源了，现在三档都正常，谢谢，哪里看清洁教程？",
+      "focus": "我爸刚才说电扇烧了,后来发现拔错电源了,现在三档都正常,谢谢,哪里看清洁教程?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "麦克风套上的孔都齐，真正的问题是海绵受潮黏在内袋上，一拿出来扯成好几块。",
+      "focus": "麦克风套上的孔都齐,真正的问题是海绵受潮黏在内袋上,一拿出来扯成好几块。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "页面默认点的是我的录音笔，我咨询的是朋友那副坏耳机，他没有订单截图该去哪查？",
+      "focus": "页面默认点的是我的录音笔,我咨询的是朋友那副坏耳机,他没有订单截图该去哪查?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "先把那把坏剪刀的旧记录翻过去吧，这次我拍的是给左手用的，想确认怎么保养。",
+      "focus": "先把那把坏剪刀的旧记录翻过去吧,这次我拍的是给左手用的,想确认怎么保养。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我拿到的脚踏泵踩下去弹不回来，用手拉开能看见里面那根弹簧横成了两截。",
+      "focus": "我拿到的脚踏泵踩下去弹不回来,用手拉开能看见里面那根弹簧横成了两截。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "我手里这张收据上桌灯和灯泡各一件，目前还没试出来是哪件有问题，先帮我列个排查顺序。",
+      "focus": "我手里这张收据上桌灯和灯泡各一件,目前还没试出来是哪件有问题,先帮我列个排查顺序。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我买的拉花杯一直好好的，群里说铝杯洗碗机会发黑，我来问这只到底是铝还是不锈钢。",
+      "focus": "我买的拉花杯一直好好的,群里说铝杯洗碗机会发黑,我来问这只到底是铝还是不锈钢。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "选中的砚台左下角缺了一块，包布里那块石头跟缺口刚好能对上。",
+      "focus": "选中的砚台左下角缺了一块,包布里那块石头跟缺口刚好能对上。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "没要求换型号，是现有这个书立根本支不住，焊点到了就脱开了，底片和竖片分着放。",
+      "focus": "没要求换型号,是现有这个书立根本支不住,焊点到了就脱开了,底片和竖片分着放。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "签收的那支画笔还没蘸过颜料，拔下保护管笔头就留在管里，杆上只剩一截空套。",
+      "focus": "签收的那支画笔还没蘸过颜料,拔下保护管笔头就留在管里,杆上只剩一截空套。",
+      "label": "damage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我点了这个订单是想看保修日期。漏水那只杯是三年前在别的平台买的。",
+      "focus": "我点了这个订单是想看保修日期。漏水那只杯是三年前在别的平台买的。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刚拧开这罐杏酱，盖子内侧和果酱表面都长着白毛。",
+      "focus": "刚拧开这罐杏酱,盖子内侧和果酱表面都长着白毛。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "说明里举了‘密封胶开裂’的反例，我不清楚裂成什么样才算，可以看一下那个示意图吗？",
+      "focus": "说明里举了‘密封胶开裂’的反例,我不清楚裂成什么样才算,可以看一下那个示意图吗?",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这只喂鸟器昨天才签收。加半杯水，明明阀杆没碰，水还是从底壳接合处流光。",
+      "focus": "这只喂鸟器昨天才签收。加半杯水,明明阀杆没碰,水还是从底壳接合处流光。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这个地址以前丢过一件破包裹，我想把这单送去代收点，备注在哪改？",
+      "focus": "这个地址以前丢过一件破包裹,我想把这单送去代收点,备注在哪改?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "绣框上边那枚紧固螺丝正常，下面包布的木圈却断成了一个大写的C，收货时就是如此。",
+      "focus": "绣框上边那枚紧固螺丝正常,下面包布的木圈却断成了一个大写的C,收货时就是如此。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "温度计放同一杯水里，它屏上左半边始终是黑块，换个角度也读不到。",
+      "focus": "温度计放同一杯水里,它屏上左半边始终是黑块,换个角度也读不到。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "灯不亮这句收回，是我没揭电池绝缘片，揭了就好了。现在想问亮度怎么调。",
+      "focus": "灯不亮这句收回,是我没揭电池绝缘片,揭了就好了。现在想问亮度怎么调。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "这支画笔我下月才拿去写生，能不能提前告诉我笔毛脱落要留哪些凭证？",
+      "focus": "这支画笔我下月才拿去写生,能不能提前告诉我笔毛脱落要留哪些凭证?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这件围裙第一次系，右边的带子连着一片本布就扯下来了，断口那块布跟纸一样酥。",
+      "focus": "这件围裙第一次系,右边的带子连着一片本布就扯下来了,断口那块布跟纸一样酥。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "镜框选对了，照片也能塞进去，但背后的撑脚根部已经劈开，立起来就平躺了。",
+      "focus": "镜框选对了,照片也能塞进去,但背后的撑脚根部已经劈开,立起来就平躺了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "旧布效果是我特意选的，裤边磨白带毛丝也对。麻烦发一下这一款的尺码表。",
+      "focus": "旧布效果是我特意选的,裤边磨白带毛丝也对。麻烦发一下这一款的尺码表。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我还在挑蒸锅，看评价说盖子容易炸。如果家里用电陶炉，选哪种盖子合适？",
+      "focus": "我还在挑蒸锅,看评价说盖子容易炸。如果家里用电陶炉,选哪种盖子合适?",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这袋速冻蓝莓收到时袋子的热封口张着，两边有一串撕开的锯齿，果子散在保温箱底。",
+      "focus": "这袋速冻蓝莓收到时袋子的热封口张着,两边有一串撕开的锯齿,果子散在保温箱底。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "把随单果干倒白盘子里才发现，这一袋有虫网，几颗杏子里面还有会动的小虫。",
+      "focus": "把随单果干倒白盘子里才发现,这一袋有虫网,几颗杏子里面还有会动的小虫。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "前一单退掉是颜色不合。这单选中的盘子边上有豁口，刚拆的薄纸里还裹着一片瓷。",
+      "focus": "前一单退掉是颜色不合。这单选中的盘子边上有豁口,刚拆的薄纸里还裹着一片瓷。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "新杯子不用倒水也看得见，把手根部有条缝，我托着杯身时把手能前后晃。",
+      "focus": "新杯子不用倒水也看得见,把手根部有条缝,我托着杯身时把手能前后晃。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这个计数器能计数，可按侧面的归零按钮直接陷进去出不来了，我刚拆了外膜。",
+      "focus": "这个计数器能计数,可按侧面的归零按钮直接陷进去出不来了,我刚拆了外膜。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "我还以为刷头断了，原来是按键快拆，卡回去挺牢的。备用刷头放哪个格？",
+      "focus": "我还以为刷头断了,原来是按键快拆,卡回去挺牢的。备用刷头放哪个格?",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "收到的是L头音频线，我订单明明写直头；试了两边都出声，只是款式不对。",
+      "focus": "收到的是L头音频线,我订单明明写直头;试了两边都出声,只是款式不对。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "笔帽顶部的小孔是透气孔，图纸里也有；我需要厂家对这个设计的文字介绍。",
+      "focus": "笔帽顶部的小孔是透气孔,图纸里也有;我需要厂家对这个设计的文字介绍。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "洞洞板的孔是本来就有的，我问的是挂钩的圆杆直径，不用帮我登记破洞。",
+      "focus": "洞洞板的孔是本来就有的,我问的是挂钩的圆杆直径,不用帮我登记破洞。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "包裹外面挺干净。我拆出里面的茶饼见到好几片蓝绿色绒毛，连饼心都有。",
+      "focus": "包裹外面挺干净。我拆出里面的茶饼见到好几片蓝绿色绒毛,连饼心都有。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我想先给你们看个情况，冰格刚加水，隔墙根部那条开口就把水全引到桌面上了。",
+      "focus": "我想先给你们看个情况,冰格刚加水,隔墙根部那条开口就把水全引到桌面上了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "‘玻璃口沿有豁’是别人晒单的标题，我想看的是这套碗的尺寸图，准备量碗柜。",
+      "focus": "‘玻璃口沿有豁’是别人晒单的标题,我想看的是这套碗的尺寸图,准备量碗柜。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "拿到这条浴巾我还没下水，摊开中间有一块像烫穿的，边缘焦黄发硬。",
+      "focus": "拿到这条浴巾我还没下水,摊开中间有一块像烫穿的,边缘焦黄发硬。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这箱里不是少水杯，是杯子还在、杯底却单独躺在泡沫窝里。",
+      "focus": "这箱里不是少水杯,是杯子还在、杯底却单独躺在泡沫窝里。",
+      "label": "damage",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "报一下这块桌垫，上面印的纹路没问题，翻过来背胶在同一处起了拳头大的硬泡，压不下去。",
+      "focus": "报一下这块桌垫,上面印的纹路没问题,翻过来背胶在同一处起了拳头大的硬泡,压不下去。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我打算把这面镜子当婚礼礼物寄外省。要是路上震出裂纹，收件人也能代我联系吗？",
+      "focus": "我打算把这面镜子当婚礼礼物寄外省。要是路上震出裂纹,收件人也能代我联系吗?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "表盘背面那层做旧铜绿和展品一致，我没说生锈，只想知道表带是哪种皮。",
+      "focus": "表盘背面那层做旧铜绿和展品一致,我没说生锈,只想知道表带是哪种皮。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "朋友家的榨汁杯按了不转，我这台刚榨完一杯没问题。把这台的型号发我，我让她对一下。",
+      "focus": "朋友家的榨汁杯按了不转,我这台刚榨完一杯没问题。把这台的型号发我,我让她对一下。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这秤够会吓人的，单位调成盎司怪不得数这么大。调回克就准了，请发操作说明。",
+      "focus": "这秤够会吓人的,单位调成盎司怪不得数这么大。调回克就准了,请发操作说明。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "昨天到的录音笔，录进去的原声完整，回放喇叭全是刺啦声；戴耳机就能听清。",
+      "focus": "昨天到的录音笔,录进去的原声完整,回放喇叭全是刺啦声;戴耳机就能听清。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "客服说新磨盘启动声音大，我这台的问题是轴在动、盘却留在原地，磨不了东西。",
+      "focus": "客服说新磨盘启动声音大,我这台的问题是轴在动、盘却留在原地,磨不了东西。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "不是墨囊漏，是我没盖墨水瓶洒出来的，笔我擦干净试过没事，想问桌面怎么清理。",
+      "focus": "不是墨囊漏,是我没盖墨水瓶洒出来的,笔我擦干净试过没事,想问桌面怎么清理。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "拔插头后风机还响了半分钟，屏上显示散热，随后自动停了。这段时间算不算在定时里？",
+      "focus": "拔插头后风机还响了半分钟,屏上显示散热,随后自动停了。这段时间算不算在定时里?",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "调好限流后水泵出水明显小了，恢复到原档流量就回来了，能发我各档的参考值吗？",
+      "focus": "调好限流后水泵出水明显小了,恢复到原档流量就回来了,能发我各档的参考值吗?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "小区群有人说干果发酸，我这袋还没开，想看批次追溯入口在哪。",
+      "focus": "小区群有人说干果发酸,我这袋还没开,想看批次追溯入口在哪。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我妈问是不是我摔的。我开快递就拍了视频，这面镜子已经有一条从左到右的裂口。",
+      "focus": "我妈问是不是我摔的。我开快递就拍了视频,这面镜子已经有一条从左到右的裂口。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "套装里主体、支架都齐，就是少了那张绒布，麻烦看看是不是单独发。",
+      "focus": "套装里主体、支架都齐,就是少了那张绒布,麻烦看看是不是单独发。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "台秤调零后空盘，数字从零跳到四公斤，再跳回来；换新电池还是这样。",
+      "focus": "台秤调零后空盘,数字从零跳到四公斤,再跳回来;换新电池还是这样。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "签收柜门打不开，快递都没取到，我点中的是订单内那台小风扇，请告诉我取件联系谁。",
+      "focus": "签收柜门打不开,快递都没取到,我点中的是订单内那台小风扇,请告诉我取件联系谁。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这包里那把剪子螺钉都在，可是两片刃合到底中间还能穿根筷子，连纸都剪不断。",
+      "focus": "这包里那把剪子螺钉都在,可是两片刃合到底中间还能穿根筷子,连纸都剪不断。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "说明书里‘灯头出现闪烁请联系售后’那行字太小，可以发个电子版吗？我家这盏还没装。",
+      "focus": "说明书里‘灯头出现闪烁请联系售后’那行字太小,可以发个电子版吗?我家这盏还没装。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "两只保温杯一只是礼物一只是我家的，亲戚只说‘有一个漏’，还没告诉我到底是哪个。",
+      "focus": "两只保温杯一只是礼物一只是我家的,亲戚只说‘有一个漏’,还没告诉我到底是哪个。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "客服引用我的话时用了‘插头松脱’，其实我问的是能不能把可拆插头单独带上飞机。",
+      "focus": "客服引用我的话时用了‘插头松脱’,其实我问的是能不能把可拆插头单独带上飞机。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "写着‘含两支替芯’，我的盒子里只有一支；写出来的字很顺，笔本身没坏。",
+      "focus": "写着‘含两支替芯’,我的盒子里只有一支;写出来的字很顺,笔本身没坏。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "第一次给手持吸尘器充电，座上充电触片已经陷进塑壳里，得倒着提才碰得上。",
+      "focus": "第一次给手持吸尘器充电,座上充电触片已经陷进塑壳里,得倒着提才碰得上。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "新到的胶卷盒盖还封着，盒底却压瘪撑开，胶卷的一圈已经露在外面见光了。",
+      "focus": "新到的胶卷盒盖还封着,盒底却压瘪撑开,胶卷的一圈已经露在外面见光了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "上批的盒子倒挺结实，这次这个提着空盒走两步，提绳连固定片一起掉到地上。",
+      "focus": "上批的盒子倒挺结实,这次这个提着空盒走两步,提绳连固定片一起掉到地上。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "面膜袋看着鼓我拍照问了厂家，对方说我拍的是充氮运输样品，我手里没有这款实物。",
+      "focus": "面膜袋看着鼓我拍照问了厂家,对方说我拍的是充氮运输样品,我手里没有这款实物。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "箱包没有少铆钉也没开线，是我觉得空箱太重，想看看退货还在不在期限内。",
+      "focus": "箱包没有少铆钉也没开线,是我觉得空箱太重,想看看退货还在不在期限内。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "平时拿盐水擦，几年后如果钢扣生锈还算保修么？现在整个扣子亮着呢。",
+      "focus": "平时拿盐水擦,几年后如果钢扣生锈还算保修么?现在整个扣子亮着呢。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我帮单位查资产，不确定报修人填的是投影仪还是屏幕，那句‘有条横线’目前对不上任何订单。",
+      "focus": "我帮单位查资产,不确定报修人填的是投影仪还是屏幕,那句‘有条横线’目前对不上任何订单。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "上回那罐杏酱长过毛已经赔了，这个页面选的是后来补买的无糖款，我想打印配料表。",
+      "focus": "上回那罐杏酱长过毛已经赔了,这个页面选的是后来补买的无糖款,我想打印配料表。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "收到琴弓时弓杆是直的，可旋钮怎么转都吃不上牙，拆袋掉出几圈崩下来的金属屑。",
+      "focus": "收到琴弓时弓杆是直的,可旋钮怎么转都吃不上牙,拆袋掉出几圈崩下来的金属屑。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "前面说的冒火星是出租屋里的旧插排，新买的还封着，我来问收货地址可不可以留作下次默认。",
+      "focus": "前面说的冒火星是出租屋里的旧插排,新买的还封着,我来问收货地址可不可以留作下次默认。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "亚麻会有粗细节我明白。这块到手的布中央少了一排经线，手指能直接伸过去。",
+      "focus": "亚麻会有粗细节我明白。这块到手的布中央少了一排经线,手指能直接伸过去。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "给孩子买的拼板要到周六才拆，我先问一句，万一木屑扎手有哪些处理途径？",
+      "focus": "给孩子买的拼板要到周六才拆,我先问一句,万一木屑扎手有哪些处理途径?",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这枚公章没崩也没磕，是刻的公司名字多了个‘市’字，我要核对刻字稿。",
+      "focus": "这枚公章没崩也没磕,是刻的公司名字多了个‘市’字,我要核对刻字稿。",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我翻译产品页卡在‘沙漏腰部碎裂’这几个字，想核对英文警示语原文。",
+      "focus": "我翻译产品页卡在‘沙漏腰部碎裂’这几个字,想核对英文警示语原文。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "保温盒一格装汤一格装饭。今天还没有放汤试，想先知道透明内盖能不能挡住溅出来的水。",
+      "focus": "保温盒一格装汤一格装饭。今天还没有放汤试,想先知道透明内盖能不能挡住溅出来的水。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "别把我上一条‘它不会响’当故障，读完说明才发现我定的是下午，手动试铃响了。",
+      "focus": "别把我上一条‘它不会响’当故障,读完说明才发现我定的是下午,手动试铃响了。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我不退货，就想先反映一下：这卷标签打印纸一拆，半卷被水泡成一整坨，分不开。",
+      "focus": "我不退货,就想先反映一下:这卷标签打印纸一拆,半卷被水泡成一整坨,分不开。",
+      "label": "damage",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "还没来得及送人，打开这套印章，选中的方章印面缺了个角，盒里有掉下来的石屑。",
+      "focus": "还没来得及送人,打开这套印章,选中的方章印面缺了个角,盒里有掉下来的石屑。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "线没插反，同一根线给旧屏有画面，换到买的这台，右半屏亮了全是紫条。",
+      "focus": "线没插反,同一根线给旧屏有画面,换到买的这台,右半屏亮了全是紫条。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "说它‘掉漆’是朋友开玩笑的，刮掉的是透明保护膜上印的字。膜撕完很漂亮。",
+      "focus": "说它‘掉漆’是朋友开玩笑的,刮掉的是透明保护膜上印的字。膜撕完很漂亮。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "我知道托盘的边是手敲的。问题在底下，托盘放桌上一按，底板和边框就分家了。",
+      "focus": "我知道托盘的边是手敲的。问题在底下,托盘放桌上一按,底板和边框就分家了。",
+      "label": "damage",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "帮我看下是哪个型号上过那则电池鼓包的公告，我在核对编号，还没有发现我手上这台有鼓包。",
+      "focus": "帮我看下是哪个型号上过那则电池鼓包的公告,我在核对编号,还没有发现我手上这台有鼓包。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我自己保管的桌面支架用着没问题，学校公用的一个少件一个裂了，我要查的是公用采购的账号。",
+      "focus": "我自己保管的桌面支架用着没问题,学校公用的一个少件一个裂了,我要查的是公用采购的账号。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "开裂的是同事那块板，我这块用着挺好。她让我问问她自己的单在哪里找售后入口。",
+      "focus": "开裂的是同事那块板,我这块用着挺好。她让我问问她自己的单在哪里找售后入口。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "新买这个闹铃的走时倒是准，试了三遍，到点锤头动，铃碗却从底座上滚下来了。",
+      "focus": "新买这个闹铃的走时倒是准,试了三遍,到点锤头动,铃碗却从底座上滚下来了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我这次是补买床笠。旧的边角开线才扔了，收到的新件没毛病，想知道能不能和枕套合开一张票。",
+      "focus": "我这次是补买床笠。旧的边角开线才扔了,收到的新件没毛病,想知道能不能和枕套合开一张票。",
+      "label": "other",
+      "raw": "return_request",
+      "hint": null,
+      "prior": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "exit_codes": {
+    "v166_unrelated_export": 0,
+    "v166_zero_exit_without_export": 0,
+    "v167_unrelated_export": 1,
+    "v167_zero_exit_without_export": 1
+  },
+  "process_fixture": true,
+  "gpu_used": false,
+  "blind_labels_opened": false
+}

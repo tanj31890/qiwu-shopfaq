@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>模拟商城 · 商品对比</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/compare.js" defer></script>
+  <style>
+    .comparison { max-width: 960px; margin: auto; padding: 1rem; }
+    .comparison header { margin-bottom: 1rem; }
+    .comparison h1 { margin-top: .7em; }
+    .comparison fieldset { min-width: 0; margin: 0 0 1rem; padding: 1rem; border: 1px solid #bac7c2; border-radius: .65rem; }
+    .comparison label { display: flex; flex-direction: column; gap: .25rem; margin: .55rem 0; }
+    .comparison select, .comparison input { min-width: 0; padding: .4rem; }
+    .comparison .inputs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: .8rem; }
+    .comparison .result { padding: 1rem 1rem 0; }
+    .comparison .controls { display: flex; flex-wrap: wrap; gap: .7rem; align-items: center; }
+  </style>
+</head>
+<body>
+<main class="comparison">
+  <header>
+    <a href="/">返回客服工作台</a>
+    <h1>模拟商品对比</h1>
+    <p>选择商品、工况和字段。可同时核对尺寸、包装件数和配件接口。</p>
+  </header>
+  <form id="comparison-form">
+    <div id="jobs"></div>
+    <div class="controls">
+      <button id="add-job" type="button" class="quiet-button" disabled>再加一项</button>
+      <button id="run-jobs" type="submit" class="send" disabled>核对所选资料</button>
+    </div>
+  </form>
+  <p id="comparison-status" role="status" aria-live="polite"></p>
+  <section id="comparison-results" aria-label="核对结果"></section>
+</main>
+</body>
+</html>

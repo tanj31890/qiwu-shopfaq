@@ -1,0 +1,652 @@
+[
+  {
+    "key": "lan",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "general",
+        "action": "uncovered",
+        "text": "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。",
+        "facts": {},
+        "missing": [],
+        "citations": []
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wan",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "general",
+        "action": "uncovered",
+        "text": "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。",
+        "facts": {},
+        "missing": [],
+        "citations": []
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "radio_low",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "另查 TP-Link Archer AX55 的厂商资料"
+    ]
+  },
+  {
+    "key": "radio_high",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "另查 TP-Link Archer AX55 的厂商资料"
+    ]
+  },
+  {
+    "key": "selected_material",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "v117-makita-xph14z"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "另查 Makita XPH14Z 的厂商资料"
+    ]
+  },
+  {
+    "key": "camera_prior",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "general",
+        "action": "uncovered",
+        "text": "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。",
+        "facts": {},
+        "missing": [],
+        "citations": []
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "both_ports",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "general",
+        "action": "uncovered",
+        "text": "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。",
+        "facts": {},
+        "missing": [],
+        "citations": []
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wrong_unit",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "另查 TP-Link Archer AX55 的厂商资料"
+    ]
+  },
+  {
+    "key": "at_home",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "该型号的公开资料没有覆盖这项规格。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "own_order",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "order",
+        "action": "clarify",
+        "text": "请在店铺登录已授权的顾客账户并选择本人订单和对应商品，再核对订单行、卖家装箱或发货记录。",
+        "missing": [
+          "authorization",
+          "order_id",
+          "order_line"
+        ],
+        "facts": {},
+        "citations": [],
+        "span": {
+          "start": 0,
+          "end": 15
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wrong_page",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "brother-hl-l2405w"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "scope_choice",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "general",
+        "action": "uncovered",
+        "text": "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。",
+        "facts": {},
+        "missing": [],
+        "citations": []
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "open_choice",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specs",
+        "action": "clarify",
+        "text": "请补充商品型号，我再继续核对。",
+        "facts": {},
+        "missing": [
+          "product_id"
+        ],
+        "citations": []
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "lan",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "decision": "clarify_product",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "citations": [],
+        "missing": [
+          "product_id"
+        ],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wan",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "decision": "clarify_product",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "citations": [],
+        "missing": [
+          "product_id"
+        ],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "radio_low",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "另查 TP-Link Archer AX55 的厂商资料"
+    ]
+  },
+  {
+    "key": "radio_high",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "另查 TP-Link Archer AX55 的厂商资料"
+    ]
+  },
+  {
+    "key": "selected_material",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "v117-makita-xph14z"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "另查 Makita XPH14Z 的厂商资料"
+    ]
+  },
+  {
+    "key": "camera_prior",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "decision": "clarify_product",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "citations": [],
+        "missing": [
+          "product_id"
+        ],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "both_ports",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "decision": "clarify_product",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "citations": [],
+        "missing": [
+          "product_id"
+        ],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wrong_unit",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "另查 TP-Link Archer AX55 的厂商资料"
+    ]
+  },
+  {
+    "key": "at_home",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "该型号的公开资料没有覆盖这项规格。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "own_order",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "order",
+        "action": "clarify",
+        "text": "请在店铺登录已授权的顾客账户并选择本人订单和对应商品，再核对订单行、卖家装箱或发货记录。",
+        "missing": [
+          "authorization",
+          "order_id",
+          "order_line"
+        ],
+        "facts": {},
+        "citations": [],
+        "span": {
+          "start": 0,
+          "end": 15
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wrong_page",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "brother-hl-l2405w"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "scope_choice",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "decision": "clarify_product",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "citations": [],
+        "missing": [
+          "product_id"
+        ],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "open_choice",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "decision": "clarify_product",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "citations": [],
+        "missing": [
+          "product_id"
+        ],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  }
+]

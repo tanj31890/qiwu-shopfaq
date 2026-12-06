@@ -1,0 +1,617 @@
+[
+  {
+    "question": "上个问题是什么",
+    "label": "recent",
+    "prediction": "business",
+    "scores": [
+      [
+        0.3389340043067932,
+        "business"
+      ],
+      [
+        0.28941285610198975,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "复述一下我前面紧挨着那句",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.6856227517127991,
+        "recent"
+      ],
+      [
+        0.12922488152980804,
+        "recheck"
+      ]
+    ]
+  },
+  {
+    "question": "我前一条发的是啥",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.4673650860786438,
+        "recent"
+      ],
+      [
+        0.27580535411834717,
+        "assistant"
+      ]
+    ]
+  },
+  {
+    "question": "从聊天里找出我在这条消息之前那句怎么写的",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.6286972165107727,
+        "recent"
+      ],
+      [
+        0.23578386008739471,
+        "older"
+      ]
+    ]
+  },
+  {
+    "question": "刚刚那句我问的原文呢",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.8820616006851196,
+        "recent"
+      ],
+      [
+        0.06955309957265854,
+        "older"
+      ]
+    ]
+  },
+  {
+    "question": "你还记得前一问本来是啥吗",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.6372014284133911,
+        "recent"
+      ],
+      [
+        0.13560187816619873,
+        "recheck"
+      ]
+    ]
+  },
+  {
+    "question": "我发给你的最后一个问题是什么",
+    "label": "recent",
+    "prediction": "older",
+    "scores": [
+      [
+        0.3674390912055969,
+        "older"
+      ],
+      [
+        0.25171366333961487,
+        "assistant"
+      ]
+    ]
+  },
+  {
+    "question": "请把上一条我发给你的话原样念一遍",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.6172820329666138,
+        "recent"
+      ],
+      [
+        0.26862794160842896,
+        "assistant"
+      ]
+    ]
+  },
+  {
+    "question": "最靠近现在的我那句提问，写了啥",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.9234787821769714,
+        "recent"
+      ],
+      [
+        0.048705313354730606,
+        "older"
+      ]
+    ]
+  },
+  {
+    "question": "我刚刚打的那句话原样念一下",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.9355539679527283,
+        "recent"
+      ],
+      [
+        0.02541881427168846,
+        "older"
+      ]
+    ]
+  },
+  {
+    "question": "我刚才是怎么问你的",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.6403099298477173,
+        "recent"
+      ],
+      [
+        0.12951010465621948,
+        "assistant"
+      ]
+    ]
+  },
+  {
+    "question": "你刚怎么回我的",
+    "label": "assistant",
+    "prediction": "assistant",
+    "scores": [
+      [
+        0.6263922452926636,
+        "assistant"
+      ],
+      [
+        0.15616163611412048,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "你刚说的是多少来着",
+    "label": "recheck",
+    "prediction": "recheck",
+    "scores": [
+      [
+        0.6043029427528381,
+        "recheck"
+      ],
+      [
+        0.1352797895669937,
+        "business"
+      ]
+    ]
+  },
+  {
+    "question": "第四个问题是什么",
+    "label": "older",
+    "prediction": "older",
+    "scores": [
+      [
+        0.7305522561073303,
+        "older"
+      ],
+      [
+        0.2149461805820465,
+        "business"
+      ]
+    ]
+  },
+  {
+    "question": "把倒数第二轮我的提问原样念给我",
+    "label": "older",
+    "prediction": "older",
+    "scores": [
+      [
+        0.7492128014564514,
+        "older"
+      ],
+      [
+        0.10639481991529465,
+        "recheck"
+      ]
+    ]
+  },
+  {
+    "question": "刚才的话题请你重新查一遍再回答",
+    "label": "recheck",
+    "prediction": "recheck",
+    "scores": [
+      [
+        0.8913909792900085,
+        "recheck"
+      ],
+      [
+        0.04255344718694687,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "物流上一次派送是哪天",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9313332438468933,
+        "business"
+      ],
+      [
+        0.02925759181380272,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "上一次退款进度是什么",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9073370695114136,
+        "business"
+      ],
+      [
+        0.02792971022427082,
+        "older"
+      ]
+    ]
+  },
+  {
+    "question": "这款灯上面一层的颜色是什么",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9549629092216492,
+        "business"
+      ],
+      [
+        0.02322382852435112,
+        "assistant"
+      ]
+    ]
+  },
+  {
+    "question": "什么情况下不能退货",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9724594354629517,
+        "business"
+      ],
+      [
+        0.01044780109077692,
+        "recheck"
+      ]
+    ]
+  },
+  {
+    "question": "这件台灯的第一个按键是什么",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9281371831893921,
+        "business"
+      ],
+      [
+        0.05330054089426994,
+        "older"
+      ]
+    ]
+  },
+  {
+    "question": "上一个问题里的第四件包裹几点发出",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.7298998832702637,
+        "business"
+      ],
+      [
+        0.16317589581012726,
+        "older"
+      ]
+    ]
+  },
+  {
+    "question": "可以复述说明书的安装步骤吗",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9004639983177185,
+        "business"
+      ],
+      [
+        0.03397635743021965,
+        "assistant"
+      ]
+    ]
+  },
+  {
+    "question": "第四个包裹什么时候签收",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9807001352310181,
+        "business"
+      ],
+      [
+        0.01338767260313034,
+        "older"
+      ]
+    ]
+  },
+  {
+    "question": "我上一次买的那款是什么规格",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.8304650187492371,
+        "business"
+      ],
+      [
+        0.08729539066553116,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "最后一件退款了多少",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.883531928062439,
+        "business"
+      ],
+      [
+        0.05557198449969292,
+        "recheck"
+      ]
+    ]
+  },
+  {
+    "question": "刚列出来的选项都看看",
+    "label": "recheck",
+    "prediction": "recheck",
+    "scores": [
+      [
+        0.7650639414787292,
+        "recheck"
+      ],
+      [
+        0.16720710694789886,
+        "business"
+      ]
+    ]
+  },
+  {
+    "question": "我想看看前面你说的两项",
+    "label": "recheck",
+    "prediction": "recheck",
+    "scores": [
+      [
+        0.5409683585166931,
+        "recheck"
+      ],
+      [
+        0.1432746797800064,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "你最后那条怎么答的来着",
+    "label": "assistant",
+    "prediction": "assistant",
+    "scores": [
+      [
+        0.9225944876670837,
+        "assistant"
+      ],
+      [
+        0.029145749285817146,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "上一个版本的灯柱是什么木头",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9574477076530457,
+        "business"
+      ],
+      [
+        0.02039807289838791,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "第二轮冲泡该泡多久",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.7368298172950745,
+        "business"
+      ],
+      [
+        0.15871842205524445,
+        "recheck"
+      ]
+    ]
+  },
+  {
+    "question": "我上次问的订单现在还能退吗",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.8265867233276367,
+        "business"
+      ],
+      [
+        0.06796202063560486,
+        "recheck"
+      ]
+    ]
+  },
+  {
+    "question": "第二项的电池装反了怎么办",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.678451657295227,
+        "business"
+      ],
+      [
+        0.1950116604566574,
+        "recheck"
+      ]
+    ]
+  },
+  {
+    "question": "刚才那个运单号的签收时间",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9339634776115417,
+        "business"
+      ],
+      [
+        0.023559559136629105,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "把原来的前一个问题继续回答完",
+    "label": "recheck",
+    "prediction": "recheck",
+    "scores": [
+      [
+        0.7202232480049133,
+        "recheck"
+      ],
+      [
+        0.12033060938119888,
+        "assistant"
+      ]
+    ]
+  },
+  {
+    "question": "上次是哪件质量有问题",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.8552679419517517,
+        "business"
+      ],
+      [
+        0.08668603003025055,
+        "recheck"
+      ]
+    ]
+  },
+  {
+    "question": "上一个回复里说了什么",
+    "label": "assistant",
+    "prediction": "assistant",
+    "scores": [
+      [
+        0.7058771848678589,
+        "assistant"
+      ],
+      [
+        0.12830668687820435,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "倒着数第二条我写了什么",
+    "label": "older",
+    "prediction": "older",
+    "scores": [
+      [
+        0.9177815914154053,
+        "older"
+      ],
+      [
+        0.0387226901948452,
+        "business"
+      ]
+    ]
+  },
+  {
+    "question": "开头我那句是什么来着",
+    "label": "older",
+    "prediction": "older",
+    "scores": [
+      [
+        0.7488224506378174,
+        "older"
+      ],
+      [
+        0.14109481871128082,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "上个问题先放着，这灯的灯罩什么颜色？",
+    "label": "business",
+    "prediction": "business",
+    "scores": [
+      [
+        0.9389222264289856,
+        "business"
+      ],
+      [
+        0.022562295198440552,
+        "recent"
+      ]
+    ]
+  },
+  {
+    "question": "最新那条提问写了些什么",
+    "label": "recent",
+    "prediction": "recent",
+    "scores": [
+      [
+        0.8089390993118286,
+        "recent"
+      ],
+      [
+        0.0937085896730423,
+        "older"
+      ]
+    ]
+  }
+]

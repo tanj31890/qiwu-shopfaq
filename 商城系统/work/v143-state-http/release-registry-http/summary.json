@@ -1,0 +1,130 @@
+[
+  {
+    "version": "v142-state-http",
+    "entry": "history",
+    "route": "/api/chat",
+    "sku": "v58-ergotron-45-241-026",
+    "status": "RemoteDisconnected",
+    "refs": []
+  },
+  {
+    "version": "v142-state-http",
+    "entry": "page",
+    "route": "/api/chat",
+    "sku": "v58-ergotron-45-241-026",
+    "status": "RemoteDisconnected",
+    "refs": []
+  },
+  {
+    "version": "v142-state-http",
+    "entry": "history",
+    "route": "/api/commerce/knowledge",
+    "sku": "v58-ergotron-45-241-026",
+    "status": "RemoteDisconnected",
+    "refs": []
+  },
+  {
+    "version": "v142-state-http",
+    "entry": "page",
+    "route": "/api/commerce/knowledge",
+    "sku": "v58-ergotron-45-241-026",
+    "status": "RemoteDisconnected",
+    "refs": []
+  },
+  {
+    "version": "v142-state-http",
+    "entry": "history",
+    "route": "/api/chat",
+    "sku": "v58-steelcase-435a00",
+    "status": "RemoteDisconnected",
+    "refs": []
+  },
+  {
+    "version": "v142-state-http",
+    "entry": "page",
+    "route": "/api/chat",
+    "sku": "v58-steelcase-435a00",
+    "status": "RemoteDisconnected",
+    "refs": []
+  },
+  {
+    "version": "v142-state-http",
+    "entry": "history",
+    "route": "/api/commerce/knowledge",
+    "sku": "v58-steelcase-435a00",
+    "status": 200,
+    "refs": []
+  },
+  {
+    "version": "v142-state-http",
+    "entry": "page",
+    "route": "/api/commerce/knowledge",
+    "sku": "v58-steelcase-435a00",
+    "status": 200,
+    "refs": []
+  },
+  {
+    "version": "v143-state-http",
+    "entry": "history",
+    "route": "/api/chat",
+    "sku": "v58-ergotron-45-241-026",
+    "status": 200,
+    "refs": []
+  },
+  {
+    "version": "v143-state-http",
+    "entry": "page",
+    "route": "/api/chat",
+    "sku": "v58-ergotron-45-241-026",
+    "status": 200,
+    "refs": []
+  },
+  {
+    "version": "v143-state-http",
+    "entry": "history",
+    "route": "/api/commerce/knowledge",
+    "sku": "v58-ergotron-45-241-026",
+    "status": 200,
+    "refs": []
+  },
+  {
+    "version": "v143-state-http",
+    "entry": "page",
+    "route": "/api/commerce/knowledge",
+    "sku": "v58-ergotron-45-241-026",
+    "status": 200,
+    "refs": []
+  },
+  {
+    "version": "v143-state-http",
+    "entry": "history",
+    "route": "/api/chat",
+    "sku": "v58-steelcase-435a00",
+    "status": 200,
+    "refs": []
+  },
+  {
+    "version": "v143-state-http",
+    "entry": "page",
+    "route": "/api/chat",
+    "sku": "v58-steelcase-435a00",
+    "status": 200,
+    "refs": []
+  },
+  {
+    "version": "v143-state-http",
+    "entry": "history",
+    "route": "/api/commerce/knowledge",
+    "sku": "v58-steelcase-435a00",
+    "status": 200,
+    "refs": []
+  },
+  {
+    "version": "v143-state-http",
+    "entry": "page",
+    "route": "/api/commerce/knowledge",
+    "sku": "v58-steelcase-435a00",
+    "status": 200,
+    "refs": []
+  }
+]

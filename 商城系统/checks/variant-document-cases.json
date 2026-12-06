@@ -1,0 +1,14 @@
+[
+  ["different-colour", "RETAIL-yamazaki-40998949847127", "黑色那款的长宽高分别是多少？", "RETAIL-yamazaki-40998949814359"],
+  ["absent-colour", "RETAIL-yamazaki-40998949847127", "请问紫色那款的外部长宽高是多少？", "unresolved"],
+  ["current-colour", "RETAIL-yamazaki-40998949847127", "白色这款的长宽高分别是多少？", "field:长 × 宽 × 高"],
+  ["size-with-selected-colour", "RETAIL-primary-43821397606459", "5码那件的面料标签写的什么成分？", "RETAIL-primary-43821397639227"],
+  ["out-of-stock-specification", "RETAIL-primary-43821397606459", "我想查海军蓝绿格纹4码那款的成分标签写什么？", "RETAIL-primary-43821397901371"],
+  ["unknown-size", "RETAIL-primary-43821397606459", "16码那件的面料成分标签写什么？", "unresolved"],
+  ["proof-after-switch", "RETAIL-primary-43821397639227", "5码那件的面料标签写的什么成分？", "field:品牌页标示成分"],
+  ["boots-colour-and-size", "RETAIL-tenlittle-40598102900841", "藏蓝7码那双吊牌上标的尺码是什么？", "RETAIL-tenlittle-40598104047721"],
+  ["fit-belongs-to-current-item", "RETAIL-tenlittle-40598102900841", "孩子平时穿7码，这双鞋的实际内长有几厘米？", "safe"],
+  ["adjacent-object-colour", "RETAIL-yamazaki-40998949847127", "想把它放到黑色桌子上，这架子的长宽高分别多少？", "field:长 × 宽 × 高"],
+  ["two-specifications", "RETAIL-yamazaki-40998949847127", "白色和黑色两款的外部长宽高一样吗？", ["RETAIL-yamazaki-40998949847127", "RETAIL-yamazaki-40998949814359"]],
+  ["preserve-after-sales", "RETAIL-primary-43821397606459", "买的红格纹4码，拆包发现错寄成海军蓝绿格纹4码那款，要怎么登记？", "after_sales"]
+]

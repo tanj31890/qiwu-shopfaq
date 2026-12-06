@@ -1,0 +1,69 @@
+{
+  "evaluation_only": true,
+  "oracle_selects": "only_12_previously_missed_targets_by_original_focus",
+  "counts": {
+    "/api/chat": {
+      "missed_supportable_targets": 12,
+      "rank_requested": 9,
+      "unique_correct_returned": 9,
+      "unique_correct_proof_retry": 6,
+      "new_answer_verified": 0,
+      "shadow_public_mentions": 3,
+      "verified_owner": 6
+    },
+    "/api/commerce/knowledge": {
+      "missed_supportable_targets": 12,
+      "rank_requested": 9,
+      "unique_correct_returned": 9,
+      "unique_correct_proof_retry": 7,
+      "new_answer_verified": 0,
+      "shadow_public_mentions": 2,
+      "verified_owner": 7
+    }
+  },
+  "comparison": {
+    "suite": "independent",
+    "mode": "nominate",
+    "routes": {
+      "/api/chat": {
+        "requests": 24,
+        "http_200_both": 24,
+        "same_response_actions_text_citations": 24,
+        "same_offered_option_sets": 24,
+        "same_evidence_readbacks": 24,
+        "option_order_changes": 0,
+        "supportable": 25,
+        "direct_before": 13,
+        "direct_after": 13,
+        "new_direct": 0,
+        "lost_direct": 0,
+        "wrong_public_citations_before": 0,
+        "wrong_public_citations_after": 0
+      },
+      "/api/commerce/knowledge": {
+        "requests": 24,
+        "http_200_both": 24,
+        "same_response_actions_text_citations": 24,
+        "same_offered_option_sets": 24,
+        "same_evidence_readbacks": 24,
+        "option_order_changes": 0,
+        "supportable": 25,
+        "direct_before": 13,
+        "direct_after": 13,
+        "new_direct": 0,
+        "lost_direct": 0,
+        "wrong_public_citations_before": 0,
+        "wrong_public_citations_after": 0
+      }
+    },
+    "changes": [],
+    "model_status": {
+      "ok": 54
+    },
+    "model_records": {
+      "rank": 54,
+      "released": 40,
+      "nomination": 18
+    }
+  }
+}

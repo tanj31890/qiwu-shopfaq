@@ -1,0 +1,45 @@
+绮物集 v169　训练与实验
+====================
+
+课程验收先运行本目录的 核验材料.py。此脚本只读取资料，检查实际排序适配器、两套固定 BGE 基座、训练数据指纹、107实验输入和更新后的意图训练行。
+
+深度排序
+--------
+
+正式商城的排序基座是 BAAI/bge-reranker-v2-m3，固定到 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e。基座与所选 LoRA 权重已经放在同级「商城系统」目录，LoRA 的 SHA-256 为 7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662。
+
+当前续训的完整输入在「深度排序/work/v169-recovery/conversation-fit」。其中 train.jsonl 有 56,628 组、dev.jsonl 有 1,506 组，cards.json 保存候选证据卡，descriptions.json 保存字段描述，receipt.json 保存原始来源和指纹。「107续训增量」可用其中的 data-manifest.json 校验如何从 53,940/924 组的父轮数据拼成现行输入。父轮原训练、数据与验证依赖已原样展开在「深度排序/work」，内部保留历史目录命名。该父轮的 4,496 步配方与当前 4,720 步配方有各自的启动脚本。
+
+「深度排序/107续训增量/launch_continuation107.sh」保存当时单张 A100 80 GB 的续训契约。需在 107 相应计算环境中使用，若在独立环境复跑，可从「深度排序」执行以下训练命令，将 BASE、PARENT 和 OUT 换成目标环境的路径。OUT 用新目录或按原训练入口的断点要求续跑。
+
+    python -B -u work/v169-training/train_entry.py train --base BASE --data work/v169-recovery/conversation-fit --out OUT --init PARENT --device cuda --rank 32 --length 256 --batch 24 --microbatch 12 --epochs 2 --lr 1e-5 --seed 160 --negatives 8 --eval-every 2360 --eval-batch 4 --checkpoint-every 25 --threads 2
+
+全程从历史第 4,496 步适配器初始化。原始 GPU 配方要求 107 工作目录中的 ~/shopfaq107/runs/v169/selected.pt 和对应 training.json，父适配器摘要 19e771c1512c4313ba1d66150d8d0ab49977f34a6eeac2295a123d9c78e6f34f。本地封稿提供父轮的训练数据和训练脚本、现行终点权重及全部现轮训练输入。本地归档没有检出父适配器或原 GPU 运行的 optimizer/RNG 断点。学校可以直接运行定稿、查验真实权重并复核已有实验。如需精确重跑当时的续训，应先取回上述父权重。GPU 训练本次未重新执行。
+
+「107续训对照」「107定向对照」「107字段别名对照」保存各自实验包原文件和原指纹。另附原始公开题、固定标签、压缩的推理选择和评分结果。定向训练额外 280 步，既有家族直接问首位由 8/12 到 9/12，新家族追问由 6/6 到 5/6，发行选择维持续训适配器。可在「深度排序」执行以下命令，从原封存的推理选择复算报告，输出应是新文件。
+
+    python -B work/v169-recovery/grade_targeted.py --panel work/v169-targeted-panel --decisions work/v169-targeted-panel/cuda-decisions.json --out 重新评分.json
+
+「验收证据/模型/定向对照-封稿重算.json」是本次重算。原始 Top-1、Top-2、适配器选择及选后正确引用数一致。现有读证程序更新了部分 scoped 内部排序的首位与 MRR，查看原始实验时使用「深度排序/work/v169-targeted-panel/result.json」。
+
+资料置信度
+----------
+
+按商品族切分，118 族用于拟合、36 族用于验证，在固定排序分数上配对模拟完整资料和缺字段。可在「训练与实验」执行以下命令，从原分数缓存复算已发布的参数。结果与 field_support.json 一致。
+
+    python -B 资料置信度/fit_field_support.py 资料置信度/field-support-training.json ../商城系统/work/v169-targeted-panel/selected.pt 重新拟合.json
+
+包装问法与售后范围
+------------------
+
+「包装问法」收录冻结 BGE 词向量上的包装意图、数量及片段提取训练程序和训练材料。对应已发行权重在「商城系统/work/v169-recovery」。程序与资料均保留其目录结构。使用者可从商城系统运行同名 checks 脚本，或运行本目录的副本并显式指定 --base、--output 和数量头的 --initialize。运行 purchased-package-eval.py 请使用商城系统/checks 的原入口和隔离商城数据。
+
+「售后范围复验」是已归档的售后范围模型实验，保留原 README、语料、分类器和参考回执。读它自己的模型指纹与用法。
+
+对话意图与验收
+--------------
+
+「对话意图」收录冻结中文 BGE 编码器的意图分类训练入口、初轮分类权重及对照数据。现行分类器含 264 个训练样本，可在「商城系统/models/bge-small-zh-dialogue/intent.json」的 training_rows 中查看。「对话意图/实验」是初期方案及留出问法的原始实验和发布片段。
+
+「验收证据」保存模型比较、浏览器回放和发行证明。训练输入是模拟项目话术、固定商品资料及经整理的公开检索分组。模型训练材料已包含终态输入，复核当前模型无需运行站点、旧预览数据库或下载原始外部样本备份。
+

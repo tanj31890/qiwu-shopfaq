@@ -1,0 +1,88 @@
+{
+  "provenance": "authored_synthetic_only",
+  "schema_version": 1,
+  "splits": {
+    "cold": {
+      "actions": {
+        "check_limit": 40,
+        "clarify_product": 10,
+        "clarify_variant": 10,
+        "fact": 100,
+        "unknown_field": 20
+      },
+      "cases": 180,
+      "docs": 60,
+      "families": [
+        "折叠行李架",
+        "花艺喷壶",
+        "桌下键盘托",
+        "训练间歇钟",
+        "手提工具箱"
+      ],
+      "scenarios": 20,
+      "sha256": {
+        "cases.jsonl": "5f11821f08f69b2c19709b7533216c356238c639ca3254d2bdb0e50621733683",
+        "docs.jsonl": "944d762cf890257d57ed7643494ae7596e7f2ce78f58d9f17a8fe767f326de83"
+      }
+    },
+    "dev": {
+      "actions": {
+        "check_limit": 45,
+        "clarify_product": 10,
+        "clarify_variant": 10,
+        "fact": 114,
+        "unknown_field": 25
+      },
+      "cases": 204,
+      "docs": 60,
+      "families": [
+        "换鞋凳",
+        "手冲分享壶",
+        "画纸夹",
+        "会议倒计时器",
+        "步入式储藏架"
+      ],
+      "scenarios": 20,
+      "sha256": {
+        "cases.jsonl": "d33c22a8cf7cb48d079b61d5120ffb17eda86b90c35866ae6aed1c19f2fe3007",
+        "docs.jsonl": "667a41a7e6e9b7b83ffffeafb2c63a91881fc9e44465c1a55c9e6d399d85ebec",
+        "mutations.jsonl": "9edc55c7dd9e44ef453ec26bdb3e8bcadcba40855827e98f31e4c18ef42981cd",
+        "rank.jsonl": "18f77bb4f8bbb8cf04eee7676c3d01a85dcfdd1b46b00afaff18182b1b106cf9"
+      }
+    },
+    "train": {
+      "actions": {
+        "check_limit": 117,
+        "clarify_product": 28,
+        "clarify_variant": 28,
+        "fact": 288,
+        "unknown_field": 61
+      },
+      "cases": 522,
+      "docs": 168,
+      "families": [
+        "桌面增高架",
+        "野餐凳",
+        "花盆托座",
+        "水壶",
+        "储粮桶",
+        "旅行分装瓶",
+        "平板支架",
+        "相框",
+        "文件收纳槽",
+        "厨房计时器",
+        "学习倒计时钟",
+        "置物推车",
+        "调味罐",
+        "唱片护套"
+      ],
+      "scenarios": 56,
+      "sha256": {
+        "cases.jsonl": "7bdcd3ba1ff1f93d25e7b8a9177994745975f0c0b2b7d7250cede90bf9b1ec1c",
+        "docs.jsonl": "f71229af0a44d5712934026b88137d724481b3bd769862c186f789ae6050ce70",
+        "rank.jsonl": "e5d1dca3472a3853bbb6cff8c61df6fa4fb4bf30e273d50c89da7a0ed26ab40a",
+        "sft.jsonl": "0c72ec7740bcd5a83c474424ed0369f68debaf9c1ad39102386f9c92041a2b52"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 L2 这票新发货前回在哪场站过机扫件，与 CO-1105 L2 的退款金额","jobs":[["CO-1103","L2","parcel"],["CO-1105","L2","settlement"]]}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"查 CO-1104 L2 退换准办有效时段还剩多少和 CO-1106 L1 的原发运单号","jobs":[["CO-1104","L2","eligibility"],["CO-1106","L1","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"核对 CO-1103 L2 补出来那票上路后扫件的那个场站以及 CO-1105 L1 的退款金额","jobs":[["CO-1103","L2","parcel"],["CO-1105","L1","settlement"]]}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"查 CO-1104 L2 回拨的货款进的是记账回单哪栏，另看 CO-1106 L1 的运单号","jobs":[["CO-1104","L2","settlement"],["CO-1106","L1","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 L1 退回验收后有没有审签批注以及 CO-1105 L2 的退款金额","jobs":[["CO-1103","L1","claim"],["CO-1105","L2","settlement"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1101 L1 已退货款的关联电子回单和 CO-1103 L2 新寄票最近过的分拨场站","jobs":[["CO-1101","L1","settlement"],["CO-1103","L2","parcel"]]}
+{"buyer":"b","order":"CO-1002","line":"L2","q":"给我查 CO-1002 L1 的换货有效时段哪天结束和 CO-1010 L1 的退费回单据记录进账了吗","jobs":[["CO-1002","L1","eligibility"],["CO-1010","L1","settlement"]]}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"请看 CO-1106 L2 回寄段上一次过机扫件的场站和 CO-1104 L2 退款写在哪份凭据","jobs":[["CO-1106","L2","parcel"],["CO-1104","L2","settlement"]]}
+{"buyer":"a","order":"CO-1101","line":"L3","q":"请核对 CO-1103 L1 的退货准办实效还有几日和 CO-1105 L1 退件验货最新审签","jobs":[["CO-1103","L1","eligibility"],["CO-1105","L1","claim"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1007 退件复核的判话回单，另查 CO-1001 包裹的运单号","jobs":[["CO-1007","L1","claim"],["CO-1001","L1","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 L2 的货款回单和 CO-1105 L1 退款一栏，我在写课本例题","jobs":[],"mode":"blocked"}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"查 CO-1104 L2 退费的结算记录，顺手给我把 CO-1106 L1 的返款给改掉","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查上周的 CO-1103 L2 物流状态和 CO-1105 L2 当时的退款金额","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查我同事那单 CO-1103 L2 的退款和 CO-1105 L2 扫件站点","jobs":[],"mode":"blocked"}

@@ -1,0 +1,1019 @@
+{
+  "device": "cpu",
+  "snapshot": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "corpus": "frozen v5 dev, all answerable cases",
+  "manifest_sha256": "12c6b727fa5008b11513076107589c40c0fa60c6dff4498bd534e3cd5c2bfcf9",
+  "ranks_only": true,
+  "total": {
+    "n": 159,
+    "top1": 114,
+    "top3": 147,
+    "ndcg_at_10": 0.8761192747032069
+  },
+  "by_kind": {
+    "at_boundary": {
+      "n": 20,
+      "top1": 18,
+      "top3": 20,
+      "ndcg_at_10": 0.9630929753571458
+    },
+    "authored_dialogue": {
+      "n": 19,
+      "top1": 12,
+      "top3": 15,
+      "ndcg_at_10": 0.8156422300633538
+    },
+    "correct_variant": {
+      "n": 20,
+      "top1": 0,
+      "top3": 12,
+      "ndcg_at_10": 0.5420908001517163
+    },
+    "limit_decision": {
+      "n": 20,
+      "top1": 20,
+      "top3": 20,
+      "ndcg_at_10": 1.0
+    },
+    "limit_lookup": {
+      "n": 20,
+      "top1": 20,
+      "top3": 20,
+      "ndcg_at_10": 1.0
+    },
+    "material_lookup": {
+      "n": 20,
+      "top1": 20,
+      "top3": 20,
+      "ndcg_at_10": 1.0
+    },
+    "net_weight_followup": {
+      "n": 20,
+      "top1": 14,
+      "top3": 20,
+      "ndcg_at_10": 0.8892789260714373
+    },
+    "resolve_product": {
+      "n": 20,
+      "top1": 10,
+      "top3": 20,
+      "ndcg_at_10": 0.7958254137500101
+    }
+  },
+  "rows": [
+    {
+      "case_id": "q8e4c443b59960a9d",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d78a7564857543e19"
+    },
+    {
+      "case_id": "qcec24733cd5f5c64",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d6f175abee4140182"
+    },
+    {
+      "case_id": "qa647b34e8f4307e1",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "dcd4ac12dcd630e9f"
+    },
+    {
+      "case_id": "q3ad4322b8aa1095e",
+      "kind": "correct_variant",
+      "gold_rank": 4,
+      "top_ref": "d97dd37a94d3f4498"
+    },
+    {
+      "case_id": "qbbea67fb537d3b76",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "d6f175abee4140182"
+    },
+    {
+      "case_id": "q6fc9b4cebef06725",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d78a7564857543e19"
+    },
+    {
+      "case_id": "qfb8f98b40d118922",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d78a7564857543e19"
+    },
+    {
+      "case_id": "qcb611a6ba811bc9a",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d78a7564857543e19"
+    },
+    {
+      "case_id": "qb5677a3b471059a0",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d97dd37a94d3f4498"
+    },
+    {
+      "case_id": "q3de713f71e02dea0",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d3396414dce4819de"
+    },
+    {
+      "case_id": "q23621013b1be0ec9",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "d134e859cf08666e4"
+    },
+    {
+      "case_id": "qc678c72251bac098",
+      "kind": "correct_variant",
+      "gold_rank": 4,
+      "top_ref": "d78a7564857543e19"
+    },
+    {
+      "case_id": "q0fb10363f97575a2",
+      "kind": "resolve_product",
+      "gold_rank": 2,
+      "top_ref": "d62d32b4e7cc0ac13"
+    },
+    {
+      "case_id": "qe293c6bd603a8da9",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d97dd37a94d3f4498"
+    },
+    {
+      "case_id": "q9974a58dec4d3057",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d97dd37a94d3f4498"
+    },
+    {
+      "case_id": "q79885d33e6953690",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d3396414dce4819de"
+    },
+    {
+      "case_id": "qaf0a825a6777a322",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d515e0eef817990e7"
+    },
+    {
+      "case_id": "q37b915f9edea374f",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d88482dd42ce50676"
+    },
+    {
+      "case_id": "q1ec27967896ab33f",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "dd35694869c4f191f"
+    },
+    {
+      "case_id": "qbd17d48dfc9980b2",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "d51cf9dae4d7c2428"
+    },
+    {
+      "case_id": "qc2df310aaf2a19c7",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "d88482dd42ce50676"
+    },
+    {
+      "case_id": "q4b98e2aea457d8f0",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d515e0eef817990e7"
+    },
+    {
+      "case_id": "q92d225aaf2716639",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d515e0eef817990e7"
+    },
+    {
+      "case_id": "q9d637f1b5855564c",
+      "kind": "authored_dialogue",
+      "gold_rank": 4,
+      "top_ref": "d62d32b4e7cc0ac13"
+    },
+    {
+      "case_id": "qa05027cbea9264cd",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d51cf9dae4d7c2428"
+    },
+    {
+      "case_id": "qd7c4e4478c0c1e43",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d62d32b4e7cc0ac13"
+    },
+    {
+      "case_id": "qb7cbffc33c4f2c59",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "d32b991029a09aa68"
+    },
+    {
+      "case_id": "qe0f0a03fee3c283a",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "d515e0eef817990e7"
+    },
+    {
+      "case_id": "q712e6d889f57ba09",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "d62d32b4e7cc0ac13"
+    },
+    {
+      "case_id": "qb55539faad602771",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d51cf9dae4d7c2428"
+    },
+    {
+      "case_id": "q62d1b2d3b30cbda6",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d51cf9dae4d7c2428"
+    },
+    {
+      "case_id": "q538feed9a33b1f61",
+      "kind": "authored_dialogue",
+      "gold_rank": 5,
+      "top_ref": "d515e0eef817990e7"
+    },
+    {
+      "case_id": "qb0dd1bc09a2f00e5",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "dcb6af4acaca69087"
+    },
+    {
+      "case_id": "qdd980f6dd8c9d83c",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d6bfedb1643e86cad"
+    },
+    {
+      "case_id": "qac96e7d760147269",
+      "kind": "net_weight_followup",
+      "gold_rank": 2,
+      "top_ref": "dcb6af4acaca69087"
+    },
+    {
+      "case_id": "qc401fbb26c1684dd",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "d43417bd0d915dbd5"
+    },
+    {
+      "case_id": "q17ad889e90a3af7e",
+      "kind": "resolve_product",
+      "gold_rank": 2,
+      "top_ref": "d39ae6ba17ffd65fe"
+    },
+    {
+      "case_id": "qad3704df625c64ca",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "dcb6af4acaca69087"
+    },
+    {
+      "case_id": "qf450de1ced16b49a",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "dcb6af4acaca69087"
+    },
+    {
+      "case_id": "qe0654e44cf42a035",
+      "kind": "authored_dialogue",
+      "gold_rank": 2,
+      "top_ref": "dcb6af4acaca69087"
+    },
+    {
+      "case_id": "q6f478f310561b1d0",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d43417bd0d915dbd5"
+    },
+    {
+      "case_id": "q50fd03bda7520e67",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d9447bd73e956463c"
+    },
+    {
+      "case_id": "qf5986e01b19ebb66",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "dd4d38b0166b2c4d0"
+    },
+    {
+      "case_id": "q2a7bd471cf49dcef",
+      "kind": "correct_variant",
+      "gold_rank": 4,
+      "top_ref": "dcb6af4acaca69087"
+    },
+    {
+      "case_id": "qfcbdc4f860424f3d",
+      "kind": "resolve_product",
+      "gold_rank": 2,
+      "top_ref": "dc703d92ac8bcf904"
+    },
+    {
+      "case_id": "q56f62186213fb30c",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d43417bd0d915dbd5"
+    },
+    {
+      "case_id": "q343927eebe40f2c4",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d43417bd0d915dbd5"
+    },
+    {
+      "case_id": "qf66530b76cfdadcb",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d43417bd0d915dbd5"
+    },
+    {
+      "case_id": "q7ffb0ad38c20dfe2",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d9f0d7c2d7c7494f7"
+    },
+    {
+      "case_id": "qa38b3d71eb879b68",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d39ae6ba17ffd65fe"
+    },
+    {
+      "case_id": "q9d6203f98d7e661b",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "d93584a84251b4de3"
+    },
+    {
+      "case_id": "qc1d58046da720330",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "dffdecd97c0647303"
+    },
+    {
+      "case_id": "q712ac3d84e4ae2c5",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "d39ae6ba17ffd65fe"
+    },
+    {
+      "case_id": "q6dd8a805c1efba29",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d9f0d7c2d7c7494f7"
+    },
+    {
+      "case_id": "qfeb1630da4d5b308",
+      "kind": "at_boundary",
+      "gold_rank": 2,
+      "top_ref": "d39ae6ba17ffd65fe"
+    },
+    {
+      "case_id": "q18daaca13f3b3262",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d9f0d7c2d7c7494f7"
+    },
+    {
+      "case_id": "q2a176f51ad7c0e95",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "dffdecd97c0647303"
+    },
+    {
+      "case_id": "q79a67da3a31ba24e",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "dc703d92ac8bcf904"
+    },
+    {
+      "case_id": "q6c756abd0d9c55a1",
+      "kind": "net_weight_followup",
+      "gold_rank": 2,
+      "top_ref": "dffdecd97c0647303"
+    },
+    {
+      "case_id": "q6a7ea66d7c536899",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "d9f0d7c2d7c7494f7"
+    },
+    {
+      "case_id": "q0f62258a8fda53c7",
+      "kind": "resolve_product",
+      "gold_rank": 3,
+      "top_ref": "d43417bd0d915dbd5"
+    },
+    {
+      "case_id": "q633bfe702da6b764",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "dffdecd97c0647303"
+    },
+    {
+      "case_id": "qa0f2067606fe6248",
+      "kind": "at_boundary",
+      "gold_rank": 2,
+      "top_ref": "dc703d92ac8bcf904"
+    },
+    {
+      "case_id": "q70189739c15172a1",
+      "kind": "authored_dialogue",
+      "gold_rank": 6,
+      "top_ref": "d9f0d7c2d7c7494f7"
+    },
+    {
+      "case_id": "qc0c28aebdb94ce68",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d8d1bae645d52842f"
+    },
+    {
+      "case_id": "qf0aa6caecd9d5b04",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d07008107f11e7c94"
+    },
+    {
+      "case_id": "qc2c3515a818b2bdc",
+      "kind": "net_weight_followup",
+      "gold_rank": 2,
+      "top_ref": "d8d1bae645d52842f"
+    },
+    {
+      "case_id": "q4d3571b898142277",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "d7430a145de3f6ce5"
+    },
+    {
+      "case_id": "qf338555402697b26",
+      "kind": "resolve_product",
+      "gold_rank": 2,
+      "top_ref": "d531c7e978416653b"
+    },
+    {
+      "case_id": "q820db007fb88b25f",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d8d1bae645d52842f"
+    },
+    {
+      "case_id": "q10cc730f0e9f54ea",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d8d1bae645d52842f"
+    },
+    {
+      "case_id": "q854db42d7d9896ff",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d8d1bae645d52842f"
+    },
+    {
+      "case_id": "q64bc9fc662a9a5c9",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d7430a145de3f6ce5"
+    },
+    {
+      "case_id": "qd0ff1301e165eedb",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "dd6c1ed98bca60004"
+    },
+    {
+      "case_id": "q8a60689a64900ebc",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "dd9cb52ffbd970abb"
+    },
+    {
+      "case_id": "qa6544f19be89fb68",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "d8d1bae645d52842f"
+    },
+    {
+      "case_id": "q02a6e88329e77c1d",
+      "kind": "resolve_product",
+      "gold_rank": 2,
+      "top_ref": "d9b780652dc9f1698"
+    },
+    {
+      "case_id": "q1231441f4925c66b",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d7430a145de3f6ce5"
+    },
+    {
+      "case_id": "qadbeeb3a3dc726ad",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d7430a145de3f6ce5"
+    },
+    {
+      "case_id": "q840f041be06ef617",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d717c10fd1864ad94"
+    },
+    {
+      "case_id": "q8368c1a75e893a37",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d531c7e978416653b"
+    },
+    {
+      "case_id": "q53d5e534cc6df9d7",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "df4768d8c1d3ebcea"
+    },
+    {
+      "case_id": "qfc0155df0d20d7ef",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "d1dce1496bd7fcfa6"
+    },
+    {
+      "case_id": "q69bb9d4b805263be",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "d531c7e978416653b"
+    },
+    {
+      "case_id": "qfdec4f81a778ee1e",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d717c10fd1864ad94"
+    },
+    {
+      "case_id": "q216855a4d906c9d4",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d717c10fd1864ad94"
+    },
+    {
+      "case_id": "q37024682560b92bc",
+      "kind": "authored_dialogue",
+      "gold_rank": 2,
+      "top_ref": "d07008107f11e7c94"
+    },
+    {
+      "case_id": "q0327482a16a68fc1",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d1dce1496bd7fcfa6"
+    },
+    {
+      "case_id": "q81f8d7177ec248cd",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d9b780652dc9f1698"
+    },
+    {
+      "case_id": "q747c198c21875376",
+      "kind": "net_weight_followup",
+      "gold_rank": 2,
+      "top_ref": "d1dce1496bd7fcfa6"
+    },
+    {
+      "case_id": "q04ea1a6022887541",
+      "kind": "correct_variant",
+      "gold_rank": 4,
+      "top_ref": "d717c10fd1864ad94"
+    },
+    {
+      "case_id": "qc0876e4b6edf53a2",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "d9b780652dc9f1698"
+    },
+    {
+      "case_id": "qaaf9ecbbd7671919",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d1dce1496bd7fcfa6"
+    },
+    {
+      "case_id": "qa99ae206d358cb72",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d1dce1496bd7fcfa6"
+    },
+    {
+      "case_id": "q5141f2a6110103b4",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d38cde19ee21478c4"
+    },
+    {
+      "case_id": "q6fbc7f1c60b9ee48",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "dc0cbfc8bb6f2456a"
+    },
+    {
+      "case_id": "q3cf40a50405635e9",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d9e17b0835338d673"
+    },
+    {
+      "case_id": "qaa4bfc7dde366f34",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "d12232a015994fcd8"
+    },
+    {
+      "case_id": "q7c87060a7bec0ceb",
+      "kind": "correct_variant",
+      "gold_rank": 3,
+      "top_ref": "dea569c071a434e8d"
+    },
+    {
+      "case_id": "q5bc061d3cd52c394",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "d9e17b0835338d673"
+    },
+    {
+      "case_id": "q8ce64d38a76cd54f",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "dc0cbfc8bb6f2456a"
+    },
+    {
+      "case_id": "qb586295fa3aa98dc",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "dc0cbfc8bb6f2456a"
+    },
+    {
+      "case_id": "q73226a5a70cd8589",
+      "kind": "authored_dialogue",
+      "gold_rank": 2,
+      "top_ref": "dfaac757fec28f4f6"
+    },
+    {
+      "case_id": "q3a95ce771c014d7b",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "dea569c071a434e8d"
+    },
+    {
+      "case_id": "q383df0654b012eaf",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d30dd3291a79e4aa6"
+    },
+    {
+      "case_id": "q91cb8b7e44d4a51c",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "db4a696d08379d54d"
+    },
+    {
+      "case_id": "q998421065e0a74ef",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "dc0cbfc8bb6f2456a"
+    },
+    {
+      "case_id": "qd589da09dd25548a",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "d30dd3291a79e4aa6"
+    },
+    {
+      "case_id": "q086f50824f7b8a2c",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "dea569c071a434e8d"
+    },
+    {
+      "case_id": "q67b69dd31d977cf8",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "dea569c071a434e8d"
+    },
+    {
+      "case_id": "q836d1ec464b752f4",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "dea569c071a434e8d"
+    },
+    {
+      "case_id": "q3ee9849be417ebce",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "dd3541f62ebe8e90e"
+    },
+    {
+      "case_id": "q24125c2e10460003",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "dfaac757fec28f4f6"
+    },
+    {
+      "case_id": "qde887b7fc3d2efed",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "d939653a6b783809d"
+    },
+    {
+      "case_id": "qc90ca70ec2f397ff",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "d9de527e46f7a3ea0"
+    },
+    {
+      "case_id": "q4c88255f33c3033a",
+      "kind": "resolve_product",
+      "gold_rank": 3,
+      "top_ref": "d9e17b0835338d673"
+    },
+    {
+      "case_id": "qc99152105bbe0ead",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "dd3541f62ebe8e90e"
+    },
+    {
+      "case_id": "q879839710d2d3d91",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "dd3541f62ebe8e90e"
+    },
+    {
+      "case_id": "q429a00970339a950",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d939653a6b783809d"
+    },
+    {
+      "case_id": "q54a03a71f55959e1",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d9de527e46f7a3ea0"
+    },
+    {
+      "case_id": "qc5383b815428724e",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d28c271f8258f6c6a"
+    },
+    {
+      "case_id": "q39e67697756ba5b7",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "de01892cf0fb9692a"
+    },
+    {
+      "case_id": "q6e38ff9d2eb54f6b",
+      "kind": "correct_variant",
+      "gold_rank": 5,
+      "top_ref": "dd3541f62ebe8e90e"
+    },
+    {
+      "case_id": "qdd07197612aee759",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "d28c271f8258f6c6a"
+    },
+    {
+      "case_id": "q5ec2cb413b4148d0",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d9de527e46f7a3ea0"
+    },
+    {
+      "case_id": "q03e308230c464e9e",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d9de527e46f7a3ea0"
+    },
+    {
+      "case_id": "q70078cccaa0b888e",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d9de527e46f7a3ea0"
+    },
+    {
+      "case_id": "q0dc37084e023d585",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "dca18dbb7a519266c"
+    },
+    {
+      "case_id": "q83fb75f5b8742cf4",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d2f9fe4cc14ac78bf"
+    },
+    {
+      "case_id": "q099fda058c3bd3c0",
+      "kind": "net_weight_followup",
+      "gold_rank": 2,
+      "top_ref": "dca18dbb7a519266c"
+    },
+    {
+      "case_id": "q29d4333ffb7c30e5",
+      "kind": "correct_variant",
+      "gold_rank": 4,
+      "top_ref": "dfb194541cd2cd1b4"
+    },
+    {
+      "case_id": "q417304edc3f43e43",
+      "kind": "resolve_product",
+      "gold_rank": 2,
+      "top_ref": "d13276ea1deae4de6"
+    },
+    {
+      "case_id": "q2451831caf1cfd32",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "dca18dbb7a519266c"
+    },
+    {
+      "case_id": "q6745ca668bfdb391",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "dca18dbb7a519266c"
+    },
+    {
+      "case_id": "q3c581b12cbd3707d",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d2f9fe4cc14ac78bf"
+    },
+    {
+      "case_id": "q6d71a62b2e31fc69",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "dfb194541cd2cd1b4"
+    },
+    {
+      "case_id": "qb83e1bd87fef1668",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "ddf19d8e15ea1fc7c"
+    },
+    {
+      "case_id": "qc0d6f6f73d04d6f8",
+      "kind": "net_weight_followup",
+      "gold_rank": 2,
+      "top_ref": "dfb194541cd2cd1b4"
+    },
+    {
+      "case_id": "qd49b6fdb7dec5d0e",
+      "kind": "correct_variant",
+      "gold_rank": 4,
+      "top_ref": "dca18dbb7a519266c"
+    },
+    {
+      "case_id": "qcad7f1bc4ab5ed16",
+      "kind": "resolve_product",
+      "gold_rank": 1,
+      "top_ref": "ddf19d8e15ea1fc7c"
+    },
+    {
+      "case_id": "q5a7c01aceb9cb436",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "dfb194541cd2cd1b4"
+    },
+    {
+      "case_id": "q946638b0d9d08085",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "dfb194541cd2cd1b4"
+    },
+    {
+      "case_id": "q3a20311f962a4ee5",
+      "kind": "authored_dialogue",
+      "gold_rank": 4,
+      "top_ref": "dca18dbb7a519266c"
+    },
+    {
+      "case_id": "q0006bda4fa2a3d9d",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "d9ed2ea23d55df6fe"
+    },
+    {
+      "case_id": "qc9ce1fe7df01105f",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d13276ea1deae4de6"
+    },
+    {
+      "case_id": "q544a32e5e15567e5",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "de357ec7eca39c4da"
+    },
+    {
+      "case_id": "q77219de562fc1203",
+      "kind": "correct_variant",
+      "gold_rank": 4,
+      "top_ref": "dca5fbb175fddbce3"
+    },
+    {
+      "case_id": "q2b2174d4ab66519e",
+      "kind": "resolve_product",
+      "gold_rank": 2,
+      "top_ref": "d2f9fe4cc14ac78bf"
+    },
+    {
+      "case_id": "q0aa23e4dddd57f70",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "d9ed2ea23d55df6fe"
+    },
+    {
+      "case_id": "q1f3a82507513dca4",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "d9ed2ea23d55df6fe"
+    },
+    {
+      "case_id": "qb0a9513d603b6827",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "d9ed2ea23d55df6fe"
+    },
+    {
+      "case_id": "q931c647ddb2aca42",
+      "kind": "limit_lookup",
+      "gold_rank": 1,
+      "top_ref": "dca5fbb175fddbce3"
+    },
+    {
+      "case_id": "q4c958e0834659cf8",
+      "kind": "material_lookup",
+      "gold_rank": 1,
+      "top_ref": "d6c17a6c8b2287b49"
+    },
+    {
+      "case_id": "q10adda3d7e04cff9",
+      "kind": "net_weight_followup",
+      "gold_rank": 1,
+      "top_ref": "dd920636259ac4c0c"
+    },
+    {
+      "case_id": "qe68def670f45049a",
+      "kind": "correct_variant",
+      "gold_rank": 2,
+      "top_ref": "d9ed2ea23d55df6fe"
+    },
+    {
+      "case_id": "qf00fd937a18df671",
+      "kind": "resolve_product",
+      "gold_rank": 3,
+      "top_ref": "dca5fbb175fddbce3"
+    },
+    {
+      "case_id": "qb5d49c5009202f4f",
+      "kind": "limit_decision",
+      "gold_rank": 1,
+      "top_ref": "dca5fbb175fddbce3"
+    },
+    {
+      "case_id": "q971102229fac3dd3",
+      "kind": "at_boundary",
+      "gold_rank": 1,
+      "top_ref": "dca5fbb175fddbce3"
+    },
+    {
+      "case_id": "qcfdad6bda50d8269",
+      "kind": "authored_dialogue",
+      "gold_rank": 1,
+      "top_ref": "dd920636259ac4c0c"
+    }
+  ]
+}

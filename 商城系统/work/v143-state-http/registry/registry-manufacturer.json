@@ -1,0 +1,4525 @@
+{
+  "record_type": "manufacturer_rows",
+  "rows": [
+    {
+      "card_id": "v58-ergotron-45-241-026-arm_vertical_travel",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "arm_vertical_travel",
+      "label": "活动臂的升降行程",
+      "proof": {
+        "attribute": "arm_vertical_travel",
+        "attribute_terms": [
+          "升降多少",
+          "上下多少",
+          "上下能走",
+          "升降行程",
+          "上下行程",
+          "调高多少",
+          "可上下移动",
+          "上下移动多少",
+          "上下能挪",
+          "上下能动",
+          "能升多远",
+          "升降范围"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中的活动臂额定升降行程"
+          ]
+        },
+        "conflict_terms": [
+          "最高离桌面",
+          "最低离桌面",
+          "屏幕中心离桌面",
+          "换装延长臂"
+        ],
+        "out_of_scope": [
+          "固定立杆高度",
+          "某台屏幕中心最高离桌面多少",
+          "实装后能达到标称行程"
+        ],
+        "subject": "moving-arm-lift",
+        "subject_terms": [
+          "活动臂",
+          "活动关节",
+          "支臂",
+          "动臂",
+          "升降臂",
+          "显示器",
+          "屏幕",
+          "臂身",
+          "摇臂",
+          "移动臂"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。资料额定升降行程，属活动臂。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm • Lift",
+        "supporting_anchors": []
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v58-ergotron-45-241-026-grommet_mount_in_box",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "grommet_mount_in_box",
+      "label": "原厂穿孔固定件随箱",
+      "proof": {
+        "attribute": "grommet_mount_in_box",
+        "attribute_terms": [
+          "清单",
+          "原盒",
+          "原箱",
+          "随箱",
+          "盒里",
+          "随货",
+          "标配",
+          "附送",
+          "附带",
+          "带不带",
+          "另买吗",
+          "自带吗",
+          "有配吗",
+          "送不送",
+          "配不配"
+        ],
+        "basis": "reviewed_configuration",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中该货号的原厂包装清单"
+          ]
+        },
+        "out_of_scope": [
+          "实际开箱状态",
+          "能否配某款另购穿孔配件",
+          "在用户的桌面上实际能装",
+          "其他批次清单"
+        ],
+        "subject": "grommet-mount-package",
+        "subject_terms": [
+          "穿孔固定件",
+          "穿孔底座",
+          "穿孔件",
+          "穿孔安装件",
+          "穿线孔固定件",
+          "打孔底座",
+          "桌孔固定件",
+          "穿孔支座",
+          "grommet"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。限 该款号 的原厂标配清单。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm • Includes",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-ergotron-45-241-026-support_pole_nominal_height",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "support_pole_nominal_height",
+      "label": "立杆标称高度",
+      "proof": {
+        "attribute": "support_pole_nominal_height",
+        "attribute_terms": [
+          "多高",
+          "多长",
+          "高度",
+          "几寸",
+          "几英寸",
+          "几厘米",
+          "杆长",
+          "尺寸"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中该货号的原配固定立杆"
+          ]
+        },
+        "conflict_terms": [
+          "立杆升降行程",
+          "竖杆升降行程",
+          "立柱升降范围",
+          "底座到屏幕中心",
+          "屏幕中心离桌面"
+        ],
+        "out_of_scope": [
+          "活动臂行程",
+          "屏幕中心离桌高度",
+          "换装后的高度",
+          "客户实际测值"
+        ],
+        "subject": "support-pole",
+        "subject_terms": [
+          "立杆",
+          "竖杆",
+          "支杆",
+          "立柱",
+          "竖柱",
+          "柱子",
+          "高杆",
+          "底座杆",
+          "支撑柱",
+          "支撑杆",
+          "直杆"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。该版资料中随箱立杆的标称尺寸。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm • Includes",
+        "supporting_anchors": []
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v58-ergotron-45-241-026-vesa_plate_hole_patterns",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "vesa_plate_hole_patterns",
+      "label": "原装挂板 VESA 孔距",
+      "proof": {
+        "attribute": "vesa_plate_hole_patterns",
+        "attribute_terms": [
+          "孔距",
+          "孔型",
+          "孔位间距",
+          "安装孔规格",
+          "孔的间距",
+          "孔间距离",
+          "孔间距",
+          "螺丝孔距"
+        ],
+        "basis": "reviewed_compatibility",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中的原厂显示器挂板"
+          ]
+        },
+        "conflict_terms": [
+          "第三方转接板",
+          "转接后孔距",
+          "转接板的孔",
+          "转接板孔距",
+          "转接件的孔",
+          "转接后的孔",
+          "螺丝长度",
+          "螺钉长度",
+          "多长的螺丝",
+          "螺丝多长",
+          "螺纹规格"
+        ],
+        "out_of_scope": [
+          "螺丝长度或螺纹规格",
+          "第三方转接板孔距",
+          "客户屏幕实际的安装孔",
+          "仅凭屏幕对角线得到安装兼容性结论"
+        ],
+        "subject": "stock-vesa-plate",
+        "subject_terms": [
+          "挂板",
+          "挂片",
+          "安装板",
+          "固定板",
+          "原装板",
+          "显示器挂板",
+          "vesa",
+          "原配板",
+          "安装面"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。原装单臂显示器挂板背部孔型。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm • VESA",
+        "supporting_anchors": []
+      },
+      "unit": "毫米"
+    },
+    {
+      "card_id": "v58-ergotron-45-295-026-arm_vertical_travel",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "arm_vertical_travel",
+      "label": "活动臂的升降行程",
+      "proof": {
+        "attribute": "arm_vertical_travel",
+        "attribute_terms": [
+          "升降多少",
+          "上下多少",
+          "上下能走",
+          "升降行程",
+          "上下行程",
+          "调高多少",
+          "可上下移动",
+          "上下移动多少",
+          "上下能挪",
+          "上下能动",
+          "能升多远",
+          "升降范围"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中的活动臂额定升降行程"
+          ]
+        },
+        "conflict_terms": [
+          "最高离桌面",
+          "最低离桌面",
+          "屏幕中心离桌面",
+          "换装延长臂"
+        ],
+        "out_of_scope": [
+          "固定立杆高度",
+          "某台屏幕中心最高离桌面多少",
+          "实装后能达到标称行程"
+        ],
+        "subject": "moving-arm-lift",
+        "subject_terms": [
+          "活动臂",
+          "活动关节",
+          "支臂",
+          "动臂",
+          "升降臂",
+          "显示器",
+          "屏幕",
+          "臂身",
+          "摇臂",
+          "移动臂"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。资料额定升降行程，属活动臂。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm, Tall Pole • Lift",
+        "supporting_anchors": []
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v58-ergotron-45-295-026-grommet_mount_in_box",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "grommet_mount_in_box",
+      "label": "原厂穿孔固定件随箱",
+      "proof": {
+        "attribute": "grommet_mount_in_box",
+        "attribute_terms": [
+          "清单",
+          "原盒",
+          "原箱",
+          "随箱",
+          "盒里",
+          "随货",
+          "标配",
+          "附送",
+          "附带",
+          "带不带",
+          "另买吗",
+          "自带吗",
+          "有配吗",
+          "送不送",
+          "配不配"
+        ],
+        "basis": "reviewed_configuration",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中该货号的原厂包装清单"
+          ]
+        },
+        "out_of_scope": [
+          "实际开箱状态",
+          "能否配某款另购穿孔配件",
+          "在用户的桌面上实际能装",
+          "其他批次清单"
+        ],
+        "subject": "grommet-mount-package",
+        "subject_terms": [
+          "穿孔固定件",
+          "穿孔底座",
+          "穿孔件",
+          "穿孔安装件",
+          "穿线孔固定件",
+          "打孔底座",
+          "桌孔固定件",
+          "穿孔支座",
+          "grommet"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。限 该款号 的原厂标配清单。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm, Tall Pole • Includes",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-ergotron-45-295-026-support_pole_nominal_height",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "support_pole_nominal_height",
+      "label": "立杆标称高度",
+      "proof": {
+        "attribute": "support_pole_nominal_height",
+        "attribute_terms": [
+          "多高",
+          "多长",
+          "高度",
+          "几寸",
+          "几英寸",
+          "几厘米",
+          "杆长",
+          "尺寸"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中该货号的原配固定立杆"
+          ]
+        },
+        "conflict_terms": [
+          "立杆升降行程",
+          "竖杆升降行程",
+          "立柱升降范围",
+          "底座到屏幕中心",
+          "屏幕中心离桌面"
+        ],
+        "out_of_scope": [
+          "活动臂行程",
+          "屏幕中心离桌高度",
+          "换装后的高度",
+          "客户实际测值"
+        ],
+        "subject": "support-pole",
+        "subject_terms": [
+          "立杆",
+          "竖杆",
+          "支杆",
+          "立柱",
+          "竖柱",
+          "柱子",
+          "高杆",
+          "底座杆",
+          "支撑柱",
+          "支撑杆",
+          "直杆"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。该版资料中随箱高杆的标称尺寸。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm, Tall Pole • Includes",
+        "supporting_anchors": []
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v58-ergotron-45-490-216-grommet_mount_in_box",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "grommet_mount_in_box",
+      "label": "原厂穿孔固定件随箱",
+      "proof": {
+        "attribute": "grommet_mount_in_box",
+        "attribute_terms": [
+          "清单",
+          "原盒",
+          "原箱",
+          "随箱",
+          "盒里",
+          "随货",
+          "标配",
+          "附送",
+          "附带",
+          "带不带",
+          "另买吗",
+          "自带吗",
+          "有配吗",
+          "送不送",
+          "配不配"
+        ],
+        "basis": "reviewed_configuration",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中该货号的原厂包装清单"
+          ]
+        },
+        "out_of_scope": [
+          "实际开箱状态",
+          "能否配某款另购穿孔配件",
+          "在用户的桌面上实际能装",
+          "其他批次清单"
+        ],
+        "subject": "grommet-mount-package",
+        "subject_terms": [
+          "穿孔固定件",
+          "穿孔底座",
+          "穿孔件",
+          "穿孔安装件",
+          "穿线孔固定件",
+          "打孔底座",
+          "桌孔固定件",
+          "穿孔支座",
+          "grommet"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。限 该款号 的原厂标配清单。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm • Includes",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-ergotron-45-490-216-nominal_display_weight_range",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "nominal_display_weight_range",
+      "label": "资料所示屏幕重量范围",
+      "proof": {
+        "attribute": "nominal_display_weight_range",
+        "attribute_terms": [
+          "额定重量",
+          "重量范围",
+          "重量区间",
+          "承重范围",
+          "承重区间",
+          "标称重量",
+          "额定载重",
+          "纸面承重",
+          "承重多少",
+          "最轻",
+          "最重",
+          "载重上下限"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中该货号的单屏额定重量范围"
+          ]
+        },
+        "conflict_terms": [
+          "两块显示器",
+          "两个显示器",
+          "双显示器",
+          "双屏总重",
+          "双屏承重",
+          "多屏总重",
+          "多屏承重"
+        ],
+        "out_of_scope": [
+          "用户屏幕实际重量",
+          "用户屏幕、桌面及连接方式实际安全适配",
+          "双臂或组合的承重"
+        ],
+        "subject": "single-display-weight",
+        "subject_terms": [
+          "显示器",
+          "屏幕",
+          "单屏",
+          "显示屏"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。仅为该期资料标示值，实装还需核对显示器、安装方式和桌面。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm • Weight Capacity",
+        "supporting_anchors": []
+      },
+      "unit": "磅"
+    },
+    {
+      "card_id": "v58-ergotron-45-490-216-support_pole_nominal_height",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "support_pole_nominal_height",
+      "label": "立杆标称高度",
+      "proof": {
+        "attribute": "support_pole_nominal_height",
+        "attribute_terms": [
+          "多高",
+          "多长",
+          "高度",
+          "几寸",
+          "几英寸",
+          "几厘米",
+          "杆长",
+          "尺寸"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中该货号的原配固定立杆"
+          ]
+        },
+        "conflict_terms": [
+          "立杆升降行程",
+          "竖杆升降行程",
+          "立柱升降范围",
+          "底座到屏幕中心",
+          "屏幕中心离桌面"
+        ],
+        "out_of_scope": [
+          "活动臂行程",
+          "屏幕中心离桌高度",
+          "换装后的高度",
+          "客户实际测值"
+        ],
+        "subject": "support-pole",
+        "subject_terms": [
+          "立杆",
+          "竖杆",
+          "支杆",
+          "立柱",
+          "竖柱",
+          "柱子",
+          "高杆",
+          "底座杆",
+          "支撑柱",
+          "支撑杆",
+          "直杆"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。该版资料中随箱立杆的标称尺寸。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm • Includes",
+        "supporting_anchors": []
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v58-steelcase-435a00-armrest_options",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "armrest_options",
+      "label": "扶手选配形式",
+      "proof": {
+        "attribute": "armrest_options",
+        "attribute_terms": [
+          "选哪些",
+          "怎么选配",
+          "可选什么",
+          "有哪些选配",
+          "能否选",
+          "能选",
+          "能订",
+          "可订",
+          "下单选配",
+          "下单配置",
+          "替代配置",
+          "能不要"
+        ],
+        "basis": "reviewed_options",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "该款号 下单规格页列出的扶手替代选项"
+          ]
+        },
+        "out_of_scope": [
+          "现有订单订了哪种",
+          "当前库存或售后更换件",
+          "仅升降扶手可做横向或转动调节"
+        ],
+        "subject": "armrest-order-options",
+        "subject_terms": [
+          "扶手",
+          "椅子扶手",
+          "搁手的",
+          "手托"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。下单规格表的替代选项。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 198,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 198 • Options • Arms",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-435a00-backrest_upholstery",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "backrest_upholstery",
+      "label": "标配靠背覆面",
+      "proof": {
+        "attribute": "backrest_upholstery",
+        "attribute_terms": [
+          "覆面",
+          "料子",
+          "面料",
+          "什么材料",
+          "什么材质",
+          "哪种网布",
+          "哪种织物",
+          "用什么布"
+        ],
+        "basis": "reviewed_material",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "该款号 下单规格页的标配椅背覆面"
+          ]
+        },
+        "conflict_terms": [
+          "靠背框架",
+          "椅背骨架",
+          "背框",
+          "外背壳"
+        ],
+        "out_of_scope": [
+          "靠背框架或外背壳的材质",
+          "座垫面料",
+          "实物采用的颜色或面料",
+          "靠背材料的纤维成分"
+        ],
+        "subject": "backrest-cover",
+        "subject_terms": [
+          "靠背",
+          "椅背",
+          "背网",
+          "背面织物",
+          "背部网面",
+          "椅背面料"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 198,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 198 • Standard Includes • Back",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-435a00-glides_on_delivery",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "glides_on_delivery",
+      "label": "选购滑脚时的交付装配",
+      "proof": {
+        "attribute": "glides_on_delivery",
+        "attribute_terms": [
+          "发货",
+          "出货",
+          "交付",
+          "预装",
+          "装好",
+          "另装",
+          "随发",
+          "另附",
+          "另外给",
+          "出厂装"
+        ],
+        "basis": "reviewed_configuration",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "按 该款号 下单规格选了原厂塑料滑脚"
+          ]
+        },
+        "conflict_terms": [
+          "没选滑脚",
+          "未选滑脚",
+          "不选滑脚",
+          "自购滑脚",
+          "第三方滑脚"
+        ],
+        "out_of_scope": [
+          "客户已经收到哪种零件",
+          "漏件或是否已换装",
+          "是否默认随箱",
+          "发货时所装脚轮是哪款"
+        ],
+        "subject": "selected-glides-delivery",
+        "subject_terms": [
+          "滑脚",
+          "滑动脚垫",
+          "滑脚垫",
+          "固定滑脚"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。仅下单明确选滑脚的配置，描述官方指引而非某订单实物。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 199,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 199 • Tip • Glides",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-435a00-hard_floor_caster_option",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "hard_floor_caster_option",
+      "label": "硬地面选购脚轮",
+      "proof": {
+        "attribute": "hard_floor_caster_option",
+        "attribute_terms": [
+          "选哪种轮",
+          "用什么轮",
+          "用哪种轮",
+          "哪种脚轮",
+          "选什么脚轮",
+          "什么脚轮",
+          "轮子选配",
+          "脚轮选项",
+          "配哪种轮",
+          "配什么轮",
+          "配哪种脚轮"
+        ],
+        "basis": "reviewed_options",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "该款号 下单选配，适用硬地面"
+          ]
+        },
+        "conflict_terms": [
+          "软地面轮",
+          "地毯用脚轮"
+        ],
+        "out_of_scope": [
+          "该选配的尺寸或搭配客户地板的保证",
+          "客户实际装的是哪种脚轮",
+          "任意硬地面无刮痕的保证"
+        ],
+        "subject": "hard-floor-caster",
+        "subject_terms": [
+          "硬地面",
+          "硬地",
+          "硬质地板",
+          "木地板",
+          "硬质地面",
+          "实木地板",
+          "瓷砖地面"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。下单选配项，适用硬地面。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 198,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 198 • Options • Casters",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-435a00-headrest_coat_hanger_cofit",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "headrest_coat_hanger_cofit",
+      "label": "头枕与衣架同装兼容性",
+      "proof": {
+        "attribute": "headrest_coat_hanger_cofit",
+        "attribute_terms": [
+          "同时装",
+          "同时安",
+          "能一起装",
+          "能一起安",
+          "一块装",
+          "同装",
+          "共装",
+          "一起用",
+          "加装",
+          "还能装",
+          "还能安",
+          "还能加"
+        ],
+        "basis": "reviewed_compatibility",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "同一张 Steelcase Series 1 椅上的原厂头枕与原厂衣架"
+          ]
+        },
+        "conflict_terms": [
+          "第三方头枕",
+          "第三方衣架",
+          "非原厂头枕",
+          "非原厂衣架",
+          "通用衣架",
+          "改装衣架",
+          "分别怎么装",
+          "各怎么装"
+        ],
+        "out_of_scope": [
+          "第三方、换装或改造件的共装能力",
+          "实际椅子已装哪些部件",
+          "拆装办法"
+        ],
+        "required_subject_terms": [
+          [
+            "头枕",
+            "头靠",
+            "头垫"
+          ]
+        ],
+        "subject": "headrest-coat-hanger",
+        "subject_terms": [
+          "衣架",
+          "挂衣架",
+          "西装挂架"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。针对该系列原厂头枕和原厂衣架。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 198,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 198 • Tip • Headrest and Coat Hanger",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-435a00-seat_depth_travel",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "seat_depth_travel",
+      "label": "标准座深前后调节行程",
+      "proof": {
+        "attribute": "seat_depth_travel",
+        "attribute_terms": [
+          "行程",
+          "滑多远",
+          "滑动多远",
+          "前后能挪多少",
+          "前后可以挪多少",
+          "前后多大距离",
+          "前后推多少",
+          "能往前推多少",
+          "前后调多少",
+          "前后移动多少",
+          "前后差多少",
+          "前后挪多远"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "该款号 下单规格页的标配座深调节"
+          ]
+        },
+        "conflict_terms": [
+          "膝后间距",
+          "腿后间隙",
+          "系列总览",
+          "系列概述",
+          "家族概述",
+          "系列示意图",
+          "系列总览图"
+        ],
+        "out_of_scope": [
+          "椅面本身的固定深度",
+          "实际椅子的测量值",
+          "膝后到坐垫边缘的人体间距",
+          "系列概述第188页只能作为概述口径"
+        ],
+        "subject": "seat-depth",
+        "subject_terms": [
+          "座深",
+          "座面",
+          "椅面",
+          "坐面",
+          "坐垫",
+          "座垫",
+          "座位深度",
+          "椅座"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。该款号 下单规格页的标配调节行程。系列概述另列 3 英寸。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 198,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 198 • Standard Includes • Seat depth adjustment",
+        "supporting_anchors": []
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v58-steelcase-435a00-seat_height_from_floor",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "seat_height_from_floor",
+      "label": "标准座面离地高度",
+      "proof": {
+        "attribute": "seat_height_from_floor",
+        "attribute_terms": [
+          "离地",
+          "多高",
+          "高度范围",
+          "调到多低",
+          "调到多高",
+          "最低",
+          "最高"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "该款号 的标配气压升降配置"
+          ],
+          "selection": {
+            "axis": "chair-pneumatic-cylinder",
+            "default": true,
+            "terms": [
+              "标准气杆",
+              "标配气杆",
+              "标准气压升降",
+              "标配气压升降",
+              "标准版座面离地高度",
+              "出厂标准座高",
+              "standard pneumatic"
+            ],
+            "value": "standard"
+          }
+        },
+        "conflict_terms": [
+          "短行程气杆",
+          "加高气杆",
+          "长行程气杆",
+          "短行程气压升降",
+          "高位气压升降",
+          "离桌面多远"
+        ],
+        "out_of_scope": [
+          "实际椅子的测量值",
+          "短行程或高位选配的离地范围",
+          "任意负载下的实测座高",
+          "到桌面的距离"
+        ],
+        "subject": "seat-height",
+        "subject_terms": [
+          "座面",
+          "椅面",
+          "坐面",
+          "坐垫",
+          "座垫",
+          "座高",
+          "椅子高度",
+          "椅座"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。标准气压升降配置。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 198,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 198 • Standard Includes • Seat height",
+        "supporting_anchors": []
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v58-steelcase-435a00-standard_caster_diameter",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "standard_caster_diameter",
+      "label": "标配脚轮单轮直径",
+      "proof": {
+        "attribute": "standard_caster_diameter",
+        "attribute_terms": [
+          "直径",
+          "轮径",
+          "多粗",
+          "多大",
+          "几寸",
+          "多少英寸"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "该款号 的标配黑色硬质双轮脚轮，每只轮的直径"
+          ]
+        },
+        "conflict_terms": [
+          "软质控滚轮",
+          "软质脚轮",
+          "硬地面软轮"
+        ],
+        "out_of_scope": [
+          "软质控滚选配脚轮轮径",
+          "整组双轮外宽",
+          "滑脚尺寸",
+          "更换件或实际脚轮尺寸"
+        ],
+        "subject": "standard-caster",
+        "subject_terms": [
+          "脚轮",
+          "滚轮",
+          "轮子",
+          "双轮",
+          "椅轮",
+          "轮脚"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。标配黑色双轮硬脚轮的轮径。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 198,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 198 • Standard Includes • Casters",
+        "supporting_anchors": []
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v58-steelcase-series1-apac-adjustable_arm_axes",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "adjustable_arm_axes",
+      "label": "四向扶手可调方向",
+      "proof": {
+        "attribute": "adjustable_arm_axes",
+        "attribute_terms": [
+          "几个方向",
+          "哪些方向",
+          "哪几个方向",
+          "哪几个维度",
+          "能往哪儿动",
+          "可以往哪边动",
+          "能怎么动",
+          "哪几项可调",
+          "能动哪几个地方",
+          "能调哪几项",
+          "能转吗"
+        ],
+        "basis": "reviewed_setting",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "座椅配有亚太 Rev. B 指南所示的四项可调扶手"
+          ]
+        },
+        "conflict_terms": [
+          "只升降扶手",
+          "仅升降扶手",
+          "只调高度的扶手",
+          "固定扶手",
+          "第三方扶手"
+        ],
+        "out_of_scope": [
+          "每把椅都包含四项可调扶手",
+          "当前椅子使用何种扶手",
+          "每个方向的数字行程或旋转角度"
+        ],
+        "subject": "multi-axis-armrest",
+        "subject_terms": [
+          "扶手",
+          "扶手盖",
+          "手托",
+          "扶手面板",
+          "4D扶手",
+          "四向扶手"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2017-05。手册标为选配，只适用配有此扶手的配置。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-series1-apac-2017-05-rev-b",
+        "market": "asia_pacific",
+        "page": 1,
+        "publication": "manual",
+        "published": "2017-05",
+        "revision": "B",
+        "section": "p. 1 • Controls • Adjustable arms",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-series1-apac-back_tension_settings",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "back_tension_settings",
+      "label": "靠背调节档位",
+      "proof": {
+        "attribute": "back_tension_settings",
+        "attribute_terms": [
+          "档位",
+          "挡位",
+          "几个档",
+          "有几档",
+          "有几挡",
+          "设定",
+          "几种模式",
+          "哪几个模式",
+          "几种倾仰"
+        ],
+        "basis": "reviewed_setting",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "亚太 Rev. B 用户指南所示靠背调节旋钮"
+          ]
+        },
+        "out_of_scope": [
+          "后仰最大角度的数值",
+          "需施加的力",
+          "实际椅子的档位或故障"
+        ],
+        "subject": "back-tilt-tension-control",
+        "subject_terms": [
+          "靠背",
+          "椅背",
+          "背张力",
+          "靠背旋钮",
+          "舒适度旋钮",
+          "倾仰",
+          "后仰"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2017-05。亚太用户指南 Rev. B 的靠背旋钮。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-series1-apac-2017-05-rev-b",
+        "market": "asia_pacific",
+        "page": 1,
+        "publication": "manual",
+        "published": "2017-05",
+        "revision": "B",
+        "section": "p. 1 • Controls • Back tension and back angle",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-series1-apac-headrest_height_method",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "headrest_height_method",
+      "label": "可调头枕升降操作",
+      "proof": {
+        "attribute": "headrest_height_method",
+        "attribute_terms": [
+          "怎么调",
+          "怎么升降",
+          "怎么上下",
+          "上下怎么",
+          "怎么挪",
+          "如何上下",
+          "如何调",
+          "往上怎么",
+          "怎么抬高",
+          "怎么推上去"
+        ],
+        "basis": "reviewed_method",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "座椅配有亚太 Rev. B 指南所示的可调头枕选配件"
+          ]
+        },
+        "conflict_terms": [
+          "固定头枕",
+          "固定头靠",
+          "第三方头枕",
+          "自购头枕",
+          "通用头枕"
+        ],
+        "out_of_scope": [
+          "选配件实际有无",
+          "调节行程、安装兼容或拆装程序",
+          "固定或第三方头枕的操作"
+        ],
+        "subject": "adjustable-headrest",
+        "subject_terms": [
+          "头枕",
+          "头垫",
+          "头靠"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2017-05。手册标为选配，只适用配有可调头枕的座椅。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-series1-apac-2017-05-rev-b",
+        "market": "asia_pacific",
+        "page": 1,
+        "publication": "manual",
+        "published": "2017-05",
+        "revision": "B",
+        "section": "p. 1 • Controls • Adjustable headrest",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-series1-apac-lumbar_height_method",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "lumbar_height_method",
+      "label": "可调腰撑升降操作",
+      "proof": {
+        "attribute": "lumbar_height_method",
+        "attribute_terms": [
+          "怎么调",
+          "怎么升降",
+          "怎么上下",
+          "上下怎么",
+          "往上怎么",
+          "怎么挪",
+          "如何上下",
+          "如何调高",
+          "怎么抬高",
+          "怎么推上去",
+          "如何升降"
+        ],
+        "basis": "reviewed_method",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "座椅配有亚太 Rev. B 指南所示的可调腰撑选配件"
+          ]
+        },
+        "conflict_terms": [
+          "固定腰撑",
+          "固定腰靠",
+          "固定腰托",
+          "一体式固定腰靠",
+          "不能调的腰撑",
+          "不可调腰撑",
+          "不可调腰靠",
+          "第三方腰靠",
+          "自购腰枕"
+        ],
+        "out_of_scope": [
+          "固定腰撑的方法或高度",
+          "每把椅都配有腰撑",
+          "客户椅装了此件",
+          "可滑动的距离"
+        ],
+        "subject": "adjustable-lumbar",
+        "subject_terms": [
+          "腰撑",
+          "腰靠",
+          "腰托",
+          "腰枕",
+          "腰部支撑"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2017-05。手册标为选配，只适用配有可调腰撑的座椅。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-series1-apac-2017-05-rev-b",
+        "market": "asia_pacific",
+        "page": 1,
+        "publication": "manual",
+        "published": "2017-05",
+        "revision": "B",
+        "section": "p. 1 • Controls • Adjustable lumbar",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-series1-apac-seat_depth_adjustment_method",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "seat_depth_adjustment_method",
+      "label": "座深调节操作",
+      "proof": {
+        "attribute": "seat_depth_adjustment_method",
+        "attribute_terms": [
+          "怎么前后滑",
+          "怎么前后调",
+          "怎么往前",
+          "怎么往后",
+          "前后怎么滑",
+          "前后怎么移",
+          "前后怎么调",
+          "前后怎么推",
+          "前后调节方法",
+          "怎么调座深",
+          "座深怎么调",
+          "怎么锁定",
+          "怎么解锁"
+        ],
+        "basis": "reviewed_method",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "亚太 Rev. B 指南所述座深手柄，调节时宜稍微抬起身体"
+          ]
+        },
+        "out_of_scope": [
+          "机械前后行程",
+          "实际座深或滑动是否顺畅",
+          "人体膝后间距 2–3 英寸只为坐姿建议"
+        ],
+        "subject": "seat-depth-control",
+        "subject_terms": [
+          "座深",
+          "座面",
+          "椅座",
+          "坐垫",
+          "座垫",
+          "座位深度",
+          "座深手柄"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2017-05。手册建议调节时稍抬身体，减轻承重。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-series1-apac-2017-05-rev-b",
+        "market": "asia_pacific",
+        "page": 1,
+        "publication": "manual",
+        "published": "2017-05",
+        "revision": "B",
+        "section": "p. 1 • Controls • Seat depth",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v58-steelcase-series1-apac-seat_height_adjustment_method",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "seat_height_adjustment_method",
+      "label": "座椅升降操作",
+      "proof": {
+        "attribute": "seat_height_adjustment_method",
+        "attribute_terms": [
+          "怎么调高",
+          "怎么升高",
+          "怎么降",
+          "怎么升降",
+          "怎么调低",
+          "怎么调高度",
+          "如何调高",
+          "如何降低",
+          "怎样升高",
+          "抬高怎么",
+          "放低怎么",
+          "哪个控制杆",
+          "往哪拉"
+        ],
+        "basis": "reviewed_method",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "亚太 Rev. B 用户指南所示座高控制杆"
+          ]
+        },
+        "out_of_scope": [
+          "调节行程或离地范围",
+          "实际控制机构可用性",
+          "更换气杆的操作"
+        ],
+        "subject": "seat-height-control",
+        "subject_terms": [
+          "椅面",
+          "座面",
+          "椅子",
+          "座高",
+          "椅座",
+          "座椅",
+          "座高控制杆",
+          "升降杆"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2017-05。亚太用户指南 Rev. B 描述的座高控制。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-series1-apac-2017-05-rev-b",
+        "market": "asia_pacific",
+        "page": 1,
+        "publication": "manual",
+        "published": "2017-05",
+        "revision": "B",
+        "section": "p. 1 • Controls • Seat height",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v61-ergotron-45-241-224-grommet_mount_in_box",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "grommet_mount_in_box",
+      "label": "原厂穿孔固定件随箱",
+      "proof": {
+        "attribute": "grommet_mount_in_box",
+        "attribute_terms": [
+          "清单",
+          "原盒",
+          "原箱",
+          "随箱",
+          "盒里",
+          "随货",
+          "标配",
+          "附送",
+          "附带",
+          "带不带",
+          "另买吗",
+          "自带吗",
+          "有配吗",
+          "送不送",
+          "配不配"
+        ],
+        "basis": "reviewed_configuration",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中货号 该款号 的原厂包装清单"
+          ]
+        },
+        "out_of_scope": [],
+        "subject": "grommet-mount-package",
+        "subject_terms": [
+          "穿孔固定件",
+          "穿孔底座",
+          "穿孔件",
+          "穿孔安装件",
+          "穿线孔固定件",
+          "打孔底座",
+          "桌孔固定件",
+          "穿孔支座",
+          "grommet"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。限 该款号 的原厂包装清单。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm • Includes",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v61-ergotron-45-295-026-vesa_plate_hole_patterns",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "vesa_plate_hole_patterns",
+      "label": "原装挂板 VESA 孔距",
+      "proof": {
+        "attribute": "vesa_plate_hole_patterns",
+        "attribute_terms": [
+          "孔距",
+          "孔型",
+          "孔位间距",
+          "安装孔规格",
+          "孔的间距",
+          "孔间距离",
+          "孔间距",
+          "螺丝孔距"
+        ],
+        "basis": "reviewed_compatibility",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中货号 该款号 的原厂挂板"
+          ]
+        },
+        "conflict_terms": [
+          "第三方转接板",
+          "转接后孔距",
+          "转接板的孔",
+          "转接板孔距",
+          "转接件的孔",
+          "转接后的孔",
+          "螺丝长度",
+          "螺钉长度",
+          "多长的螺丝",
+          "螺丝多长",
+          "螺纹规格"
+        ],
+        "out_of_scope": [],
+        "subject": "stock-vesa-plate",
+        "subject_terms": [
+          "挂板",
+          "挂片",
+          "安装板",
+          "固定板",
+          "原装板",
+          "显示器挂板",
+          "vesa",
+          "原配板",
+          "安装面"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。适用 该款号 原厂显示器挂板。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm, Tall Pole • VESA",
+        "supporting_anchors": []
+      },
+      "unit": "毫米"
+    },
+    {
+      "card_id": "v61-ergotron-45-537-216-grommet_mount_in_box",
+      "category": "显示器支架",
+      "family": "Ergotron LX 桌装单臂",
+      "field": "grommet_mount_in_box",
+      "label": "原厂穿孔固定件随箱",
+      "proof": {
+        "attribute": "grommet_mount_in_box",
+        "attribute_terms": [
+          "清单",
+          "原盒",
+          "原箱",
+          "随箱",
+          "盒里",
+          "随货",
+          "标配",
+          "附送",
+          "附带",
+          "带不带",
+          "另买吗",
+          "自带吗",
+          "有配吗",
+          "送不送",
+          "配不配"
+        ],
+        "basis": "reviewed_configuration",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "Ergotron 2020-12-15 资料中货号 该款号 的原厂包装清单"
+          ]
+        },
+        "out_of_scope": [],
+        "subject": "grommet-mount-package",
+        "subject_terms": [
+          "穿孔固定件",
+          "穿孔底座",
+          "穿孔件",
+          "穿孔安装件",
+          "穿线孔固定件",
+          "打孔底座",
+          "桌孔固定件",
+          "穿孔支座",
+          "grommet"
+        ]
+      },
+      "publisher": "ergotron",
+      "qualifier": "厂商资料 2020-12-15。限 该款号 的原厂包装清单。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "ergotron-lx-contract-2020-12-15",
+        "market": null,
+        "page": 2,
+        "publication": "specification",
+        "published": "2020-12-15",
+        "revision": null,
+        "section": "p. 2 • LX Desk Monitor Arm, Tall Pole • Includes",
+        "supporting_anchors": []
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v61-steelcase-435a00-seat_height_from_floor-short",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "seat_height_from_floor",
+      "label": "短行程气杆座面离地高度",
+      "proof": {
+        "attribute": "seat_height_from_floor",
+        "attribute_terms": [
+          "离地",
+          "多高",
+          "高度范围",
+          "调到多低",
+          "调到多高",
+          "最低",
+          "最高"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "该款号 在北美下单时选用原厂短行程气压升降配置。"
+          ],
+          "selection": {
+            "axis": "chair-pneumatic-cylinder",
+            "default": false,
+            "terms": [
+              "短行程气杆",
+              "短气杆",
+              "短行程气压升降",
+              "短行程气压调节",
+              "短气压杆",
+              "short range pneumatic"
+            ],
+            "value": "short"
+          }
+        },
+        "conflict_terms": [
+          "长行程气杆",
+          "离桌面多远",
+          "第三方气杆",
+          "自购气杆",
+          "改装气杆"
+        ],
+        "out_of_scope": [],
+        "subject": "seat-height",
+        "subject_terms": [
+          "座面",
+          "椅面",
+          "坐面",
+          "坐垫",
+          "座垫",
+          "座高",
+          "椅子高度",
+          "椅座"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。该款号 在北美下单时选用原厂短行程气压升降配置。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 194,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 194 • Dimensions • Chair • Seat Height from Floor",
+        "supporting_anchors": [
+          {
+            "page": 189,
+            "section": "Seat Adjustments • Seat height"
+          },
+          {
+            "page": 198,
+            "section": "Options • Seat Height"
+          },
+          {
+            "page": 199,
+            "section": "Specification Information • Style Number"
+          }
+        ]
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v61-steelcase-435a00-seat_height_from_floor-tall",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "seat_height_from_floor",
+      "label": "高位气杆座面离地高度",
+      "proof": {
+        "attribute": "seat_height_from_floor",
+        "attribute_terms": [
+          "离地",
+          "多高",
+          "高度范围",
+          "调到多低",
+          "调到多高",
+          "最低",
+          "最高"
+        ],
+        "basis": "reviewed_measurement",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "该款号 在北美下单时选用原厂高位气压升降配置。"
+          ],
+          "selection": {
+            "axis": "chair-pneumatic-cylinder",
+            "default": false,
+            "terms": [
+              "高位气杆",
+              "加高气杆",
+              "高位气压升降",
+              "高位气压调节",
+              "高位气压杆",
+              "tall pneumatic"
+            ],
+            "value": "tall"
+          }
+        },
+        "conflict_terms": [
+          "长行程气杆",
+          "离桌面多远",
+          "第三方气杆",
+          "自购气杆",
+          "改装气杆"
+        ],
+        "out_of_scope": [],
+        "subject": "seat-height",
+        "subject_terms": [
+          "座面",
+          "椅面",
+          "坐面",
+          "坐垫",
+          "座垫",
+          "座高",
+          "椅子高度",
+          "椅座"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。该款号 在北美下单时选用原厂高位气压升降配置。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 194,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 194 • Dimensions • Chair • Seat Height from Floor",
+        "supporting_anchors": [
+          {
+            "page": 189,
+            "section": "Seat Adjustments • Seat height"
+          },
+          {
+            "page": 198,
+            "section": "Options • Seat Height"
+          },
+          {
+            "page": 199,
+            "section": "Specification Information • Style Number"
+          }
+        ]
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v61-steelcase-435a00-seat_upholstery",
+      "category": "办公椅",
+      "family": "Steelcase Series 1",
+      "field": "seat_upholstery",
+      "label": "标配座面覆面",
+      "proof": {
+        "attribute": "seat_upholstery",
+        "attribute_terms": [
+          "覆面",
+          "料子",
+          "面料",
+          "什么材料",
+          "什么材质",
+          "哪种织物",
+          "用什么布"
+        ],
+        "basis": "reviewed_material",
+        "basis_source": [
+          "scope_proof",
+          "reviewed_document_anchor"
+        ],
+        "conditions": {
+          "reviewed_assumptions": [
+            "该款号 下单规格表所列标配座面覆面"
+          ]
+        },
+        "conflict_terms": [
+          "座垫内部",
+          "坐垫里面",
+          "泡沫填充",
+          "填充物",
+          "选配面料",
+          "改装椅套"
+        ],
+        "out_of_scope": [],
+        "subject": "seat-cover",
+        "subject_terms": [
+          "座面",
+          "坐垫",
+          "座垫",
+          "座面覆面",
+          "椅座"
+        ]
+      },
+      "publisher": "steelcase",
+      "qualifier": "厂商资料 2026-10。适用 该款号 标准订购配置的座面覆面。",
+      "review_level": "structured_source_review",
+      "source": {
+        "document_id": "steelcase-seating-2026-10",
+        "market": "north_america",
+        "page": 198,
+        "publication": "specification",
+        "published": "2026-10",
+        "revision": null,
+        "section": "p. 198 • Standard Includes • Seat upholstery",
+        "supporting_anchors": [
+          {
+            "page": 199,
+            "section": "Specification Information • Style Number"
+          }
+        ]
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-birkenstock-520791-eu_size_range",
+      "category": "鞋靴",
+      "family": "Bilbao 黑色工作凉鞋",
+      "field": "eu_size_range",
+      "label": "目录标列欧码范围",
+      "proof": {
+        "attribute": "eu_size_range",
+        "basis": "manufacturer_historical_catalogue",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "catalogue_shoe_style"
+      },
+      "publisher": "birkenstock-eu",
+      "qualifier": "品牌 2023 年第一季度英文专业产品目录，页面为历史目录。历史目录的尺码段，实际可购尺码需向店铺查询。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-birkenstock-520791",
+        "section": "Collection overview / BILBAO / BLACK"
+      },
+      "unit": "EU"
+    },
+    {
+      "card_id": "v7-birkenstock-520791-last_width",
+      "category": "鞋靴",
+      "family": "Bilbao 黑色工作凉鞋",
+      "field": "last_width",
+      "label": "鞋楦宽型",
+      "proof": {
+        "attribute": "last_width",
+        "basis": "manufacturer_historical_catalogue",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "catalogue_shoe_style"
+      },
+      "publisher": "birkenstock-eu",
+      "qualifier": "品牌 2023 年第一季度英文专业产品目录，页面为历史目录。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-birkenstock-520791",
+        "section": "Collection overview / BILBAO / BLACK"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-birkenstock-520793-eu_size_range",
+      "category": "鞋靴",
+      "family": "Bilbao 黑色工作凉鞋",
+      "field": "eu_size_range",
+      "label": "目录标列欧码范围",
+      "proof": {
+        "attribute": "eu_size_range",
+        "basis": "manufacturer_historical_catalogue",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "catalogue_shoe_style"
+      },
+      "publisher": "birkenstock-eu",
+      "qualifier": "品牌 2023 年第一季度英文专业产品目录，页面为历史目录。历史目录的尺码段，实际可购尺码需向店铺查询。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-birkenstock-520793",
+        "section": "Collection overview / BILBAO / BLACK"
+      },
+      "unit": "EU"
+    },
+    {
+      "card_id": "v7-birkenstock-520793-last_width",
+      "category": "鞋靴",
+      "family": "Bilbao 黑色工作凉鞋",
+      "field": "last_width",
+      "label": "鞋楦宽型",
+      "proof": {
+        "attribute": "last_width",
+        "basis": "manufacturer_historical_catalogue",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "catalogue_shoe_style"
+      },
+      "publisher": "birkenstock-eu",
+      "qualifier": "品牌 2023 年第一季度英文专业产品目录，页面为历史目录。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-birkenstock-520793",
+        "section": "Collection overview / BILBAO / BLACK"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-bosch-06019g80l0-battery_bundle",
+      "category": "五金工具",
+      "family": "GSR 电钻套装",
+      "field": "battery_bundle",
+      "label": "随箱电池配置",
+      "proof": {
+        "attribute": "package_contents",
+        "basis": "manufacturer_package_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "tool_kit_batteries"
+      },
+      "publisher": "bosch-jo",
+      "qualifier": "博世约旦站，限所列订货号套装。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-bosch-06019g80l0",
+        "section": "Included in all variants"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-bosch-06019g80l0-case_bundle",
+      "category": "五金工具",
+      "family": "GSR 电钻套装",
+      "field": "case_bundle",
+      "label": "原配收纳容器",
+      "proof": {
+        "attribute": "package_contents",
+        "basis": "manufacturer_package_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "tool_kit_case"
+      },
+      "publisher": "bosch-jo",
+      "qualifier": "博世约旦站，限所列订货号套装。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-bosch-06019g80l0",
+        "section": "Your Selection"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-bosch-06019g80l0-charger_model",
+      "category": "五金工具",
+      "family": "GSR 电钻套装",
+      "field": "charger_model",
+      "label": "随箱充电器型号",
+      "proof": {
+        "attribute": "model_designation",
+        "basis": "manufacturer_package_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "tool_kit_charger"
+      },
+      "publisher": "bosch-jo",
+      "qualifier": "博世约旦站，限所列订货号套装。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-bosch-06019g80l0",
+        "section": "Included in all variants"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-bosch-06019g80l0-chuck_range",
+      "category": "五金工具",
+      "family": "GSR 电钻套装",
+      "field": "chuck_range",
+      "label": "夹头夹持范围",
+      "proof": {
+        "attribute": "diameter_grip_range",
+        "basis": "manufacturer_clamping_range",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "tool_chuck"
+      },
+      "publisher": "bosch-jo",
+      "qualifier": "博世约旦站，限所列订货号套装。夹头夹持直径。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-bosch-06019g80l0",
+        "section": "Technical data / Chuck capacity"
+      },
+      "unit": "毫米"
+    },
+    {
+      "card_id": "v7-bosch-06019g80l0-tool_body_mass",
+      "category": "五金工具",
+      "family": "GSR 电钻套装",
+      "field": "tool_body_mass",
+      "label": "不带电池的工具重量",
+      "proof": {
+        "attribute": "weight",
+        "basis": "manufacturer_tool_only_weight",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "battery": "excluded"
+        },
+        "subject": "bare_tool"
+      },
+      "publisher": "bosch-jo",
+      "qualifier": "博世约旦站，限所列订货号套装。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-bosch-06019g80l0",
+        "section": "Technical data / Weight excl. battery"
+      },
+      "unit": "公斤"
+    },
+    {
+      "card_id": "v7-darntough-1466-sock_eu_large",
+      "category": "袜类服饰",
+      "family": "Hiker 中筒徒步袜",
+      "field": "sock_eu_large",
+      "label": "L 码对应欧码",
+      "proof": {
+        "attribute": "eu_shoe_size_conversion",
+        "basis": "manufacturer_size_chart",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "shoe_scale": "EU",
+          "sock_size": "L"
+        },
+        "subject": "socks"
+      },
+      "publisher": "darntough-us",
+      "qualifier": "品牌美国站 该款号 男款与通用袜号表。鞋号按欧码对照，袜号为 L。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-darntough-1466",
+        "section": "Men's/Unisex Size Chart"
+      },
+      "unit": "EU"
+    },
+    {
+      "card_id": "v7-darntough-1466-sock_eu_medium",
+      "category": "袜类服饰",
+      "family": "Hiker 中筒徒步袜",
+      "field": "sock_eu_medium",
+      "label": "M 码对应欧码",
+      "proof": {
+        "attribute": "eu_shoe_size_conversion",
+        "basis": "manufacturer_size_chart",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "shoe_scale": "EU",
+          "sock_size": "M"
+        },
+        "subject": "socks"
+      },
+      "publisher": "darntough-us",
+      "qualifier": "品牌美国站 该款号 男款与通用袜号表。鞋号按欧码对照，袜号为 M。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-darntough-1466",
+        "section": "Men's/Unisex Size Chart"
+      },
+      "unit": "EU"
+    },
+    {
+      "card_id": "v7-darntough-1466-sock_fiber",
+      "category": "袜类服饰",
+      "family": "Hiker 中筒徒步袜",
+      "field": "sock_fiber",
+      "label": "袜子纤维组成",
+      "proof": {
+        "attribute": "fiber_composition",
+        "basis": "manufacturer_material_declaration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "sock_fabric"
+      },
+      "publisher": "darntough-us",
+      "qualifier": "品牌美国站 该款号 男款与通用袜号表。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-darntough-1466",
+        "section": "Materials & Care"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-darntough-1466-sock_us_large",
+      "category": "袜类服饰",
+      "family": "Hiker 中筒徒步袜",
+      "field": "sock_us_large",
+      "label": "L 码对应美码男鞋",
+      "proof": {
+        "attribute": "us_mens_shoe_size_conversion",
+        "basis": "manufacturer_size_chart",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "shoe_scale": "US_mens",
+          "sock_size": "L"
+        },
+        "subject": "socks"
+      },
+      "publisher": "darntough-us",
+      "qualifier": "品牌美国站 该款号 男款与通用袜号表。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-darntough-1466",
+        "section": "Men's/Unisex Size Chart"
+      },
+      "unit": "US 男码"
+    },
+    {
+      "card_id": "v7-darntough-1466-sock_us_medium",
+      "category": "袜类服饰",
+      "family": "Hiker 中筒徒步袜",
+      "field": "sock_us_medium",
+      "label": "M 码对应美码男鞋",
+      "proof": {
+        "attribute": "us_mens_shoe_size_conversion",
+        "basis": "manufacturer_size_chart",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "shoe_scale": "US_mens",
+          "sock_size": "M"
+        },
+        "subject": "socks"
+      },
+      "publisher": "darntough-us",
+      "qualifier": "品牌美国站 该款号 男款与通用袜号表。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-darntough-1466",
+        "section": "Men's/Unisex Size Chart"
+      },
+      "unit": "US 男码"
+    },
+    {
+      "card_id": "v7-darntough-1466-sock_wash",
+      "category": "袜类服饰",
+      "family": "Hiker 中筒徒步袜",
+      "field": "sock_wash",
+      "label": "袜子洗涤方式",
+      "proof": {
+        "attribute": "washing_method",
+        "basis": "manufacturer_care_instructions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "socks"
+      },
+      "publisher": "darntough-us",
+      "qualifier": "品牌美国站 该款号 男款与通用袜号表。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-darntough-1466",
+        "section": "Materials & Care"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-decathlon-8649342-bag_dimensions",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "bag_dimensions",
+      "label": "背包标示尺寸",
+      "proof": {
+        "attribute": "dimensions",
+        "basis": "manufacturer_reported_dimensions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "axes": [
+            "height",
+            "width",
+            "thickness"
+          ]
+        },
+        "subject": "backpack"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。高、宽、厚依次列示。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8649342",
+        "section": "Features / volume"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-decathlon-8649342-bag_volume_all",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "bag_volume_all",
+      "label": "含外侧水壶袋的总容量",
+      "proof": {
+        "attribute": "capacity",
+        "basis": "manufacturer_total_storage_volume",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "bottle_pockets": "included"
+        },
+        "subject": "backpack_with_factory_bottle_pockets"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8649342",
+        "section": "How is volume measured?"
+      },
+      "unit": "升"
+    },
+    {
+      "card_id": "v7-decathlon-8649342-bag_volume_core",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "bag_volume_core",
+      "label": "主体计量容积",
+      "proof": {
+        "attribute": "capacity",
+        "basis": "manufacturer_main_body_volume",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "bottle_pockets": "excluded"
+        },
+        "subject": "backpack_main_body"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。英国站说明另列含两只外侧水壶袋的总量。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8649342",
+        "section": "How is volume measured?"
+      },
+      "unit": "升"
+    },
+    {
+      "card_id": "v7-decathlon-8649342-laptop_slot",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "laptop_slot",
+      "label": "笔记本电脑隔层规格",
+      "proof": {
+        "attribute": "device_size",
+        "basis": "manufacturer_nominal_screen_diagonal",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "amount_basis": "screen_diagonal"
+        },
+        "subject": "laptop_compartment"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。屏幕对角线标称值。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8649342",
+        "section": "14 pockets and 3 compartments"
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v7-decathlon-8649342-main_compartments",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "main_compartments",
+      "label": "主要隔舱数量",
+      "proof": {
+        "attribute": "count",
+        "basis": "manufacturer_reported_count",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "backpack_main_compartments"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8649342",
+        "section": "Features / multiple compartments"
+      },
+      "unit": "个"
+    },
+    {
+      "card_id": "v7-decathlon-8649342-phone_pocket",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "phone_pocket",
+      "label": "手机袋所在肩带",
+      "proof": {
+        "attribute": "position",
+        "basis": "manufacturer_reported_position",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "factory_phone_pocket"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8649342",
+        "section": "14 pockets and 3 compartments"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-decathlon-8971405-bag_dimensions",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "bag_dimensions",
+      "label": "背包标示尺寸",
+      "proof": {
+        "attribute": "dimensions",
+        "basis": "manufacturer_reported_dimensions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "axes": [
+            "height",
+            "width",
+            "thickness"
+          ]
+        },
+        "subject": "backpack"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。高、宽、厚依次列示，航司的手提行李限制须单独核实。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8971405",
+        "section": "Design details / Dimensions"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-decathlon-8971405-bag_rain",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "bag_rain",
+      "label": "背包防雨表现",
+      "proof": {
+        "attribute": "rain_protection",
+        "basis": "manufacturer_weather_guidance",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "backpack_outer_surface"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8971405",
+        "section": "How waterproof is the bag?"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-decathlon-8971405-laptop_slot",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "laptop_slot",
+      "label": "笔记本电脑隔层规格",
+      "proof": {
+        "attribute": "device_size",
+        "basis": "manufacturer_nominal_screen_diagonal",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "amount_basis": "screen_diagonal"
+        },
+        "subject": "laptop_compartment"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。屏幕对角线标称值，未给出独立保护套的净空尺寸。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8971405",
+        "section": "What storage space does this backpack have?"
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v7-decathlon-8971405-phone_pocket",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "phone_pocket",
+      "label": "手机袋所在肩带",
+      "proof": {
+        "attribute": "position",
+        "basis": "manufacturer_reported_position",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "factory_phone_pocket"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8971405",
+        "section": "What storage space does this backpack have?"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-decathlon-8971405-roll_volume",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "roll_volume",
+      "label": "卷顶容积范围",
+      "proof": {
+        "attribute": "capacity_range",
+        "basis": "manufacturer_roll_top_capacity_range",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "roll_top_backpack"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8971405",
+        "section": "Features / volume"
+      },
+      "unit": "升"
+    },
+    {
+      "card_id": "v7-decathlon-8971405-tablet_slot",
+      "category": "箱包",
+      "family": "Escape 500 徒步背包",
+      "field": "tablet_slot",
+      "label": "平板电脑隔层规格",
+      "proof": {
+        "attribute": "device_size",
+        "basis": "manufacturer_reported_device_size",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "tablet_compartment"
+      },
+      "publisher": "decathlon-uk",
+      "qualifier": "英国站产品页，限此颜色及货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-decathlon-8971405",
+        "section": "What storage space does this backpack have?"
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v7-ikea-00455081-lid_dimensions",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "lid_dimensions",
+      "label": "盒盖尺寸",
+      "proof": {
+        "attribute": "dimensions",
+        "basis": "manufacturer_reported_dimensions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "axes": [
+            "length",
+            "width"
+          ]
+        },
+        "subject": "storage_box_lid"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。长度、宽度依次列示。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-00455081",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-00455081-lid_environment",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "lid_environment",
+      "label": "盒盖使用环境",
+      "proof": {
+        "attribute": "use_environment",
+        "basis": "manufacturer_use_guidance",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_lid"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-00455081",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-00455081-lid_fit",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "lid_fit",
+      "label": "适配的盒体容量",
+      "proof": {
+        "attribute": "compatible_box_capacity",
+        "basis": "manufacturer_series_fit_scope",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_lid"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。仅针对萨姆拉系列。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-00455081",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-00455081-lid_material",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "lid_material",
+      "label": "盒盖材质",
+      "proof": {
+        "attribute": "material",
+        "basis": "manufacturer_material_declaration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_lid"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-00455081",
+        "section": "环境和材料"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-00522047-assembled_dimensions",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "assembled_dimensions",
+      "label": "组装尺寸",
+      "proof": {
+        "attribute": "dimensions",
+        "basis": "manufacturer_assembled_dimensions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "axes": [
+            "width",
+            "depth",
+            "height"
+          ]
+        },
+        "subject": "assembled_bookcase"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。宽、深、高依次列示。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-00522047",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-00522047-back_fastening",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "back_fastening",
+      "label": "背板连接方式",
+      "proof": {
+        "attribute": "attachment_method",
+        "basis": "manufacturer_assembly_description",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "bookcase_back_panel"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-00522047",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-00522047-shelf_count",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "shelf_count",
+      "label": "随附层板配置",
+      "proof": {
+        "attribute": "included_shelf_configuration",
+        "basis": "manufacturer_package_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "bookcase_shelves"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-00522047",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-00522047-shelf_load",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "shelf_load",
+      "label": "每块搁板承重上限",
+      "proof": {
+        "attribute": "load_limit",
+        "basis": "manufacturer_single_shelf_load",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "amount_basis": "one_shelf"
+        },
+        "subject": "bookcase_shelf_panel"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。单块搁板的标示值。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-00522047",
+        "section": "商品尺寸"
+      },
+      "unit": "公斤"
+    },
+    {
+      "card_id": "v7-ikea-00522047-wall_requirement",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "wall_requirement",
+      "label": "防倾倒安装要求",
+      "proof": {
+        "attribute": "anti_tip_requirement",
+        "basis": "manufacturer_installation_instructions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "bookcase"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-00522047",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-10180939-box_lid_purchase",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "box_lid_purchase",
+      "label": "盒体与盖子的销售配置",
+      "proof": {
+        "attribute": "lid_sale_configuration",
+        "basis": "manufacturer_sales_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "listed_storage_box"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-10180939",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-10180939-box_volume",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "box_volume",
+      "label": "盒体标称容量",
+      "proof": {
+        "attribute": "capacity",
+        "basis": "manufacturer_nominal_capacity",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_body"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-10180939",
+        "section": "商品尺寸"
+      },
+      "unit": "升"
+    },
+    {
+      "card_id": "v7-ikea-10180939-food_contact",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "food_contact",
+      "label": "直接接触食物",
+      "proof": {
+        "attribute": "food_contact_suitability",
+        "basis": "manufacturer_use_guidance",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_body"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-10180939",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-10180939-stack_height",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "stack_height",
+      "label": "建议的最大堆叠高度",
+      "proof": {
+        "attribute": "recommended_height_limit",
+        "basis": "manufacturer_stack_guidance",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "stacked_storage_boxes"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。厂家建议把重物放在底层。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-10180939",
+        "section": "商品描述"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-50178835-pot_casters",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "pot_casters",
+      "label": "花盆移动配件",
+      "proof": {
+        "attribute": "configuration",
+        "basis": "manufacturer_accessory_description",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "planter_moving_accessory"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50178835",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-50178835-pot_inside",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "pot_inside",
+      "label": "花盆内径",
+      "proof": {
+        "attribute": "internal_diameter",
+        "basis": "manufacturer_reported_inner_diameter",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "planter_mouth"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50178835",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-50178835-pot_max_diameter",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "pot_max_diameter",
+      "label": "适配花盆最大直径",
+      "proof": {
+        "attribute": "maximum_diameter",
+        "basis": "manufacturer_fit_scope",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "inserted_nursery_pot"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50178835",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-50178835-pot_outside",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "pot_outside",
+      "label": "花盆外径",
+      "proof": {
+        "attribute": "external_diameter",
+        "basis": "manufacturer_reported_outer_diameter",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "planter"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50178835",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-50570861-pot_environment",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "pot_environment",
+      "label": "摆放温度条件",
+      "proof": {
+        "attribute": "use_temperature",
+        "basis": "manufacturer_temperature_guidance",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "planter"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50570861",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-50570861-pot_inside",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "pot_inside",
+      "label": "花盆内径",
+      "proof": {
+        "attribute": "internal_diameter",
+        "basis": "manufacturer_reported_inner_diameter",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "planter_mouth"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50570861",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-50570861-pot_max_diameter",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "pot_max_diameter",
+      "label": "适配花盆最大直径",
+      "proof": {
+        "attribute": "maximum_diameter",
+        "basis": "manufacturer_fit_scope",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "inserted_nursery_pot"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50570861",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-50570861-pot_outside",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "pot_outside",
+      "label": "花盆外径",
+      "proof": {
+        "attribute": "external_diameter",
+        "basis": "manufacturer_reported_outer_diameter",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "planter"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50570861",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-50570861-watering_inlet",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "watering_inlet",
+      "label": "注水位置",
+      "proof": {
+        "attribute": "position",
+        "basis": "manufacturer_use_instructions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "planter_water_inlet"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50570861",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-50570861-wick_replacement",
+      "category": "园艺",
+      "family": "自动浇水花盆",
+      "field": "wick_replacement",
+      "label": "吸水芯更换方式",
+      "proof": {
+        "attribute": "replacement_method",
+        "basis": "manufacturer_service_description",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "factory_watering_wick"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-50570861",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-60455083-lid_dimensions",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "lid_dimensions",
+      "label": "盒盖尺寸",
+      "proof": {
+        "attribute": "dimensions",
+        "basis": "manufacturer_reported_dimensions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "axes": [
+            "length",
+            "width"
+          ]
+        },
+        "subject": "storage_box_lid"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。长度、宽度依次列示。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-60455083",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-60455083-lid_environment",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "lid_environment",
+      "label": "盒盖使用环境",
+      "proof": {
+        "attribute": "use_environment",
+        "basis": "manufacturer_use_guidance",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_lid"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-60455083",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-60455083-lid_fit",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "lid_fit",
+      "label": "适配的盒体容量",
+      "proof": {
+        "attribute": "compatible_box_capacity",
+        "basis": "manufacturer_series_fit_scope",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_lid"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。仅针对萨姆拉系列。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-60455083",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-60455083-lid_material",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "lid_material",
+      "label": "盒盖材质",
+      "proof": {
+        "attribute": "material",
+        "basis": "manufacturer_material_declaration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_lid"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-60455083",
+        "section": "环境和材料"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-90180940-box_lid_purchase",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "box_lid_purchase",
+      "label": "盒体与盖子的销售配置",
+      "proof": {
+        "attribute": "lid_sale_configuration",
+        "basis": "manufacturer_sales_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "listed_storage_box"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90180940",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-90180940-box_volume",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "box_volume",
+      "label": "盒体标称容量",
+      "proof": {
+        "attribute": "capacity",
+        "basis": "manufacturer_nominal_capacity",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_body"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90180940",
+        "section": "商品尺寸"
+      },
+      "unit": "升"
+    },
+    {
+      "card_id": "v7-ikea-90180940-food_contact",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "food_contact",
+      "label": "直接接触食物",
+      "proof": {
+        "attribute": "food_contact_suitability",
+        "basis": "manufacturer_use_guidance",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "storage_box_body"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90180940",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-90180940-stack_height",
+      "category": "收纳",
+      "family": "萨姆拉储物盒与盒盖",
+      "field": "stack_height",
+      "label": "建议的最大堆叠高度",
+      "proof": {
+        "attribute": "recommended_height_limit",
+        "basis": "manufacturer_stack_guidance",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "stacked_storage_boxes"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。厂家建议把重物放在底层。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90180940",
+        "section": "商品描述"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-90286753-bookcase_fit",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "bookcase_fit",
+      "label": "适用书架规格及购买年代",
+      "proof": {
+        "attribute": "bookcase_compatibility",
+        "basis": "manufacturer_fit_scope",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "scope_axes": [
+            "bookcase_body_dimensions",
+            "purchase_era"
+          ]
+        },
+        "subject": "replacement_shelf"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90286753",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-90286753-panel_dimensions",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "panel_dimensions",
+      "label": "搁板成品尺寸",
+      "proof": {
+        "attribute": "dimensions",
+        "basis": "manufacturer_finished_panel_dimensions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "axes": [
+            "width",
+            "depth"
+          ]
+        },
+        "subject": "bookcase_shelf_panel"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。宽、深依次列示。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90286753",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-90286753-shelf_hardware",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "shelf_hardware",
+      "label": "随板配件",
+      "proof": {
+        "attribute": "package_contents",
+        "basis": "manufacturer_package_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shelf_support_hardware"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90286753",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-90286753-shelf_load",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "shelf_load",
+      "label": "每块搁板承重上限",
+      "proof": {
+        "attribute": "load_limit",
+        "basis": "manufacturer_single_shelf_load",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "amount_basis": "one_shelf"
+        },
+        "subject": "bookcase_shelf_panel"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90286753",
+        "section": "商品尺寸"
+      },
+      "unit": "公斤"
+    },
+    {
+      "card_id": "v7-ikea-90525273-bookcase_fit",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "bookcase_fit",
+      "label": "适用书架规格及购买年代",
+      "proof": {
+        "attribute": "bookcase_compatibility",
+        "basis": "manufacturer_fit_scope",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "scope_axes": [
+            "bookcase_body_dimensions",
+            "purchase_era"
+          ]
+        },
+        "subject": "replacement_shelf"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90525273",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-90525273-panel_dimensions",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "panel_dimensions",
+      "label": "搁板成品尺寸",
+      "proof": {
+        "attribute": "dimensions",
+        "basis": "manufacturer_finished_panel_dimensions",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "axes": [
+            "width",
+            "depth"
+          ]
+        },
+        "subject": "bookcase_shelf_panel"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。宽、深依次列示。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90525273",
+        "section": "商品尺寸"
+      },
+      "unit": "厘米"
+    },
+    {
+      "card_id": "v7-ikea-90525273-shelf_hardware",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "shelf_hardware",
+      "label": "随板配件",
+      "proof": {
+        "attribute": "package_contents",
+        "basis": "manufacturer_package_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shelf_support_hardware"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90525273",
+        "section": "商品描述"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-ikea-90525273-shelf_load",
+      "category": "家具",
+      "family": "毕利书架及层板",
+      "field": "shelf_load",
+      "label": "每块搁板承重上限",
+      "proof": {
+        "attribute": "load_limit",
+        "basis": "manufacturer_single_shelf_load",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "amount_basis": "one_shelf"
+        },
+        "subject": "bookcase_shelf_panel"
+      },
+      "publisher": "ikea-cn",
+      "qualifier": "宜家中国，限本货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-ikea-90525273",
+        "section": "商品尺寸"
+      },
+      "unit": "公斤"
+    },
+    {
+      "card_id": "v7-patagonia-57022-inseam",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "inseam",
+      "label": "裤腿内长",
+      "proof": {
+        "attribute": "inseam",
+        "basis": "manufacturer_inseam_path",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "path": "inner_seam_crotch_to_hem"
+        },
+        "subject": "shorts_leg"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。从裆部到裤脚沿内侧测量。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-57022",
+        "section": "Inseam Length"
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v7-patagonia-57022-liner_fiber",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "liner_fiber",
+      "label": "内衬构成",
+      "proof": {
+        "attribute": "fiber_composition",
+        "basis": "manufacturer_material_declaration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shorts_inner_lining"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-57022",
+        "section": "Quick-Dry Mesh Liner"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-patagonia-57022-shell_fiber",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "shell_fiber",
+      "label": "表层织物",
+      "proof": {
+        "attribute": "fiber_composition",
+        "basis": "manufacturer_material_declaration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shorts_outer_fabric"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-57022",
+        "section": "Fabric Details"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-patagonia-57022-shorts_weight",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "shorts_weight",
+      "label": "品牌页面标示重量",
+      "proof": {
+        "attribute": "weight",
+        "basis": "manufacturer_reported_weight",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shorts"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。页面未列各尺码单独称重结果。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-57022",
+        "section": "Weight"
+      },
+      "unit": "克"
+    },
+    {
+      "card_id": "v7-patagonia-57022-waist_adjustment",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "waist_adjustment",
+      "label": "裤腰调节方式",
+      "proof": {
+        "attribute": "adjustment_method",
+        "basis": "manufacturer_adjustment_description",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shorts_waistband"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-57022",
+        "section": "Elasticized Waistband"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-patagonia-58035-inseam",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "inseam",
+      "label": "裤腿内长",
+      "proof": {
+        "attribute": "inseam",
+        "basis": "manufacturer_inseam_path",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "path": "inner_seam_crotch_to_hem"
+        },
+        "subject": "shorts_leg"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。从裆部到裤脚沿内侧测量。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-58035",
+        "section": "Inseam Length"
+      },
+      "unit": "英寸"
+    },
+    {
+      "card_id": "v7-patagonia-58035-liner_fiber",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "liner_fiber",
+      "label": "内衬构成",
+      "proof": {
+        "attribute": "fiber_composition",
+        "basis": "manufacturer_material_declaration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shorts_inner_lining"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-58035",
+        "section": "Quick-Dry Mesh Liner"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-patagonia-58035-shell_fiber",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "shell_fiber",
+      "label": "表层织物",
+      "proof": {
+        "attribute": "fiber_composition",
+        "basis": "manufacturer_material_declaration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shorts_outer_fabric"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-58035",
+        "section": "Fabric Details"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-patagonia-58035-shorts_weight",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "shorts_weight",
+      "label": "品牌页面标示重量",
+      "proof": {
+        "attribute": "weight",
+        "basis": "manufacturer_reported_weight",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shorts"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。页面未列各尺码单独称重结果。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-58035",
+        "section": "Weight"
+      },
+      "unit": "克"
+    },
+    {
+      "card_id": "v7-patagonia-58035-waist_adjustment",
+      "category": "服装",
+      "family": "Baggies 男式短裤",
+      "field": "waist_adjustment",
+      "label": "裤腰调节方式",
+      "proof": {
+        "attribute": "adjustment_method",
+        "basis": "manufacturer_adjustment_description",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "shorts_waistband"
+      },
+      "publisher": "patagonia-us",
+      "qualifier": "美国官网，限所列款号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-patagonia-58035",
+        "section": "Elasticized Waistband"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-theordinary-100436-formula_base",
+      "category": "美妆个护",
+      "family": "The Ordinary 烟酰胺精华",
+      "field": "formula_base",
+      "label": "精华的基底",
+      "proof": {
+        "attribute": "formulation_base",
+        "basis": "manufacturer_market_formula",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "serum_formula"
+      },
+      "publisher": "deciem-fi",
+      "qualifier": "芬兰品牌站配方页面，成分可能随购买地区和时间变化，以收到的外盒为准。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-theordinary-100436",
+        "section": "Format"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-theordinary-100436-formula_ph",
+      "category": "美妆个护",
+      "family": "The Ordinary 烟酰胺精华",
+      "field": "formula_ph",
+      "label": "配方标示 pH 范围",
+      "proof": {
+        "attribute": "ph_range",
+        "basis": "manufacturer_market_formula",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "serum_formula"
+      },
+      "publisher": "deciem-fi",
+      "qualifier": "芬兰品牌站配方页面，成分可能随购买地区和时间变化，以收到的外盒为准。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-theordinary-100436",
+        "section": "Highlights / pH"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-theordinary-100436-silicone_claim",
+      "category": "美妆个护",
+      "family": "The Ordinary 烟酰胺精华",
+      "field": "silicone_claim",
+      "label": "品牌的硅类配方标示",
+      "proof": {
+        "attribute": "silicone_declaration",
+        "basis": "manufacturer_market_formula",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "serum_formula"
+      },
+      "publisher": "deciem-fi",
+      "qualifier": "芬兰品牌站配方页面，成分可能随购买地区和时间变化，以收到的外盒为准。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-theordinary-100436",
+        "section": "Highlights / silicone-free"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-theordinary-100436-zinc_ingredient",
+      "category": "美妆个护",
+      "family": "The Ordinary 烟酰胺精华",
+      "field": "zinc_ingredient",
+      "label": "标签所列锌成分",
+      "proof": {
+        "attribute": "zinc_ingredient",
+        "basis": "manufacturer_market_formula",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "serum_formula"
+      },
+      "publisher": "deciem-fi",
+      "qualifier": "芬兰品牌站配方页面，成分可能随购买地区和时间变化，以收到的外盒为准。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-theordinary-100436",
+        "section": "Key ingredients"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-topeak-tmda-1-mount_bracket",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "mount_bracket",
+      "label": "随附固定件",
+      "proof": {
+        "attribute": "package_contents",
+        "basis": "manufacturer_package_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "pump_mounting_bracket"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-tmda-1",
+        "section": "Added features"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-topeak-tmda-1-pump_pressure",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "pump_pressure",
+      "label": "气筒标称最高压力",
+      "proof": {
+        "attribute": "maximum_pressure",
+        "basis": "manufacturer_rated_pump_pressure",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "hand_pump"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。指气筒能力，轮胎所需压力另查轮胎规格。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-tmda-1",
+        "section": "Capacity"
+      },
+      "unit": "bar"
+    },
+    {
+      "card_id": "v7-topeak-tmda-1-pump_weight",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "pump_weight",
+      "label": "气筒标示重量",
+      "proof": {
+        "attribute": "weight",
+        "basis": "manufacturer_reported_weight",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "hand_pump"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-tmda-1",
+        "section": "WEIGHT"
+      },
+      "unit": "克"
+    },
+    {
+      "card_id": "v7-topeak-tmda-1-stroke_volume",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "stroke_volume",
+      "label": "一推一拉合计排气量",
+      "proof": {
+        "attribute": "displaced_air_volume",
+        "basis": "manufacturer_full_push_pull_volume",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "cycle": "one_pull_and_one_push"
+        },
+        "subject": "hand_pump"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。全球站按一拉加一推合计给值。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-tmda-1",
+        "section": "Volume per stroke"
+      },
+      "unit": "立方厘米"
+    },
+    {
+      "card_id": "v7-topeak-tmda-1-valve_fit",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "valve_fit",
+      "label": "气嘴接口规格",
+      "proof": {
+        "attribute": "valve_compatibility",
+        "basis": "manufacturer_interface_declaration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "pump_head"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。按官网列出的接口判断。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-tmda-1",
+        "section": "Head"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-topeak-trda-1-mount_bracket",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "mount_bracket",
+      "label": "随附固定件",
+      "proof": {
+        "attribute": "package_contents",
+        "basis": "manufacturer_package_configuration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "pump_mounting_bracket"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-trda-1",
+        "section": "Added features"
+      },
+      "unit": ""
+    },
+    {
+      "card_id": "v7-topeak-trda-1-pump_pressure",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "pump_pressure",
+      "label": "气筒标称最高压力",
+      "proof": {
+        "attribute": "maximum_pressure",
+        "basis": "manufacturer_rated_pump_pressure",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "hand_pump"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。指气筒能力，轮胎所需压力另查轮胎规格。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-trda-1",
+        "section": "Capacity"
+      },
+      "unit": "bar"
+    },
+    {
+      "card_id": "v7-topeak-trda-1-pump_weight",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "pump_weight",
+      "label": "气筒标示重量",
+      "proof": {
+        "attribute": "weight",
+        "basis": "manufacturer_reported_weight",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "hand_pump"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-trda-1",
+        "section": "WEIGHT"
+      },
+      "unit": "克"
+    },
+    {
+      "card_id": "v7-topeak-trda-1-stroke_volume",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "stroke_volume",
+      "label": "一推一拉合计排气量",
+      "proof": {
+        "attribute": "displaced_air_volume",
+        "basis": "manufacturer_full_push_pull_volume",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {
+          "cycle": "one_pull_and_one_push"
+        },
+        "subject": "hand_pump"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。全球站按一拉加一推合计给值。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-trda-1",
+        "section": "Volume per stroke"
+      },
+      "unit": "立方厘米"
+    },
+    {
+      "card_id": "v7-topeak-trda-1-valve_fit",
+      "category": "骑行运动",
+      "family": "DA 系列骑行气筒",
+      "field": "valve_fit",
+      "label": "气嘴接口规格",
+      "proof": {
+        "attribute": "valve_compatibility",
+        "basis": "manufacturer_interface_declaration",
+        "basis_source": [
+          "reviewed_catalogue_label",
+          "source_section",
+          "retained_scope"
+        ],
+        "conditions": {},
+        "subject": "pump_head"
+      },
+      "publisher": "topeak-global",
+      "qualifier": "Topeak 全球英文产品页，限所列货号。按官网列出的接口判断。。",
+      "review_level": "retained_source_metadata",
+      "source": {
+        "document_id": "v7-topeak-trda-1",
+        "section": "Head"
+      },
+      "unit": ""
+    }
+  ],
+  "schema_version": 1,
+  "source_catalogue_sha256": {
+    "reviewed": "6aba72aefa976c77d08519a2375488d555f73363011e64973ae57ef46ad25b88",
+    "v7": "4e49c95682e9457e7e325f8e18a60e35de080494cd70e2614270c094d18fdb74"
+  }
+}

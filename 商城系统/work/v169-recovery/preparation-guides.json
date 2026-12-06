@@ -1,0 +1,42 @@
+{
+  "https://www.rishi-tea.com/products/organic-turmeric-ginger-chai-caffeine-free-concentrate": {
+    "kind": "concentrate",
+    "ingredients": "过滤水、有机蔗糖、有机姜根、有机姜黄根、有机香茅、有机浓缩柠檬汁、有机黑胡椒。",
+    "liquids": ["牛奶", "替代奶"],
+    "concentrate_parts": 1,
+    "mixer_parts": 1,
+    "mix": "先摇匀。浓缩液与牛奶或替代奶按体积 1:1 调配，可按个人口味调整。",
+    "hot": "热饮可将牛奶或替代奶加热到品牌标示的 200°F（约 93°C），再与浓缩液混合。",
+    "iced": "冰饮可在杯中放冰块，再加入浓缩液和奶。",
+    "unit_volume_us_fl_oz": 32,
+    "servings_by_pack": {"3-Pack": "15+", "12-Pack": "60+"}
+  },
+  "https://www.rishi-tea.com/products/organic-london-fog-earl-grey-tea-concentrate": {
+    "kind": "concentrate",
+    "ingredients": "过滤水、有机蔗糖、有机红茶、佛手柑汁、有机佛手柑精油。",
+    "liquids": ["牛奶", "替代奶"],
+    "concentrate_parts": 1,
+    "mixer_parts": 1,
+    "mix": "先摇匀。浓缩液与牛奶或替代奶按体积 1:1 调配，可按个人口味调整。",
+    "hot": "热饮可将牛奶或替代奶加热到品牌标示的 200°F（约 93°C），再与浓缩液混合。",
+    "iced": "冰饮可在杯中放冰块，再加入浓缩液和奶。",
+    "unit_volume_us_fl_oz": 32,
+    "servings_by_pack": {"3-Pack": "15+", "12-Pack": "60+"}
+  },
+  "https://www.stashtea.com/products/moroccan-mint-green-tea-loose": {
+    "kind": "loose",
+    "ingredients": "绿茶、留兰香、胡椒薄荷与香茅。",
+    "water_ml": 250,
+    "steep_minutes": "3–5",
+    "temperature_note": "品牌页面的华氏与摄氏水温标注不一致，请以袋身冲泡说明为准。",
+    "cups_estimate": {"dry_grams": 100, "min": 45, "max": 50}
+  },
+  "https://www.stashtea.com/products/empress-grey-black-tea-loose": {
+    "kind": "loose",
+    "ingredients": "拼配红茶、橙皮、佛手柑油、橙油、柠檬油。",
+    "water_ml": 250,
+    "water_temperature_c": "88–99",
+    "steep_minutes": "3–5",
+    "cups_estimate": {"dry_grams": 100, "min": 45, "max": 50}
+  }
+}

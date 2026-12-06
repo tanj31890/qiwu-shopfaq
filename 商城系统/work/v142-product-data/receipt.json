@@ -1,0 +1,50 @@
+{
+  "documents": 7,
+  "families": [
+    "Arduino GIGA R1",
+    "Arduino Nano 33 BLE",
+    "Arduino Nano ESP32",
+    "Arduino UNO R4",
+    "Raspberry Pi Pico",
+    "Raspberry Pi cameras"
+  ],
+  "groups": 23,
+  "hashes": {
+    "build.py": "9a8a370dd8bf04339f61e7fcb7b8225f7fe26f5ce3ddd0eaab4a79d8292aa316",
+    "evidence.jsonl": "18115ec5bea06758e69e9464e45527d9d6a235c11c572bacaf8914516a696b14",
+    "exclusions.json": "9cd3a2f98b6da087d0a668bfc4046083bc00743a84c12bf2b4cfd4038294ea26",
+    "facts.py": "997e9ec54147a50f8bf72a707533d8ac18fc630e48b9945429f465d79153eccf",
+    "scenarios.txt": "4c0859799d1b407de03eb8823715d1b96733196acb77bd792dcd2abf3448ee67",
+    "sources.json": "c1c0ead96e571cb132ab3b7d8247d4b45237483fd51255b45d1fadeae7b65820",
+    "train-spans.jsonl": "4c1a79e318d602dcca36068a2589b8cdbf1b2fb8c4a29cb6f012138d25d5e974",
+    "train-synthetic.jsonl": "30c39e002f5ded28d08eeeb8ec331294b9c942e9801f468582a2133ae3a01218"
+  },
+  "human_reviewers": 0,
+  "labels": {
+    "conflict": 46,
+    "no_evidence": 20,
+    "support": 46,
+    "unknown": 36
+  },
+  "literal_spans": 200,
+  "new_holdout_dialogues": 0,
+  "protected_dialogues": 149,
+  "protected_or_preexisting_sources": 16,
+  "publishers": [
+    "Arduino",
+    "Raspberry Pi"
+  ],
+  "real_customer_dialogues": 0,
+  "relation_count": 24,
+  "rows": 74,
+  "sku_count": 16,
+  "source_fields": 44,
+  "split": "train_only",
+  "states": {
+    "confirmed": 23,
+    "confirmed_other": 23,
+    "instance_requires_evidence": 10,
+    "unresolved": 10,
+    "withdrawn": 8
+  }
+}

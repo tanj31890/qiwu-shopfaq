@@ -1,0 +1,65 @@
+{
+  "builder_sha256": "342e92a17ba0b58a20ba4bcb45bdc3e167a0bd88fdbbaf0ba995b1226f44a129",
+  "cross_split_overlap": 0,
+  "inputs": {
+    "v141-data/dev-contrast-audit.jsonl": "2e99dd354574c25fad6f9b55248bfa33e98f38adad348da18d496ab24effb2b7",
+    "v141-data/dev-contrast-receipt.json": "8de7671f237b463dac6bb72001dedb7b5c1a0374b7a9bc1da2a7d5f0778cea25",
+    "v141-data/dev-contrast.jsonl": "8efe86946f717fee52ef9afa2c6b7d476c0a2b5440362c4540d63ddf031b405f",
+    "v141-data/dev-spans.jsonl": "a6244d9b5148904cc8aa3b33751e8422b74c3d9a69faf4e743c4b4293fb1961d",
+    "v141-data/dev.jsonl": "6ee659d7a2e402e87f85043dc45e9b0d98053aa0d68bf59f606d9ad152aac50b",
+    "v141-data/new-independent/cases.json": "8d08907deeb60b0ae1682ffcf853c5e6ef894d53c9676f3c2cd9c70662044ea3",
+    "v141-data/new-independent/freeze.json": "05891f53eb301d6edd2a0e61e4a0297344558cd2670fed55ed0aa0d2bb0c7637",
+    "v141-data/receipt.json": "f3917a3a19e5381ba63613c7407f72401232ed1a60b58b161c0245d04383b838",
+    "v141-data/test-spans.jsonl": "06b383c8d09ce4fbc153c4786172cb838fb77a763a5ca5246b3e49dff6a663e1",
+    "v141-data/test.jsonl": "d4c374d85da1721bfdf1561fca518139cdac5892d67065b2bec15bd04bc2058e",
+    "v141-data/train-spans.jsonl": "613c7d18ca4358def07c7920a3209c4f511e47b906839e4dc36b2a25421d53e0",
+    "v141-data/train-synthetic.jsonl": "3390d01fa35bd9bfecb84d24ffe7201f882ca5ce6dd481b0ce483ce7a8a48be4",
+    "v141-data/train.jsonl": "f5f8e1d52deacf3662fcf005d3cc89bc221bd7daf491e512940a866ba84f7169",
+    "v142-product-data/receipt.json": "b37f0df0c7d6aa4b9edf239b92b036ba0d8ecd4ed7b2df7357fd4cf2fb0e71f6",
+    "v142-product-data/train-spans.jsonl": "4c1a79e318d602dcca36068a2589b8cdbf1b2fb8c4a29cb6f012138d25d5e974",
+    "v142-product-data/train-synthetic.jsonl": "30c39e002f5ded28d08eeeb8ec331294b9c942e9801f468582a2133ae3a01218"
+  },
+  "outputs": {
+    "dev.jsonl": "077a95f30285c909c3266e2a2f96ac11f4ee6084b098db8ed0fdecb8ff3f8eea",
+    "test.jsonl": "1166a420c9b528707c333393194f40e2e17e2c247276aa5e39588f765d3197de",
+    "train.jsonl": "42a3b9788839f9f1f1ce2292f45529d4bde2eeb10fd898112703c85572b06a0b"
+  },
+  "protected_dialogues_used": 0,
+  "splits": {
+    "dev": {
+      "groups": 21,
+      "listwise_groups": 11,
+      "listwise_rows": 22,
+      "positives_present": 39,
+      "provenance_counts": {
+        "authored_original_source_reviewed": 27,
+        "new_authored_source_reviewed_development_only": 22
+      },
+      "rows": 49,
+      "withdrawals_with_witness": 0
+    },
+    "test": {
+      "groups": 6,
+      "listwise_groups": 0,
+      "listwise_rows": 0,
+      "positives_present": 11,
+      "provenance_counts": {
+        "authored_original_source_reviewed": 18
+      },
+      "rows": 18,
+      "withdrawals_with_witness": 0
+    },
+    "train": {
+      "groups": 62,
+      "listwise_groups": 36,
+      "listwise_rows": 72,
+      "positives_present": 116,
+      "provenance_counts": {
+        "authored_original_source_reviewed": 76,
+        "synthetic_reviewed_train_only": 128
+      },
+      "rows": 204,
+      "withdrawals_with_witness": 21
+    }
+  }
+}

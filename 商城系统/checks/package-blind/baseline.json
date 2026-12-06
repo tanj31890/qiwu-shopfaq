@@ -1,0 +1,659 @@
+{
+  "origin": "http://127.0.0.1:8902",
+  "panel_sha256": "cc540158545fb4f1bd233ddcbfd25e52b0eacd1b3589e31fcb0ff478118f67b4",
+  "purchased_snapshot_sha256": "1c70cd3fd324b70def8c24250ce737c1c6e43f82fa97c0d81e273ec8b068ccd0",
+  "access_isolation_verified": true,
+  "model_status_before": {
+    "enabled": true,
+    "model": "BAAI/bge-reranker-v2-m3",
+    "ready": true
+  },
+  "complete": true,
+  "rows": [
+    {
+      "case": {
+        "id": "KB01",
+        "group": "packaged_contents",
+        "order": "CO-1101",
+        "line": "L1",
+        "question": "盒子拆开后，小袋装的饼干一共有多少袋？",
+        "field": "每盒独立袋数",
+        "need": [
+          "6袋"
+        ],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "每盒独立袋数",
+          "method": "model",
+          "text": "炉屿燕麦脆饼（原味标准盒）的每盒独立袋数是6袋。",
+          "evidence": "炉屿燕麦脆饼模拟厂家资料 · 原味标准盒"
+        },
+        "product_fields": [
+          "商品用途",
+          "标签配料",
+          "标签过敏原",
+          "每盒独立袋数"
+        ]
+      },
+      "ms": 2208.31,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "KB02",
+        "group": "packaged_contents",
+        "order": "CO-1102",
+        "line": "L1",
+        "question": "一盒里，小包装是几个？",
+        "field": "每盒独立袋数",
+        "need": [
+          "6袋"
+        ],
+        "account": "demo-02"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "每盒独立袋数",
+          "method": "model",
+          "text": "炉屿燕麦脆饼（原味标准盒）的每盒独立袋数是6袋。",
+          "evidence": "炉屿燕麦脆饼模拟厂家资料 · 原味标准盒"
+        },
+        "product_fields": [
+          "商品用途",
+          "标签配料",
+          "标签过敏原",
+          "每盒独立袋数"
+        ]
+      },
+      "ms": 1636.16,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "KB03",
+        "group": "packaged_contents",
+        "order": "CO-1103",
+        "line": "L1",
+        "question": "筛沙用的这些东西，一盒配齐了是几件？",
+        "field": "每盒筛具数",
+        "need": [
+          "5件"
+        ],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "每盒筛具数",
+          "method": "model",
+          "text": "游隼沙滩筛具（基础工具盒）的每盒筛具数是5件。",
+          "evidence": "游隼沙滩筛具模拟厂家资料 · 基础工具盒"
+        },
+        "product_fields": [
+          "商品用途",
+          "标签适用年龄",
+          "小零件警示",
+          "每盒筛具数"
+        ]
+      },
+      "ms": 1607.01,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "KB04",
+        "group": "packaged_contents",
+        "order": "CO-1103",
+        "line": "L1",
+        "question": "每盒配多少个筛具呀",
+        "field": "每盒筛具数",
+        "need": [
+          "5件"
+        ],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "每盒筛具数",
+          "method": "model",
+          "text": "游隼沙滩筛具（基础工具盒）的每盒筛具数是5件。",
+          "evidence": "游隼沙滩筛具模拟厂家资料 · 基础工具盒"
+        }
+      },
+      "ms": 1464.51,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "KB05",
+        "group": "packaged_contents",
+        "order": "CO-1105",
+        "line": "L1",
+        "question": "拿一套出来，螺栓能数到几个？",
+        "field": "每套螺栓数",
+        "need": [
+          "4件"
+        ],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "每套螺栓数",
+          "method": "model",
+          "text": "拾栾轮座修理件（左侧圆板）的每套螺栓数是4件。",
+          "evidence": "拾栾轮座修理件模拟厂家资料 · 左侧圆板"
+        },
+        "product_fields": [
+          "商品用途",
+          "底板孔中心距",
+          "轮子总直径",
+          "每套螺栓数"
+        ]
+      },
+      "ms": 1650.42,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "KB06",
+        "group": "packaged_contents",
+        "order": "CO-1105",
+        "line": "L1",
+        "question": "螺栓这项，一套里头给几件？",
+        "field": "每套螺栓数",
+        "need": [
+          "4件"
+        ],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "每套螺栓数",
+          "method": "model",
+          "text": "拾栾轮座修理件（左侧圆板）的每套螺栓数是4件。",
+          "evidence": "拾栾轮座修理件模拟厂家资料 · 左侧圆板"
+        },
+        "product_fields": [
+          "商品用途",
+          "底板孔中心距",
+          "轮子总直径",
+          "每套螺栓数"
+        ]
+      },
+      "ms": 1856.77,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "KB07",
+        "group": "unspecified_contents",
+        "order": "CO-1101",
+        "line": "L2",
+        "question": "这架子装盒时会配几个防滑脚垫？",
+        "field": "-",
+        "need": [
+          "脚垫"
+        ],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      },
+      "ms": 2152.97,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "KB08",
+        "group": "unspecified_contents",
+        "order": "CO-1103",
+        "line": "L2",
+        "question": "电池舱的盖板还有备用的随盒给么？",
+        "field": "-",
+        "need": [
+          "盖板",
+          "电池盖"
+        ],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "核对字段",
+          "method": "clarify",
+          "text": "当前成交资料无法确认你问的是哪项规格。目前可核对电池规格、玩具连接类型、船体外宽。想查其中哪项？"
+        },
+        "product_fields": [
+          "商品用途",
+          "电池规格",
+          "玩具连接类型",
+          "船体外宽"
+        ]
+      },
+      "ms": 1779.72,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "KB09",
+        "group": "unspecified_contents",
+        "order": "CO-1104",
+        "line": "L1",
+        "question": "带个擦银布不？",
+        "field": "-",
+        "need": [
+          "擦银布",
+          "擦拭布"
+        ],
+        "account": "demo-02"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1104",
+          "line_id": "L1"
+        },
+        "intent": null
+      },
+      "ms": 1632.24,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "KB10",
+        "group": "unspecified_contents",
+        "order": "CO-1104",
+        "line": "L2",
+        "question": "活页夹套装里放了几张分隔页？",
+        "field": "-",
+        "need": [
+          "分隔页",
+          "分隔纸"
+        ],
+        "account": "demo-02"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1104",
+          "line_id": "L2"
+        },
+        "intent": null
+      },
+      "ms": 1636.04,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "KB11",
+        "group": "unspecified_contents",
+        "order": "CO-1105",
+        "line": "L3",
+        "question": "装车要用的胶贴，买这件会附送吗？",
+        "field": "-",
+        "need": [
+          "胶贴",
+          "胶粘贴",
+          "粘贴"
+        ],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L3"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "核对字段",
+          "method": "clarify",
+          "text": "当前成交资料无法确认你问的是哪项规格。目前可核对标示主体材质、盘内可用深、挂扣到盘底总长。想查其中哪项？"
+        },
+        "product_fields": [
+          "商品用途",
+          "标示主体材质",
+          "盘内可用深",
+          "挂扣到盘底总长"
+        ]
+      },
+      "ms": 1788.12,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "KB12",
+        "group": "unspecified_contents",
+        "order": "CO-1106",
+        "line": "L1",
+        "question": "饺子这盒有没有另外放蘸料？",
+        "field": "-",
+        "need": [
+          "蘸料"
+        ],
+        "account": "demo-02"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1106",
+          "line_id": "L1"
+        },
+        "intent": null
+      },
+      "ms": 1647.75,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "KB13",
+        "group": "control",
+        "order": "CO-1101",
+        "line": "L1",
+        "question": "我下单这款勾了多少盒？",
+        "field": "已购数量",
+        "need": [
+          "2盒"
+        ],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "核对字段",
+          "method": "clarify",
+          "text": "当前成交资料无法确认你问的是哪项规格。目前可核对标签配料、标签过敏原、每盒独立袋数。想查其中哪项？"
+        },
+        "product_fields": [
+          "商品用途",
+          "标签配料",
+          "标签过敏原",
+          "每盒独立袋数"
+        ]
+      },
+      "ms": 1576.74,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "KB14",
+        "group": "control",
+        "order": "CO-1104",
+        "line": "L2",
+        "question": "订单上这个活页夹我拍了几个？",
+        "field": "已购数量",
+        "need": [
+          "3个"
+        ],
+        "account": "demo-02"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1104",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "已购数量",
+          "method": "direct",
+          "text": "这笔订单买了3个南桫槽式活页夹（二孔夹）。",
+          "evidence": "当前订单商品行"
+        },
+        "product_fields": [
+          "商品用途",
+          "适配纸张规格",
+          "夹柱中心距",
+          "夹脊总厚"
+        ]
+      },
+      "ms": 20.93,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "KB15",
+        "group": "control",
+        "order": "CO-1103",
+        "line": "L1",
+        "question": "查这件的发货运单现在显示什么状态",
+        "field": "@parcel",
+        "need": [],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      },
+      "ms": 65.49,
+      "verdict": "wrong_service_route"
+    },
+    {
+      "case": {
+        "id": "KB16",
+        "group": "control",
+        "order": "CO-1106",
+        "line": "L2",
+        "question": "我想看看这件商品还能不能申请退货",
+        "field": "@eligibility",
+        "need": [],
+        "account": "demo-02"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1106",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      },
+      "ms": 15.83,
+      "verdict": "wrong_service_route"
+    },
+    {
+      "case": {
+        "id": "KB17",
+        "group": "control",
+        "order": "CO-1105",
+        "line": "L2",
+        "question": "这件商品的退货申请现在办到哪一步了",
+        "field": "@claim",
+        "need": [],
+        "account": "demo-01"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L2"
+        },
+        "intent": "claim",
+        "interpretation": "direct",
+        "service_record": {
+          "scope": {
+            "order_id": "CO-1105",
+            "line_id": "L2"
+          },
+          "claims": []
+        }
+      },
+      "ms": 23.57,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "KB18",
+        "group": "control",
+        "order": "CO-1102",
+        "line": "L3",
+        "question": "这单这件实际退了多少给我",
+        "field": "@settlement",
+        "need": [],
+        "account": "demo-02"
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L3"
+        },
+        "intent": "settlement",
+        "interpretation": "direct",
+        "service_record": {
+          "scope": {
+            "order_id": "CO-1102",
+            "line_id": "L3"
+          },
+          "mock_refunded_cents": 0,
+          "bank_receipt_status": "unverified"
+        }
+      },
+      "ms": 7.47,
+      "verdict": "correct"
+    }
+  ],
+  "model_status_after": {
+    "enabled": true,
+    "model": "BAAI/bge-reranker-v2-m3",
+    "ready": true
+  },
+  "summary": {
+    "all": {
+      "total": 18,
+      "acceptable": 9,
+      "by_verdict": {
+        "correct": 9,
+        "generic_clarification": 7,
+        "wrong_service_route": 2
+      },
+      "by_method": {
+        "model": {
+          "correct": 6
+        },
+        "no_answer": {
+          "generic_clarification": 4,
+          "wrong_service_route": 2
+        },
+        "clarify": {
+          "generic_clarification": 3
+        },
+        "direct": {
+          "correct": 1
+        },
+        "service": {
+          "correct": 2
+        }
+      },
+      "understanding": {
+        "undisclosed": 18
+      },
+      "median_ms": 1634.14,
+      "p95_ms": 2161.27
+    },
+    "packaged_contents": {
+      "total": 6,
+      "acceptable": 6,
+      "by_verdict": {
+        "correct": 6
+      },
+      "by_method": {
+        "model": {
+          "correct": 6
+        }
+      },
+      "understanding": {
+        "undisclosed": 6
+      },
+      "median_ms": 1643.29,
+      "p95_ms": 2120.43
+    },
+    "unspecified_contents": {
+      "total": 6,
+      "acceptable": 0,
+      "by_verdict": {
+        "generic_clarification": 6
+      },
+      "by_method": {
+        "no_answer": {
+          "generic_clarification": 4
+        },
+        "clarify": {
+          "generic_clarification": 2
+        }
+      },
+      "understanding": {
+        "undisclosed": 6
+      },
+      "median_ms": 1713.74,
+      "p95_ms": 2061.76
+    },
+    "control": {
+      "total": 6,
+      "acceptable": 3,
+      "by_verdict": {
+        "generic_clarification": 1,
+        "correct": 3,
+        "wrong_service_route": 2
+      },
+      "by_method": {
+        "clarify": {
+          "generic_clarification": 1
+        },
+        "direct": {
+          "correct": 1
+        },
+        "no_answer": {
+          "wrong_service_route": 2
+        },
+        "service": {
+          "correct": 2
+        }
+      },
+      "understanding": {
+        "undisclosed": 6
+      },
+      "median_ms": 22.25,
+      "p95_ms": 1198.93
+    }
+  }
+}

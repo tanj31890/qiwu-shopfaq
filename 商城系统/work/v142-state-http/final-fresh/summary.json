@@ -1,0 +1,31 @@
+{
+  "suite": "fresh",
+  "mode": "verified",
+  "routes": {
+    "/api/chat": {
+      "requests": 40,
+      "http_200": 40,
+      "aligned": 38,
+      "wrong_public_citations": 0,
+      "supportable": 20,
+      "direct_exact_readback": 4,
+      "clarify_total": 20,
+      "clarify_correct": 11
+    },
+    "/api/commerce/knowledge": {
+      "requests": 40,
+      "http_200": 40,
+      "aligned": 38,
+      "wrong_public_citations": 0,
+      "supportable": 20,
+      "direct_exact_readback": 4,
+      "clarify_total": 20,
+      "clarify_correct": 18
+    }
+  },
+  "state_calls": 0,
+  "provider": "catalogue",
+  "states_by_status": {},
+  "verified_changes": 0,
+  "shadow_verified": 0
+}

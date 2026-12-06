@@ -1,0 +1,12 @@
+{
+  "product-base": {
+    "pairs": 22,
+    "support_above_conflict": 9,
+    "ties": 0
+  },
+  "product-transfer": {
+    "pairs": 22,
+    "support_above_conflict": 7,
+    "ties": 0
+  }
+}

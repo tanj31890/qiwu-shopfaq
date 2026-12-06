@@ -1,0 +1,29 @@
+{
+  "https://blackwing602.com/products/blackwing-pen": {
+    "笔尖规格": "0.7 mm 中字",
+    "原装替芯型号": "Schmidt P8127",
+    "适配范围": "无帽型滚珠笔替芯",
+    "墨水颜色": "黑色"
+  },
+  "https://www.pentel.com/products/pentel-refill-lead-red-0-5mm-fine-12-pcs-tube-3-pk": {
+    "铅芯直径": "0.5 mm",
+    "铅芯颜色": "红色",
+    "每管铅芯数": "12 根",
+    "每份管数": "3 管",
+    "每份铅芯数": "36 根"
+  },
+  "https://www.pentel.com/products/pentel-refill-eraser-for-pentel-twist-erase-series-pencils-3-pcs-box-1-pk": {
+    "适配范围": "Pentel Twist-Erase 系列自动铅笔",
+    "每份橡皮数": "3 块"
+  },
+  "https://www.pentel.com/products/pentel-rsvp-ballpoint-pen-1-0mm-medium-line-blue-ink-clear-box-of-12": {
+    "笔尖规格": "1.0 mm 中字",
+    "适配替芯型号": "Pentel BKL10-C（蓝色，1.0 mm）",
+    "墨水颜色": "蓝色",
+    "每份笔支数": "12 支"
+  },
+  "https://www.pentel.com/products/pentel-graphgear-300-mechanical-pencil-0-7mm-medium-line-assorted-barrels-2-pk": {
+    "铅芯直径": "0.7 mm",
+    "每份笔支数": "2 支"
+  }
+}

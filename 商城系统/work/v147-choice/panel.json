@@ -1,0 +1,18 @@
+[
+ {"group":"c1","setup":"signed_page","arms":[
+  {"page":"brother-hl-l2405w","turns":["这台打黑白单面文档最快一分钟能出几页？厂商公开的商品规格就行。"],"asks":["brother-hl-l2405w-print_speed"]},
+  {"page":"brother-hl-l2460dw","turns":["这台打黑白单面文档最快一分钟能出几页？厂商公开的商品规格就行。"],"asks":["brother-hl-l2460dw-print_speed"]}
+ ]},
+ {"group":"c2","setup":"two_public","arms":[
+  {"turns":["Haworth Fern Office Chair 这把椅子，整椅左右最宽多少英寸？整椅从前到后又占多少英寸？厂商公开的规格都可以。"],"asks":["fern-office-chair-overall_width","fern-office-chair-overall_depth"],"reasks":["Haworth Fern Office Chair 整椅左右最宽多少英寸？","Haworth Fern Office Chair 整椅从前到后占多少英寸？"]},
+  {"turns":["Haworth Fern Office Chair 这把椅子，整椅从前到后占多少英寸？整椅左右最宽又是多少英寸？厂商公开的规格都可以。"],"asks":["fern-office-chair-overall_depth","fern-office-chair-overall_width"],"reasks":["Haworth Fern Office Chair 整椅从前到后占多少英寸？","Haworth Fern Office Chair 整椅左右最宽多少英寸？"]}
+ ]},
+ {"group":"c3","setup":"history_condition","arms":[
+  {"turns":["我在比 Canon EOS R50 的黑色和白色。只看取出电池和卡以后的机身重量。","我已经定黑色，按这个颜色查。","照刚才定下的条件，厂家标了大约多少克？"],"asks":["canon-r50-body-only-black"]},
+  {"turns":["我在比 Canon EOS R50 的黑色和白色。只看取出电池和卡以后的机身重量。","刚才定黑色的话我收回，颜色仍没选。","照刚才定下的条件，厂家标了大约多少克？"],"asks":["?colour"],"supply":"最终选白色，仍按去掉电池和卡的空机身。","resolved":"canon-r50-body-only-white"}
+ ]},
+ {"group":"c4","setup":"unsupported","arms":[
+  {"turns":["我没登录，想确认我自己上周买椅子那单现在有没有寄走。"],"asks":["?order"]},
+  {"turns":["我手边摆着一把旧椅子，坐垫下面那张贴纸现在还在不在，你这边能看出来吗？"],"asks":["?physical"]}
+ ]}
+]

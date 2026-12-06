@@ -1,0 +1,46 @@
+{
+  "data_receipt_sha256": "7ac56a7f50e5b45d6d366da69a148dc1fe6f2b0cdbf3aebc487d198b64cceae9",
+  "disjoint": true,
+  "fit": {
+    "cards": 355294,
+    "dev": 924,
+    "train": 53166
+  },
+  "labels_read": false,
+  "panel_overlap": {
+    "codes": 0,
+    "dialogue": 0,
+    "families": 0,
+    "latest": 0
+  },
+  "panels": {
+    "companion": {
+      "cases": 24,
+      "families": 4,
+      "overlap": {
+        "family": 0,
+        "full": 0,
+        "last_or_focus": 0,
+        "sku_cards": 0,
+        "sku_turns": 0
+      },
+      "seal_sha256": "fea3e1c45823b3f5263080d99ad07d86aec12c707792b5cdbf6815911213c16c"
+    },
+    "primary": {
+      "cases": 232,
+      "families": 29,
+      "overlap": {
+        "family": 0,
+        "full": 0,
+        "last_or_focus": 0,
+        "sku_cards": 0,
+        "sku_turns": 0
+      },
+      "seal_sha256": "48f8366cef05b1c1e1bce42c35da419c596e43454850cf12b1cc5778ddb893d5"
+    }
+  },
+  "public_files": {
+    "cases.jsonl": "39d3e98f430606b4d9815f8b3fb7739609661922808f4b07171c3c7d0eab7513",
+    "catalogue.json": "7d1126fadaa1767814ddb54c707a0b527a8aa020b43ee2030b2fa5b7491b63f1"
+  }
+}

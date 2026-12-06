@@ -1,0 +1,12 @@
+{"order":"CO-1101","line":"L2","q":"帮我核对 L1 退回商品的货款对的是哪个店铺结算栏，另查 L2 的物流运单号","jobs":[["L1","settlement"],["L2","parcel"]]}
+{"order":"CO-1102","line":"L2","q":"查 L2 退换的准办时效范围和 L3 原寄的物流单号","jobs":[["L2","eligibility"],["L3","parcel"]]}
+{"order":"CO-1103","line":"L2","q":"查 L1 申请进度，看看 L2 这笔退回的商品货款在哪个交易款栏目","jobs":[["L1","claim"],["L2","settlement"]]}
+{"order":"CO-1104","line":"L2","q":"看看 L2 快递的上次扫描时间，再查 L1 退回这件商品货款的结算条目在哪里","jobs":[["L2","parcel"],["L1","settlement"]]}
+{"order":"CO-1105","line":"L3","q":"查 L3 换货可申办时效的末日，以及 L2 补发那票上次停的扫件站口","jobs":[["L3","eligibility"],["L2","parcel"]]}
+{"order":"CO-1106","line":"L2","q":"帮我查 L1 的实退金额和 L2 重发那票前一次走件场站记录","jobs":[["L1","settlement"],["L2","parcel"]]}
+{"order":"CO-1101","line":"L1","q":"核对 L3 店家验件在等哪一组的批注，以及 L2 换来的件前次转运去向","jobs":[["L3","claim"],["L2","parcel"]]}
+{"order":"CO-1104","line":"L2","q":"核对 L2 退换的准办时间窗口结束吗和 L1 退款已经登记多少钱","jobs":[["L2","eligibility"],["L1","settlement"]]}
+{"order":"CO-1105","line":"L3","q":"查 L1 退回货款是记在哪个收款明细，另查看 L3 售后验件分去哪个组","jobs":[["L1","settlement"],["L3","claim"]]}
+{"order":"CO-1102","line":"L1","q":"查 L1 退款金额不想问了，L3 快递号也查下","jobs":[]}
+{"order":"CO-1105","line":"L1","q":"查 L1 退款金额，还有 L3 那一票新发扫件站口怎么填进客服考试题","jobs":[]}
+{"order":"CO-1106","line":"L2","q":"查 L1 包裹更新以后帮我取消 L2 的退款申请","jobs":[]}

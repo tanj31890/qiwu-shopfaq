@@ -1,0 +1,1709 @@
+{
+  "/api/chat": {
+    "counts": {
+      "supported": 12,
+      "original_inline": 6,
+      "original_offers_new_session": 4,
+      "reachable_after_offered_reset": 0,
+      "original_any_visible_path": 6,
+      "homepage_reachable": 6
+    },
+    "home_product_names": [
+      "Brother HL-L2405W",
+      "Brother HL-L2460DW",
+      "Canon EOS R50",
+      "De'Longhi Magnifica Evo ECAM29043SB",
+      "De'Longhi Magnifica Evo LatteCrema ECAM29084SB",
+      "Haworth Fern Office Chair",
+      "Humanscale Freedom Headrest",
+      "Humanscale Freedom Task",
+      "Makita XPH14T",
+      "Makita XPH14Z",
+      "Osprey Daylite 13L",
+      "Osprey Daylite Plus 20L",
+      "TP-Link Archer AX21 V5",
+      "TP-Link Archer AX55"
+    ],
+    "unique_field_paths": {
+      "brother-hl-l2405w-paper_input_capacity": null,
+      "brother-hl-l2405w-print_speed": null,
+      "brother-hl-l2460dw-output_capacity": null,
+      "brother-hl-l2460dw-print_speed": null,
+      "canon-r50-effective-pixels": [
+        "Canon EOS R50",
+        "尺寸",
+        "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+      ],
+      "canon-r50-total-pixels": [
+        "Canon EOS R50",
+        "尺寸",
+        "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+      ],
+      "canon-r50-body-battery-card-black": [
+        "Canon EOS R50",
+        "重量",
+        "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+      ],
+      "canon-r50-body-battery-card-white": [
+        "Canon EOS R50",
+        "重量",
+        "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+      ],
+      "canon-r50-body-only-black": [
+        "Canon EOS R50",
+        "重量",
+        "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+      ]
+    },
+    "rows": [
+      {
+        "case": "p01",
+        "arm": 0,
+        "target": "brother-hl-l2460dw-print_speed",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p01",
+        "arm": 1,
+        "target": "brother-hl-l2405w-print_speed",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p02",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-black",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p02",
+        "arm": 1,
+        "target": "canon-r50-body-only-black",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p03",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-white",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p04",
+        "arm": 0,
+        "target": "brother-hl-l2405w-paper_input_capacity",
+        "inline_path": null,
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p04",
+        "arm": 1,
+        "target": "brother-hl-l2405w-paper_input_capacity",
+        "inline_path": null,
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p05",
+        "arm": 0,
+        "target": "canon-r50-total-pixels",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "尺寸",
+          "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p05",
+        "arm": 1,
+        "target": "canon-r50-effective-pixels",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "尺寸",
+          "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p06",
+        "arm": 0,
+        "target": "brother-hl-l2460dw-output_capacity",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p06",
+        "arm": 1,
+        "target": "brother-hl-l2460dw-output_capacity",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p07",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-white",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      }
+    ],
+    "observed_target_leaves": {
+      "brother-hl-l2405w-paper_input_capacity": {
+        "check": {
+          "pass_all": false,
+          "refs_ok": true,
+          "structured": true,
+          "source": false,
+          "visible": false
+        },
+        "part_text": "所选厂商原件条目。Brother HL-L2405W 的厂商规格表「Standard Paper Input Capacity (sheets)‡」列为 250。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+        "facts": {
+          "public_product_id": "brother-hl-l2405w",
+          "public_fields": {
+            "paper_input_capacity": {
+              "value": "250",
+              "unit": "sheets"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/brother-hl-l2405w-paper_input_capacity",
+            "document": "brother-hl-l2405w",
+            "locator": "Specifications / Feature-Value paper table",
+            "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/brother-hl-l2405w-paper_input_capacity",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Brother HL-L2405W 的厂商规格表「Standard Paper Input Capacity (sheets)‡」列为 250。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+          "section": "Specifications / Feature-Value paper table",
+          "url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+          "sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        }
+      },
+      "brother-hl-l2405w-print_speed": {
+        "check": {
+          "pass_all": false,
+          "refs_ok": true,
+          "structured": true,
+          "source": false,
+          "visible": false
+        },
+        "part_text": "所选厂商原件条目。Brother HL-L2405W 的厂商规格表「Black Print Speed‡ (max. ppm)」列为 30。 厂商注明的适用条件：Based on single‐sided printing.",
+        "facts": {
+          "public_product_id": "brother-hl-l2405w",
+          "public_fields": {
+            "print_speed": {
+              "value": "30",
+              "unit": "ppm"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/brother-hl-l2405w-print_speed",
+            "document": "brother-hl-l2405w",
+            "locator": "Specifications / Feature-Value printing table",
+            "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/brother-hl-l2405w-print_speed",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Brother HL-L2405W 的厂商规格表「Black Print Speed‡ (max. ppm)」列为 30。 厂商注明的适用条件：Based on single‐sided printing.",
+          "section": "Specifications / Feature-Value printing table",
+          "url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+          "sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        }
+      },
+      "brother-hl-l2460dw-output_capacity": {
+        "check": {
+          "pass_all": false,
+          "refs_ok": true,
+          "structured": true,
+          "source": false,
+          "visible": false
+        },
+        "part_text": "所选厂商原件条目。Brother HL-L2460DW 的厂商规格表「Output Paper Capacity (Sheets)‡」列为 100。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+        "facts": {
+          "public_product_id": "brother-hl-l2460dw",
+          "public_fields": {
+            "output_capacity": {
+              "value": "100",
+              "unit": "sheets"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/brother-hl-l2460dw-output_capacity",
+            "document": "brother-hl-l2460dw",
+            "locator": "Specifications / Feature-Value paper table",
+            "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/brother-hl-l2460dw-output_capacity",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Brother HL-L2460DW 的厂商规格表「Output Paper Capacity (Sheets)‡」列为 100。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+          "section": "Specifications / Feature-Value paper table",
+          "url": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
+          "sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        }
+      },
+      "brother-hl-l2460dw-print_speed": {
+        "check": {
+          "pass_all": false,
+          "refs_ok": true,
+          "structured": true,
+          "source": false,
+          "visible": false
+        },
+        "part_text": "所选厂商原件条目。Brother HL-L2460DW 的厂商规格表「Black Print Speed‡ (max. ppm)」列为 36。 厂商注明的适用条件：Based on single‐sided printing. Change from default setting required.",
+        "facts": {
+          "public_product_id": "brother-hl-l2460dw",
+          "public_fields": {
+            "print_speed": {
+              "value": "36",
+              "unit": "ppm"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/brother-hl-l2460dw-print_speed",
+            "document": "brother-hl-l2460dw",
+            "locator": "Specifications / Feature-Value printing table",
+            "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/brother-hl-l2460dw-print_speed",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Brother HL-L2460DW 的厂商规格表「Black Print Speed‡ (max. ppm)」列为 36。 厂商注明的适用条件：Based on single‐sided printing. Change from default setting required.",
+          "section": "Specifications / Feature-Value printing table",
+          "url": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
+          "sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        }
+      },
+      "canon-r50-effective-pixels": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Effective pixels为 Approx. 24.2 megapixels。",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "resolution": {
+              "value": "Approx. 24.2",
+              "unit": "megapixels"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-effective-pixels",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-effective-pixels",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Effective pixels为 Approx. 24.2 megapixels。",
+          "section": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "canon-r50-total-pixels": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Total pixels为 Approx. 25.5 megapixels。",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "resolution": {
+              "value": "Approx. 25.5",
+              "unit": "megapixels"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-total-pixels",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.1 / Image Sensor / Total Pixels",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-total-pixels",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Total pixels为 Approx. 25.5 megapixels。",
+          "section": "Specifications PDF p.1 / Image Sensor / Total Pixels",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "canon-r50-body-battery-card-black": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Body including battery and card, Black为 Approx. 375 g。口径：Color-specific; including battery and card.",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "weight": {
+              "value": "Approx. 375 g",
+              "unit": ""
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-body-battery-card-black",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-body-battery-card-black",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Body including battery and card, Black为 Approx. 375 g。口径：Color-specific; including battery and card.",
+          "section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "canon-r50-body-battery-card-white": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Body including battery and card, White为 Approx. 376 g。口径：Color-specific; including battery and card.",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "weight": {
+              "value": "Approx. 376 g",
+              "unit": ""
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-body-battery-card-white",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-body-battery-card-white",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Body including battery and card, White为 Approx. 376 g。口径：Color-specific; including battery and card.",
+          "section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "canon-r50-body-only-black": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Body only, Black为 Approx. 328 g。口径：Color-specific; body only.",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "body_weight": {
+              "value": "Approx. 328 g",
+              "unit": ""
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-body-only-black",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-body-only-black",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Body only, Black为 Approx. 328 g。口径：Color-specific; body only.",
+          "section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      }
+    },
+    "displayed_groups": {
+      "Brother HL-L2405W": [
+        "容量",
+        "认证",
+        "尺寸",
+        "双面打印",
+        "时长",
+        "打印负荷",
+        "输入电源",
+        "接口",
+        "质量",
+        "内存",
+        "打印速度",
+        "分辨率",
+        "容积"
+      ],
+      "Brother HL-L2405W > 容量": [
+        "Output Paper Capacity (Sheets)‡ · brother-hl-l2405w · Specifications / Feature-Value paper table",
+        "Standard Paper Input Capacity (sheets)‡ · brother-hl-l2405w · Specifications / Feature-Value paper table"
+      ],
+      "Brother HL-L2405W > 认证": [
+        "WiFi Certified · brother-hl-l2405w · Specifications / Feature-Value connectivity table"
+      ],
+      "Brother HL-L2405W > 尺寸": [
+        "Carton Dimensions · brother-hl-l2405w · Specifications / Feature-Value physical table",
+        "Unit Dimensions · brother-hl-l2405w · Specifications / Feature-Value physical table"
+      ],
+      "Brother HL-L2405W > 双面打印": [
+        "Automatic Duplex Printing · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2405W > 时长": [
+        "First Page Out Time‡ (max. sec.) · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2405W > 打印负荷": [
+        "Maximum Monthly Duty Cycle‡ · brother-hl-l2405w · Specifications / Feature-Value duty table"
+      ],
+      "Brother HL-L2405W > 输入电源": [
+        "Power Source · brother-hl-l2405w · Specifications / Feature-Value power table"
+      ],
+      "Brother HL-L2405W > 接口": [
+        "Standard Interface · brother-hl-l2405w · Specifications / Feature-Value connectivity table"
+      ],
+      "Brother HL-L2405W > 质量": [
+        "Carton Weight · brother-hl-l2405w · Specifications / Feature-Value physical table",
+        "Unit Weight · brother-hl-l2405w · Specifications / Feature-Value physical table"
+      ],
+      "Brother HL-L2405W > 内存": [
+        "Standard Memory · brother-hl-l2405w · Specifications / Feature-Value memory table"
+      ],
+      "Brother HL-L2405W > 打印速度": [
+        "Black Print Speed‡ (max. ppm) · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2405W > 分辨率": [
+        "Print Resolution · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2405W > 容积": [
+        "Recommended Monthly Print Volume‡ · brother-hl-l2405w · Specifications / Feature-Value duty table"
+      ],
+      "Brother HL-L2460DW": [
+        "容量",
+        "尺寸",
+        "双面打印",
+        "时长",
+        "打印负荷",
+        "输入电源",
+        "接口",
+        "质量",
+        "内存",
+        "打印速度",
+        "分辨率",
+        "支持介质",
+        "容积"
+      ],
+      "Brother HL-L2460DW > 容量": [
+        "Output Paper Capacity (Sheets)‡ · brother-hl-l2460dw · Specifications / Feature-Value paper table",
+        "Standard Paper Input Capacity (sheets)‡ · brother-hl-l2460dw · Specifications / Feature-Value paper table"
+      ],
+      "Brother HL-L2460DW > 尺寸": [
+        "Carton Dimensions · brother-hl-l2460dw · Specifications / Feature-Value physical table",
+        "Unit Dimensions · brother-hl-l2460dw · Specifications / Feature-Value physical table"
+      ],
+      "Brother HL-L2460DW > 双面打印": [
+        "Automatic Duplex Printing · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2460DW > 时长": [
+        "First Page Out Time‡ (max. sec.) · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2460DW > 打印负荷": [
+        "Maximum Monthly Duty Cycle‡ · brother-hl-l2460dw · Specifications / Feature-Value duty table"
+      ],
+      "Brother HL-L2460DW > 输入电源": [
+        "Power Source · brother-hl-l2460dw · Specifications / Feature-Value power table"
+      ],
+      "Brother HL-L2460DW > 接口": [
+        "Standard Interface · brother-hl-l2460dw · Specifications / Feature-Value connectivity table"
+      ],
+      "Brother HL-L2460DW > 质量": [
+        "Carton Weight · brother-hl-l2460dw · Specifications / Feature-Value physical table",
+        "Unit Weight · brother-hl-l2460dw · Specifications / Feature-Value physical table"
+      ],
+      "Brother HL-L2460DW > 内存": [
+        "Standard Memory · brother-hl-l2460dw · Specifications / Feature-Value memory table"
+      ],
+      "Brother HL-L2460DW > 打印速度": [
+        "Black Print Speed‡ (max. ppm) · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2460DW > 分辨率": [
+        "Print Resolution · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2460DW > 支持介质": [
+        "Paper Handling Size for Duplex Printing · brother-hl-l2460dw · Specifications / Feature-Value paper table"
+      ],
+      "Brother HL-L2460DW > 容积": [
+        "Recommended Monthly Print Volume‡ · brother-hl-l2460dw · Specifications / Feature-Value duty table"
+      ],
+      "Canon EOS R50": [
+        "兼容对象",
+        "尺寸",
+        "明确排除项",
+        "产品编号",
+        "重量"
+      ],
+      "Canon EOS R50 > 兼容对象": [
+        "Compatible lenses (direct mount) · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Directly compatible lens family; do not generalize to EF-M.",
+        "Compatible lenses with adapter · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Adapter required; restrictions may apply. · adapter=mount adapter ef-eos r",
+        "Recording media · canon-eos-r50 · Specifications PDF p.1 / Recording Media · slot=sd"
+      ],
+      "Canon EOS R50 > 尺寸": [
+        "Dimensions (W x H x D) · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Dimensions · Based on CIPA standards.",
+        "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "Pixel unit · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Pixel Unit",
+        "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels",
+        "Working humidity range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment",
+        "Working temperature range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+      ],
+      "Canon EOS R50 > 明确排除项": [
+        "Lens exclusion with adapter · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · EF-M expressly excluded from adapted EF/EF-S set. · adapter=mount adapter ef-eos r",
+        "Unsupported cards · canon-eos-r50 · Specifications PDF p.1 / Recording Media"
+      ],
+      "Canon EOS R50 > 产品编号": [
+        "Lens mount · canon-eos-r50 · Specifications PDF p.1 / Lens Mount",
+        "Model · canon-eos-r50 · Specifications PDF p.1 / Type"
+      ],
+      "Canon EOS R50 > 重量": [
+        "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black",
+        "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white",
+        "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black",
+        "Body only, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=white"
+      ],
+      "另查 Canon EOS R50 的厂商资料": [
+        "兼容对象",
+        "尺寸",
+        "明确排除项",
+        "产品编号",
+        "重量"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 兼容对象": [
+        "Compatible lenses (direct mount) · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Directly compatible lens family; do not generalize to EF-M.",
+        "Compatible lenses with adapter · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Adapter required; restrictions may apply. · adapter=mount adapter ef-eos r",
+        "Recording media · canon-eos-r50 · Specifications PDF p.1 / Recording Media · slot=sd"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 尺寸": [
+        "Dimensions (W x H x D) · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Dimensions · Based on CIPA standards.",
+        "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "Pixel unit · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Pixel Unit",
+        "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels",
+        "Working humidity range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment",
+        "Working temperature range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 明确排除项": [
+        "Lens exclusion with adapter · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · EF-M expressly excluded from adapted EF/EF-S set. · adapter=mount adapter ef-eos r",
+        "Unsupported cards · canon-eos-r50 · Specifications PDF p.1 / Recording Media"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 产品编号": [
+        "Lens mount · canon-eos-r50 · Specifications PDF p.1 / Lens Mount",
+        "Model · canon-eos-r50 · Specifications PDF p.1 / Type"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 重量": [
+        "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black",
+        "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white",
+        "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black",
+        "Body only, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=white"
+      ]
+    }
+  },
+  "/api/commerce/knowledge": {
+    "counts": {
+      "supported": 12,
+      "original_inline": 6,
+      "original_offers_new_session": 4,
+      "reachable_after_offered_reset": 0,
+      "original_any_visible_path": 6,
+      "homepage_reachable": 6
+    },
+    "home_product_names": [
+      "Brother HL-L2405W",
+      "Brother HL-L2460DW",
+      "Canon EOS R50",
+      "De'Longhi Magnifica Evo ECAM29043SB",
+      "De'Longhi Magnifica Evo LatteCrema ECAM29084SB",
+      "Haworth Fern Office Chair",
+      "Humanscale Freedom Headrest",
+      "Humanscale Freedom Task",
+      "Makita XPH14T",
+      "Makita XPH14Z",
+      "Osprey Daylite 13L",
+      "Osprey Daylite Plus 20L",
+      "TP-Link Archer AX21 V5",
+      "TP-Link Archer AX55"
+    ],
+    "unique_field_paths": {
+      "brother-hl-l2405w-paper_input_capacity": null,
+      "brother-hl-l2405w-print_speed": null,
+      "brother-hl-l2460dw-output_capacity": null,
+      "brother-hl-l2460dw-print_speed": null,
+      "canon-r50-effective-pixels": [
+        "Canon EOS R50",
+        "尺寸",
+        "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+      ],
+      "canon-r50-total-pixels": [
+        "Canon EOS R50",
+        "尺寸",
+        "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+      ],
+      "canon-r50-body-battery-card-black": [
+        "Canon EOS R50",
+        "重量",
+        "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+      ],
+      "canon-r50-body-battery-card-white": [
+        "Canon EOS R50",
+        "重量",
+        "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+      ],
+      "canon-r50-body-only-black": [
+        "Canon EOS R50",
+        "重量",
+        "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+      ]
+    },
+    "rows": [
+      {
+        "case": "p01",
+        "arm": 0,
+        "target": "brother-hl-l2460dw-print_speed",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p01",
+        "arm": 1,
+        "target": "brother-hl-l2405w-print_speed",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p02",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-black",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p02",
+        "arm": 1,
+        "target": "canon-r50-body-only-black",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p03",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-white",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p04",
+        "arm": 0,
+        "target": "brother-hl-l2405w-paper_input_capacity",
+        "inline_path": null,
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Brother HL-L2405W 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p04",
+        "arm": 1,
+        "target": "brother-hl-l2405w-paper_input_capacity",
+        "inline_path": null,
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Brother HL-L2405W 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p05",
+        "arm": 0,
+        "target": "canon-r50-total-pixels",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "尺寸",
+          "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p05",
+        "arm": 1,
+        "target": "canon-r50-effective-pixels",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "尺寸",
+          "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p06",
+        "arm": 0,
+        "target": "brother-hl-l2460dw-output_capacity",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p06",
+        "arm": 1,
+        "target": "brother-hl-l2460dw-output_capacity",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p07",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-white",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      }
+    ],
+    "observed_target_leaves": {
+      "brother-hl-l2405w-paper_input_capacity": {
+        "check": {
+          "pass_all": false,
+          "refs_ok": true,
+          "structured": true,
+          "source": false,
+          "visible": false
+        },
+        "part_text": "所选厂商原件条目。Brother HL-L2405W 的厂商规格表「Standard Paper Input Capacity (sheets)‡」列为 250。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+        "facts": {
+          "public_product_id": "brother-hl-l2405w",
+          "public_fields": {
+            "paper_input_capacity": {
+              "value": "250",
+              "unit": "sheets"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/brother-hl-l2405w-paper_input_capacity",
+            "document": "brother-hl-l2405w",
+            "locator": "Specifications / Feature-Value paper table",
+            "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/brother-hl-l2405w-paper_input_capacity",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Brother HL-L2405W 的厂商规格表「Standard Paper Input Capacity (sheets)‡」列为 250。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+          "section": "Specifications / Feature-Value paper table",
+          "url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+          "sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        }
+      },
+      "brother-hl-l2405w-print_speed": {
+        "check": {
+          "pass_all": false,
+          "refs_ok": true,
+          "structured": true,
+          "source": false,
+          "visible": false
+        },
+        "part_text": "所选厂商原件条目。Brother HL-L2405W 的厂商规格表「Black Print Speed‡ (max. ppm)」列为 30。 厂商注明的适用条件：Based on single‐sided printing.",
+        "facts": {
+          "public_product_id": "brother-hl-l2405w",
+          "public_fields": {
+            "print_speed": {
+              "value": "30",
+              "unit": "ppm"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/brother-hl-l2405w-print_speed",
+            "document": "brother-hl-l2405w",
+            "locator": "Specifications / Feature-Value printing table",
+            "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/brother-hl-l2405w-print_speed",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Brother HL-L2405W 的厂商规格表「Black Print Speed‡ (max. ppm)」列为 30。 厂商注明的适用条件：Based on single‐sided printing.",
+          "section": "Specifications / Feature-Value printing table",
+          "url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+          "sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        }
+      },
+      "brother-hl-l2460dw-output_capacity": {
+        "check": {
+          "pass_all": false,
+          "refs_ok": true,
+          "structured": true,
+          "source": false,
+          "visible": false
+        },
+        "part_text": "所选厂商原件条目。Brother HL-L2460DW 的厂商规格表「Output Paper Capacity (Sheets)‡」列为 100。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+        "facts": {
+          "public_product_id": "brother-hl-l2460dw",
+          "public_fields": {
+            "output_capacity": {
+              "value": "100",
+              "unit": "sheets"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/brother-hl-l2460dw-output_capacity",
+            "document": "brother-hl-l2460dw",
+            "locator": "Specifications / Feature-Value paper table",
+            "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/brother-hl-l2460dw-output_capacity",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Brother HL-L2460DW 的厂商规格表「Output Paper Capacity (Sheets)‡」列为 100。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+          "section": "Specifications / Feature-Value paper table",
+          "url": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
+          "sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        }
+      },
+      "brother-hl-l2460dw-print_speed": {
+        "check": {
+          "pass_all": false,
+          "refs_ok": true,
+          "structured": true,
+          "source": false,
+          "visible": false
+        },
+        "part_text": "所选厂商原件条目。Brother HL-L2460DW 的厂商规格表「Black Print Speed‡ (max. ppm)」列为 36。 厂商注明的适用条件：Based on single‐sided printing. Change from default setting required.",
+        "facts": {
+          "public_product_id": "brother-hl-l2460dw",
+          "public_fields": {
+            "print_speed": {
+              "value": "36",
+              "unit": "ppm"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/brother-hl-l2460dw-print_speed",
+            "document": "brother-hl-l2460dw",
+            "locator": "Specifications / Feature-Value printing table",
+            "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/brother-hl-l2460dw-print_speed",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Brother HL-L2460DW 的厂商规格表「Black Print Speed‡ (max. ppm)」列为 36。 厂商注明的适用条件：Based on single‐sided printing. Change from default setting required.",
+          "section": "Specifications / Feature-Value printing table",
+          "url": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
+          "sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        }
+      },
+      "canon-r50-effective-pixels": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Effective pixels为 Approx. 24.2 megapixels。",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "resolution": {
+              "value": "Approx. 24.2",
+              "unit": "megapixels"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-effective-pixels",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-effective-pixels",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Effective pixels为 Approx. 24.2 megapixels。",
+          "section": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "canon-r50-total-pixels": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Total pixels为 Approx. 25.5 megapixels。",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "resolution": {
+              "value": "Approx. 25.5",
+              "unit": "megapixels"
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-total-pixels",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.1 / Image Sensor / Total Pixels",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-total-pixels",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Total pixels为 Approx. 25.5 megapixels。",
+          "section": "Specifications PDF p.1 / Image Sensor / Total Pixels",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "canon-r50-body-battery-card-black": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Body including battery and card, Black为 Approx. 375 g。口径：Color-specific; including battery and card.",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "weight": {
+              "value": "Approx. 375 g",
+              "unit": ""
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-body-battery-card-black",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-body-battery-card-black",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Body including battery and card, Black为 Approx. 375 g。口径：Color-specific; including battery and card.",
+          "section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "canon-r50-body-battery-card-white": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Body including battery and card, White为 Approx. 376 g。口径：Color-specific; including battery and card.",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "weight": {
+              "value": "Approx. 376 g",
+              "unit": ""
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-body-battery-card-white",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-body-battery-card-white",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Body including battery and card, White为 Approx. 376 g。口径：Color-specific; including battery and card.",
+          "section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "canon-r50-body-only-black": {
+        "check": {
+          "pass_all": true,
+          "refs_ok": true,
+          "structured": true,
+          "source": true,
+          "visible": true
+        },
+        "part_text": "所选厂商原件条目。Canon EOS R50 的Body only, Black为 Approx. 328 g。口径：Color-specific; body only.",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "body_weight": {
+              "value": "Approx. 328 g",
+              "unit": ""
+            }
+          },
+          "selected_manufacturer_entry": {
+            "version": "public-spec-f391ae38d14f12c1",
+            "ref": "PUBLIC/canon-r50-body-only-black",
+            "document": "canon-eos-r50",
+            "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+            "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "explicit_selection": true
+          }
+        },
+        "evidence": {
+          "status": 200,
+          "stale": 404,
+          "id": "PUBLIC/canon-r50-body-only-black",
+          "version": "public-spec-f391ae38d14f12c1",
+          "body": "Canon EOS R50 的Body only, Black为 Approx. 328 g。口径：Color-specific; body only.",
+          "section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+          "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+          "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      }
+    },
+    "displayed_groups": {
+      "Brother HL-L2405W": [
+        "容量",
+        "认证",
+        "尺寸",
+        "双面打印",
+        "时长",
+        "打印负荷",
+        "输入电源",
+        "接口",
+        "质量",
+        "内存",
+        "打印速度",
+        "分辨率",
+        "容积"
+      ],
+      "Brother HL-L2405W > 容量": [
+        "Output Paper Capacity (Sheets)‡ · brother-hl-l2405w · Specifications / Feature-Value paper table",
+        "Standard Paper Input Capacity (sheets)‡ · brother-hl-l2405w · Specifications / Feature-Value paper table"
+      ],
+      "Brother HL-L2405W > 认证": [
+        "WiFi Certified · brother-hl-l2405w · Specifications / Feature-Value connectivity table"
+      ],
+      "Brother HL-L2405W > 尺寸": [
+        "Carton Dimensions · brother-hl-l2405w · Specifications / Feature-Value physical table",
+        "Unit Dimensions · brother-hl-l2405w · Specifications / Feature-Value physical table"
+      ],
+      "Brother HL-L2405W > 双面打印": [
+        "Automatic Duplex Printing · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2405W > 时长": [
+        "First Page Out Time‡ (max. sec.) · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2405W > 打印负荷": [
+        "Maximum Monthly Duty Cycle‡ · brother-hl-l2405w · Specifications / Feature-Value duty table"
+      ],
+      "Brother HL-L2405W > 输入电源": [
+        "Power Source · brother-hl-l2405w · Specifications / Feature-Value power table"
+      ],
+      "Brother HL-L2405W > 接口": [
+        "Standard Interface · brother-hl-l2405w · Specifications / Feature-Value connectivity table"
+      ],
+      "Brother HL-L2405W > 质量": [
+        "Carton Weight · brother-hl-l2405w · Specifications / Feature-Value physical table",
+        "Unit Weight · brother-hl-l2405w · Specifications / Feature-Value physical table"
+      ],
+      "Brother HL-L2405W > 内存": [
+        "Standard Memory · brother-hl-l2405w · Specifications / Feature-Value memory table"
+      ],
+      "Brother HL-L2405W > 打印速度": [
+        "Black Print Speed‡ (max. ppm) · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2405W > 分辨率": [
+        "Print Resolution · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2405W > 容积": [
+        "Recommended Monthly Print Volume‡ · brother-hl-l2405w · Specifications / Feature-Value duty table"
+      ],
+      "Brother HL-L2460DW": [
+        "容量",
+        "尺寸",
+        "双面打印",
+        "时长",
+        "打印负荷",
+        "输入电源",
+        "接口",
+        "质量",
+        "内存",
+        "打印速度",
+        "分辨率",
+        "支持介质",
+        "容积"
+      ],
+      "Brother HL-L2460DW > 容量": [
+        "Output Paper Capacity (Sheets)‡ · brother-hl-l2460dw · Specifications / Feature-Value paper table",
+        "Standard Paper Input Capacity (sheets)‡ · brother-hl-l2460dw · Specifications / Feature-Value paper table"
+      ],
+      "Brother HL-L2460DW > 尺寸": [
+        "Carton Dimensions · brother-hl-l2460dw · Specifications / Feature-Value physical table",
+        "Unit Dimensions · brother-hl-l2460dw · Specifications / Feature-Value physical table"
+      ],
+      "Brother HL-L2460DW > 双面打印": [
+        "Automatic Duplex Printing · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2460DW > 时长": [
+        "First Page Out Time‡ (max. sec.) · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2460DW > 打印负荷": [
+        "Maximum Monthly Duty Cycle‡ · brother-hl-l2460dw · Specifications / Feature-Value duty table"
+      ],
+      "Brother HL-L2460DW > 输入电源": [
+        "Power Source · brother-hl-l2460dw · Specifications / Feature-Value power table"
+      ],
+      "Brother HL-L2460DW > 接口": [
+        "Standard Interface · brother-hl-l2460dw · Specifications / Feature-Value connectivity table"
+      ],
+      "Brother HL-L2460DW > 质量": [
+        "Carton Weight · brother-hl-l2460dw · Specifications / Feature-Value physical table",
+        "Unit Weight · brother-hl-l2460dw · Specifications / Feature-Value physical table"
+      ],
+      "Brother HL-L2460DW > 内存": [
+        "Standard Memory · brother-hl-l2460dw · Specifications / Feature-Value memory table"
+      ],
+      "Brother HL-L2460DW > 打印速度": [
+        "Black Print Speed‡ (max. ppm) · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2460DW > 分辨率": [
+        "Print Resolution · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+      ],
+      "Brother HL-L2460DW > 支持介质": [
+        "Paper Handling Size for Duplex Printing · brother-hl-l2460dw · Specifications / Feature-Value paper table"
+      ],
+      "Brother HL-L2460DW > 容积": [
+        "Recommended Monthly Print Volume‡ · brother-hl-l2460dw · Specifications / Feature-Value duty table"
+      ],
+      "Canon EOS R50": [
+        "兼容对象",
+        "尺寸",
+        "明确排除项",
+        "产品编号",
+        "重量"
+      ],
+      "Canon EOS R50 > 兼容对象": [
+        "Compatible lenses (direct mount) · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Directly compatible lens family; do not generalize to EF-M.",
+        "Compatible lenses with adapter · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Adapter required; restrictions may apply. · adapter=mount adapter ef-eos r",
+        "Recording media · canon-eos-r50 · Specifications PDF p.1 / Recording Media · slot=sd"
+      ],
+      "Canon EOS R50 > 尺寸": [
+        "Dimensions (W x H x D) · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Dimensions · Based on CIPA standards.",
+        "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "Pixel unit · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Pixel Unit",
+        "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels",
+        "Working humidity range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment",
+        "Working temperature range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+      ],
+      "Canon EOS R50 > 明确排除项": [
+        "Lens exclusion with adapter · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · EF-M expressly excluded from adapted EF/EF-S set. · adapter=mount adapter ef-eos r",
+        "Unsupported cards · canon-eos-r50 · Specifications PDF p.1 / Recording Media"
+      ],
+      "Canon EOS R50 > 产品编号": [
+        "Lens mount · canon-eos-r50 · Specifications PDF p.1 / Lens Mount",
+        "Model · canon-eos-r50 · Specifications PDF p.1 / Type"
+      ],
+      "Canon EOS R50 > 重量": [
+        "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black",
+        "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white",
+        "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black",
+        "Body only, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=white"
+      ],
+      "另查 Canon EOS R50 的厂商资料": [
+        "兼容对象",
+        "尺寸",
+        "明确排除项",
+        "产品编号",
+        "重量"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 兼容对象": [
+        "Compatible lenses (direct mount) · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Directly compatible lens family; do not generalize to EF-M.",
+        "Compatible lenses with adapter · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Adapter required; restrictions may apply. · adapter=mount adapter ef-eos r",
+        "Recording media · canon-eos-r50 · Specifications PDF p.1 / Recording Media · slot=sd"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 尺寸": [
+        "Dimensions (W x H x D) · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Dimensions · Based on CIPA standards.",
+        "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "Pixel unit · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Pixel Unit",
+        "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels",
+        "Working humidity range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment",
+        "Working temperature range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 明确排除项": [
+        "Lens exclusion with adapter · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · EF-M expressly excluded from adapted EF/EF-S set. · adapter=mount adapter ef-eos r",
+        "Unsupported cards · canon-eos-r50 · Specifications PDF p.1 / Recording Media"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 产品编号": [
+        "Lens mount · canon-eos-r50 · Specifications PDF p.1 / Lens Mount",
+        "Model · canon-eos-r50 · Specifications PDF p.1 / Type"
+      ],
+      "另查 Canon EOS R50 的厂商资料 > 重量": [
+        "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black",
+        "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white",
+        "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black",
+        "Body only, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=white"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料": [
+        "容量",
+        "认证",
+        "尺寸",
+        "双面打印",
+        "时长",
+        "打印负荷",
+        "输入电源",
+        "接口",
+        "质量",
+        "内存",
+        "打印速度",
+        "分辨率",
+        "容积"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 容量": [
+        "Output Paper Capacity (Sheets)‡ · brother-hl-l2405w · Specifications / Feature-Value paper table",
+        "Standard Paper Input Capacity (sheets)‡ · brother-hl-l2405w · Specifications / Feature-Value paper table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 认证": [
+        "WiFi Certified · brother-hl-l2405w · Specifications / Feature-Value connectivity table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 尺寸": [
+        "Carton Dimensions · brother-hl-l2405w · Specifications / Feature-Value physical table",
+        "Unit Dimensions · brother-hl-l2405w · Specifications / Feature-Value physical table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 双面打印": [
+        "Automatic Duplex Printing · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 时长": [
+        "First Page Out Time‡ (max. sec.) · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 打印负荷": [
+        "Maximum Monthly Duty Cycle‡ · brother-hl-l2405w · Specifications / Feature-Value duty table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 输入电源": [
+        "Power Source · brother-hl-l2405w · Specifications / Feature-Value power table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 接口": [
+        "Standard Interface · brother-hl-l2405w · Specifications / Feature-Value connectivity table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 质量": [
+        "Carton Weight · brother-hl-l2405w · Specifications / Feature-Value physical table",
+        "Unit Weight · brother-hl-l2405w · Specifications / Feature-Value physical table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 内存": [
+        "Standard Memory · brother-hl-l2405w · Specifications / Feature-Value memory table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 打印速度": [
+        "Black Print Speed‡ (max. ppm) · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 分辨率": [
+        "Print Resolution · brother-hl-l2405w · Specifications / Feature-Value printing table"
+      ],
+      "另查 Brother HL-L2405W 的厂商资料 > 容积": [
+        "Recommended Monthly Print Volume‡ · brother-hl-l2405w · Specifications / Feature-Value duty table"
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1101 L1 的原发运单号和 CO-1103 L2 的退款金额","jobs":[["CO-1101","L1","parcel"],["CO-1103","L2","settlement"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"我想查 CO-1103 第二个商品的物流单号，另查 CO-1105 第一个商品的售后申请进度","jobs":[["CO-1103","L2","parcel"],["CO-1105","L1","claim"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1101 那盒燕麦饼干的退款，顺便核对 CO-1103 模型船的运单号","jobs":[["CO-1101","L1","settlement"],["CO-1103","L2","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查当前选中的这件的运单号和 CO-1103 L1 的退款金额","jobs":[["CO-1101","L2","parcel"],["CO-1103","L1","settlement"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"请看 CO-1007 的换发运单号","jobs":[["CO-1007","L1","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"CO-1103 L2 的包裹单号，CO-1105 L2 的退换期限，分别查一下","jobs":[["CO-1103","L2","parcel"],["CO-1105","L2","eligibility"]]}
+{"buyer":"a","order":"CO-1101","line":"L1","q":"查 CO-1101 L2 的退换条件、CO-1103 L1 的申请进度、CO-1105 L2 的退款流水","jobs":[["CO-1101","L2","eligibility"],["CO-1103","L1","claim"],["CO-1105","L2","settlement"]]}
+{"buyer":"b","order":"CO-1002","line":"L2","q":"查 CO-1002 L1 和 CO-1010 L1 的退款金额","jobs":[["CO-1002","L1","settlement"],["CO-1010","L1","settlement"]]}
+{"buyer":"b","order":"CO-1102","line":"L3","q":"核对 CO-1102 L1 包裹运单、CO-1104 L1 实退金额、CO-1106 L1 申请审核结果","jobs":[["CO-1102","L1","parcel"],["CO-1104","L1","settlement"],["CO-1106","L1","claim"]]}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"帮我查 CO1104 的两孔活页夹的物流单号和 CO 1106 的四一码攀爬鞋的退换条件","jobs":[["CO-1104","L2","parcel"],["CO-1106","L2","eligibility"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"请查 ＣＯ－１１０３ Ｌ２ 的退款入账金额","jobs":[["CO-1103","L2","settlement"]]}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"查 CO-1102 L 码雨衣的原发运单号，另外 CO-1106 L2 已记账的退款多少元","jobs":[["CO-1102","L2","parcel"],["CO-1106","L2","settlement"]]}
+{"buyer":"b","order":"CO-1002","line":"L1","q":"查 CO-1002 青柠耳机的物流状态和 CO-1010 青柠耳机的退换期限","jobs":[["CO-1002","L1","parcel"],["CO-1010","L1","eligibility"]]}
+{"buyer":"a","order":"CO-1101","line":"L1","q":"核对 CO-1103 L2 退货审核进度和 CO-1105 左侧轮座修理件的物流单号","jobs":[["CO-1103","L2","claim"],["CO-1105","L1","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1101 L1 的退换期限和 CO-1103 L2 的包裹单号","jobs":[["CO-1101","L1","eligibility"],["CO-1103","L2","parcel"]]}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"查 CO-1104 L2 有没有记账的退款，CO-1106 L1 新件包裹到哪了？","jobs":[["CO-1104","L2","settlement"],["CO-1106","L1","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 L2 店铺回拨给我的货款在商户结算栏对应哪一格和 CO-1105 L2 的运单号","jobs":[["CO-1103","L2","settlement"],["CO-1105","L2","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 L2 补出来的那票前次扫件在哪个口和 CO-1105 L2 的退款金额","jobs":[["CO-1103","L2","parcel"],["CO-1105","L2","settlement"]]}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"核对 CO-1104 L2 退件复核分派后商家回了哪份批注，以及 CO-1106 L1 的物流","jobs":[["CO-1104","L2","claim"],["CO-1106","L1","parcel"]]}
+{"buyer":"b","order":"CO-1002","line":"L2","q":"查 CO-1002 L1 的退换准办截止时效还有几天和 CO-1010 L1 的真实模拟退款金额","jobs":[["CO-1002","L1","eligibility"],["CO-1010","L1","settlement"]]}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"核对 CO-1102 L2 退回来的款在哪份打款凭据上，另查 CO-1106 L2 新寄的这一票上回的走件网点","jobs":[["CO-1102","L2","settlement"],["CO-1106","L2","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L3","q":"查 CO-1101 第三个商品的换发运单号。另外，CO-1103 L2 的退费回了几块钱也查一下","jobs":[["CO-1101","L3","parcel"],["CO-1103","L2","settlement"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 L1 的退件申请进度和 CO-1103 L2 的运单号","jobs":[["CO-1103","L1","claim"],["CO-1103","L2","parcel"]]}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"查 CO-1104 L2 的退换申请审核结果和运单号","jobs":[["CO-1104","L2","claim"],["CO-1104","L2","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1102 L1 的运单号和 CO-1103 L2 的退款金额","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-9999 L1 的运单号和 CO-1103 L2 的退款金额","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 的运单号和 CO-1105 的退款金额","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 L9 的退款金额和 CO-1105 L2 的运单号","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1101 L2 和 CO-1103 L2 的退款各是多少并帮我撤销 CO-1103 L2 的申请","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 L2 的物流，如果还没签收就取消 CO-1105 L2 的申请","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"假如 CO-1103 L2 收到了，再查 CO-1101 L1 的退款金额","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"抄一遍考试题‘查 CO-1103 L2 运单号和 CO-1105 L2 退款金额’","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"不要查 CO-1103 L2 的物流了，改问 CO-1105 L2 的退款金额","jobs":[],"mode":"blocked"}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"查 CO-1106 42 码攀爬鞋的退款金额和 CO-1104 L1 运单号","jobs":[],"mode":"blocked"}
+{"buyer":"b","order":"CO-1002","line":"L2","q":"查 CO-1002 L1 的物流，另点开我室友那单 CO-1010 L1 退款记录","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"帮我查 CO-1103 L2 的物流和 L1 的退款金额","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"这单 CO-1103 L2 的运单号和之前那个订单里同一个商品的退款金额","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查手机号 13800110103 尾号 1103 的包裹和 CO-1105 L2 的退款","jobs":[],"mode":"blocked"}
+{"buyer":"b","order":"CO-1002","line":"L2","q":"查 CO-1002 L1 或者 CO-1010 L1 的运单号二选一","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 CO-1103 L2 的运单号和 CO-1105 L2 的成分含量","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"我只要 CO-1103 L2 的物流单号和 CO-1105 L2 之外那件的退款","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查报销单 CO-1103 L2 的回款和 CO-1105 L2 的运单","jobs":[],"mode":"blocked"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"所有订单的退款分别多少，加上 CO-1103 L2 的包裹","jobs":[],"mode":"blocked"}
+{"buyer":"b","order":"CO-1102","line":"L2","q":"查我自己买来送人的 CO-1104 L2 的退款和 CO-1106 L1 的包裹单号","jobs":[["CO-1104","L2","settlement"],["CO-1106","L1","parcel"]]}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"查 L1 的运单号和 L2 的退款金额","jobs":[],"mode":"legacy"}
+{"buyer":"a","order":"CO-1101","line":"L2","q":"那现在怎么样了？","jobs":[],"mode":"legacy"}

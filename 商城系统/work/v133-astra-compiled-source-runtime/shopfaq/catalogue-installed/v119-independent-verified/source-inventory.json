@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "haworth-fern-product-sheet": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "haworth",
+      "publisher_host": "www.haworth.com",
+      "source_url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "archive": "raw/haworth-fern-product-sheet.pdf",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "byte_count": 1888326,
+      "facts": [
+        {
+          "ref": "PUBLIC/fern-office-chair-overall_height",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.3 / Statement of Line / Office Chair with or without Arms / Overall height"
+        },
+        {
+          "ref": "PUBLIC/fern-office-chair-overall_depth",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.3 / Statement of Line / Office Chair with or without Arms / Overall depth"
+        },
+        {
+          "ref": "PUBLIC/fern-office-chair-overall_width",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.3 / Statement of Line / Office Chair with or without Arms / Overall width"
+        },
+        {
+          "ref": "PUBLIC/fern-office-chair-forward-tilt",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.2 / Details / Forward tilt"
+        },
+        {
+          "ref": "PUBLIC/fern-office-chair-tilt-mechanism",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.2 / Details / Synchronized tilt"
+        },
+        {
+          "ref": "PUBLIC/fern-office-chair-back-stop",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.2 / Details / Back stop"
+        },
+        {
+          "ref": "PUBLIC/fern-office-chair-lumbar-adjustment",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.2 / Details / Lumbar support"
+        },
+        {
+          "ref": "PUBLIC/fern-office-chair-arm-options",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.2 / Details / Arm options"
+        },
+        {
+          "ref": "PUBLIC/fern-office-chair-upholstery-options",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.2 / Details / Upholstery materials"
+        },
+        {
+          "ref": "PUBLIC/fern-office-chair-cleanability-options",
+          "product_id": "fern-office-chair",
+          "source_section": "PDF p.2 / Details / Cleanability options"
+        }
+      ]
+    },
+    "humanscale-freedom-brochure": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "humanscale",
+      "publisher_host": "www.humanscale.com",
+      "source_url": "https://www.humanscale.com/userfiles/file/Hs_freedom-task-and-headrest_brochure_international-english.pdf",
+      "archive": "raw/humanscale-freedom-brochure.pdf",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "byte_count": 1726049,
+      "facts": [
+        {
+          "ref": "PUBLIC/freedom-task-overall_width",
+          "product_id": "freedom-task",
+          "source_section": "PDF p.3 / Standard Freedom Task / Dimensions width"
+        },
+        {
+          "ref": "PUBLIC/freedom-task-overall_depth",
+          "product_id": "freedom-task",
+          "source_section": "PDF p.3 / Standard Freedom Task / Dimensions depth"
+        },
+        {
+          "ref": "PUBLIC/freedom-task-overall_height",
+          "product_id": "freedom-task",
+          "source_section": "PDF p.3 / Standard Freedom Task / Dimensions height"
+        },
+        {
+          "ref": "PUBLIC/freedom-task-product_weight",
+          "product_id": "freedom-task",
+          "source_section": "PDF p.3 / Standard Freedom Task / Weight"
+        },
+        {
+          "ref": "PUBLIC/freedom-headrest-overall_width",
+          "product_id": "freedom-headrest",
+          "source_section": "PDF p.3 / Standard Freedom Headrest / Dimensions width"
+        },
+        {
+          "ref": "PUBLIC/freedom-headrest-overall_depth",
+          "product_id": "freedom-headrest",
+          "source_section": "PDF p.3 / Standard Freedom Headrest / Dimensions depth"
+        },
+        {
+          "ref": "PUBLIC/freedom-headrest-overall_height",
+          "product_id": "freedom-headrest",
+          "source_section": "PDF p.3 / Standard Freedom Headrest / Dimensions height"
+        },
+        {
+          "ref": "PUBLIC/freedom-headrest-product_weight",
+          "product_id": "freedom-headrest",
+          "source_section": "PDF p.3 / Standard Freedom Headrest / Weight"
+        },
+        {
+          "ref": "PUBLIC/freedom-task-recline_range",
+          "product_id": "freedom-task",
+          "source_section": "PDF p.3 / Standard Freedom Task / recline movement"
+        },
+        {
+          "ref": "PUBLIC/freedom-task-back_tilt",
+          "product_id": "freedom-task",
+          "source_section": "PDF p.3 / Standard Freedom Task / back tilt"
+        },
+        {
+          "ref": "PUBLIC/freedom-task-arm_vertical_adjustment",
+          "product_id": "freedom-task",
+          "source_section": "PDF p.3 / Standard Freedom Task / arm adjustment"
+        },
+        {
+          "ref": "PUBLIC/freedom-task-arm_length",
+          "product_id": "freedom-task",
+          "source_section": "PDF p.3 / Standard Freedom Task / arm length"
+        },
+        {
+          "ref": "PUBLIC/freedom-task-arm_spacing",
+          "product_id": "freedom-task",
+          "source_section": "PDF p.3 / Standard Freedom Task / arm spacing"
+        },
+        {
+          "ref": "PUBLIC/freedom-headrest-headrest_vertical_adjustment",
+          "product_id": "freedom-headrest",
+          "source_section": "PDF p.3 / Standard Freedom Headrest / dynamic headrest"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# group	order	line	mode	question	field	object aliases	required fact tokens
+packaging	CO-1101	L1	fact	我把脆饼外壳拆开，请数一整个零售盒里分装了几袋饼。	每盒独立袋数	分装袋|小袋|袋饼	6袋
+packaging	CO-1103	L1	fact	给小朋友分工具，筛具合在一个盒子卖的这一份，件数能帮我查下吗？	每盒筛具数	筛具|工具	5件
+packaging	CO-1105	L1	fact	修理件是整套到手的，我问它里头固定用螺栓到底给了几枚。	每套螺栓数	固定用螺栓|螺栓	4件
+packaging	CO-1101	L2	included_missing	搬动晾衣架时能防刮的地板护贴，出厂已经随货放进包装了吗？	-	地板护贴|护贴
+packaging	CO-1103	L2	count_missing	这套船的出厂盒内如果把定位贴纸单拿出来数，总共几张？	-	定位贴纸|贴纸
+packaging	CO-1105	L3	included_missing	我说的是另备用的背扣，挂盘的盒内有没有这样一个备用扣？	-	备用的背扣|备用背扣|备用扣
+capacity	CO-1105	L2	fact	上面漏下去的细砂留在底下的接砂槽，那格盛满能装多少升？	下盘容量	接砂槽|底盘|下盘	3L
+capacity	CO-1101	L2	capacity_missing	展开后的晾衣架上一根根杆都用上，能同时挂下几条浴巾？	-	浴巾
+capacity	CO-1105	L3	capacity_missing	从开口往里放，只算托盘里实际可装物的空间，大约是多少毫升的容积？	-	托盘|盘内|盘里
+required	CO-1103	L2	fact	模型船想把灯光和声音一同开起来，需要先准备多少节哪一号的干电池？	电池规格	干电池|电池	两节七号电池
+required	CO-1105	L1	required_missing	准备把轮座装好，用来锁紧的防松螺母要备齐几个才够？	-	防松螺母|螺母
+required	CO-1104	L2	required_missing	夹具想固定在工作台，我要提前准备几枚沉头螺钉才能安装？	-	沉头螺钉|螺钉
+service	CO-1101	L3	fact	我订了几件雨衣？问的是这条交易里拍过的件数。	已购数量	雨衣	1件
+service	CO-1103	L1	fact	我这笔单子里究竟买了多少盒筛沙工具？	已购数量	筛沙工具|筛具	2盒
+service	CO-1103	L2	intent	请看当前所选商品行上记账退款有没有流水。	@settlement	退款
+service	CO-1105	L2	intent	核对这行的发货运单记录。	@parcel	运单
+catalogue	CO-1102	L3	fact	就这瓶密封的豆饮，品牌包装上写的是冷藏还是放冷冻层？	标签保存条件	豆饮	冷藏保存
+catalogue	CO-1106	L2	fact	拿尺子从脚跟量到鞋尖，不看鞋子内部，只要最外面鞋底的全长。	外底总长	鞋底	271毫米
+catalogue	CO-1102	L2	size_missing	我选的 L 码雨衣，成衣腋下绕衣服一整圈的尺寸能查吗？	-	胸围|腋下|衣服一整圈
+substitution	CO-1103	L2	compatibility_missing	模型船的电池想换成镍氢充电款，支持用它来代替普通的干电池吗？	-	镍氢充电款|镍氢充电|镍氢
+substitution	CO-1105	L1	compatibility_missing	这次买的是左边的轮座，我能把它临时拿去顶替右边轮座吗？	-	右边轮座|右边|右侧
+substitution	CO-1104	L2	compatibility_missing	我手上的纸是 B5 的活页替芯，这个夹具有公开写过也支持 B5 吗？	-	B5

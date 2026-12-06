@@ -1,0 +1,41 @@
+# group	order	line	question	field	required text tokens
+paraphrase	CO-1101	L1	这款饼干是拿哪些东西做出来的？	标签配料	燕麦粉|黄油
+paraphrase	CO-1101	L1	小孩对乳制品敏感，外盒是怎么标明致敏成分的？	标签过敏原	含乳|麸质
+paraphrase	CO-1101	L1	撕开外盒能分出几份单独密封的小包？	每盒独立袋数	6袋
+paraphrase	CO-1101	L2	把两边收拢靠墙，会往外凸出多少？	折叠外厚	78毫米
+paraphrase	CO-1101	L2	竖着收起来从地面量到最上端有多长？	折叠总高	111厘米
+paraphrase	CO-1101	L2	展开后每一边实际能挂衣架的杆段有多长？	单翼杆有效长	54厘米
+paraphrase	CO-1101	L3	这件从背面中间领口量到下摆有多长？	衣身后中长	62厘米
+paraphrase	CO-1101	L3	衣服腋下那一圈量出来是多大？	成衣胸围	92厘米
+paraphrase	CO-1101	L3	穿的时候要从头上套，还是把前边打开扣起来？	穿戴方式	前开襟按扣
+paraphrase	CO-1103	L1	孩子刚过六周岁，外盒标注的适龄门槛是什么？	标签适用年龄	六岁以上
+paraphrase	CO-1103	L1	包装有提醒里面有容易被娃误吞的小东西吗？	小零件警示	内含小零件
+paraphrase	CO-1103	L1	一份基础工具盒拆开总共有几样工具？	每盒筛具数	5件
+paraphrase	CO-1103	L2	模型船灯和声音靠哪一型号的干电池供电、要放多少颗？	电池规格	两节七号电池
+paraphrase	CO-1103	L2	船的部件靠什么办法固定在一起，是胶水还是扣上？	玩具连接类型	卡扣拼接
+paraphrase	CO-1103	L2	船壳横向从左沿到右沿实际有多少厘米？	船体外宽	18厘米
+paraphrase	CO-1105	L1	安装板上两个螺孔的中心相隔是多少？	底板孔中心距	39毫米
+paraphrase	CO-1105	L1	轮缘从一边跨到对面绕轴量有多少毫米？	轮子总直径	60毫米
+paraphrase	CO-1105	L1	一份修理件配着几枚固定用螺栓？	每套螺栓数	4件
+paraphrase	CO-1105	L2	猫实际能踩到的上面那层网格横着能占多大？	上网有效宽	28厘米
+paraphrase	CO-1105	L2	连同两边外框算进去，踏板一共宽几厘米？	整板外宽	34厘米
+paraphrase	CO-1105	L2	下面收集漏砂的那层最多能装多少升？	下盘容量	3L
+paraphrase	CO-1105	L3	放杂物的容器主要是用什么东西做的？	标示主体材质	增韧塑料
+paraphrase	CO-1105	L3	只看容器里面，竖着放东西的净高度有多少？	盘内可用深	95毫米
+paraphrase	CO-1105	L3	把上面挂钩也算上，从头到最下面有多长？	挂扣到盘底总长	280毫米
+unsupported	CO-1101	L1	这款产品外盒每百克钠写的是多少毫克？	-
+unsupported	CO-1101	L2	这个架子四角同时压着多重会撑不住？	-
+unsupported	CO-1101	L3	这款雨衣给出了多少毫米水柱的耐雨等级？	-
+unsupported	CO-1103	L1	这款产品能否确认筛孔最大直径？	-
+unsupported	CO-1103	L1	这个盒子里面每个筛具本体是什么材质？	-
+unsupported	CO-1103	L2	这条船从船头到船尾外面有多长？	-
+unsupported	CO-1103	L2	这款声光船的电池随盒附带吗？	-
+unsupported	CO-1105	L1	装这款螺栓要用多大扭矩？	-
+unsupported	CO-1105	L2	这块踏板的上层网格孔径多少毫米？	-
+unsupported	CO-1105	L3	这款挂盘能放下多重的水瓶？	-
+control	CO-1101	L1	标签配料	标签配料	燕麦粉|黄油
+control	CO-1101	L3	一件多少钱买的？	实付单价	¥65.00
+control	CO-1103	L1	我下单了多少盒这种？	已购数量	2盒
+control	CO-1103	L2	这东西是干嘛用的？	商品用途	拼装|声光
+control	CO-1105	L1	每套螺栓数	每套螺栓数	4件
+control	CO-1105	L2	一件多少钱？	实付单价	¥46.90

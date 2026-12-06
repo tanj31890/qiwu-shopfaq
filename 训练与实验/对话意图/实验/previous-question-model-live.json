@@ -1,0 +1,62 @@
+{
+  "retained_raw": "第四个问题是什么",
+  "answers": [
+    {
+      "question": "上个问题是什么",
+      "reply": {
+        "text": "你当时的原话是「第四个问题是什么」。",
+        "method": "model",
+        "source": "本商品咨询记录",
+        "context_question": "你知道什么"
+      }
+    },
+    {
+      "question": "我刚才是怎么问你的",
+      "reply": {
+        "text": "你当时的原话是「第四个问题是什么」。",
+        "method": "model",
+        "source": "本商品咨询记录",
+        "context_question": "你知道什么"
+      }
+    },
+    {
+      "question": "复述一下我前面紧挨着那句",
+      "reply": {
+        "text": "你当时的原话是「第四个问题是什么」。",
+        "method": "model",
+        "source": "本商品咨询记录",
+        "context_question": "你知道什么"
+      }
+    },
+    {
+      "question": "挨着这句前头我打的那句话，能给我照念吗？",
+      "reply": {
+        "text": "你当时的原话是「第四个问题是什么」。",
+        "method": "model",
+        "source": "本商品咨询记录",
+        "context_question": "你知道什么"
+      }
+    },
+    {
+      "question": "把我上一条输入逐字念出来",
+      "reply": {
+        "text": "你当时的原话是「第四个问题是什么」。",
+        "method": "model",
+        "source": "本商品咨询记录",
+        "context_question": "你知道什么"
+      }
+    }
+  ],
+  "business_answer": {
+    "text": "关于「Nivél 可调高度无线台灯」，灯罩饰面为 陶土色。",
+    "parts": [
+      {
+        "text": "关于「Nivél 可调高度无线台灯」，灯罩饰面为 陶土色。",
+        "method": "facts",
+        "source": "商城订单成交记录"
+      }
+    ],
+    "context_question": "上个问题先放着，这灯的灯罩什么颜色？",
+    "source": "商城订单成交记录"
+  }
+}

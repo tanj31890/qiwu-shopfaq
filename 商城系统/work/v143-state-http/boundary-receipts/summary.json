@@ -1,0 +1,352 @@
+{
+  "http": 20,
+  "passed": 20,
+  "public_model_calls": 8,
+  "private_content_forwarded": 0,
+  "cases": [
+    {
+      "route": "/api/chat",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网兜能放水壶吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [
+        "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets"
+      ],
+      "source_verified": true,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 1
+    },
+    {
+      "route": "/api/chat",
+      "mode": "different_field",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网兜能放水壶吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 1
+    },
+    {
+      "route": "/api/chat",
+      "mode": "empty",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网兜能放水壶吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 1
+    },
+    {
+      "route": "/api/chat",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "我这一单实际附了哪些配件？按原厂规格，侧面网兜能放水壶吗？"
+      ],
+      "parts": 2,
+      "refs": [
+        "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets"
+      ],
+      "source_verified": true,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 1
+    },
+    {
+      "route": "/api/chat",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "我这笔订单实际装了哪些附件，麻烦核对一下？"
+      ],
+      "parts": 1,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "order_id"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/chat",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "我那只实际装的是哪种配件，能按订单确认吗？"
+      ],
+      "parts": 1,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/chat",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网袋是玻璃的吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/chat",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，内套能放15英寸笔记本吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/chat",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网袋是否附送水壶？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/chat",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，我不确定型号。",
+        "按原厂规格，侧面网兜能放水壶吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网兜能放水壶吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [
+        "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets"
+      ],
+      "source_verified": true,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 1
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "different_field",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网兜能放水壶吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 1
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "empty",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网兜能放水壶吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 1
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "我这一单实际附了哪些配件？按原厂规格，侧面网兜能放水壶吗？"
+      ],
+      "parts": 2,
+      "refs": [
+        "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets"
+      ],
+      "source_verified": true,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 1
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "我这笔订单实际装了哪些附件，麻烦核对一下？"
+      ],
+      "parts": 1,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "order_id"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "我那只实际装的是哪种配件，能按订单确认吗？"
+      ],
+      "parts": 1,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网袋是玻璃的吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，内套能放15英寸笔记本吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，快递已经到了。",
+        "按原厂规格，侧面网袋是否附送水壶？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    },
+    {
+      "route": "/api/commerce/knowledge",
+      "mode": "correct",
+      "turns": [
+        "我购买的是 Osprey Daylite Plus 20L，我不确定型号。",
+        "按原厂规格，侧面网兜能放水壶吗？我这一单实际附了哪些配件？"
+      ],
+      "parts": 2,
+      "refs": [],
+      "source_verified": false,
+      "private_missing": [
+        "authorization",
+        "order_id",
+        "order_line"
+      ],
+      "public_model_calls": 0
+    }
+  ]
+}

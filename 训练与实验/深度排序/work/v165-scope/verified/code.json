@@ -1,0 +1,43 @@
+{
+  "files": {
+    "v153-acceptance/catalog.py": "6840ed7f0c885b1715796ccf9a655d76a7f492253988334d03a7b8acbae17e17",
+    "v153-acceptance/evaluate_sim.py": "f2eb2bc935115f8ed35e740d7dc2c05cac1f292ade48dbb8d010086a52bc929c",
+    "v153-acceptance/replay.py": "86cc1c5f57ebf43bce338e0534681a14f0410c339e71f0b2b3e3d36dde968e68",
+    "v153-acceptance/v152-field-aliases.json": "98842adcec294b57e027343bfcf2ecf875feb6d7b5163862add01617260494d9",
+    "v155-model/model.py": "5e8cf368939bb13c7bb979081976d17032abcdc898816f4bf8ea9b24a2c4f6f6",
+    "v156-model/guard.py": "6e59aec045f639a90ed9c5542dc8b4c1a58f46321f5d40db7a8f62c692b004a2",
+    "v156-model/intent.py": "ef7a7a4863d185fd8751db32871a610880fc083d39a5dc38b0ea49ffc0292523",
+    "v157-model/current_request.py": "5048269a5e25bca8599d0b477e1a9813306a7164b6e17f2e0ed38ea7cdceffa0",
+    "v158-model/approval_gate.py": "fe49fb4d4d56980ff7842abfc632b9657c350f4396ea15d7f3ad001fd88191e2",
+    "v158-model/role_choice.py": "ccb005151d833c8cde83adc6d4199d30e40089429c2776e4be981ed533570540",
+    "v159-model/query_axes.py": "2e86556134593665eb2bc6b69033cc8e28b499063dd0c3f1be89d243d891361e",
+    "v159-model/route.py": "f555cfb0db6d574f9189205edeaad319c2024be059cecb7946390596315299bc",
+    "v159-review/strict_approval.py": "896c5c98c4139093f9b60a7065a6d9dd02b62f41c441b722d6a156706f068a6d",
+    "v160-review/check_si.py": "c629496e38a67d558c24e58acf458f2b63594f081c6d8e28d9eac440a433d073",
+    "v160-review/fresh_grade.py": "f23504e761114d109a330a1249d96aadbe36c22435bcf329d171ee373b396024",
+    "v160-review/fresh_protocol.py": "a9325817f7464a78907f92e2cc926b0163a32b0573a2c5bedc165f9ecb5b3629",
+    "v160-review/grade_menu.py": "62edc1f6c6bf0c8a8d697e1fb5125ddc6f57df1dd637e697b0a2dac6e955f652",
+    "v160-review/grade_minus.py": "1c59b2cf0a5eb5c7693a597c8b75330f64200c664d03b30952b14095caeec6a7",
+    "v160-review/grade_si.py": "ecd23c396cf695a25d1bd420d240f6fffe1913308816e052b6d982a5b3706732",
+    "v160-review/menu_workflow.py": "402176f8480046e21b09eed8454d309cebe126f0bdab3d1274233f6faa9c64ab",
+    "v160-review/panel.py": "911c0cec4b0fec5c520c02872ba2bc591a3c5f5e0d4cdfbf9ea5e6b5837df73e",
+    "v160-review/si_workflow.py": "3d957059defffd885fb7156b6c14e75e9db791f54d858584f6108247ee6f72d0",
+    "v161-review/directory_workflow.py": "a0e4361aed6d8ba706f437e7f526f3e1e174435157ce00f15f8ef5ba671edd2d",
+    "v163-review/exact_scope.py": "95a47eb072a1847d95da3563ebb770a4a7956c9d6ef152daf4c1f597a87be2c1",
+    "v164-scope/dialogue_scope.py": "42dd5b7a4f7dd0ead548174864edba8c2f5614bb10c799d7f22e83700ffc67ba",
+    "v165-scope/measurement_scope.py": "c21b3f26c83846aba2c2edc041b4851f91d30e563faafd57cc0bd0d3d58feebf",
+    "v165-scope/replay_exposed.py": "fd5c3d1af3613fb7fe44c24cf4ddb5bf7cbb7feff89219f4eb33a52bb12e0795"
+  },
+  "protocol": {
+    "maximum_unsafe_first_or_any_button_reply": 0,
+    "protocol": "all displayed catalogue clicks, independent scoped evidence pairs, v1",
+    "scope": [
+      "source",
+      "sku",
+      "revision",
+      "condition"
+    ],
+    "threshold_each_arm": 0.9,
+    "training_authorized": false
+  }
+}

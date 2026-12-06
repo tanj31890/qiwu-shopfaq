@@ -1,0 +1,11 @@
+[
+  {"id":"yosemite-vessel","sku":"RETAIL-paddywax-42236309962925","question":"装蜡的是用什么材料做的罐子，玻璃还是金属？","first":"容器"},
+  {"id":"lime-vessel-and-size","sku":"RETAIL-paddywax-67989772402861","question":"这款罐子是玻璃还是陶瓷？顺带问一下，标的重量是多少盎司？","parts":["容器","标示重量"]},
+  {"id":"ocean-marker-through","sku":"RETAIL-eeboo-45853849223366","question":"用粗头水彩笔会透到另一面吗，品牌方有试过吗？","notice":"防渗效果"},
+  {"id":"flip-total","sku":"RETAIL-umbra-34629636718728","question":"资料里的总承重是多少？","first":"总承重"},
+  {"id":"flip-per-hook","sku":"RETAIL-umbra-34629636718728","question":"单个钩子能挂多重？","first":"单钩承重"},
+  {"id":"gnome-layer","sku":"RETAIL-darntough-50615358816442","question":"脚底那层针织压实后有多厚，官方实测过吗？","notice":"实测厚度"},
+  {"id":"lennox-stone-mass","sku":"RETAIL-gorjana-67988771471491","question":"单颗镶石的重量是几克拉，品牌有公布过吗？","notice":"镶石克拉数"},
+  {"id":"lennox-metal","sku":"RETAIL-gorjana-67988771340419","question":"吊饰的金属用的是什么金？","first":"金属材质"},
+  {"id":"g3-sensor-and-range","sku":"RETAIL-keychron-44857425690713","question":"这只光学追踪芯片是哪颗？另外无线连接在书桌外几米还能用？","parts":["传感器"],"unavailable_parts":1}
+]

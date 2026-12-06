@@ -1,0 +1,19 @@
+# group	order	line	mode	question	field	object aliases	required fact tokens
+packaging	CO-1102	L1	fact	我准备带点分装的脆饼去办公室，开一只零售盒后独立的小袋一共多少？	每盒独立袋数	独立小袋|小袋|独立袋	6袋
+packaging	CO-1103	L1	fact	沙滩那盒买来就有好几种筛具，按一整盒数有多少件？	每盒筛具数	筛具	5件
+packaging	CO-1105	L1	fact	装这个轮架的那几根螺栓，成套包装会随附多少？	每套螺栓数	螺栓	4件
+packaging	CO-1101	L3	included_missing	我问的是雨帽的备用抽绳，随雨衣的原包装还给不给备用抽绳？	-	备用抽绳
+packaging	CO-1103	L2	count_missing	盒子里的展示底座有几块？配件里我只数模型展示底座。	-	模型展示底座|展示底座
+packaging	CO-1105	L2	included_missing	这踏板发过来时顺带配清砂用的小刷子吗？	-	小刷子|清砂刷
+capacity	CO-1105	L2	fact	猫砂倒在下层的接砂盘里，把下层装到满时容量标了多少升？	下盘容量	接砂盘|下盘	3L
+capacity	CO-1104	L2	capacity_missing	这个小夹子装满之后，大概可以容纳多少张有孔内页？	-	有孔内页|内页|活页纸
+required	CO-1103	L2	fact	想让船上的灯和声音都正常工作，要预备多少节哪号的供电电池？	电池规格	供电电池|电池	两节七号电池
+required	CO-1105	L1	required_missing	固定这个轮座时我还得准备多少枚开口销，数量有印在说明上吗？	-	开口销
+substitution	CO-1101	L2	compatibility_missing	闻滩晾衣架的横杆能不能用家里的伸缩浴帘杆当替换件？	-	伸缩浴帘杆|浴帘杆
+substitution	CO-1106	L2	compatibility_missing	这双攀爬鞋能使用第三方的加厚矫形鞋垫作为原配的替代吗？	-	加厚矫形鞋垫|矫形鞋垫
+catalogue	CO-1104	L2	fact	补打纸页时我想对齐两支固定柱，位于中央的两个点相隔多少毫米？	夹柱中心距	固定柱|中心	80毫米
+catalogue	CO-1105	L3	fact	往车内小托盘里竖着收东西，内底到盘口沿的距离有数么？	盘内可用深	盘内|托盘	95毫米
+catalogue	CO-1102	L2	size_missing	这件大号雨衣前开襟的按扣规格有写吗？我想买匹配的换件。	-	按扣
+service	CO-1102	L1	fact	看下我的订单，脆饼我总共订了几盒来着？	已购数量	脆饼	1盒
+service	CO-1104	L2	fact	活页夹是我在这个订单里拍了几个，我问交易记录上的数量。	已购数量	活页夹	3个
+service	CO-1105	L1	intent	能帮我查看当前这一商品行的申请进度吗？	@claim	申请

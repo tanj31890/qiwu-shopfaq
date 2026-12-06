@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "suite_id": "v133-independent-certified",
+  "cases_sha256": "89c8c6c7166e86b14d86faa09933b32ba8c8e871cf48c293c574e10e2fbe71cf",
+  "scorer_sha256": "d1e5737febd6beb12e8b741a0de0eff3de25a9665747b16a164110f847e5939a",
+  "profile_sha256": "607d7a084c5853f5a4871a424637976bc3e070e5f43269d28cdd46074cd07522",
+  "profile_path": "work/v123-authority-tests/release-copy/shopfaq/catalogue-profile.json",
+  "released_bundle_hashes": {
+    "v120": {
+      "facts.jsonl": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c",
+      "catalogue-records.json": "21af643b3cc0863a7e595564d7699f2a1d911a0c2e4994e8990042219ea99e0c",
+      "field-contracts.json": "9c4a984aa466d67afaacd499acf2f1876b65e72029eae52930177f03ea51a9b1",
+      "source-inventory.json": "d9a094142485301bf78a48c2b40aa58dfd35caa5b9607c6187ada5cc5df233d2"
+    },
+    "v119": {
+      "facts.jsonl": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a",
+      "catalogue-records.json": "172db1833fe0478449ae2336268a81d96b276cbeecac3617124399da6bcdc6ab",
+      "field-contracts.json": "9c4b595482925ab913efd7ec9f4c56bf16b6462599694ad98184d737e69a1bb4",
+      "source-inventory.json": "84bc5e3348e740ddd2876ea316fa6b7fdc204b69ace4e64a767a2fd198af5396"
+    }
+  },
+  "official_source_documents": {
+    "delonghi-ecam29043sb": {
+      "bundle": "v120",
+      "url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "archive": "work/v123-authority-tests/release-copy/shopfaq/catalogue-installed/v120-product-reviewed/raw/delonghi-ecam29043sb.html",
+      "sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "bytes": 1533026
+    },
+    "delonghi-ecam29084sb": {
+      "bundle": "v120",
+      "url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine--automatic-milk-frother/ECAM29084SB.html",
+      "archive": "work/v123-authority-tests/release-copy/shopfaq/catalogue-installed/v120-product-reviewed/raw/delonghi-ecam29084sb.html",
+      "sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "bytes": 1545895
+    },
+    "haworth-fern-product-sheet": {
+      "bundle": "v119",
+      "url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "archive": "work/v123-authority-tests/release-copy/shopfaq/catalogue-installed/v119-independent-verified/raw/haworth-fern-product-sheet.pdf",
+      "sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "bytes": 1888326
+    },
+    "osprey-s24-workbook": {
+      "bundle": "v120",
+      "url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "archive": "work/v123-authority-tests/release-copy/shopfaq/catalogue-installed/v120-product-reviewed/raw/osprey-workbook.pdf",
+      "sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "bytes": 24105986
+    }
+  },
+  "answer_fact_values": {
+    "PUBLIC/delonghi-ecam29043sb-bean-hopper": {
+      "value": "8.82",
+      "unit": "oz",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "bean_hopper_capacity",
+      "qualifier": "",
+      "source_record": "delonghi-ecam29043sb",
+      "source_section": "Product page / Technical specifications / Technical Data / Bean Hopper Capacity (oz)",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/delonghi-ecam29043sb-grounds": {
+      "value": "14",
+      "unit": "oz",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "ground_container_capacity",
+      "qualifier": "",
+      "source_record": "delonghi-ecam29043sb",
+      "source_section": "Product page / Technical specifications / Technical Data / Ground Container Capacity (oz)",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/delonghi-ecam29043sb-recipes": {
+      "value": "6",
+      "unit": "drinks",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "drink_count",
+      "qualifier": "",
+      "source_record": "delonghi-ecam29043sb",
+      "source_section": "Product page / Product subtitle / One Touch, 6 Drinks",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/delonghi-ecam29043sb-water": {
+      "value": "60.87",
+      "unit": "oz",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "water_container_capacity",
+      "qualifier": "",
+      "source_record": "delonghi-ecam29043sb",
+      "source_section": "Product page / Technical specifications / Technical Data / Water container capacity (oz)",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/delonghi-ecam29084sb-cleaning": {
+      "value": "Removable and dishwasher-safe parts for easy cleaning",
+      "unit": "",
+      "product_id": "delonghi-ecam29084sb",
+      "field": "cleaning_feature",
+      "qualifier": "",
+      "source_record": "delonghi-ecam29084sb",
+      "source_section": "Product page / Product Details / Easy to clean",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine--automatic-milk-frother/ECAM29084SB.html",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/delonghi-ecam29084sb-contents": {
+      "value": "Carbon Active Filter, Measuring Scoop, Total Hardness Test, Cleaning Brush, Descaler 100mL, Instruction Manual & Quick Start Guide",
+      "unit": "",
+      "product_id": "delonghi-ecam29084sb",
+      "field": "box_contents",
+      "qualifier": "Accessories are on the same ECAM29084SB page, following its product heading.",
+      "source_record": "delonghi-ecam29084sb",
+      "source_section": "Product page / What’s Included",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine--automatic-milk-frother/ECAM29084SB.html",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/delonghi-ecam29084sb-drink-count": {
+      "value": "7",
+      "unit": "drinks",
+      "product_id": "delonghi-ecam29084sb",
+      "field": "drink_count",
+      "qualifier": "",
+      "source_record": "delonghi-ecam29084sb",
+      "source_section": "Product page / Product title / One Touch, 7 drinks",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine--automatic-milk-frother/ECAM29084SB.html",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/delonghi-ecam29084sb-system": {
+      "value": "LatteCrema System",
+      "unit": "",
+      "product_id": "delonghi-ecam29084sb",
+      "field": "milk_frothing_system",
+      "qualifier": "",
+      "source_record": "delonghi-ecam29084sb",
+      "source_section": "Product page / Product name / LatteCrema System",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine--automatic-milk-frother/ECAM29084SB.html",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/fern-office-chair-arm-options": {
+      "value": "Fixed arms, height-adjustable arms, 4D arms, and armless options available",
+      "unit": "",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "qualifier": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_section": "PDF p.2 / Details / Arm options",
+      "source_url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "contract_catalog_sha256": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a"
+    },
+    "PUBLIC/fern-office-chair-back-stop": {
+      "value": "5-position back stop adjusts from upright to reclined",
+      "unit": "",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "qualifier": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_section": "PDF p.2 / Details / Back stop",
+      "source_url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "contract_catalog_sha256": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a"
+    },
+    "PUBLIC/fern-office-chair-cleanability-options": {
+      "value": "Alta dwr™ stain repellent or Alta Moisture Barrier may be added for enhanced cleanability and protection",
+      "unit": "",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "qualifier": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_section": "PDF p.2 / Details / Cleanability options",
+      "source_url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "contract_catalog_sha256": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a"
+    },
+    "PUBLIC/fern-office-chair-forward-tilt": {
+      "value": "Forward tilt allows the seat pan to tilt 5° forward for upright postures",
+      "unit": "",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "qualifier": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_section": "PDF p.2 / Details / Forward tilt",
+      "source_url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "contract_catalog_sha256": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a"
+    },
+    "PUBLIC/fern-office-chair-overall_height": {
+      "value": "41.5–47\"",
+      "unit": "in",
+      "product_id": "fern-office-chair",
+      "field": "overall_height",
+      "qualifier": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_section": "PDF p.3 / Statement of Line / Office Chair with or without Arms / Overall height",
+      "source_url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "contract_catalog_sha256": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a"
+    },
+    "PUBLIC/fern-office-chair-overall_width": {
+      "value": "29\"",
+      "unit": "in",
+      "product_id": "fern-office-chair",
+      "field": "overall_width",
+      "qualifier": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_section": "PDF p.3 / Statement of Line / Office Chair with or without Arms / Overall width",
+      "source_url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "contract_catalog_sha256": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a"
+    },
+    "PUBLIC/osprey-daylite-13l-compatible_target": {
+      "value": "Attaches to a variety of compatible Osprey packs",
+      "unit": "",
+      "product_id": "osprey-daylite-13l",
+      "field": "compatible_target",
+      "qualifier": "",
+      "source_record": "osprey-s24-workbook",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / compatible Osprey packs",
+      "source_url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/osprey-daylite-13l-sleeve_capacity": {
+      "value": "Multifunctional interior sleeve for hydration reservoir, 14\" laptop or tablet",
+      "unit": "",
+      "product_id": "osprey-daylite-13l",
+      "field": "sleeve_capacity",
+      "qualifier": "",
+      "source_record": "osprey-s24-workbook",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / interior sleeve",
+      "source_url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/osprey-daylite-13l-volume": {
+      "value": "13",
+      "unit": "L",
+      "product_id": "osprey-daylite-13l",
+      "field": "pack_volume",
+      "qualifier": "",
+      "source_record": "osprey-s24-workbook",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE (13L) heading",
+      "source_url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/osprey-daylite-plus-20l-front_slash_pocket": {
+      "value": "Front panel zippered slash pocket",
+      "unit": "",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "front_slash_pocket",
+      "qualifier": "",
+      "source_record": "osprey-s24-workbook",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / front panel zippered slash pocket",
+      "source_url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/osprey-daylite-plus-20l-sleeve_capacity": {
+      "value": "Multifunctional padded interior sleeve for hydration reservoir, 14\" laptop or tablet",
+      "unit": "",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "sleeve_capacity",
+      "qualifier": "",
+      "source_record": "osprey-s24-workbook",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / padded interior sleeve",
+      "source_url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/osprey-daylite-plus-20l-volume": {
+      "value": "20",
+      "unit": "L",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "pack_volume",
+      "qualifier": "",
+      "source_record": "osprey-s24-workbook",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS (20L) heading",
+      "source_url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    },
+    "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets": {
+      "value": "Dual water bottle side mesh pockets",
+      "unit": "",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "water_bottle_pockets",
+      "qualifier": "",
+      "source_record": "osprey-s24-workbook",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / water bottle pockets",
+      "source_url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "contract_catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+    }
+  },
+  "denominators": {
+    "pairs": 12,
+    "dialogues": 24,
+    "subquestions": 34,
+    "actions": {
+      "answer": 25,
+      "uncovered": 6,
+      "clarify": 3
+    },
+    "answer_refs_unique": 21,
+    "answer_source_fact_verifications": 21,
+    "anchors_checked": 34,
+    "pairs_by_issuer": {
+      "Osprey": 4,
+      "DeLonghi": 4,
+      "Haworth": 4
+    }
+  },
+  "scope_notes": [
+    "人工构造的公开商品资料客服对照，不是真实顾客记录。",
+    "严格只对有明确原厂原件支持的answer标精确ref；uncovered表示限定资料中没有该事实，不代表否定；clarify用于实际订单/具体配置等需身份或订单确认的情形。",
+    "Osprey PDF核验Daylite/Daylite Plus分栏及14英寸设备收纳；De’Longhi仅使用各型号明确列出的饮品数、容量、系统名、可拆洗部件和包装清单；Haworth仅使用Fern官方产品页明确的整体尺寸、倾仰/靠背挡位、扶手选项和可选易清洁防护。"
+  ]
+}

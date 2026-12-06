@@ -1,0 +1,50 @@
+{
+  "/api/chat": {
+    "band": [
+      "PUBLIC/tp-link-archer-ax21-v5-wifi_24ghz_speed"
+    ],
+    "typed_bound_then_clicked": [
+      "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed"
+    ],
+    "colour": [
+      "PUBLIC/canon-r50-body-only-black"
+    ],
+    "source": [
+      "PUBLIC/delonghi-ecam29043sb-pump"
+    ],
+    "available_requested_source": {
+      "refs": [],
+      "choices": [
+        "此指定配置所称出的机身质量 · Product Weight (lb) · 厂商产品页",
+        "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+        "设备储存液态水的容器容积 · Water container capacity (oz) · 厂商产品页",
+        "查看更多同来源字段（共9项）",
+        "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）"
+      ]
+    }
+  },
+  "/api/commerce/knowledge": {
+    "band": [
+      "PUBLIC/tp-link-archer-ax21-v5-wifi_24ghz_speed"
+    ],
+    "typed_bound_then_clicked": [
+      "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed"
+    ],
+    "colour": [
+      "PUBLIC/canon-r50-body-only-black"
+    ],
+    "source": [
+      "PUBLIC/delonghi-ecam29043sb-pump"
+    ],
+    "available_requested_source": {
+      "refs": [],
+      "choices": [
+        "此指定配置所称出的机身质量 · Product Weight (lb) · 厂商产品页",
+        "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+        "设备储存液态水的容器容积 · Water container capacity (oz) · 厂商产品页",
+        "查看更多同来源字段（共9项）",
+        "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）"
+      ]
+    }
+  }
+}

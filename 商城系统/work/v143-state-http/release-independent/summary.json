@@ -1,0 +1,27 @@
+{
+  "suite": "independent",
+  "mode": "verified",
+  "provider": "catalogue",
+  "routes": {
+    "/api/chat": {
+      "requests": 24,
+      "http_200": 24,
+      "aligned": 24,
+      "wrong_public_citations": 0,
+      "exact_direct": 19,
+      "supported": 25,
+      "expected_clarify": 3,
+      "correct_clarify": 3
+    },
+    "/api/commerce/knowledge": {
+      "requests": 24,
+      "http_200": 24,
+      "aligned": 24,
+      "wrong_public_citations": 0,
+      "exact_direct": 19,
+      "supported": 25,
+      "expected_clarify": 3,
+      "correct_clarify": 3
+    }
+  }
+}

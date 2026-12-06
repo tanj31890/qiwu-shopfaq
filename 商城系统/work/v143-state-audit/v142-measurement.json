@@ -1,0 +1,91 @@
+{
+  "historical_fixture_sha256": "89c8c6c7166e86b14d86faa09933b32ba8c8e871cf48c293c574e10e2fbe71cf",
+  "historical_responses_sha256": "5003254970bef54422ce470ccd6eea9fc08213dc7855f4a9d169b81e4d2b96f2",
+  "legacy_false_clarification_credit": [
+    {
+      "key": "v133-delonghi-list-vs-parcel/1",
+      "route": "/api/commerce/knowledge",
+      "predicted": "请先确认具体商品。",
+      "wanted": [
+        "order_id",
+        "authorization"
+      ],
+      "emitted_parts": 2,
+      "gold_parts": 1,
+      "legacy_clarify_credit": true
+    }
+  ],
+  "paired_dev": [
+    {
+      "step": 14,
+      "all_predict_support": true,
+      "macro_f1": 0.1822429906542056,
+      "pointers": {
+        "owner_gold": 39,
+        "owner_visible": 37,
+        "owner_exact_supported_token_span": 0,
+        "field_gold": 0,
+        "field_visible": 0,
+        "condition_gold": 0,
+        "condition_visible": 0
+      }
+    },
+    {
+      "step": 28,
+      "all_predict_support": true,
+      "macro_f1": 0.1822429906542056,
+      "pointers": {
+        "owner_gold": 39,
+        "owner_visible": 37,
+        "owner_exact_supported_token_span": 18,
+        "field_gold": 0,
+        "field_visible": 0,
+        "condition_gold": 0,
+        "condition_visible": 0
+      }
+    },
+    {
+      "step": 42,
+      "all_predict_support": true,
+      "macro_f1": 0.1822429906542056,
+      "pointers": {
+        "owner_gold": 39,
+        "owner_visible": 37,
+        "owner_exact_supported_token_span": 32,
+        "field_gold": 0,
+        "field_visible": 0,
+        "condition_gold": 0,
+        "condition_visible": 0
+      }
+    }
+  ],
+  "paired_reported_heldout_step": 42,
+  "paired_heldout_rows": 16,
+  "checkpoint_steps": {
+    "best": 14,
+    "latest": 42,
+    "portable": 42
+  },
+  "portable_tensor_comparison": {
+    "best": {
+      "step": 14,
+      "matches_portable": {
+        "classifiers.evidence.weight": false,
+        "classifiers.evidence.bias": false,
+        "pointers.owner.weight": false,
+        "pointers.field.weight": false,
+        "pointers.condition.weight": false
+      }
+    },
+    "latest": {
+      "step": 42,
+      "matches_portable": {
+        "classifiers.evidence.weight": true,
+        "classifiers.evidence.bias": true,
+        "pointers.owner.weight": true,
+        "pointers.field.weight": true,
+        "pointers.condition.weight": true
+      }
+    }
+  }
+}

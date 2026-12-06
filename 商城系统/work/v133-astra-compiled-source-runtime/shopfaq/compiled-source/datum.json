@@ -1,0 +1,979 @@
+{
+  "schema": 1,
+  "rows": [
+    {
+      "key": "P1F1",
+      "source_ref": "PUBLIC/brother-hl-l2405w-unit_dimensions",
+      "owner": "brother-hl-l2405w",
+      "document": "product_page",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "locator": "Specifications / Feature-Value physical table",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "仅整台打印机的三项标称尺寸。原字段未标三项的轴序，只能按原顺序报告整组数值。",
+      "source_conditions": [],
+      "variants": [
+        {
+          "subject": "product",
+          "measure": "dimensions",
+          "required": {},
+          "published": {
+            "dimension_axes": [
+              "printed_order",
+              "three_dimensions"
+            ],
+            "dimension_axis_names": [
+              "not_required"
+            ]
+          },
+          "printed_literal": "14.0\" x 14.2\" x 7.2\"",
+          "units": [
+            "\""
+          ]
+        }
+      ],
+      "printed_literal": "14.0\" x 14.2\" x 7.2\"",
+      "units": [
+        "\""
+      ],
+      "form": "nominal_dimensions",
+      "physical_witness": {
+        "physical_table": "Feature / Value",
+        "row_label": "Unit Dimensions",
+        "cell": "14.0\" x 14.2\" x 7.2\"",
+        "axis_order": null
+      }
+    },
+    {
+      "key": "P1F2",
+      "source_ref": "PUBLIC/brother-hl-l2405w-carton_dimensions",
+      "owner": "brother-hl-l2405w",
+      "document": "product_page",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "locator": "Specifications / Feature-Value physical table",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "只指包装纸箱，未标三项的轴序，只能按原顺序报告整组数值。",
+      "source_conditions": [],
+      "variants": [
+        {
+          "subject": "carton",
+          "measure": "dimensions",
+          "required": {},
+          "published": {
+            "dimension_axes": [
+              "printed_order",
+              "three_dimensions"
+            ],
+            "dimension_axis_names": [
+              "not_required"
+            ]
+          },
+          "printed_literal": "12\" x 18\" x 21\"",
+          "units": [
+            "\""
+          ]
+        }
+      ],
+      "printed_literal": "12\" x 18\" x 21\"",
+      "units": [
+        "\""
+      ],
+      "form": "nominal_dimensions",
+      "physical_witness": {
+        "physical_table": "Feature / Value",
+        "row_label": "Carton Dimensions",
+        "cell": "12\" x 18\" x 21\"",
+        "axis_order": null
+      }
+    },
+    {
+      "key": "P1F3",
+      "source_ref": "PUBLIC/brother-hl-l2405w-unit_weight",
+      "owner": "brother-hl-l2405w",
+      "document": "product_page",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "locator": "Specifications / Feature-Value physical table",
+      "unit_policy": "verbatim_only",
+      "market": null,
+      "edition": null,
+      "restriction": "原表的整机重量栏只印有 15.1。可逐字引用并明示没有单位，不能补单位、换算或把它作为有量纲的实测重量。",
+      "source_conditions": [],
+      "variants": [
+        {
+          "subject": "product",
+          "measure": "mass",
+          "required": {},
+          "published": {
+            "relative_to": [
+              "whole_product"
+            ]
+          },
+          "printed_literal": "15.1",
+          "units": []
+        }
+      ],
+      "printed_literal": "15.1",
+      "units": [],
+      "form": "verbatim_no_unit",
+      "physical_witness": {
+        "row_label": "Unit Weight",
+        "cell": "15.1",
+        "unit_in_cell": false
+      }
+    },
+    {
+      "key": "P2F1",
+      "source_ref": "PUBLIC/canon-r50-total-pixels",
+      "owner": "v117-canon-eos-r50",
+      "document": "specification_sheet",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "locator": "Specifications PDF p.1 / Image Sensor / Total Pixels",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "仅传感器总像素的近似数，数值保留 Approx. 的近似性。有效像素或成片像素数需要各自的原厂字段。",
+      "source_conditions": [
+        {
+          "kind": "count_scope",
+          "required": true,
+          "terms": [
+            "总像素",
+            "总数",
+            "总量",
+            "总共"
+          ],
+          "printed": "Total pixels"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "约",
+            "近似"
+          ],
+          "printed": "Approx. 25.5"
+        }
+      ],
+      "variants": [
+        {
+          "subject": "imaging_sensor",
+          "measure": "pixels",
+          "required": {
+            "quantity_basis": [
+              "total"
+            ]
+          },
+          "published": {
+            "requested_precision": [
+              "approximation_allowed",
+              "approximate_allowed"
+            ],
+            "approximate": [
+              true
+            ]
+          },
+          "printed_literal": "Approx. 25.5 megapixels",
+          "units": [
+            "megapixels"
+          ]
+        }
+      ],
+      "printed_literal": "Approx. 25.5 megapixels",
+      "units": [
+        "megapixels"
+      ],
+      "form": "approximate_count",
+      "physical_witness": {
+        "page": 1,
+        "box_points": [
+          55,
+          378,
+          305,
+          399
+        ],
+        "section": "Image Sensor",
+        "line": "Total Pixels Approx. 25.5 megapixels",
+        "distinct_neighbour_label": "Effective Pixels"
+      }
+    },
+    {
+      "key": "P2F2",
+      "source_ref": "PUBLIC/canon-r50-body-dimensions",
+      "owner": "v117-canon-eos-r50",
+      "document": "specification_sheet",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "locator": "Specifications PDF p.15 / Dimensions and Weight / Dimensions",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "机身尺寸按 CIPA 标准测量。原印英寸、毫米两组三项都依宽、高、深排序；报告单轴时必须绑定对应列。",
+      "source_conditions": [
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "CIPA",
+            "CIPA标准"
+          ],
+          "printed": "Based on CIPA standards."
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "约",
+            "近似"
+          ],
+          "printed": "Approx."
+        }
+      ],
+      "variants": [
+        {
+          "subject": "product",
+          "measure": "dimensions",
+          "required": {},
+          "published": {
+            "relative_to": [
+              "whole_product"
+            ],
+            "dimension_axes": [
+              "ordered_whd"
+            ],
+            "measurement_standard": [
+              "CIPA"
+            ],
+            "approximate": [
+              true
+            ]
+          },
+          "printed_literal": "Approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8mm",
+          "units": [
+            "in.",
+            "mm"
+          ]
+        },
+        {
+          "subject": "product",
+          "measure": "width",
+          "required": {},
+          "published": {
+            "relative_to": [
+              "whole_product"
+            ],
+            "dimension_axes": [
+              "ordered_whd"
+            ],
+            "side": [
+              "horizontal"
+            ],
+            "measurement_standard": [
+              "CIPA"
+            ],
+            "approximate": [
+              true
+            ]
+          },
+          "printed_literal": "Approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8mm",
+          "units": [
+            "in.",
+            "mm"
+          ],
+          "components": [
+            {
+              "unit": "in.",
+              "printed_number": "4.58",
+              "column": 1
+            },
+            {
+              "unit": "mm",
+              "printed_number": "116.3",
+              "column": 1
+            }
+          ],
+          "qualifier": "Approx."
+        },
+        {
+          "subject": "product",
+          "measure": "height",
+          "required": {},
+          "published": {
+            "relative_to": [
+              "whole_product"
+            ],
+            "dimension_axes": [
+              "ordered_whd"
+            ],
+            "side": [
+              "vertical"
+            ],
+            "measurement_standard": [
+              "CIPA"
+            ],
+            "approximate": [
+              true
+            ]
+          },
+          "printed_literal": "Approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8mm",
+          "units": [
+            "in.",
+            "mm"
+          ],
+          "components": [
+            {
+              "unit": "in.",
+              "printed_number": "3.37",
+              "column": 2
+            },
+            {
+              "unit": "mm",
+              "printed_number": "85.5",
+              "column": 2
+            }
+          ],
+          "qualifier": "Approx."
+        },
+        {
+          "subject": "product",
+          "measure": "depth",
+          "required": {},
+          "published": {
+            "relative_to": [
+              "whole_product"
+            ],
+            "dimension_axes": [
+              "ordered_whd"
+            ],
+            "side": [
+              "front_back"
+            ],
+            "measurement_standard": [
+              "CIPA"
+            ],
+            "approximate": [
+              true
+            ]
+          },
+          "printed_literal": "Approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8mm",
+          "units": [
+            "in.",
+            "mm"
+          ],
+          "components": [
+            {
+              "unit": "in.",
+              "printed_number": "2.71",
+              "column": 3
+            },
+            {
+              "unit": "mm",
+              "printed_number": "68.8",
+              "column": 3
+            }
+          ],
+          "qualifier": "Approx."
+        }
+      ],
+      "printed_literal": "Approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8mm",
+      "units": [
+        "in.",
+        "mm"
+      ],
+      "form": "approximate_dimensions",
+      "physical_witness": {
+        "page": 15,
+        "box": [
+          55,
+          150,
+          525,
+          182
+        ],
+        "line": "Dimensions Approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8mm (W x H x D) • Based on CIPA standards."
+      }
+    },
+    {
+      "key": "P2F3",
+      "source_ref": "PUBLIC/canon-r50-operating-humidity",
+      "owner": "v117-canon-eos-r50",
+      "document": "specification_sheet",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "locator": "Specifications PDF p.15 / Operating Environment",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "只给工作环境湿度上限 85%，含等号。没有印下限、存储湿度、耐水等级或对特定现场的适用保证。",
+      "source_conditions": [
+        {
+          "kind": "operating_context",
+          "required": true,
+          "terms": [
+            "工作",
+            "运行",
+            "操作环境",
+            "使用环境"
+          ],
+          "printed": "Working humidity range"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "不超过",
+            "上限",
+            "以下"
+          ],
+          "printed": "85% or less"
+        }
+      ],
+      "variants": [
+        {
+          "subject": "operating_environment",
+          "measure": "humidity",
+          "required": {},
+          "published": {
+            "power_state": [
+              "operating"
+            ],
+            "bound": [
+              "max"
+            ]
+          },
+          "printed_literal": "85% or less",
+          "units": [
+            "%"
+          ]
+        }
+      ],
+      "printed_literal": "85% or less",
+      "units": [
+        "%"
+      ],
+      "form": "upper_limit",
+      "physical_witness": {
+        "page": 15,
+        "original_value_text": "85% or less",
+        "label": "Working Humidity",
+        "value_start_points": [
+          172.06,
+          355.79
+        ]
+      }
+    },
+    {
+      "key": "P3F1",
+      "source_ref": "PUBLIC/makita-xph14z-shipping-weight",
+      "owner": "v117-makita-xph14z",
+      "document": "product_page",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "locator": "Specifications / Shipping Weight",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "对应厂方 Shipping Weight，不能据此确定工具净重、包材重量或某次实际物流称重。",
+      "source_conditions": [],
+      "variants": [
+        {
+          "subject": "packaged_product",
+          "measure": "mass",
+          "required": {},
+          "published": {
+            "mass_basis": [
+              "shipping"
+            ]
+          },
+          "printed_literal": "5.73 lbs.",
+          "units": [
+            "lbs."
+          ]
+        }
+      ],
+      "printed_literal": "5.73 lbs.",
+      "units": [
+        "lbs."
+      ],
+      "form": "nominal_measurement",
+      "physical_witness": {
+        "row_label": "Shipping Weight",
+        "cell": "5.73 lbs."
+      }
+    },
+    {
+      "key": "P3F2",
+      "source_ref": "PUBLIC/makita-xph14z-weight",
+      "owner": "v117-makita-xph14z",
+      "document": "product_page",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "locator": "Specifications / Net Weight (with battery)",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "所称为已装电池的工具。该测量前提不能证明随箱配有电池，也没有指定电池型号或给出裸工具的重量。",
+      "source_conditions": [
+        {
+          "kind": "configuration",
+          "required": true,
+          "terms": [
+            "含电池",
+            "带电池",
+            "装上电池",
+            "装着电池"
+          ],
+          "printed": "with battery"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "电池另售",
+            "不含电池"
+          ],
+          "printed": "With battery; battery not included with XPH14Z."
+        }
+      ],
+      "variants": [
+        {
+          "subject": "product",
+          "measure": "mass",
+          "required": {
+            "battery_state": [
+              "installed"
+            ]
+          },
+          "published": {
+            "mass_basis": [
+              "net"
+            ],
+            "relative_to": [
+              "whole_product"
+            ]
+          },
+          "printed_literal": "6 lbs.",
+          "units": [
+            "lbs."
+          ]
+        }
+      ],
+      "printed_literal": "6 lbs.",
+      "units": [
+        "lbs."
+      ],
+      "form": "nominal_measurement",
+      "physical_witness": {
+        "row_label": "Net Weight (with battery)",
+        "cell": "6 lbs.",
+        "independent_package_note": "battery sold separately"
+      }
+    },
+    {
+      "key": "P3F3",
+      "source_ref": "PUBLIC/makita-xph14z-length",
+      "owner": "v117-makita-xph14z",
+      "document": "product_page",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "locator": "Specifications / Overall Length",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "对象是整件工具的总体长度。不能将它作为夹头、钻头、手柄或外箱的长度。",
+      "source_conditions": [],
+      "variants": [
+        {
+          "subject": "product",
+          "measure": "length",
+          "required": {},
+          "published": {
+            "relative_to": [
+              "whole_product"
+            ]
+          },
+          "printed_literal": "7\"",
+          "units": [
+            "\""
+          ]
+        }
+      ],
+      "printed_literal": "7\"",
+      "units": [
+        "\""
+      ],
+      "form": "nominal_measurement",
+      "physical_witness": {
+        "row_label": "Overall Length",
+        "cell": "7\""
+      }
+    },
+    {
+      "key": "P4F1",
+      "source_ref": "PUBLIC/freedom-task-arm_length",
+      "owner": "freedom-task",
+      "document": "brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "locator": "PDF p.3 / Standard Freedom Task / arm length",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "标准 Freedom Task 的扶手长度。不能当作扶手间距、扶手的上下调节量，或特定座椅的实测长度。",
+      "source_conditions": [
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "标准配置",
+            "标准版"
+          ],
+          "printed": "Standard Freedom Task"
+        }
+      ],
+      "variants": [
+        {
+          "subject": "armrest",
+          "measure": "length",
+          "required": {},
+          "published": {
+            "relative_to": [
+              "single_armrest"
+            ],
+            "accessory": [
+              "stock"
+            ],
+            "configuration": [
+              "standard"
+            ]
+          },
+          "printed_literal": "330mm (13”)",
+          "units": [
+            "mm",
+            "”"
+          ]
+        }
+      ],
+      "printed_literal": "330mm (13”)",
+      "units": [
+        "mm",
+        "”"
+      ],
+      "form": "nominal_measurement",
+      "physical_witness": {
+        "page": 3,
+        "box": [
+          34,
+          473,
+          307,
+          502
+        ],
+        "column": "Standard Freedom Task",
+        "line": "Arm length is 330mm (13”) with 510mm (20”) distance between each synchronous arm"
+      }
+    },
+    {
+      "key": "P4F2",
+      "source_ref": "PUBLIC/freedom-task-arm_spacing",
+      "owner": "freedom-task",
+      "document": "brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "locator": "PDF p.3 / Standard Freedom Task / arm spacing",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "是标准款两只同步扶手之间的距离。未标测量端点或可调区间。",
+      "source_conditions": [
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "同步扶手",
+            "联动扶手"
+          ],
+          "printed": "synchronous arms"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "标准配置",
+            "标准版"
+          ],
+          "printed": "Standard Freedom Task"
+        }
+      ],
+      "variants": [
+        {
+          "subject": "armrest_pair",
+          "measure": "separation",
+          "required": {},
+          "published": {
+            "arms": [
+              "synchronous"
+            ],
+            "configuration": [
+              "standard"
+            ],
+            "relative_to": [
+              "armrest_pair"
+            ]
+          },
+          "printed_literal": "510mm (20”)",
+          "units": [
+            "mm",
+            "”"
+          ]
+        }
+      ],
+      "printed_literal": "510mm (20”)",
+      "units": [
+        "mm",
+        "”"
+      ],
+      "form": "nominal_measurement",
+      "physical_witness": {
+        "page": 3,
+        "box_points": [
+          34,
+          473,
+          307,
+          502
+        ],
+        "left_column_header": "Standard Freedom Task Standard cylinder, synchronous arms, standard cushions, hard casters",
+        "line": "Arm length is 330mm (13”) with 510mm (20”) distance between each synchronous arm",
+        "value_role": "distance between each synchronous arm"
+      }
+    },
+    {
+      "key": "P4F3",
+      "source_ref": "PUBLIC/freedom-task-overall_depth",
+      "owner": "freedom-task",
+      "document": "brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "locator": "PDF p.3 / Standard Freedom Task / Dimensions depth",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "标准 Freedom Task 的整椅深度范围。不推断椅座、坐垫的深度，也不推断任何调节机构或行程。",
+      "source_conditions": [
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "标准配置",
+            "标准版"
+          ],
+          "printed": "Standard Freedom Task"
+        }
+      ],
+      "variants": [
+        {
+          "subject": "product",
+          "measure": "depth",
+          "required": {},
+          "published": {
+            "relative_to": [
+              "whole_product"
+            ],
+            "side": [
+              "front_back"
+            ],
+            "configuration": [
+              "standard"
+            ]
+          },
+          "printed_literal": "415 - 470 mm (16.25“- 18.5”)",
+          "units": [
+            "mm",
+            "”"
+          ]
+        }
+      ],
+      "printed_literal": "415 - 470 mm (16.25“- 18.5”)",
+      "units": [
+        "mm",
+        "”"
+      ],
+      "form": "interval",
+      "physical_witness": {
+        "page": 3,
+        "box": [
+          34,
+          589,
+          307,
+          628
+        ],
+        "column": "Standard Freedom Task",
+        "line": "Dimensions: W: 690mm (27.25”) x D: 415 - 470 mm (16.25“- 18.5”) x H: 850 - 1055 mm (33.5”- 41.5”)"
+      }
+    },
+    {
+      "key": "P5F1",
+      "source_ref": "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_5ghz",
+      "owner": "tp-link-archer-ax21-v5",
+      "document": "product_page",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "locator": "Specifications / WIRELESS",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "只给该 SKU 的 5 GHz IEEE 无线协议列表。不能推出另一个频段、特定终端兼容性、协商结果或实际吞吐率。",
+      "source_conditions": [
+        {
+          "kind": "frequency_band",
+          "required": true,
+          "terms": [
+            "5 GHz",
+            "5GHz",
+            "5吉赫兹",
+            "5吉赫"
+          ],
+          "printed": "5 GHz"
+        }
+      ],
+      "variants": [
+        {
+          "subject": "network_link",
+          "measure": "protocols",
+          "required": {
+            "band_ghz": [
+              "5"
+            ]
+          },
+          "published": {
+            "link": [
+              "wireless"
+            ],
+            "hardware_version": [
+              "V5"
+            ]
+          },
+          "printed_literal": "IEEE 802.11ax/ac/n/a 5 GHz",
+          "units": []
+        }
+      ],
+      "printed_literal": "IEEE 802.11ax/ac/n/a 5 GHz",
+      "units": [],
+      "form": "protocol_list",
+      "physical_witness": {
+        "source_heading": "Wi-Fi 6",
+        "row_label": "Standards and Protocols",
+        "hardware_label": "Archer AX21 V5",
+        "line": "IEEE 802.11ax/ac/n/a 5 GHz"
+      }
+    },
+    {
+      "key": "P5F2",
+      "source_ref": "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_24ghz",
+      "owner": "tp-link-archer-ax21-v5",
+      "document": "product_page",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "locator": "Specifications / WIRELESS",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "只给该 SKU 的 2.4 GHz IEEE 无线协议列表。不能推出另一个频段、特定终端兼容性、协商结果或实际吞吐率。",
+      "source_conditions": [
+        {
+          "kind": "frequency_band",
+          "required": true,
+          "terms": [
+            "2.4 GHz",
+            "2.4GHz",
+            "2.4吉赫兹",
+            "2.4吉赫"
+          ],
+          "printed": "2.4 GHz"
+        }
+      ],
+      "variants": [
+        {
+          "subject": "network_link",
+          "measure": "protocols",
+          "required": {
+            "band_ghz": [
+              "2.4"
+            ]
+          },
+          "published": {
+            "link": [
+              "wireless"
+            ],
+            "hardware_version": [
+              "V5"
+            ]
+          },
+          "printed_literal": "IEEE 802.11ax/n/b/g 2.4 GHz",
+          "units": []
+        }
+      ],
+      "printed_literal": "IEEE 802.11ax/n/b/g 2.4 GHz",
+      "units": [],
+      "form": "protocol_list",
+      "physical_witness": {
+        "source_heading": "Wi-Fi 6",
+        "row_label": "Standards and Protocols",
+        "hardware_label": "Archer AX21 V5",
+        "line": "IEEE 802.11ax/n/b/g 2.4 GHz"
+      }
+    },
+    {
+      "key": "P5F3",
+      "source_ref": "PUBLIC/tp-link-archer-ax21-v5-lan_port_count",
+      "owner": "tp-link-archer-ax21-v5",
+      "document": "product_page",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "locator": "Specifications / HARDWARE",
+      "unit_policy": "printed",
+      "market": null,
+      "edition": null,
+      "restriction": "数值只指 LAN 口，正数支持该类接口存在。不能作为 WAN 口、全部网口或当前空闲网口的数量。",
+      "source_conditions": [
+        {
+          "kind": "port_role",
+          "required": true,
+          "terms": [
+            "LAN",
+            "局域网",
+            "内网"
+          ],
+          "printed": "LAN"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "千兆",
+            "吉比特"
+          ],
+          "printed": "Gigabit"
+        }
+      ],
+      "variants": [
+        {
+          "subject": "network_port",
+          "measure": "count",
+          "required": {
+            "link": [
+              "lan"
+            ]
+          },
+          "published": {
+            "hardware_version": [
+              "V5"
+            ]
+          },
+          "printed_literal": "4× Gigabit LAN Ports",
+          "units": [
+            "Ports"
+          ]
+        }
+      ],
+      "printed_literal": "4× Gigabit LAN Ports",
+      "units": [
+        "Ports"
+      ],
+      "form": "discrete_count",
+      "physical_witness": {
+        "table_heading": "Ethernet Ports",
+        "printed_item_line": "4× Gigabit LAN Ports"
+      }
+    }
+  ]
+}

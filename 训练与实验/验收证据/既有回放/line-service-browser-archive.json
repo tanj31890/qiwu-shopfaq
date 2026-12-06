@@ -1,0 +1,18 @@
+[
+  {
+    "browser": "webkit",
+    "width": 320,
+    "order": "MO-9172F8CF321B44",
+    "cancelled": 2,
+    "returned": 2,
+    "unrelated_line_preserved": true
+  },
+  {
+    "browser": "firefox",
+    "width": 1440,
+    "order": "MO-DA0E2185AE8849",
+    "cancelled": 2,
+    "returned": 2,
+    "unrelated_line_preserved": true
+  }
+]

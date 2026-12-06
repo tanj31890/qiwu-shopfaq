@@ -1,0 +1,137 @@
+{
+  "new_cases_sha256": "6619608086446c1825901663bec74bb9d60a661d7ba9e8bbe0b1e5e729e4fc9a",
+  "private_controls_sha256": "902df84ba8be889dd47241d5710efceb04246c789f671cb5663b0d8cc259e1fa",
+  "groups": 8,
+  "dialogues": 16,
+  "subasks": 20,
+  "facts": {
+    "brother-hl-l2405w-paper_input_capacity": {
+      "product_id": "brother-hl-l2405w",
+      "family": "Brother HL-L2000 monochrome laser printers",
+      "field": "paper_input_capacity",
+      "value": "250",
+      "unit": "sheets",
+      "source_record": "brother-hl-l2405w",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+      "source_section": "Specifications / Feature-Value paper table",
+      "qualifier": "",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+    },
+    "brother-hl-l2405w-print_speed": {
+      "product_id": "brother-hl-l2405w",
+      "family": "Brother HL-L2000 monochrome laser printers",
+      "field": "print_speed",
+      "value": "30",
+      "unit": "ppm",
+      "source_record": "brother-hl-l2405w",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+      "source_section": "Specifications / Feature-Value printing table",
+      "qualifier": "",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+    },
+    "brother-hl-l2460dw-output_capacity": {
+      "product_id": "brother-hl-l2460dw",
+      "family": "Brother HL-L2000 monochrome laser printers",
+      "field": "output_capacity",
+      "value": "100",
+      "unit": "sheets",
+      "source_record": "brother-hl-l2460dw",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
+      "source_section": "Specifications / Feature-Value paper table",
+      "qualifier": "",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+    },
+    "brother-hl-l2460dw-print_speed": {
+      "product_id": "brother-hl-l2460dw",
+      "family": "Brother HL-L2000 monochrome laser printers",
+      "field": "print_speed",
+      "value": "36",
+      "unit": "ppm",
+      "source_record": "brother-hl-l2460dw",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
+      "source_section": "Specifications / Feature-Value printing table",
+      "qualifier": "",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+    },
+    "canon-r50-effective-pixels": {
+      "product_id": "v117-canon-eos-r50",
+      "family": "Canon EOS R50",
+      "field": "resolution",
+      "value": "Approx. 24.2",
+      "unit": "megapixels",
+      "source_record": "canon-eos-r50",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "source_section": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+      "qualifier": "",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+    },
+    "canon-r50-total-pixels": {
+      "product_id": "v117-canon-eos-r50",
+      "family": "Canon EOS R50",
+      "field": "resolution",
+      "value": "Approx. 25.5",
+      "unit": "megapixels",
+      "source_record": "canon-eos-r50",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "source_section": "Specifications PDF p.1 / Image Sensor / Total Pixels",
+      "qualifier": "",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+    },
+    "canon-r50-body-battery-card-black": {
+      "product_id": "v117-canon-eos-r50",
+      "family": "Canon EOS R50",
+      "field": "weight",
+      "value": "Approx. 375 g",
+      "unit": "",
+      "source_record": "canon-eos-r50",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+      "qualifier": "Color-specific; including battery and card.",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+    },
+    "canon-r50-body-battery-card-white": {
+      "product_id": "v117-canon-eos-r50",
+      "family": "Canon EOS R50",
+      "field": "weight",
+      "value": "Approx. 376 g",
+      "unit": "",
+      "source_record": "canon-eos-r50",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+      "qualifier": "Color-specific; including battery and card.",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+    },
+    "canon-r50-body-only-black": {
+      "product_id": "v117-canon-eos-r50",
+      "family": "Canon EOS R50",
+      "field": "body_weight",
+      "value": "Approx. 328 g",
+      "unit": "",
+      "source_record": "canon-eos-r50",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+      "qualifier": "Color-specific; body only.",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+    }
+  },
+  "profile_sha256": "029497f74f0e196a595a1e8ae16c3276aea4f673ec95ae016340d0408c168114",
+  "previously_opened_panels": {
+    "ergotron": {
+      "cases": "87d624b7514399dfb20b757130fd72e1299b488b00716a5386a7d7e5e8e43816",
+      "receipts": "46830c35be7217a74d9908645d343a5e4a18566e51489bb781bbf0f62e7082bb"
+    },
+    "three-brands": {
+      "cases": "89c8c6c7166e86b14d86faa09933b32ba8c8e871cf48c293c574e10e2fbe71cf",
+      "receipts": "705d01f31b618abced668dbfcd52b9f267fa5ba33c46c5e5b849b72ef6c3f385"
+    }
+  },
+  "exact_terminal_turn_exclusion": {
+    "v141-data/train.jsonl": "f5f8e1d52deacf3662fcf005d3cc89bc221bd7daf491e512940a866ba84f7169",
+    "v141-data/dev.jsonl": "6ee659d7a2e402e87f85043dc45e9b0d98053aa0d68bf59f606d9ad152aac50b",
+    "v142-state-training/product-augmentation.jsonl": "366c797ea3b4e1104d2b7bffd15deaa363edf7f6d1a40196defaafbc426770c9",
+    "v143-train-data/train.jsonl": "42a3b9788839f9f1f1ce2292f45529d4bde2eeb10fd898112703c85572b06a0b",
+    "v143-train-data/dev.jsonl": "077a95f30285c909c3266e2a2f96ac11f4ee6084b098db8ed0fdecb8ff3f8eea",
+    "v143-state-audit/cases.json": "87d624b7514399dfb20b757130fd72e1299b488b00716a5386a7d7e5e8e43816",
+    "v141-model-http/evaluation-only/independent/cases.json": "89c8c6c7166e86b14d86faa09933b32ba8c8e871cf48c293c574e10e2fbe71cf"
+  }
+}

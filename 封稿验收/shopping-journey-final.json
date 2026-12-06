@@ -1,0 +1,56 @@
+{
+  "api": [
+    {
+      "question": "同尺码还有其他颜色能买12件吗？",
+      "minimum": 12,
+      "eligible": true
+    },
+    {
+      "question": "那20件呢？",
+      "minimum": 20,
+      "eligible": false
+    },
+    {
+      "question": "那多少钱？",
+      "minimum": 20,
+      "eligible": false
+    },
+    {
+      "question": "改成六件呢？",
+      "minimum": 6,
+      "eligible": true
+    },
+    {
+      "question": "六件还有吗？",
+      "minimum": 6,
+      "eligible": true
+    },
+    {
+      "question": "那多少钱？",
+      "minimum": 6,
+      "eligible": true
+    }
+  ],
+  "browser": [
+    {
+      "engine": "webkit",
+      "width": 320,
+      "recoveries": [
+        "stock",
+        "price",
+        "brand"
+      ],
+      "checkout_quantity": 4
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "recoveries": [
+        "stock",
+        "price",
+        "brand"
+      ],
+      "checkout_quantity": 4
+    }
+  ]
+}

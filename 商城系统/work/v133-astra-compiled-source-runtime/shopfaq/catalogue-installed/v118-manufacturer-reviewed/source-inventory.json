@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "canon-eos-r50": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "canon",
+      "publisher_host": "downloads.canon.com",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "archive": "raw/canon-eos-r50-specifications.pdf",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "byte_count": 383301,
+      "facts": [
+        {
+          "ref": "PUBLIC/canon-r50-model",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Type"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-rf-lens",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Compatible Lenses"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-ef-lens-adapter",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Compatible Lenses"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-efm-exclusion",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Compatible Lenses"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-mount",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Lens Mount"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-effective-pixels",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Image Sensor / Effective Pixels"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-total-pixels",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Image Sensor / Total Pixels"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-pixel-unit",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Image Sensor / Pixel Unit"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-body-dimensions",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.15 / Dimensions and Weight / Dimensions"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-uhsi",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Recording Media"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-card-exclusion",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.1 / Recording Media"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-operating-temp",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.15 / Operating Environment"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-operating-humidity",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.15 / Operating Environment"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-body-battery-card-black",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-body-battery-card-white",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-body-only-black",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight"
+        },
+        {
+          "ref": "PUBLIC/canon-r50-body-only-white",
+          "product_id": "v117-canon-eos-r50",
+          "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight"
+        }
+      ]
+    },
+    "makita-xph14z": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "makita",
+      "publisher_host": "makitatools.com",
+      "source_url": "https://makitatools.com/products/details/XPH14Z",
+      "archive": "raw/makita-xph14z.html",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "byte_count": 328023,
+      "facts": [
+        {
+          "ref": "PUBLIC/makita-xph14z-model",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Product page / model title"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-torque",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Maximum Torque (in.lbs.)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-speed",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / No Load Speed (var. 2 spd)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-impact-rate",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Blows Per Minute (2 speed)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-chuck",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Chuck Size"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-length",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Overall Length"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-wood-capacity",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Capacity (wood)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-steel-capacity",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Capacity (steel)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-masonry-capacity",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Capacity (masonry)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-weight",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Net Weight (with battery)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-shipping-weight",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Shipping Weight"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-packaging-dimensions",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Packaged Depth, Packaged Height, Packaged Width"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-voltage",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / Battery"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-star-battery",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Features / Compatible batteries"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-battery-not-included",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Overview / INCLUDES; Features / Compatible batteries"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-charger-not-included",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Overview / INCLUDES"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14z-upc",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "Specifications / UPC Code"
+        }
+      ]
+    },
+    "makita-xph14t": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "makita",
+      "publisher_host": "makitatools.com",
+      "source_url": "https://makitatools.com/products/details/XPH14T",
+      "archive": "raw/makita-xph14t.html",
+      "source_sha256": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e",
+      "byte_count": 336769,
+      "facts": [
+        {
+          "ref": "PUBLIC/makita-xph14t-model",
+          "product_id": "v117-makita-xph14t",
+          "source_section": "Product page / model title and page heading"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14t-charger-count",
+          "product_id": "v117-makita-xph14t",
+          "source_section": "Product page / Includes list (detail-includes)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14t-charger-model",
+          "product_id": "v117-makita-xph14t",
+          "source_section": "Product page / Includes list (detail-includes)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14t-battery-count",
+          "product_id": "v117-makita-xph14t",
+          "source_section": "Product page / Includes list (detail-includes)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14t-battery-model",
+          "product_id": "v117-makita-xph14t",
+          "source_section": "Product page / Includes list (detail-includes)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14t-side-handle",
+          "product_id": "v117-makita-xph14t",
+          "source_section": "Product page / Includes list (detail-includes)"
+        },
+        {
+          "ref": "PUBLIC/makita-xph14t-tool-bag",
+          "product_id": "v117-makita-xph14t",
+          "source_section": "Product page / Includes list (detail-includes)"
+        }
+      ]
+    },
+    "makita-xph14-overview": {
+      "issuer": "manufacturer",
+      "publication": "manual",
+      "publisher_id": "makita",
+      "publisher_host": "cdn.makitatools.com",
+      "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/XPH/68c5fd16-2ec8-4350-a6d9-a0e24fa095e5_XPH14_NTFE.pdf",
+      "archive": "raw/makita-xph14-overview.pdf",
+      "source_sha256": "79806305ccb516dc7f4af16b1e6fa5a1ae2d3ce7bd516ab58483ca2accc29efb",
+      "byte_count": 2489209,
+      "facts": [
+        {
+          "ref": "PUBLIC/makita-xph14z-tool-only",
+          "product_id": "v117-makita-xph14z",
+          "source_section": "New Tool Overview PDF p.2 / Standard Equipment / XPH14Z"
+        }
+      ]
+    }
+  }
+}

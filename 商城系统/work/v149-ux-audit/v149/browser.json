@@ -1,0 +1,199 @@
+[
+  {
+    "case": "scope-frequency",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我看这台的无线标称速率，表里那个最高能到多少 Mbps？我还没选看哪个频段。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [],
+        "rendered_choices": 0,
+        "currently_visible": 0,
+        "all_dom_buttons": 1
+      },
+      {
+        "kind": "type",
+        "input": "我决定查 5 GHz 那一档的厂商无线最高速率。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [],
+        "rendered_choices": 0,
+        "currently_visible": 0,
+        "all_dom_buttons": 0
+      }
+    ],
+    "readers": [],
+    "passed_transport": true,
+    "all_targets_read": false,
+    "no_page_errors": true
+  },
+  {
+    "case": "scope-colour",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我在比这款两个配色的相机。裸机，不把卡和电池算进去，官方重量该填多少克？我没定颜色。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [],
+        "rendered_choices": 0,
+        "currently_visible": 0,
+        "all_dom_buttons": 1
+      },
+      {
+        "kind": "type",
+        "input": "就要白色，还是按取出电池和卡的裸机。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [],
+        "rendered_choices": 0,
+        "currently_visible": 0,
+        "all_dom_buttons": 0
+      }
+    ],
+    "readers": [],
+    "passed_transport": true,
+    "all_targets_read": false,
+    "no_page_errors": true
+  },
+  {
+    "case": "switch-source",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "帮我先只翻随机器的使用手册，里面给的水泵压力是几个 bar？产品网页我还没同意用。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [],
+        "rendered_choices": 0,
+        "currently_visible": 0,
+        "all_dom_buttons": 2
+      }
+    ],
+    "readers": [],
+    "passed_transport": true,
+    "all_targets_read": false,
+    "no_page_errors": true
+  },
+  {
+    "case": "second-first",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "这一款电钻从前到后的整机长度是几英寸？它用的是几伏的电池平台？两项都按厂商公开规格。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "第1问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第1问 · 长度 · Overall length · 厂商产品页",
+          "第1问 · 查看更多同来源字段（共18项）",
+          "第2问 · 此指定配置所称出的机身质量；装有电池 · Net weight (with battery) · with_battery · 厂商产品页",
+          "第2问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第2问 · 查看更多同来源字段（共18项）",
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 7,
+        "currently_visible": 7,
+        "all_dom_buttons": 7
+      },
+      {
+        "kind": "button",
+        "input": "第2问 · 查看更多同来源字段（共18项）",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "第1问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第1问 · 长度 · Overall length · 厂商产品页",
+          "第1问 · 查看更多同来源字段（共18项）",
+          "第2问 · 产品编号 · Model · 厂商产品页",
+          "第2问 · 动力工具绕旋转轴对紧固件施加的力矩 · Maximum torque · 厂商产品页",
+          "第2问 · 旋转机构每单位时间能完成的转数上下界 · No-load speed (2 speed) · 厂商产品页",
+          "第2问 · 冲击装置单位时间发出的击打次数 · Blows per minute (2 speed) · 厂商产品页",
+          "第2问 · 工具前端安装钻件的夹持器口径 · Chuck size · 厂商产品页",
+          "第2问 · 长度 · Overall length · 厂商产品页",
+          "第2问 · 材料加工能力 · Capacity (wood) · 木材 · 厂商产品页",
+          "第2问 · 材料加工能力 · Capacity (steel) · 钢材 · 厂商产品页",
+          "第2问 · 材料加工能力 · Capacity (masonry) · 砖石 · 厂商产品页",
+          "第2问 · 此指定配置所称出的机身质量；装有电池 · Net weight (with battery) · with_battery · 厂商产品页",
+          "第2问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第2问 · 商品的包裹或包装盒的外廓大小 · Packaged dimensions (D x H x W) · 厂商产品页",
+          "第2问 · 电压 · Battery platform voltage · 厂商产品页",
+          "第2问 · 兼容对象 · Compatible batteries · makita · 18 · lithium-ion · star · 厂商产品页",
+          "第2问 · 明确排除项 · Included battery status · 厂商产品页",
+          "第2问 · 明确排除项 · Included charger status · 厂商产品页",
+          "第2问 · 产品编号 · UPC code · 厂商产品页",
+          "第2问 · 包含项目 · XPH14Z supplied contents · 厂商手册",
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 22,
+        "currently_visible": 9,
+        "all_dom_buttons": 22
+      },
+      {
+        "kind": "button",
+        "input": "第2问 · 电压 · Battery platform voltage · 厂商产品页",
+        "verified": [
+          "makita-xph14z-voltage"
+        ],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "第1问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第1问 · 长度 · Overall length · 厂商产品页",
+          "第1问 · 查看更多同来源字段（共18项）",
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 4,
+        "currently_visible": 4,
+        "all_dom_buttons": 4
+      },
+      {
+        "kind": "button",
+        "input": "第1问 · 长度 · Overall length · 厂商产品页",
+        "verified": [
+          "makita-xph14z-length",
+          "makita-xph14z-voltage"
+        ],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 1,
+        "currently_visible": 1,
+        "all_dom_buttons": 1
+      }
+    ],
+    "readers": [
+      {
+        "id": "makita-xph14z-length",
+        "correct": true
+      },
+      {
+        "id": "makita-xph14z-voltage",
+        "correct": true
+      }
+    ],
+    "passed_transport": true,
+    "all_targets_read": true,
+    "no_page_errors": true
+  },
+  {
+    "case": "no-private",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我没登录。只凭现在打开的咖啡机商品页，能替我核实我那笔退款到底有没有到账吗？",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [],
+        "rendered_choices": 0,
+        "currently_visible": 0,
+        "all_dom_buttons": 0
+      }
+    ],
+    "readers": [],
+    "passed_transport": true,
+    "all_targets_read": false,
+    "no_page_errors": true
+  }
+]

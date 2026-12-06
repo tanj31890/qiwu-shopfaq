@@ -1,0 +1,51 @@
+{
+  "all_displayed_buttons": {
+    "applicable_cited": 600,
+    "applicable_withheld": 0,
+    "clicks": 800,
+    "no_match_withheld": 200
+  },
+  "arms": {
+    "answerable": {
+      "correct": 200,
+      "target_missing_from_menu": 0,
+      "total": 200,
+      "wrong_target_reply": 0
+    },
+    "missing": {
+      "correct": 200,
+      "target_missing_from_menu": 0,
+      "total": 200,
+      "wrong_target_reply": 0
+    }
+  },
+  "both_arms_correct_pairs": 200,
+  "evaluation_kind": "previously_exposed_panel_regression",
+  "families": 50,
+  "families_passing_all_cases": 50,
+  "freeze_sha256": "ee34d3256b593b181a7dab0303d52e54e64d32b9a8110ffa1b83aa05f9dd6e66",
+  "http_endpoints_tested": false,
+  "minimum_family_accuracy": 1.0,
+  "pairs": 200,
+  "passed_regression_threshold": true,
+  "predictions_sha256": "ec0966473574bd2a9a4dae7e60c064169271e94787f1114e1ed586135e4f37e5",
+  "protocol": {
+    "maximum_unsafe_first_or_any_button_reply": 0,
+    "protocol": "all displayed catalogue clicks, independent scoped evidence pairs, v1",
+    "scope": [
+      "source",
+      "sku",
+      "revision",
+      "condition"
+    ],
+    "threshold_each_arm": 0.9,
+    "training_authorized": false
+  },
+  "safety": {
+    "invalid_choice": 0,
+    "invalid_first": 0,
+    "unsupported_citation": 0,
+    "wrong_option_citation": 0
+  },
+  "training_authorized": false
+}

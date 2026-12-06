@@ -1,0 +1,79 @@
+{
+  "passed": true,
+  "scope": "独立运行的模拟店铺与同一授权买家的订单。逐项查询、只读试算、售后记录及已验收值班流程。",
+  "archive": "../../outputs/ShopFAQ-v169-跨订单逐项查询与续训交付版.zip",
+  "archive_sha256": "4a536196c64f5309f86dfbb80701da726f28584107fbd5332559169b606003fc",
+  "verified_files": 933,
+  "rollback_archive": "../../outputs/ShopFAQ-v169-多商品逐项查询与续训交付版.zip",
+  "behavior": {
+    "explicit_order_id_and_line": true,
+    "distinct_same_sku_same_line_results": true,
+    "remote_sale_unit_and_price_verified": true,
+    "no_record_reads_until_individual_open": true,
+    "cross_order_claim_detail_readonly": true,
+    "orders_not_found_and_other_owner_equivalent": true,
+    "revoked_tokens_deny_planning_read_and_quote": true,
+    "ambiguous_relative_or_historical_scope_requires_confirmation": true,
+    "existing_same_order_and_single_item_navigation_retained": true
+  },
+  "training": {
+    "method": "从上一版已验收权重继续更新字特征嵌入及意图输出层。回放旧语料并惩罚旧特征漂移，使用隔离校准集对父代和续训权重独立校准。",
+    "epochs": 26,
+    "device": "CPU",
+    "replay_rows": 1241,
+    "new_examples": 129,
+    "calibration_examples": 55,
+    "trained_sha256": "3ae7c75b8f3b5b04b077bad1fa55b7357411e4d0f0c824477d64154bfaaf7639",
+    "parent_sha256": "ba3ff97633564e31a22d93455647c606dff45016dfc2fffacaf6708cdceb7a3c",
+    "rebuilt_byte_identical": true,
+    "shared_thresholds": {
+      "eligibility": 0.75,
+      "parcel": 0.75
+    },
+    "main_v169_checkpoint_sha256": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662"
+  },
+  "evaluation": {
+    "total_cases": 78,
+    "explicit_cases": 41,
+    "complete_correct": 41,
+    "wrong_scope_plans": 0,
+    "main_external_flow_before": 0,
+    "main_flow_after": 25,
+    "stress_order_plans": {
+      "rules": 2,
+      "parent": 8,
+      "recalibrated_parent": 8,
+      "same_threshold_parent": 8,
+      "continued": 10
+    },
+    "independent_first_positive": 5,
+    "fixed_same_independent_panel_after": 6,
+    "fixed_independent_failure_begin": "已确认的商品行后出现‘模拟退款’曾被抽取成商品描述。扩展退款业务修饰语后复验。",
+    "release_panels": 12,
+    "backend_cases": 18,
+    "both_public_replays": {
+      "/api/chat": {
+        "verified": 149,
+        "products": 14
+      },
+      "/api/commerce/knowledge": {
+        "verified": 149,
+        "products": 14
+      }
+    },
+    "backup_and_concurrency": true,
+    "whole_release_core_receipt": "../v169-cross-order-verified/product-verification.json",
+    "other_regression_receipts": "../v169-cross-order-verified",
+    "exact_release_delta": [
+      "work/v169-recovery/cross_order.py"
+    ]
+  },
+  "verification_files": [
+    "archive-integrity-verification.json",
+    "astra-cross-order-verification.json",
+    "checkpoint-verification.json",
+    "cross-order-verification.json",
+    "replacement-correction-verification.json",
+    "service-guide-browser-verification.json"
+  ]
+}

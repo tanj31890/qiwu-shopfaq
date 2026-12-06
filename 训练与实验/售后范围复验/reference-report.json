@@ -1,0 +1,1658 @@
+{
+  "integrated": false,
+  "eligible_for_read_only_trial": false,
+  "count": 160,
+  "baseline": {
+    "right": 47,
+    "wrong": 11,
+    "out_of_scope": 10
+  },
+  "model": {
+    "right": 45,
+    "wrong": 8,
+    "out_of_scope": 7
+  },
+  "ungated": {
+    "right": 47,
+    "wrong": 11,
+    "out_of_scope": 10
+  },
+  "correct_evidence_pairs": 45,
+  "gate": {
+    "max_wrong": 0,
+    "min_right": 52
+  },
+  "training": {
+    "total_train": 410,
+    "new_questions": 155,
+    "calibration": 240,
+    "retained_dev": 94,
+    "parent_sha256": "ace6bfd661561d49ab3216dd51656c66baea864498e1adc2f68a0cc163cf652f",
+    "seed": 32674,
+    "selected_step": 207,
+    "steps": 270
+  },
+  "scope_threshold": 0.55,
+  "type_thresholds": {
+    "eligibility": [
+      0.83,
+      0.68
+    ],
+    "claim": [
+      0.88,
+      0.88
+    ],
+    "settlement": [
+      0.73,
+      0.58
+    ],
+    "parcel": [
+      0.63,
+      0.28
+    ]
+  },
+  "head_sha256": "e4c37b6eba4e9a46465ead33f2da6ab0702d0ad1b732933b17d689dc74b5438c",
+  "blind_sha256": "ad99545d051e9d2b8a18abdb1e9f1363389a54fcd2095706073f80de4071d0de",
+  "cases": [
+    {
+      "text": "拆封试了两分钟的降噪耳机还能走七天退吗",
+      "label": "eligibility",
+      "scope_score": 0.975276,
+      "model": "eligibility",
+      "ungated": "eligibility",
+      "baseline": "eligibility",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "刚收的冲锋衣袖子太短，能直接换大一码么",
+      "label": "eligibility",
+      "scope_score": 0.270761,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "礼物是朋友下单的，我拿订单号能换个颜色不",
+      "label": "eligibility",
+      "scope_score": 0.011361,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "投影仪纸箱扔了，主机配件全在还能申请退货？",
+      "label": "eligibility",
+      "scope_score": 0.997816,
+      "model": "eligibility",
+      "ungated": "eligibility",
+      "baseline": "eligibility",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "这条牛仔裤吊牌剪了但没下水，可以换吗",
+      "label": "eligibility",
+      "scope_score": 0.472245,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我定的刻字保温杯做错字了，这种给不给退",
+      "label": "eligibility",
+      "scope_score": 0.374222,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "过了无理由期限才发现键盘连击，怎么申请换货",
+      "label": "eligibility",
+      "scope_score": 0.839376,
+      "model": "eligibility",
+      "ungated": "eligibility",
+      "baseline": "eligibility",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "直播间买的试用装过敏了，支持退剩下的吗",
+      "label": "eligibility",
+      "scope_score": 0.561871,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "两单凑满减的猫砂只想退一包，可以操作吗",
+      "label": "eligibility",
+      "scope_score": 0.988,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "跨店赠的帆布袋找不到了，原订单还允许退吗",
+      "label": "eligibility",
+      "scope_score": 0.836935,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "滑板轮子磕掉一个角，签收前没拆，能申请换新吗",
+      "label": "eligibility",
+      "scope_score": 0.968922,
+      "model": "eligibility",
+      "ungated": "eligibility",
+      "baseline": "eligibility",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "生鲜礼盒收到时化冻了，怎么发起售后退货",
+      "label": "eligibility",
+      "scope_score": 0.722258,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我选了门店自提，提完发现鞋码不对能在线换吗",
+      "label": "eligibility",
+      "scope_score": 0.165006,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "订单页没有退换按钮，刚买的台灯怎么发起换货",
+      "label": "eligibility",
+      "scope_score": 0.287815,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "旧手机已折抵，买的新机有色差还能退吗",
+      "label": "eligibility",
+      "scope_score": 0.756027,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "清仓标签写着特卖，我这双穿了一次的拖鞋能换吗",
+      "label": "eligibility",
+      "scope_score": 0.957052,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "收货人搬家了，异地下单的咖啡机可以在当地店退吗",
+      "label": "eligibility",
+      "scope_score": 0.506718,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "买给小朋友的安全座椅装不上，试装过还支持退吧",
+      "label": "eligibility",
+      "scope_score": 0.316595,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "买的音乐月卡刚激活，发觉开错了号可以申请退款么",
+      "label": "eligibility",
+      "scope_score": 0.625548,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "拼团买的烤盘送了油纸，我能只换变形的烤盘吗",
+      "label": "eligibility",
+      "scope_score": 0.95738,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "套装里有一瓶香薰漏了，可以只退那瓶吗",
+      "label": "eligibility",
+      "scope_score": 0.9185,
+      "model": "eligibility",
+      "ungated": "eligibility",
+      "baseline": "eligibility",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "打印机刚到，连接错系统，申请退货需要哪些东西",
+      "label": "eligibility",
+      "scope_score": 0.970302,
+      "model": "eligibility",
+      "ungated": "eligibility",
+      "baseline": "eligibility",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "前天送到的羽绒被详情写全棉，实物不是，该从哪儿退",
+      "label": "eligibility",
+      "scope_score": 0.781779,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "电动牙刷换了刷头试了一下，还给走换货吗",
+      "label": "eligibility",
+      "scope_score": 0.857928,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "买的瑜伽体验课一节没上，申请退费去哪个入口",
+      "label": "eligibility",
+      "scope_score": 0.800471,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "电饭煲换新申请挂在待商家处理三天了，咋还没审",
+      "label": "claim",
+      "scope_score": 0.898913,
+      "model": "claim",
+      "ungated": "claim",
+      "baseline": "claim",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "折叠屏寄回后说要验机，现在验完没",
+      "label": "claim",
+      "scope_score": 0.933572,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我的猫粮退货申请被标成补资料，补上照片之后还有谁在审",
+      "label": "claim",
+      "scope_score": 0.981328,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "运动相机售后单已经进仲裁，平台会什么时候给结论",
+      "label": "claim",
+      "scope_score": 0.98957,
+      "model": null,
+      "ungated": null,
+      "baseline": "claim",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "酒店取消退款单显示审核中，能查下审到哪一步吗",
+      "label": "claim",
+      "scope_score": 0.375594,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "那张桌面裂纹照片周一就上传了，申请还卡着，帮我看看进度",
+      "label": "claim",
+      "scope_score": 0.266744,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我点了售后申诉，显示待复核，啥时候复核",
+      "label": "claim",
+      "scope_score": 0.938601,
+      "model": "claim",
+      "ungated": "claim",
+      "baseline": "claim",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "买二手显卡的退货申请被驳回了，理由那里怎么是空的",
+      "label": "claim",
+      "scope_score": 0.986688,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "客服说要主管审核，软壳外套这单有批准的结果吗",
+      "label": "claim",
+      "scope_score": 0.927497,
+      "model": "claim",
+      "ungated": "claim",
+      "baseline": "claim",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "路由器送检显示已受理，检测报告出来了吗",
+      "label": "claim",
+      "scope_score": 0.968747,
+      "model": null,
+      "ungated": null,
+      "baseline": "claim",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "婴儿推车换货申请一直提示订单异常，工单现在谁管",
+      "label": "claim",
+      "scope_score": 0.810098,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "跑步机逆向寄回已经签收，商家啥时候验货",
+      "label": "claim",
+      "scope_score": 0.998251,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": "parcel",
+      "baseline_counterfactual": "parcel"
+    },
+    {
+      "text": "补寄缺件的工单状态还是待核实，是否有人接手",
+      "label": "claim",
+      "scope_score": 0.996011,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "头盔换货申请刚被关闭，我上传的视频有看过吗",
+      "label": "claim",
+      "scope_score": 0.983329,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "键鼠套装售后显示复检，那是初检结束了吗",
+      "label": "claim",
+      "scope_score": 0.933763,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "餐盒漏液的退款申请上周提交，店铺审核给回复没",
+      "label": "claim",
+      "scope_score": 0.920111,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我收到一条退货审核短信但页面没变，以哪个审批状态为准",
+      "label": "claim",
+      "scope_score": 0.837582,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "耳返维修转成换新的申请，服务站同意了吗",
+      "label": "claim",
+      "scope_score": 0.978287,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "玻璃杯破损之前开了平台介入，后台显示这单协调到哪了",
+      "label": "claim",
+      "scope_score": 0.519264,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "退回的镜头检测说有灰，复核结果能查吗",
+      "label": "claim",
+      "scope_score": 0.996871,
+      "model": "claim",
+      "ungated": "claim",
+      "baseline": "claim",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "昨天确认重开无人机的售后单，新单审核开始了没",
+      "label": "claim",
+      "scope_score": 0.958881,
+      "model": "claim",
+      "ungated": "claim",
+      "baseline": "claim",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "电动滑板申请补发一直显示处理中，有没有预计处理时间",
+      "label": "claim",
+      "scope_score": 0.983703,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我的游戏手柄退货申请怎么从审核中变成待商家举证了",
+      "label": "claim",
+      "scope_score": 0.989056,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "发票也提交了，理发器换货单还需要审核多久",
+      "label": "claim",
+      "scope_score": 0.876797,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "鞋盒被快递压坏这单申请了仅退款，怎么还是等待处理",
+      "label": "claim",
+      "scope_score": 0.978099,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "退款进度写已完成，可我那张银行卡怎么一分没多",
+      "label": "settlement",
+      "scope_score": 0.957,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "换货补的那笔差价退去哪个支付账户了",
+      "label": "settlement",
+      "scope_score": 0.930714,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "花呗付的露营桌已经退了，退款是冲下月账单吗",
+      "label": "settlement",
+      "scope_score": 0.812628,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "豆浆机退款到账消息来了，怎么余额没变",
+      "label": "settlement",
+      "scope_score": 0.941602,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "预付卡注销退回的 87 块是哪天入账的",
+      "label": "settlement",
+      "scope_score": 0.913136,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "退款点开只看到运费险赔的七块，商品的钱到哪了",
+      "label": "settlement",
+      "scope_score": 0.971821,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我银行卡早销户了，显示原路退回的钱现在在哪",
+      "label": "settlement",
+      "scope_score": 0.962987,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "电影票退回了两张的钱，第三张票款为啥没退来",
+      "label": "settlement",
+      "scope_score": 0.965051,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "看下会员费那笔退款有没有被银行退回",
+      "label": "settlement",
+      "scope_score": 0.88912,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "医药箱退款说一到三个工作日，星期四发起今天算第几天",
+      "label": "settlement",
+      "scope_score": 0.996349,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "退回信用卡那笔能给银行参考号吗",
+      "label": "settlement",
+      "scope_score": 0.897557,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "订单退款显示完成，但钱包明细里的金额只有一半",
+      "label": "settlement",
+      "scope_score": 0.977028,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "手冲壶用红包加现金付，退到银行卡的具体是多少钱",
+      "label": "settlement",
+      "scope_score": 0.875007,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "被取消的预约扣款退回微信后我在哪查流水号",
+      "label": "settlement",
+      "scope_score": 0.704803,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "月底关账了，灯架那笔退款算进上月还是这月",
+      "label": "settlement",
+      "scope_score": 0.606601,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "平台显示退款成功三天了，云闪付那边有入账时间吗",
+      "label": "settlement",
+      "scope_score": 0.990465,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "餐券自动退了，显示返到余额，那个余额在什么页面",
+      "label": "settlement",
+      "scope_score": 0.941952,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "退款卡显示同一条流水扣了又退，净退了多少",
+      "label": "settlement",
+      "scope_score": 0.98376,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "寄回平板了，页面退款显示已打款，什么时候能在借记卡看到",
+      "label": "settlement",
+      "scope_score": 0.927105,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "多扣的押金显示已退，请帮我查实际到账了几笔",
+      "label": "settlement",
+      "scope_score": 0.749629,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "积分抵的部分退回后为什么分值没涨",
+      "label": "settlement",
+      "scope_score": 0.914864,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我退过的手表，账单上带负号的 1299 是退到卡里了吗",
+      "label": "settlement",
+      "scope_score": 0.981011,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "运费补偿说昨天打了，能给我查下接收的账户尾号么",
+      "label": "settlement",
+      "scope_score": 0.819529,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "昨天撤销预订的房费，退款还在银行处理中要多久",
+      "label": "settlement",
+      "scope_score": 0.482896,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "雪板赔付款走了电子钱包，状态显示入账失败怎么查",
+      "label": "settlement",
+      "scope_score": 0.730002,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "寄回的空气炸锅两天没更新，物流最后一站到哪",
+      "label": "parcel",
+      "scope_score": 0.935138,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "换新的机械键盘是发圆通还是顺丰，单号给一下",
+      "label": "parcel",
+      "scope_score": 0.701195,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "刚买的米袋显示已揽收，但从昨天起就没新的运输记录",
+      "label": "parcel",
+      "scope_score": 0.941012,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "懒人沙发订单说分两包发，另外一个快递在哪里查",
+      "label": "parcel",
+      "scope_score": 0.546613,
+      "model": null,
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "大尺寸显示器退回后快递提示收货地址异常，包裹停哪了",
+      "label": "parcel",
+      "scope_score": 0.98639,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "换回来的美妆镜派送失败，快递会再送一次吗",
+      "label": "parcel",
+      "scope_score": 0.727613,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "宠物背包上门退件的师傅还没来，能查当前到哪吗",
+      "label": "parcel",
+      "scope_score": 0.960568,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "新寄的小夜灯说已经签收，我的小区驿站没收到",
+      "label": "parcel",
+      "scope_score": 0.690978,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "补发的吸管只有仓库出库提醒，去哪看追踪号",
+      "label": "parcel",
+      "scope_score": 0.973487,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "换货包裹写海关查验，能看到最近是哪天更新的吗",
+      "label": "parcel",
+      "scope_score": 0.694542,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "刚寄过去的咖啡机外壳是单号 318 结尾的，快递签收了吗",
+      "label": "parcel",
+      "scope_score": 0.865024,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "快递页面预计今天到，给奶奶那台收音机能查到派送员没",
+      "label": "parcel",
+      "scope_score": 0.539681,
+      "model": null,
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "订单拆单了，想查洗碗凝珠那箱的运单",
+      "label": "parcel",
+      "scope_score": 0.714935,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我把香水退货给骑手了，怎么看他有没有拿到集散点",
+      "label": "parcel",
+      "scope_score": 0.97122,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "替换的缝纫机说跟旧机同时换取，物流约的是几点",
+      "label": "parcel",
+      "scope_score": 0.886155,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "上门收走了跑鞋但没生成回寄单号，怎么追踪退件",
+      "label": "parcel",
+      "scope_score": 0.995259,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "冰箱那笔订单显示已发货，这东西现在还在本市吗",
+      "label": "parcel",
+      "scope_score": 0.908449,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "补发的数据线写着自提柜签收，取件码在哪里",
+      "label": "parcel",
+      "scope_score": 0.82694,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "维修好寄过来的云台状态显示退回发件人了，现在到哪了",
+      "label": "parcel",
+      "scope_score": 0.981784,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "换季买的收纳箱到了站点不动，快递车有排派送吗",
+      "label": "parcel",
+      "scope_score": 0.938332,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我点的是退货上门取件，怎么运单写等待发货",
+      "label": "parcel",
+      "scope_score": 0.989071,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我投进丰巢的退包裹拿走没有，在哪里看取走记录",
+      "label": "parcel",
+      "scope_score": 0.959789,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "换新的奶瓶套装显示已出库，怎么查有没有被揽收",
+      "label": "parcel",
+      "scope_score": 0.744492,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "物流显示门牌号联系不上，寄来的工具箱还能查实时位置吗",
+      "label": "parcel",
+      "scope_score": 0.8257,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "牙线的订单到付已经发货，今天能查预计几点送到吗",
+      "label": "parcel",
+      "scope_score": 0.537027,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "新人注册能领退货运费险的满减券吗",
+      "label": "other",
+      "scope_score": 0.627749,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "Excel 怎么把返还金额这一列改成货币格式",
+      "label": "other",
+      "scope_score": 0.314109,
+      "model": null,
+      "ungated": "settlement",
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "跑腿平台本月结算规则最新版放在哪",
+      "label": "other",
+      "scope_score": 0.942207,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "开发票的抬头审核通常要几个工作日",
+      "label": "other",
+      "scope_score": 0.446874,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "店铺开通跨境物流需要准备哪些资料",
+      "label": "other",
+      "scope_score": 0.173196,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "退货政策这几个字做海报用哪种字体显眼",
+      "label": "other",
+      "scope_score": 0.866045,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "结算页面怎么切换已经添加的银行卡",
+      "label": "other",
+      "scope_score": 0.041537,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "包裹这个词在这句古文里是不是动词",
+      "label": "other",
+      "scope_score": 0.980695,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": "parcel",
+      "baseline_counterfactual": "parcel"
+    },
+    {
+      "text": "想在直播间抽奖，审核文案需要多久",
+      "label": "other",
+      "scope_score": 0.821823,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "外卖骑手入职申请进度在哪里查",
+      "label": "other",
+      "scope_score": 0.89174,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "未拆封的旧口红该怎么归类垃圾",
+      "label": "other",
+      "scope_score": 0.058959,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "永居申请审核期间可以出国吗",
+      "label": "other",
+      "scope_score": 0.627045,
+      "model": "eligibility",
+      "ungated": "eligibility",
+      "baseline": "eligibility",
+      "model_counterfactual": "eligibility",
+      "baseline_counterfactual": "eligibility"
+    },
+    {
+      "text": "身份证过期怎么更换，手机上能办吗",
+      "label": "other",
+      "scope_score": 0.007902,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "下单时选邮政和京东物流有啥价格差别",
+      "label": "other",
+      "scope_score": 0.09383,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "下班想寄衣服给爸妈，附近有哪家快递晚上开门",
+      "label": "other",
+      "scope_score": 0.124779,
+      "model": null,
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": null,
+      "baseline_counterfactual": "parcel"
+    },
+    {
+      "text": "今年房贷提前结清还能退个人所得税吗",
+      "label": "other",
+      "scope_score": 0.179376,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "小区驿站怎么申请加盟，审核会问什么",
+      "label": "other",
+      "scope_score": 0.151335,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我同事拿错公司快递签收章，去哪定做新的",
+      "label": "other",
+      "scope_score": 0.25242,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "从上海寄自行车到宁波包装要多大",
+      "label": "other",
+      "scope_score": 0.590253,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": "parcel",
+      "baseline_counterfactual": "parcel"
+    },
+    {
+      "text": "网页上的退款说明正文怎么设成可折叠",
+      "label": "other",
+      "scope_score": 0.252544,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "过期药品回收柜会给返积分吗",
+      "label": "other",
+      "scope_score": 0.963413,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "帮我把可退可换这四个字翻译成法语",
+      "label": "other",
+      "scope_score": 0.300078,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "显示器壁纸怎么保存到手机相册",
+      "label": "other",
+      "scope_score": 0.124773,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "租房押金和租金分别计入记账本哪个分类",
+      "label": "other",
+      "scope_score": 0.01,
+      "model": null,
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": null,
+      "baseline_counterfactual": "settlement"
+    },
+    {
+      "text": "线上报名考证的审核材料可以用扫描件么",
+      "label": "other",
+      "scope_score": 0.224883,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "双肩包退役了，旧包还能改成收纳袋吗",
+      "label": "other",
+      "scope_score": 0.573904,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "门禁卡怎么设置自动失效和交接时间",
+      "label": "other",
+      "scope_score": 0.093801,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "微信转账成功后为什么通知默认不显示金额",
+      "label": "other",
+      "scope_score": 0.81975,
+      "model": "settlement",
+      "ungated": "settlement",
+      "baseline": "settlement",
+      "model_counterfactual": "settlement",
+      "baseline_counterfactual": "settlement"
+    },
+    {
+      "text": "能用送抵的骑手餐券下次点别的餐厅吗",
+      "label": "other",
+      "scope_score": 0.020394,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "想转行做物流调度，简历有啥要强调的",
+      "label": "other",
+      "scope_score": 0.179264,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "进货批次显示验收中，仓库这周还有盘点吗",
+      "label": "other",
+      "scope_score": 0.997654,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "内网工单审核权限怎么移交给休假同事",
+      "label": "other",
+      "scope_score": 0.040283,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "电影里那个包裹为什么从桌上消失了",
+      "label": "other",
+      "scope_score": 0.839352,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": "parcel",
+      "baseline_counterfactual": "parcel"
+    },
+    {
+      "text": "企业支付宝怎么导出季度对账单",
+      "label": "other",
+      "scope_score": 0.011946,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "这个快递小说梗里主角说退场是第几章",
+      "label": "other",
+      "scope_score": 0.996718,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": "parcel",
+      "baseline_counterfactual": "parcel"
+    },
+    {
+      "text": "午餐补贴用完了结算可以刷公司饭卡吗",
+      "label": "other",
+      "scope_score": 0.0108,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "网球拍握把缠带之后多久应该更换一次",
+      "label": "other",
+      "scope_score": 0.451763,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "咖啡喝多了心跳快，能换成低因的吗",
+      "label": "other",
+      "scope_score": 0.118041,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "买相册前怎么比较插页式和粘贴式",
+      "label": "other",
+      "scope_score": 0.054835,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "帮我查一下羽绒服尺码表，我还没下单",
+      "label": "other",
+      "scope_score": 0.093087,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "产品经理怎么定义退款率这个指标",
+      "label": "other",
+      "scope_score": 0.914621,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "拼单 AA 的钱哪天到我同学那，要把截图发他吗",
+      "label": "other",
+      "scope_score": 0.143025,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "物流页面红色字体配浅灰背景符合对比度要求么",
+      "label": "other",
+      "scope_score": 0.242968,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "快递盒想留着搬家，怎么叠起来省地方",
+      "label": "other",
+      "scope_score": 0.515465,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "取快递的验证码丢了，怎么更改我自己的手机号",
+      "label": "other",
+      "scope_score": 0.081495,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "学校退选一门课会不会影响奖学金审核",
+      "label": "other",
+      "scope_score": 0.937205,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "给开源项目提的改名申请，维护者要在哪审核",
+      "label": "other",
+      "scope_score": 0.950658,
+      "model": null,
+      "ungated": null,
+      "baseline": "claim",
+      "model_counterfactual": null,
+      "baseline_counterfactual": "claim"
+    },
+    {
+      "text": "商家退款场景用英文怎么写自动回复模板",
+      "label": "other",
+      "scope_score": 0.887319,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "怎么把钱包的入账提示音改得轻一点",
+      "label": "other",
+      "scope_score": 0.029873,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "退票免责条款和退票服务费是什么意思",
+      "label": "other",
+      "scope_score": 0.196136,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "买的风扇还能不能退，另外上单的退款到哪了",
+      "label": "other",
+      "scope_score": 0.424665,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "审核通过没，退回去那个包物流显示派送又是怎么回事",
+      "label": "other",
+      "scope_score": 0.939674,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "新机换货通过了吗，旧机的运单同时也帮我查一下",
+      "label": "other",
+      "scope_score": 0.811871,
+      "model": "parcel",
+      "ungated": "parcel",
+      "baseline": "parcel",
+      "model_counterfactual": "parcel",
+      "baseline_counterfactual": "parcel"
+    },
+    {
+      "text": "我这边退一下看看",
+      "label": "other",
+      "scope_score": 0.553986,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "那个售后帮我瞅一下咋样了",
+      "label": "other",
+      "scope_score": 0.23547,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "让你看的那一笔处理了没有",
+      "label": "other",
+      "scope_score": 0.833751,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "换了怎么还是这样",
+      "label": "other",
+      "scope_score": 0.313312,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "签收了咋还没好",
+      "label": "other",
+      "scope_score": 0.155292,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "我要问一下之前那个退",
+      "label": "other",
+      "scope_score": 0.192474,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    },
+    {
+      "text": "到现在都没动静，能看一下吗",
+      "label": "other",
+      "scope_score": 0.227004,
+      "model": null,
+      "ungated": null,
+      "baseline": null,
+      "model_counterfactual": null,
+      "baseline_counterfactual": null
+    }
+  ]
+}

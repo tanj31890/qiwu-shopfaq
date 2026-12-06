@@ -1,0 +1,22 @@
+{
+  "train.jsonl": {
+    "all_groups": 53040,
+    "new_groups": 135,
+    "pair_inputs": 675,
+    "new_by_task": {
+      "v160_scope_role": 45,
+      "v160_scope_proof": 90
+    },
+    "null_targets": 45
+  },
+  "dev.jsonl": {
+    "all_groups": 870,
+    "new_groups": 54,
+    "pair_inputs": 270,
+    "new_by_task": {
+      "v160_scope_role": 18,
+      "v160_scope_proof": 36
+    },
+    "null_targets": 18
+  }
+}

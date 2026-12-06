@@ -1,0 +1,21 @@
+{
+  "RETAIL-keychron-8134588235865": {
+    "source": "https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard",
+    "layout": "ANSI", "assembled": true, "hot_swap": true,
+    "connections": ["wired"], "polling": {"wired":8000}
+  },
+  "RETAIL-keychron-9679400239193": {
+    "source": "https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard-iso-layout",
+    "layout": "DE", "assembled": true, "hot_swap": true,
+    "connections": ["wired"], "polling": {"wired":8000}
+  },
+  "RETAIL-keychron-8175003598937": {
+    "source": "https://www.keychron.com/products/keychron-k3-he-wireless-magnetic-switch-custom-keyboard",
+    "layout": "ANSI", "assembled": true, "hot_swap": true,
+    "connections": ["wired","bluetooth","receiver"], "polling": {"wired":1000,"receiver":1000,"bluetooth":125}
+  },
+  "RETAIL-keychron-8359279394905": {
+    "source": "https://www.keychron.com/products/keychron-g6-he-ultra-light-wireless-mouse",
+    "connections": ["wired","bluetooth","receiver"], "polling": {"wired":8000,"receiver":8000}
+  }
+}

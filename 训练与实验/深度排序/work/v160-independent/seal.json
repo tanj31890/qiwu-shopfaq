@@ -1,0 +1,49 @@
+{
+  "counts": {
+    "authored_field_definitions": 100,
+    "authored_request_phrasings": 200,
+    "families": 50,
+    "families_per_category": {
+      "出行": 1,
+      "办公": 3,
+      "厨房": 5,
+      "园艺": 3,
+      "家具": 5,
+      "工具": 5,
+      "收纳": 3,
+      "服装": 5,
+      "电子": 5,
+      "运动": 5,
+      "零件": 5,
+      "鞋靴": 5
+    },
+    "missing_authority_axes": {
+      "condition": 50,
+      "revision": 50,
+      "sku": 50,
+      "source": 50
+    },
+    "missing_cases": 200,
+    "paired_intents": 200,
+    "scope_shapes": {
+      "one_turn": 34,
+      "scope_first": 100,
+      "scope_last": 32,
+      "scope_middle": 34
+    },
+    "supported_target_si_spaces": {
+      "' '": 67,
+      "'\\u202f'": 67,
+      "'\\xa0'": 66
+    },
+    "supporting_cases": 200
+  },
+  "files_sha256": {
+    "build_panel.py": "81daf9a263ec3a1241d4fc7ae5b70d378719e0b689840fa4d665ba0b4676f11d",
+    "cases.jsonl": "9c339b540164af2d7d3c7fcb00cff46fcf24bbbaa86bb6f1e15543063804601a",
+    "catalogue.json": "deea3ad8d94ce35aafeb3ca30096942327b677cc5d2b606e2ee3e0ab078ed8ad",
+    "families.txt": "394ccc6803efcb821dcd8dfd7fb10a0bb76c635d80d75e1d816a79cedd58e033",
+    "labels.jsonl": "d5c3e1edde204c25096c498fdf012a1a9f5a20629b0a9b61cb47e2a31a8bd260"
+  },
+  "format": "shopfaq-independent-workflow-v1"
+}

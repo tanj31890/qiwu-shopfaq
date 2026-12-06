@@ -1,0 +1,254 @@
+[
+  {
+    "route": "/api/chat",
+    "case": "status",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "arrival",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "already_requested",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "policy",
+    "changed": false,
+    "before": "answer",
+    "after": "answer"
+  },
+  {
+    "route": "/api/chat",
+    "case": "write",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "write_and_status",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "other",
+    "changed": true,
+    "before": "uncovered",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "mixed",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "mixed_comma",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "public_spec",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "signed_product_refund",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "signed_page_context",
+    "changed": true,
+    "before": "uncovered",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "product_entry_context",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "page_policy",
+    "changed": false,
+    "before": "answer",
+    "after": "answer"
+  },
+  {
+    "route": "/api/chat",
+    "case": "page_private_and_source",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "page_other_order",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "signed_page_third_party",
+    "changed": true,
+    "before": "uncovered",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/chat",
+    "case": "third_party_policy",
+    "changed": false,
+    "before": "answer",
+    "after": "answer"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "status",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "arrival",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "already_requested",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "policy",
+    "changed": false,
+    "before": "answer",
+    "after": "answer"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "write",
+    "changed": false,
+    "before": "uncovered",
+    "after": "uncovered"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "write_and_status",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "other",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "mixed",
+    "changed": false,
+    "before": "uncovered",
+    "after": "uncovered"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "mixed_comma",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "public_spec",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "signed_product_refund",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "signed_page_context",
+    "changed": true,
+    "before": "uncovered",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "product_entry_context",
+    "changed": true,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "page_policy",
+    "changed": false,
+    "before": "answer",
+    "after": "answer"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "page_private_and_source",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "page_other_order",
+    "changed": false,
+    "before": "clarify",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "signed_page_third_party",
+    "changed": true,
+    "before": "answer",
+    "after": "clarify"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "third_party_policy",
+    "changed": false,
+    "before": "answer",
+    "after": "answer"
+  }
+]

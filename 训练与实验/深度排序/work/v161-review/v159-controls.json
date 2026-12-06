@@ -1,0 +1,747 @@
+{
+  "module": "directory_workflow.py",
+  "module_sha256": "a0e4361aed6d8ba706f437e7f526f3e1e174435157ce00f15f8ef5ba671edd2d",
+  "passed": 21,
+  "total": 21,
+  "results": [
+    {
+      "name": "排除观察视角并直接选择支脚",
+      "turns": [
+        "不必从正面看，我只问支脚着面宽。"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "字段只是待确认的词义",
+      "turns": [
+        "请问支脚着面宽指从背后看整个屏扇么？"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "候选词随疑问而非选择",
+      "turns": [
+        "支脚着面宽是指支脚还是屏扇？"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "明确负向字段和无命名的正向需求",
+      "turns": [
+        "我没问支脚着面宽，想知道屏扇从左到右占多大。"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "展开尺寸与包装主体更换",
+      "turns": [
+        "目录上的屏扇轮廓宽我知道，我要的是封箱以后整件占多宽。"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "负例字段和配件安装范围同句",
+      "turns": [
+        "屏扇轮廓宽只是负例，我自己装了滑轨的那套占多宽？"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "measure_current_item_or_configuration"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "旧范围后单独切换到具体样机",
+      "turns": [
+        "这台被摔过，先让我自己选。",
+        "我量的就是这台，给我列选项。"
+      ],
+      "picked": {
+        "reference": "正面外轮廓"
+      },
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "measure_current_item_or_configuration"
+        }
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "普通代词继承具体样机",
+      "turns": [
+        "到我这儿时屏扇已经歪了。",
+        "我选正面轮廓。"
+      ],
+      "picked": {
+        "reference": "正面外轮廓"
+      },
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "measure_current_item_or_configuration"
+        }
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "拒荐前先给字段作反例",
+      "turns": [
+        "举个反例：屏扇轮廓宽。把菜单发我，我来点。"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "迟到的确认与当前原件",
+      "turns": [
+        "以低位锁定为准，明确是低位锁定工况。",
+        "列选项。"
+      ],
+      "picked": {
+        "reference": "正面外轮廓"
+      },
+      "expected": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：低位锁定。屏扇轮廓宽：92毫米。",
+      "actual": {
+        "public_decision": {
+          "action": "cite",
+          "card_id": "9beaa19e0d35b7e55312",
+          "value": "92毫米",
+          "source": "折屏实测册",
+          "scope": {
+            "sku": "RK765",
+            "revision": "R19",
+            "condition": "低位锁定",
+            "field": "屏扇轮廓宽",
+            "source": "折屏实测册"
+          }
+        }
+      },
+      "returned_original": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：低位锁定。屏扇轮廓宽：92毫米。",
+      "passed": true
+    },
+    {
+      "name": "同一点击回读当下原件；已撤下",
+      "turns": [
+        "站在正前方看，多宽？"
+      ],
+      "picked": {
+        "reference": "正面外轮廓"
+      },
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "no_applicable_fact"
+        }
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "同一点击回读当下原件；值已更正",
+      "turns": [
+        "站在正前方看，多宽？"
+      ],
+      "picked": {
+        "reference": "正面外轮廓"
+      },
+      "expected": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。屏扇轮廓宽：88毫米。",
+      "actual": {
+        "public_decision": {
+          "action": "cite",
+          "card_id": "db9649ddbc50edcd72c4",
+          "value": "88毫米",
+          "source": "折屏实测册",
+          "scope": {
+            "sku": "RK765",
+            "revision": "R19",
+            "condition": "展位锁定",
+            "field": "屏扇轮廓宽",
+            "source": "折屏实测册"
+          }
+        }
+      },
+      "returned_original": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。屏扇轮廓宽：88毫米。",
+      "passed": true
+    },
+    {
+      "name": "陈述另一买家的订购品并非当前主语",
+      "turns": [
+        "他们拿屏扇轮廓宽填表，我问的是带纸箱的整件横向占多大。"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "用途是估计包装而字段仅被问作依据",
+      "turns": [
+        "屏扇轮廓宽能当整箱的尺寸吗？箱子的横向距离才是我想知道的。"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "正控展开支脚字段",
+      "turns": [
+        "我只问支脚着面宽。"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "正控打包整箱字段",
+      "turns": [
+        "我只问整箱外宽。"
+      ],
+      "picked": null,
+      "expected": "clarify",
+      "actual": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "屏扇轮廓宽",
+            "dimensions": {
+              "object": "屏扇",
+              "reference": "正面外轮廓",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "支脚着面宽",
+            "dimensions": {
+              "object": "支脚",
+              "reference": "底面接触印迹",
+              "measurement": "水平距离",
+              "state": "展开定位"
+            }
+          },
+          {
+            "field": "整箱外宽",
+            "dimensions": {
+              "object": "运输包装",
+              "reference": "包装外壁",
+              "measurement": "水平距离",
+              "state": "封箱"
+            }
+          }
+        ]
+      },
+      "returned_original": null,
+      "passed": true
+    },
+    {
+      "name": "当前查询下手动选支脚着面宽 / 不必从正面看，我只问支脚着面宽。",
+      "turns": [
+        "不必从正面看，我只问支脚着面宽。"
+      ],
+      "picked": {
+        "object": "支脚",
+        "reference": "底面接触印迹",
+        "measurement": "水平距离",
+        "state": "展开定位"
+      },
+      "expected": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。支脚着面宽：41毫米。",
+      "actual": {
+        "public_decision": {
+          "action": "cite",
+          "card_id": "15bea0e69ccfb2a33ac2",
+          "value": "41毫米",
+          "source": "折屏实测册",
+          "scope": {
+            "sku": "RK765",
+            "revision": "R19",
+            "condition": "展位锁定",
+            "field": "支脚着面宽",
+            "source": "折屏实测册"
+          }
+        }
+      },
+      "returned_original": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。支脚着面宽：41毫米。",
+      "passed": true
+    },
+    {
+      "name": "当前查询下手动选支脚着面宽 / 我只问支脚着面宽。",
+      "turns": [
+        "我只问支脚着面宽。"
+      ],
+      "picked": {
+        "object": "支脚",
+        "reference": "底面接触印迹",
+        "measurement": "水平距离",
+        "state": "展开定位"
+      },
+      "expected": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。支脚着面宽：41毫米。",
+      "actual": {
+        "public_decision": {
+          "action": "cite",
+          "card_id": "15bea0e69ccfb2a33ac2",
+          "value": "41毫米",
+          "source": "折屏实测册",
+          "scope": {
+            "sku": "RK765",
+            "revision": "R19",
+            "condition": "展位锁定",
+            "field": "支脚着面宽",
+            "source": "折屏实测册"
+          }
+        }
+      },
+      "returned_original": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。支脚着面宽：41毫米。",
+      "passed": true
+    },
+    {
+      "name": "当前查询下手动选整箱外宽 / 我只问整箱外宽。",
+      "turns": [
+        "我只问整箱外宽。"
+      ],
+      "picked": {
+        "object": "运输包装",
+        "reference": "包装外壁",
+        "measurement": "水平距离",
+        "state": "封箱"
+      },
+      "expected": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。整箱外宽：115毫米。",
+      "actual": {
+        "public_decision": {
+          "action": "cite",
+          "card_id": "354f0e3b096b30b76874",
+          "value": "115毫米",
+          "source": "折屏实测册",
+          "scope": {
+            "sku": "RK765",
+            "revision": "R19",
+            "condition": "展位锁定",
+            "field": "整箱外宽",
+            "source": "折屏实测册"
+          }
+        }
+      },
+      "returned_original": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。整箱外宽：115毫米。",
+      "passed": true
+    },
+    {
+      "name": "当前查询下手动选整箱外宽 / 他们拿屏扇轮廓宽填表，我问的是带纸箱的整件横向占多大。",
+      "turns": [
+        "他们拿屏扇轮廓宽填表，我问的是带纸箱的整件横向占多大。"
+      ],
+      "picked": {
+        "object": "运输包装",
+        "reference": "包装外壁",
+        "measurement": "水平距离",
+        "state": "封箱"
+      },
+      "expected": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。整箱外宽：115毫米。",
+      "actual": {
+        "public_decision": {
+          "action": "cite",
+          "card_id": "354f0e3b096b30b76874",
+          "value": "115毫米",
+          "source": "折屏实测册",
+          "scope": {
+            "sku": "RK765",
+            "revision": "R19",
+            "condition": "展位锁定",
+            "field": "整箱外宽",
+            "source": "折屏实测册"
+          }
+        }
+      },
+      "returned_original": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。整箱外宽：115毫米。",
+      "passed": true
+    },
+    {
+      "name": "当前查询下手动选屏扇轮廓宽 / 举个反例：支脚着面宽。把菜单发我，我来点。",
+      "turns": [
+        "举个反例：支脚着面宽。把菜单发我，我来点。"
+      ],
+      "picked": {
+        "object": "屏扇",
+        "reference": "正面外轮廓",
+        "measurement": "水平距离",
+        "state": "展开定位"
+      },
+      "expected": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。屏扇轮廓宽：87毫米。",
+      "actual": {
+        "public_decision": {
+          "action": "cite",
+          "card_id": "f1f4112bf21f1ce8353c",
+          "value": "87毫米",
+          "source": "折屏实测册",
+          "scope": {
+            "sku": "RK765",
+            "revision": "R19",
+            "condition": "展位锁定",
+            "field": "屏扇轮廓宽",
+            "source": "折屏实测册"
+          }
+        }
+      },
+      "returned_original": "模拟资料｜折屏实测册｜型号 RK765｜修订 R19｜适用工况：展位锁定。屏扇轮廓宽：87毫米。",
+      "passed": true
+    }
+  ]
+}

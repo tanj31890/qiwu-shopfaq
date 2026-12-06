@@ -1,0 +1,20 @@
+{
+  "official_candidate_issued": false,
+  "sealed_labels_read": false,
+  "gpu_used": false,
+  "directory": {
+    "invalid_request_or_scope_rejected": 8,
+    "neutral_or_account_or_exact_fallback": 3,
+    "bad_model_falls_back": true
+  },
+  "incorrect_approvals_or_reports_rejected": 14,
+  "adapter": {
+    "model": "miniature BERT",
+    "device": "cpu",
+    "optimizer_steps": 1,
+    "restored_logits_identical": true,
+    "different_from_base": true,
+    "bad_manifest_or_pin_rejected": 6,
+    "bad_adapter_tensor_sets_rejected": 4
+  }
+}

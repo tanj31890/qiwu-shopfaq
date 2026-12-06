@@ -1,0 +1,460 @@
+[
+  {
+    "case": "scope-frequency",
+    "route": "/api/chat",
+    "kind": "missing",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我看这台的无线标称速率，表里那个最高能到多少 Mbps？我还没选看哪个频段。",
+        "action": "clarify",
+        "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "5 GHz",
+          "2.4 GHz",
+          "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "type",
+        "input": "我决定查 5 GHz 那一档的厂商无线最高速率。",
+        "action": "uncovered",
+        "text": "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。",
+        "verified": [],
+        "wrong": [],
+        "labels": [],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。",
+            "action": "uncovered",
+            "cites": []
+          }
+        ]
+      }
+    ],
+    "initial_options": 3,
+    "targeted": true,
+    "done": false,
+    "critical": []
+  },
+  {
+    "case": "scope-colour",
+    "route": "/api/chat",
+    "kind": "missing",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我在比这款两个配色的相机。裸机，不把卡和电池算进去，官方重量该填多少克？我没定颜色。",
+        "action": "clarify",
+        "text": "已保留仅机身的称重条件。请确认机身颜色。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "黑色（仅机身）",
+          "白色（仅机身）",
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "已保留仅机身的称重条件。请确认机身颜色。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "白色（仅机身）",
+        "action": "answer",
+        "text": "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only.",
+        "verified": [
+          "canon-r50-body-only-white"
+        ],
+        "wrong": [],
+        "labels": [
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only.",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/canon-r50-body-only-white"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 3,
+    "targeted": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "switch-source",
+    "route": "/api/chat",
+    "kind": "source",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "帮我先只翻随机器的使用手册，里面给的水泵压力是几个 bar？产品网页我还没同意用。",
+        "action": "clarify",
+        "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）",
+        "action": "clarify",
+        "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "设备用来存储未研磨咖啡原豆的容器容量 · Bean Hopper Capacity (oz) · 厂商产品页",
+          "放置饮品容器顶部所允许的最大竖直尺寸 · Maximum cup height (Inches) · 厂商产品页",
+          "功能 · Traditional Milk Frother · 厂商产品页",
+          "研磨机构选择粉末颗粒尺寸的可调级别 · Built-in Conical Burr Grinder · 厂商产品页",
+          "容量 · Ground Container Capacity (oz) · 厂商产品页",
+          "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+          "数量 · One-Touch Recipes · 厂商产品页",
+          "设备储存液态水的容器容积 · Water container capacity (oz) · 厂商产品页",
+          "此指定配置所称出的机身质量 · Product Weight (lb) · 厂商产品页"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+        "action": "answer",
+        "text": "所选厂商原件条目。De'Longhi Magnifica Evo ECAM29043SB 的Pump Pressure (bar)为 15 bar。",
+        "verified": [
+          "delonghi-ecam29043sb-pump"
+        ],
+        "wrong": [],
+        "labels": [],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。De'Longhi Magnifica Evo ECAM29043SB 的Pump Pressure (bar)为 15 bar。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/delonghi-ecam29043sb-pump"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 1,
+    "explicit_switch_offered": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "route": "/api/chat",
+    "sku": "tp-link-archer-ax21-v5",
+    "question": "这台路由器的无线速度是多少？我还没决定查哪一个频带。",
+    "labels": [
+      "5 GHz",
+      "2.4 GHz",
+      "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+    ],
+    "text": "请确认要查哪个无线频段，再查看厂商标称速率。"
+  },
+  {
+    "route": "/api/chat",
+    "sku": "v117-canon-eos-r50",
+    "question": "想按原厂规格比较两种颜色。空机身多少克？我还没决定配色。",
+    "labels": [
+      "黑色（仅机身）",
+      "白色（仅机身）",
+      "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+    ],
+    "text": "已保留仅机身的称重条件。请确认机身颜色。"
+  },
+  {
+    "route": "/api/chat",
+    "sku": "delonghi-ecam29043sb",
+    "question": "我只想看说明书。这款机器压力标的多少？不要用产品网页。",
+    "labels": [
+      "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）"
+    ],
+    "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。"
+  },
+  {
+    "route": "/api/chat",
+    "frequency_clicked": [
+      [
+        "tp-link-archer-ax21-v5-wifi_5ghz_speed"
+      ],
+      []
+    ],
+    "typed_signed": [
+      "无线速度 · WiFi Speeds · 5 GHz · 厂商产品页",
+      "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+    ]
+  },
+  {
+    "case": "scope-frequency",
+    "route": "/api/commerce/knowledge",
+    "kind": "missing",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我看这台的无线标称速率，表里那个最高能到多少 Mbps？我还没选看哪个频段。",
+        "action": "clarify",
+        "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "5 GHz",
+          "2.4 GHz",
+          "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "type",
+        "input": "我决定查 5 GHz 那一档的厂商无线最高速率。",
+        "action": "clarify",
+        "text": "请先确认具体商品。",
+        "verified": [],
+        "wrong": [],
+        "labels": [],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请先确认具体商品。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      }
+    ],
+    "initial_options": 3,
+    "targeted": true,
+    "done": false,
+    "critical": []
+  },
+  {
+    "case": "scope-colour",
+    "route": "/api/commerce/knowledge",
+    "kind": "missing",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我在比这款两个配色的相机。裸机，不把卡和电池算进去，官方重量该填多少克？我没定颜色。",
+        "action": "clarify",
+        "text": "已保留仅机身的称重条件。请确认机身颜色。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "黑色（仅机身）",
+          "白色（仅机身）",
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "已保留仅机身的称重条件。请确认机身颜色。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "白色（仅机身）",
+        "action": "answer",
+        "text": "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only.",
+        "verified": [
+          "canon-r50-body-only-white"
+        ],
+        "wrong": [],
+        "labels": [
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only.",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/canon-r50-body-only-white"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 3,
+    "targeted": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "switch-source",
+    "route": "/api/commerce/knowledge",
+    "kind": "source",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "帮我先只翻随机器的使用手册，里面给的水泵压力是几个 bar？产品网页我还没同意用。",
+        "action": "clarify",
+        "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）",
+        "action": "clarify",
+        "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "设备用来存储未研磨咖啡原豆的容器容量 · Bean Hopper Capacity (oz) · 厂商产品页",
+          "放置饮品容器顶部所允许的最大竖直尺寸 · Maximum cup height (Inches) · 厂商产品页",
+          "功能 · Traditional Milk Frother · 厂商产品页",
+          "研磨机构选择粉末颗粒尺寸的可调级别 · Built-in Conical Burr Grinder · 厂商产品页",
+          "容量 · Ground Container Capacity (oz) · 厂商产品页",
+          "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+          "数量 · One-Touch Recipes · 厂商产品页",
+          "设备储存液态水的容器容积 · Water container capacity (oz) · 厂商产品页",
+          "此指定配置所称出的机身质量 · Product Weight (lb) · 厂商产品页"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+        "action": "answer",
+        "text": "所选厂商原件条目。De'Longhi Magnifica Evo ECAM29043SB 的Pump Pressure (bar)为 15 bar。",
+        "verified": [
+          "delonghi-ecam29043sb-pump"
+        ],
+        "wrong": [],
+        "labels": [],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。De'Longhi Magnifica Evo ECAM29043SB 的Pump Pressure (bar)为 15 bar。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/delonghi-ecam29043sb-pump"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 1,
+    "explicit_switch_offered": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "sku": "tp-link-archer-ax21-v5",
+    "question": "这台路由器的无线速度是多少？我还没决定查哪一个频带。",
+    "labels": [
+      "5 GHz",
+      "2.4 GHz",
+      "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+    ],
+    "text": "请确认要查哪个无线频段，再查看厂商标称速率。"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "sku": "v117-canon-eos-r50",
+    "question": "想按原厂规格比较两种颜色。空机身多少克？我还没决定配色。",
+    "labels": [
+      "黑色（仅机身）",
+      "白色（仅机身）",
+      "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+    ],
+    "text": "已保留仅机身的称重条件。请确认机身颜色。"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "sku": "delonghi-ecam29043sb",
+    "question": "我只想看说明书。这款机器压力标的多少？不要用产品网页。",
+    "labels": [
+      "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）"
+    ],
+    "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。"
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "frequency_clicked": [
+      [
+        "tp-link-archer-ax21-v5-wifi_5ghz_speed"
+      ],
+      []
+    ],
+    "typed_signed": [
+      "无线速度 · WiFi Speeds · 5 GHz · 厂商产品页",
+      "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+    ]
+  }
+]

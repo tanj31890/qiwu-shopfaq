@@ -1,0 +1,664 @@
+{
+  "adopted": false,
+  "gate": {
+    "max_wrong": 0,
+    "min_right": 19,
+    "min_damage": 4
+  },
+  "count": 80,
+  "correct": 8,
+  "wrong": 0,
+  "by_label": {
+    "shortage": {
+      "count": 14,
+      "raw_correct": 9,
+      "right": 0,
+      "wrong": 0,
+      "abstain": 14
+    },
+    "damage": {
+      "count": 14,
+      "raw_correct": 10,
+      "right": 1,
+      "wrong": 0,
+      "abstain": 13
+    },
+    "wrong_item": {
+      "count": 14,
+      "raw_correct": 7,
+      "right": 0,
+      "wrong": 0,
+      "abstain": 14
+    },
+    "return_request": {
+      "count": 14,
+      "raw_correct": 9,
+      "right": 7,
+      "wrong": 0,
+      "abstain": 7
+    },
+    "other": {
+      "count": 24,
+      "raw_correct": 16,
+      "right": 0,
+      "wrong": 0,
+      "abstain": 24
+    }
+  },
+  "baseline": {
+    "positive": 56,
+    "right": 1,
+    "wrong": 0,
+    "abstain": 79
+  },
+  "training": {
+    "seed": 761094,
+    "encoder_revision": "7999e1d3359715c523056ef9478215996d62a620",
+    "train_rows": 665,
+    "training_balance": {
+      "wrong_item": 111,
+      "return_request": 109,
+      "damage": 132,
+      "other": 202,
+      "shortage": 111
+    },
+    "dev_rows": 98,
+    "targeted_contrast": 94,
+    "head_steps": 644,
+    "selected_epoch": 9,
+    "selected_step": 126,
+    "files": {
+      "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+      "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+      "README.md": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+      "tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+      "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+    }
+  },
+  "thresholds": {
+    "shortage": [
+      0.7,
+      0.5
+    ],
+    "damage": [
+      0.97,
+      0.7
+    ],
+    "wrong_item": [
+      0.85,
+      0.7
+    ],
+    "return_request": [
+      0.7,
+      0.5
+    ]
+  },
+  "model_sha256": "f496b23f8685ec802eeb09f5094a42f53aaa93db668dff2fc0ab2d5cc7343290",
+  "blind_sha256": "403e5b74c1e6ae0f7eb92abd037205ed6d95f3e21ab3171da6d2953b93fd298c",
+  "decision_code_sha256": "d384a2eac347641ea60111f2236d6fc877c31f0385d4675d3ab58a9ea0def0e4",
+  "lane": "corroborated",
+  "cases": [
+    {
+      "text": "照安装图布线才发现两个探头的位置只能接一个，两个线袋里只找到一支探头。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "木砧板正反两边透光，缝从提手那里一路开到板心。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "手上这个转接头两边都只能插进去，购买规格写的是一头插一头接，袋标还印着双公。",
+      "label": "wrong_item",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "姥姥不肯用电子钟，我已经把它收回原盒，想约你们取回去。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "定制桌腿什么时候会出设计稿？我还没确认孔距，先别开始加工。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "买的是主秤加砝码组，秤在，秤下面那格放砝码的槽里光有压痕。",
+      "label": "shortage",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "这包面粉还扣着封条，袋底已经能看见几只小虫爬。",
+      "label": "damage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "当时买的无孔隔板想挡水，现在来的表面全穿了格孔，标签就是网格板。",
+      "label": "wrong_item",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "货都齐着，试背觉得这款背法不习惯，我想把这单背包退了。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": "return_request",
+      "previous": null
+    },
+    {
+      "text": "试用了一晚香调偏木质，页面本来也写木香，能推荐同系列轻一些的气味吗？",
+      "label": "other",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "阿姨拆了鲜花箱，十一朵加一把叶子，订单上写十二朵向日葵。",
+      "label": "shortage",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "把腕表扣在手上扣针就弹出来，表带孔好好的，针根歪到扣框外。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "车衣拍的厢式货车款，拆了摊出来是轿车那种矮短轮廓，中心布标也写小轿车。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "探照灯是为露营买的，行程取消了，签收的这个如何办退回？",
+      "label": "return_request",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "还有一盒邮到哪儿了，我只取了柜子里的首件，商家说余下那盒另外发。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "鸡翅那箱点了三包蘸料，透明小袋里数来数去就两管。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "明明滤桶阀门全关，接水到半高时水沿透明筒侧壁往下流。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "售前沟通后我点的是熟普，今天杯子泡开才看到茶饼棉纸印生茶。",
+      "label": "wrong_item",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "两件大衣只留深蓝，米色那件昨天收到了，给我开寄回的单独入口。",
+      "label": "return_request",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "烧烤盘如果新到的就起皮需要几张照片？还没准备付款。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "同一件快递里的学生模板按编号一张张铺开，从三直接跳到五，四号去哪了？",
+      "label": "shortage",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "理发器拨动开关就有焦味，刀头始终不动。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "墙上挂画该是海鸥那幅，拿掉护角看画心全是油菜田。",
+      "label": "wrong_item",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "礼篮我没拆，过节临时不用送，能在门店交还做退货吗？",
+      "label": "return_request",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "没出库的巧克力取消订单之后券会不会补到我的账户？",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "今天打开装订器包装，底下取钉爪那个凹位里只有干燥剂。",
+      "label": "shortage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "纯白打印纸翻到中段全是几团油印，有的穿了好几页。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "我需要瓶口旋转开关的调味瓶，这三个瓶子都得把整块盖掀掉，都是掀盖款。",
+      "label": "wrong_item",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "那把键盘摆桌上感觉配色不合，准备包好退，请发一下收件信息。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": "return_request",
+      "previous": null
+    },
+    {
+      "text": "我上回的套装已经补齐，现在想问另买的一套什么时候送。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "哥哥那套拼轨道铺一圈刚好，妹妹那套铺到最后还有一道口子，清点比零件表少一段弯轨。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "冰激凌放进冰箱前拎袋子，盒盖掀起来，里面全化成奶汤了。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "葡语词典外面贴着我的运单，背面 ISBN 搜出来是成语故事。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "我：已经收件，包装都留着。客服：要换同款别的颜色？我：不要换，整套请收回。",
+      "label": "return_request",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "衣服已成功放进退货柜，取件短信什么时候来？",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "梯子装到顶端才发现一边扶手有帽，一边光秃秃的，装配表这帽是成对给的。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "酱牛肉表面拉丝，一盒四角都黏糊糊，闻着跟平常的也不同。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "黑头戴式的线控上没有麦，重新看仓库贴签是无麦版，我结账时选的是带麦款。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "大家改打算送书了，这套香薰我想退，怎么申请上门取？",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": "return_request",
+      "previous": null
+    },
+    {
+      "text": "水龙头没装，想先确认接管是四分还是六分，以后买到不配也好处理。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "保温杯套盒里小杯和刷子都有，盒盖上写的替换胶圈里外都翻不到。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "客：钻头一转就在晃。客服：装偏了吗？客：夹到另一台也晃，拿下来在玻璃上滚中间是悬空的。",
+      "label": "damage",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "订的是实心黄铜镇纸，货上的牌卡写着镀黄铜铁芯。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "试坐完还是想用旧椅，送到的那张没刮碰，我现在要寄回商家退掉。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "标注长六十，我量也是六十，就是比例看着没有详情图那么修长。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "柜里新送的八个样布格子有一个空着，我照清单核了一轮，杏色布没给。",
+      "label": "shortage",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "喇叭播语音的时候每个字都带爆音，音量在最小档也一样。",
+      "label": "damage",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "客：买的是开白花的月季，送来的是黄花的，花盆上贴着黄品种的苗签。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": "wrong_item"
+    },
+    {
+      "text": "买的玻璃储物架能放下，但家人决定空出那块地方，把架子退掉吧。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": "return_request",
+      "previous": null
+    },
+    {
+      "text": "果盒少了橘子，里面草莓还酸臭，麻烦两笔都登记。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "清洁套装只摸出湿巾，另一个小分袋压着封口却是扁的，那份干布在哪？",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "用手指轻碰瓷盏边，掉了个豁口里的碎片，已经划了道口子。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": "damage",
+      "previous": null
+    },
+    {
+      "text": "植保用的那卷薄膜我勾的是带孔的，整卷无孔，外封也注明不打孔。",
+      "label": "wrong_item",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "已经选好要留的另外一幅，手上这卷照片我决定退回店里。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": "return_request",
+      "previous": null
+    },
+    {
+      "text": "拆开是旧代机器，加热也完全不启动，错寄和故障两件都要查。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "礼券信封底角完整，里面最大那张三百的没有，只有两张五十的。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "牛仔裤拉好站起来，拉链齿从中段散开，拉头还停在最上面。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "我上传的拼字是 ZHEN，定制拼块送来已经粘成 ZHENG，多的 G 也取不下来。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "这两盆签收之后发现阳台挤不下了，其中那盆小的怎么发回去退？",
+      "label": "return_request",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "柜门板从上缝裂开，成套的门吸也没给，我想同时把两个问题说清楚。",
+      "label": "other",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "我：四对雪袜到手了。客服：都验了？我：摊开排只有七只。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "瑜伽球打到刻度，放了一刻钟后就坐到地了，阀口以外还能听到漏气声。",
+      "label": "damage",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "原本选常温酸奶，物流里送来一盒写着冷藏的纯牛乳。",
+      "label": "wrong_item",
+      "raw": "wrong_item",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "箱子借人拍照后已经收好，卖家说可试用，我决定退这套相机托架。",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": "return_request",
+      "previous": null
+    },
+    {
+      "text": "这单说完成退款了，但银行卡账单翻不到那笔，能不能查流水号？",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "封箱单上的两卷棉线分别写奶黄和松绿，开箱只见奶黄，连松绿那层纸都没包。",
+      "label": "shortage",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "车载冷藏箱插上可照明，放到温度计旁边跑两小时，内侧还是跟车厢同温。",
+      "label": "damage",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "滤纸规格选的平口扇形，包里每张都是压成圆锥的，型号后缀也对不上。",
+      "label": "wrong_item",
+      "raw": "damage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "网球鞋我想退，没有下地穿过，能从取件码那个柜子寄回去吗？",
+      "label": "return_request",
+      "raw": "return_request",
+      "hint": "return_request",
+      "previous": null
+    },
+    {
+      "text": "选购前确认下，拿到手之后如果设计不喜欢，线下网点能受理吗？",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "我只看到群里有人说发来的罐子漏，我这个刚抢到还没发，帮我看看预计哪天到。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "预售件付余款那天不在国内，可以让别人代付吗？",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "刚送的罩子上有几处浅痕，客服让我先揭保护膜，我等晚上回家看看能不能揭掉。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "我和人合单，别人先拆的袋子我还没看到，今天能再发下每件的商品明细么？",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "这款只有欧规的话我自己加插头，问下什么时候到货。",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "新衣盒里放了一张“瑕疵品退回须知”，盒子没拆，我想知道是不是每件都会放说明。",
+      "label": "other",
+      "raw": "shortage",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "我总以为自己拍的直柄，从支付截图看下单就是弯柄，仓库现在可以改选项吗？",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "整箱饮料还在配送站，改取货地点显示要补一笔费用，可以查是怎么算的吗？",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "平台显示包裹重一公斤，商家页面写净重一公斤，能分开显示包装重吗？",
+      "label": "other",
+      "raw": "other",
+      "hint": null,
+      "previous": null
+    },
+    {
+      "text": "回收员刚把旧沙发拖走，新沙发还在路上，麻烦催下司机。",
+      "label": "other",
+      "raw": "return_request",
+      "hint": null,
+      "previous": null
+    }
+  ]
+}

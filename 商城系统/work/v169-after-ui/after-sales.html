@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
+  <title>订单与售后 · 绮物集</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/store.css"><link rel="stylesheet" href="/shop-brand.css">
+  <link rel="stylesheet" href="/after-sales-page.css">
+  <script src="/store-saved.js" type="module"></script>
+  <script src="/store-account.js" defer></script>
+  <script src="/after-sales.js" defer></script>
+</head>
+<body class="service-page after-sales-page">
+  <a class="skip" href="#main">跳至主要内容</a>
+<header class="store-header">
+  <div class="store-shell masthead">
+    <a class="wordmark shop-wordmark" href="/">绮物集</a>
+    <form id="store-search" action="/" role="search">
+      <label class="sr-only" for="store-query">搜索商品</label>
+      <div class="store-query-field"><input id="store-query" name="q" type="search" placeholder="搜商品、品牌、规格或货号" maxlength="120"></div>
+      <button type="submit" class="primary">搜索</button>
+    </form>
+    <div class="header-actions">
+      <a href="/?favorites=1" data-header-saved="favorites">收藏<span aria-hidden="true"></span></a>
+      <a href="/?selection=1" data-header-saved="saved">选购清单<span aria-hidden="true"></span></a>
+      <div class="store-account" data-store-account><a class="login" data-account-login href="/after-sales#account-access">顾客登录</a><a class="account-operator" href="/operator" hidden>管理员入口</a></div>
+    </div>
+  </div>
+  <div class="store-shell market-strip">
+    <nav aria-label="主导航">
+      <a class="header-directory" href="/?directory=1">全部类目</a>
+      <a href="/">逛商品</a><a id="shop-compare-link" href="/compare">商品对比</a><a href="/after-sales" aria-current="page" aria-label="我的订单与售后">订单与售后</a>
+    </nav>
+  </div>
+</header>
+  <main id="main" tabindex="-1">
+    <div class="page-head market-mast"><div><h1 id="orders-page-heading">我的订单与售后</h1><p id="orders-page-description" class="page-description">咨询已购商品、查看物流、办理售后。</p><a id="return-to-product-consult" href="/" hidden>返回商品咨询</a></div></div>
+    <section class="card access-card" id="account-access" aria-labelledby="session-heading" tabindex="-1">
+      <div class="card-head"><h2 id="session-heading">顾客登录</h2></div>
+      <div class="side-content">
+        <section id="demo-accounts" hidden aria-label="顾客账号">
+          <p id="demo-account-help" aria-live="polite">选择顾客后，可查看该账号的订单并办理售后。</p>
+          <div id="demo-account-options" class="support-links"></div>
+          <button class="quiet-button" type="button" id="retry-demo-accounts" hidden>重新读取账号</button>
+        </section>
+        <details id="advanced-login"><summary>使用领取码或顾客令牌登录</summary>
+        <form id="redeem-form" autocomplete="off">
+          <label class="field">一次性领取码<input id="claim-code" type="password" required autocomplete="off" spellcheck="false"></label>
+          <button class="quiet-button" id="redeem" type="submit">领取并登录</button>
+        </form>
+        <form id="connect-form" autocomplete="off">
+          <label class="field">顾客令牌<input id="token" type="password" required autocomplete="off" spellcheck="false" aria-describedby="token-help"></label>
+          <p id="token-help">使用值班台签发的顾客令牌。</p>
+          <button class="quiet-button" id="connect" type="submit">连接顾客账户</button>
+        </form></details>
+        <div id="session" hidden>
+          <p id="customer"></p>
+          <button class="quiet-button" id="disconnect" type="button">退出登录</button>
+        </div>
+      </div>
+    </section>
+    <p id="status" class="notice" role="status" hidden></p>
+    <p id="error" class="chat-error" role="alert" hidden></p>
+    <section id="demo-checkout" class="checkout-panel" aria-labelledby="checkout-heading" hidden>
+      <h2 id="checkout-heading" tabindex="-1">核对订单</h2>
+      <p id="checkout-payment-note">此订单不会扣款。</p>
+      <fieldset id="checkout-destinations" hidden><legend>收货点</legend><div id="checkout-destination-options"></div></fieldset>
+      <div id="checkout-lines"></div>
+      <p id="checkout-status" role="status"></p>
+      <div class="checkout-actions">
+        <a id="checkout-return" href="/">返回选购清单</a>
+        <button id="retry-checkout-quote" class="primary" type="button" hidden>重新核对订单</button>
+        <button id="submit-demo-order" type="button" class="primary" disabled>提交订单</button>
+      </div>
+    </section>
+    <section id="demo-shop-orders" class="checkout-panel" aria-labelledby="shop-orders-heading" hidden>
+      <div class="checkout-head"><h2 id="shop-orders-heading">商城订单与售后</h2><button id="refresh-demo-orders" type="button">刷新订单</button></div>
+      <p class="shop-order-service-intro">打开订单，选择要咨询或办理售后的商品。</p>
+      <div id="shop-order-feedback">
+        <p id="shop-orders-status" role="status"></p>
+        <button id="open-submitted-order" type="button" aria-haspopup="dialog" hidden>查看本单</button>
+        <a id="checkout-continue" href="/" hidden>继续选购</a>
+      </div>
+      <section id="order-activity" aria-label="订单动态">
+        <details id="order-actions">
+          <summary>待办 <span id="order-actions-count" hidden></span></summary>
+          <div id="order-actions-list"></div>
+        </details>
+        <details id="order-news">
+          <summary>最新通知 <span id="order-news-count" hidden></span></summary>
+          <div class="order-news-tools">
+            <p id="order-news-status" role="status"></p>
+            <button id="refresh-order-news" type="button">刷新通知</button>
+            <button id="read-all-order-news" type="button" hidden>全部已读</button>
+          </div>
+          <div id="order-news-list"></div>
+        </details>
+      </section>
+      <div class="order-filters" id="order-filters" hidden>
+        <label>搜索订单<input id="order-query" type="search" placeholder="单号/商品/规格"></label>
+        <label>订单状态<select id="order-stage">
+          <option value="">全部状态</option><option value="pending">待发货</option>
+          <option value="shipped">已发货</option><option value="out_for_delivery">派送中</option>
+          <option value="received">已收货</option><option value="cancelled">已取消</option>
+        </select></label>
+      </div>
+      <p id="order-product-scope" hidden></p>
+      <div class="order-result-bar" id="order-result-bar" hidden>
+        <p id="order-result-count" role="status" tabindex="-1"></p>
+        <button id="clear-order-filters" type="button" hidden>清除筛选</button>
+      </div>
+      <div id="demo-shop-order-list"></div>
+    </section>
+    <dialog id="demo-order-detail" class="portrait-sheet" aria-labelledby="demo-detail-heading">
+      <div class="saved-head"><h2 id="demo-detail-heading">订单详情</h2><button id="close-demo-detail" type="button">关闭</button></div>
+      <div id="demo-detail-nav" role="tablist" aria-label="订单详情章节" hidden></div>
+      <p id="demo-detail-status" role="status"></p>
+      <button id="demo-detail-update" type="button" hidden>订单有更新，查看最新进度</button>
+      <div id="demo-detail-content" class="sheet-scroll"></div>
+    </dialog>
+    <div id="workspace" hidden>
+      <p id="recovery" class="notice" role="status" hidden></p>
+      <section class="card" aria-labelledby="application-heading">
+        <div class="card-head"><h2 id="application-heading">申请售后</h2></div>
+        <div class="side-content">
+          <form id="quote-form">
+            <label class="field">订单<select id="orders" required></select></label>
+            <details id="order-service" hidden>
+              <summary>本订单的付款和售后进度</summary>
+              <p id="order-service-status" role="status"></p>
+              <div id="order-service-content"></div>
+              <button type="button" id="order-service-refresh" class="quiet-button">刷新订单概况</button>
+            </details>
+            <label class="field">订单商品<select id="lines" required></select></label>
+            <div id="fulfillment" aria-live="polite" tabindex="-1" hidden></div>
+            <details id="service-guide" hidden>
+              <summary>售后咨询</summary>
+              <div class="service-guide-body">
+                <p id="service-guide-scope"></p>
+                <p id="service-guide-memory" hidden></p>
+                <details id="service-guide-history" hidden>
+                  <summary>本商品行的最近问答</summary>
+                  <ol tabindex="0" aria-label="本商品行的最近问答"></ol>
+                </details>
+                <div id="service-guide-reply" aria-live="polite" aria-atomic="true" tabindex="-1" hidden>
+                  <p id="service-guide-last-question" hidden></p>
+                  <p id="service-guide-source" hidden></p>
+                  <p id="service-guide-answer" hidden></p>
+                  <p id="service-guide-evidence" hidden></p>
+                </div>
+                <label class="field">想核对什么？<textarea id="service-question" rows="2" maxlength="360"></textarea></label>
+                <div class="service-guide-tools">
+                  <button id="service-suggest" type="button" class="quiet-button">提问</button>
+                  <details class="service-guide-examples">
+                    <summary>试试常见问法</summary>
+                    <button type="button" class="quiet-button" data-claim-action>这款是做什么用的？</button>
+                    <button type="button" class="quiet-button" data-claim-action>每套有几件？</button>
+                    <button type="button" class="quiet-button" data-claim-action>退的钱最终记了几块？</button>
+                    <button type="button" class="quiet-button" data-claim-action>这个包裹的运单显示到哪了？</button>
+                    <button type="button" class="quiet-button" data-claim-action>现在还在退货期限里吗？</button>
+                  </details>
+                </div>
+                <p id="service-guide-status" role="status" hidden></p>
+                <div id="service-guide-actions"></div>
+                <details id="service-guide-fields" class="service-guide-examples" hidden>
+                  <summary>按成交规格核对</summary>
+                  <div></div>
+                </details>
+                <details id="service-guide-confirm" class="service-guide-examples" hidden>
+                  <summary>手动核对包装或数量</summary>
+                  <div class="service-confirm-inputs">
+                    <label class="field">要核对的内容<select id="service-confirm-kind">
+                      <option value="">请选择</option>
+                      <option value="count">包装内数量</option>
+                      <option value="included">是否随附</option>
+                      <option value="capacity">可容纳数量</option>
+                      <option value="required">使用所需</option>
+                      <option value="purchase">购买数量</option>
+                    </select></label>
+                    <label id="service-confirm-object-field" class="field" hidden>物品名称<input id="service-confirm-object" type="text" maxlength="80"></label>
+                    <button type="button" id="service-confirm-submit" class="quiet-button" data-claim-action>核对当前商品行</button>
+                  </div>
+                </details>
+                <div id="line-service-result" aria-live="polite"></div>
+              </div>
+            </details>
+            <div id="quote-fields" hidden>
+              <h3>自助退换</h3>
+              <label class="field">售后类型<select id="kind" required></select></label>
+              <label class="field">是否拆封<select id="opened" required><option value="">请选择</option><option value="false">未拆封</option><option value="true">已拆封</option></select></label>
+              <label class="field"><span id="quantity-label">申请数量</span><input id="quantity" type="number" value="1" min="1" max="1" step="1" required></label>
+              <p id="line-conditions" role="status" hidden></p>
+              <button id="quote" type="submit" formnovalidate class="quiet-button">试算售后条件</button>
+            </div>
+          </form>
+          <div id="quote-result" aria-live="polite" hidden></div>
+          <form id="create-form" hidden>
+            <label class="field">申请原因<textarea id="reason" rows="3" maxlength="1000" required></textarea></label>
+            <button id="create" type="submit" class="send">确认提交申请</button>
+          </form>
+          <section id="issue-handling" aria-labelledby="issue-heading" hidden>
+            <h3 id="issue-heading">报告商品或收货问题</h3>
+            <label class="field">选择遇到的问题<select id="issue">
+              <option value="">请选择</option><option value="shortage">少发或缺件</option>
+              <option value="damage">损坏或故障</option><option value="wrong_item">发错或规格不符</option>
+              <option value="return_request">需要退货</option><option value="multiple">同一件商品有多个问题</option>
+              <option value="delivery">整包未收到或妥投有争议</option>
+              <option value="unsure">暂不确定问题类别</option>
+            </select></label>
+            <p id="issue-result" role="status" hidden></p>
+            <form id="ticket-form" hidden>
+              <p id="ticket-scope"></p>
+              <fieldset id="ticket-issues" hidden>
+                <legend>勾选本商品行的问题（至少两项）</legend>
+                <label><input type="checkbox" value="shortage">少发或缺件</label>
+                <label><input type="checkbox" value="damage">损坏或故障</label>
+                <label><input type="checkbox" value="wrong_item">发错或规格不符</label>
+              </fieldset>
+              <label class="field">问题说明<textarea id="ticket-summary" rows="3" maxlength="1000" required></textarea></label>
+              <button id="send-ticket" class="quiet-button" type="submit">确认提交人工工单</button>
+            </form>
+          </section>
+        </div>
+      </section>
+      <section class="card" aria-labelledby="support-heading">
+        <div class="card-head"><h2 id="support-heading">商品问题工单</h2><button id="refresh-tickets" class="quiet-button" type="button">刷新工单</button></div>
+        <p id="ticket-recovery" class="notice" role="status" hidden></p>
+        <form id="follow-up" class="side-content" hidden>
+          <h3>补充处理说明</h3>
+          <p id="follow-up-scope"></p>
+          <p id="follow-up-previous"></p>
+          <label class="field">还有什么需要解决？<textarea id="follow-up-summary" rows="3" maxlength="1000" required></textarea></label>
+          <button id="send-follow-up" type="submit" class="quiet-button">确认提交后续工单</button>
+          <button id="close-follow-up" type="button" class="quiet-button">关闭补充说明</button>
+        </form>
+        <div id="tickets" class="side-content"></div>
+      </section>
+      <section class="card" aria-labelledby="claims-heading">
+        <div class="card-head"><h2 id="claims-heading">我的售后申请</h2><button id="refresh" class="quiet-button" type="button">刷新申请</button></div>
+        <div id="claims" class="side-content"></div>
+        <div id="detail" class="side-content" aria-live="polite" tabindex="-1" hidden></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

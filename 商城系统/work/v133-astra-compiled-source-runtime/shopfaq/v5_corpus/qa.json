@@ -1,0 +1,118 @@
+{
+  "manifest_sha256": "12c6b727fa5008b11513076107589c40c0fa60c6dff4498bd534e3cd5c2bfcf9",
+  "checks": "schema + provenance of labels and grouped training payloads",
+  "train": {
+    "ranked_cases": 405,
+    "sft_chats": 522,
+    "full_hard_negative_sets": 405,
+    "cases": 522,
+    "individually_authored": 18,
+    "masked_unique_final_questions": 150,
+    "decision_pairs": 28,
+    "inclusive_boundaries": 56,
+    "actions": {
+      "check_limit": 117,
+      "clarify_product": 28,
+      "clarify_variant": 28,
+      "fact": 288,
+      "unknown_field": 61
+    },
+    "types": {
+      "at_boundary": 56,
+      "authored_dialogue": 14,
+      "authored_extra_unknown": 4,
+      "correct_variant": 56,
+      "limit_decision": 56,
+      "limit_lookup": 56,
+      "material_lookup": 56,
+      "net_weight_followup": 56,
+      "no_color": 56,
+      "no_product": 28,
+      "no_variant": 28,
+      "resolve_product": 56
+    },
+    "unit_pairs": {
+      "分钟→分钟": 8,
+      "千克→千克": 16,
+      "升→毫升": 17,
+      "厘米→厘米": 17,
+      "斤→千克": 17,
+      "毫升→毫升": 16,
+      "毫米→厘米": 17,
+      "秒→分钟": 9
+    },
+    "positive_position_histogram": [
+      42,
+      25,
+      40,
+      51,
+      35,
+      38,
+      25,
+      32,
+      35,
+      26,
+      25,
+      31
+    ]
+  },
+  "dev": {
+    "ranked_cases": 159,
+    "sft_chats": 0,
+    "full_hard_negative_sets": 159,
+    "cases": 204,
+    "individually_authored": 24,
+    "masked_unique_final_questions": 117,
+    "decision_pairs": 10,
+    "inclusive_boundaries": 20,
+    "actions": {
+      "check_limit": 45,
+      "clarify_product": 10,
+      "clarify_variant": 10,
+      "fact": 114,
+      "unknown_field": 25
+    },
+    "types": {
+      "at_boundary": 20,
+      "authored_dialogue": 20,
+      "authored_extra_unknown": 4,
+      "correct_variant": 20,
+      "limit_decision": 20,
+      "limit_lookup": 20,
+      "material_lookup": 20,
+      "net_weight_followup": 20,
+      "no_color": 20,
+      "no_product": 10,
+      "no_variant": 10,
+      "resolve_product": 20
+    },
+    "unit_pairs": {
+      "分钟→分钟": 4,
+      "千克→千克": 9,
+      "升→毫升": 5,
+      "厘米→厘米": 4,
+      "斤→千克": 9,
+      "毫升→毫升": 4,
+      "毫米→厘米": 5,
+      "秒→分钟": 5
+    },
+    "positive_position_histogram": [
+      12,
+      14,
+      15,
+      12,
+      19,
+      15,
+      6,
+      13,
+      12,
+      13,
+      12,
+      16
+    ]
+  },
+  "family_count": 24,
+  "shared_masked_final_questions": 0,
+  "checked_development_truth_flips": 20,
+  "cold": "SHA-256 and manifest family-disjointness only; no inference or scoring"
+}

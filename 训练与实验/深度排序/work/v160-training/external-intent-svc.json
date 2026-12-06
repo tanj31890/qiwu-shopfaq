@@ -1,0 +1,894 @@
+{
+  "train": 7959,
+  "dev": 995,
+  "common_nonoverlapping_dev": 745,
+  "unseen_dev_intents": [],
+  "train_sha256": "3f7496cff07feb3dc89f632cae610ff1b1dcd73fbc8868412757503ec00d6ee7",
+  "dev_sha256": "b1f6e19e31a8aefb47d582b596734c5487eb3ebacb0dcb3e206e3e01cb0a9db6",
+  "results": {
+    "majority": {
+      "accuracy": 0.028187919463087248,
+      "macro_f1": 0.0010153756890049319,
+      "by_flow": {
+        "account_access": {
+          "n": 59,
+          "correct": 21
+        },
+        "manage_account": {
+          "n": 43,
+          "correct": 0
+        },
+        "order_issue": {
+          "n": 70,
+          "correct": 0
+        },
+        "product_defect": {
+          "n": 80,
+          "correct": 0
+        },
+        "purchase_dispute": {
+          "n": 85,
+          "correct": 0
+        },
+        "shipping_issue": {
+          "n": 72,
+          "correct": 0
+        },
+        "single_item_query": {
+          "n": 79,
+          "correct": 0
+        },
+        "storewide_query": {
+          "n": 89,
+          "correct": 0
+        },
+        "subscription_inquiry": {
+          "n": 76,
+          "correct": 0
+        },
+        "troubleshoot_site": {
+          "n": 92,
+          "correct": 0
+        }
+      },
+      "by_intent": {
+        "bad_price_competitor": {
+          "n": 17,
+          "wrong": 17
+        },
+        "bad_price_yesterday": {
+          "n": 8,
+          "wrong": 8
+        },
+        "boots": {
+          "n": 21,
+          "wrong": 21
+        },
+        "cost": {
+          "n": 24,
+          "wrong": 24
+        },
+        "credit_card": {
+          "n": 20,
+          "wrong": 20
+        },
+        "jacket": {
+          "n": 23,
+          "wrong": 23
+        },
+        "jeans": {
+          "n": 11,
+          "wrong": 11
+        },
+        "manage": {
+          "n": 15,
+          "wrong": 15
+        },
+        "manage_cancel": {
+          "n": 12,
+          "wrong": 12
+        },
+        "manage_change_address": {
+          "n": 3,
+          "wrong": 3
+        },
+        "manage_change_name": {
+          "n": 2,
+          "wrong": 2
+        },
+        "manage_change_phone": {
+          "n": 4,
+          "wrong": 4
+        },
+        "manage_create": {
+          "n": 8,
+          "wrong": 8
+        },
+        "manage_dispute_bill": {
+          "n": 18,
+          "wrong": 18
+        },
+        "manage_downgrade": {
+          "n": 8,
+          "wrong": 8
+        },
+        "manage_extension": {
+          "n": 11,
+          "wrong": 11
+        },
+        "manage_pay_bill": {
+          "n": 11,
+          "wrong": 11
+        },
+        "manage_payment_method": {
+          "n": 1,
+          "wrong": 1
+        },
+        "manage_upgrade": {
+          "n": 7,
+          "wrong": 7
+        },
+        "membership": {
+          "n": 24,
+          "wrong": 24
+        },
+        "missing": {
+          "n": 22,
+          "wrong": 22
+        },
+        "mistimed_billing_already_returned": {
+          "n": 9,
+          "wrong": 9
+        },
+        "mistimed_billing_never_bought": {
+          "n": 10,
+          "wrong": 10
+        },
+        "out_of_stock_general": {
+          "n": 7,
+          "wrong": 7
+        },
+        "out_of_stock_one_item": {
+          "n": 10,
+          "wrong": 10
+        },
+        "policy": {
+          "n": 23,
+          "wrong": 23
+        },
+        "pricing": {
+          "n": 23,
+          "wrong": 23
+        },
+        "promo_code_invalid": {
+          "n": 11,
+          "wrong": 11
+        },
+        "promo_code_out_of_date": {
+          "n": 13,
+          "wrong": 13
+        },
+        "recover_password": {
+          "n": 20,
+          "wrong": 20
+        },
+        "recover_username": {
+          "n": 21,
+          "correct": 21
+        },
+        "refund_initiate": {
+          "n": 13,
+          "wrong": 13
+        },
+        "refund_status": {
+          "n": 15,
+          "wrong": 15
+        },
+        "refund_update": {
+          "n": 14,
+          "wrong": 14
+        },
+        "reset_2fa": {
+          "n": 18,
+          "wrong": 18
+        },
+        "return_color": {
+          "n": 15,
+          "wrong": 15
+        },
+        "return_size": {
+          "n": 14,
+          "wrong": 14
+        },
+        "return_stain": {
+          "n": 9,
+          "wrong": 9
+        },
+        "search_results": {
+          "n": 24,
+          "wrong": 24
+        },
+        "shirt": {
+          "n": 24,
+          "wrong": 24
+        },
+        "shopping_cart": {
+          "n": 22,
+          "wrong": 22
+        },
+        "slow_speed": {
+          "n": 26,
+          "wrong": 26
+        },
+        "status": {
+          "n": 11,
+          "wrong": 11
+        },
+        "status_credit_missing": {
+          "n": 4,
+          "wrong": 4
+        },
+        "status_delivery_time": {
+          "n": 14,
+          "wrong": 14
+        },
+        "status_due_amount": {
+          "n": 24,
+          "wrong": 24
+        },
+        "status_due_date": {
+          "n": 12,
+          "wrong": 12
+        },
+        "status_mystery_fee": {
+          "n": 4,
+          "wrong": 4
+        },
+        "status_payment_method": {
+          "n": 13,
+          "wrong": 13
+        },
+        "status_quantity": {
+          "n": 4,
+          "wrong": 4
+        },
+        "status_service_added": {
+          "n": 8,
+          "wrong": 8
+        },
+        "status_service_removed": {
+          "n": 6,
+          "wrong": 6
+        },
+        "status_shipping_question": {
+          "n": 15,
+          "wrong": 15
+        },
+        "timing": {
+          "n": 19,
+          "wrong": 19
+        }
+      }
+    },
+    "opening": {
+      "accuracy": 0.6630872483221476,
+      "macro_f1": 0.6295416513795059,
+      "by_flow": {
+        "account_access": {
+          "n": 59,
+          "correct": 11
+        },
+        "manage_account": {
+          "n": 43,
+          "correct": 23
+        },
+        "order_issue": {
+          "n": 70,
+          "correct": 57
+        },
+        "product_defect": {
+          "n": 80,
+          "correct": 53
+        },
+        "purchase_dispute": {
+          "n": 85,
+          "correct": 43
+        },
+        "shipping_issue": {
+          "n": 72,
+          "correct": 50
+        },
+        "single_item_query": {
+          "n": 79,
+          "correct": 59
+        },
+        "storewide_query": {
+          "n": 89,
+          "correct": 70
+        },
+        "subscription_inquiry": {
+          "n": 76,
+          "correct": 48
+        },
+        "troubleshoot_site": {
+          "n": 92,
+          "correct": 80
+        }
+      },
+      "by_intent": {
+        "bad_price_competitor": {
+          "n": 17,
+          "correct": 12,
+          "wrong": 5
+        },
+        "bad_price_yesterday": {
+          "n": 8,
+          "correct": 3,
+          "wrong": 5
+        },
+        "boots": {
+          "n": 21,
+          "correct": 18,
+          "wrong": 3
+        },
+        "cost": {
+          "n": 24,
+          "correct": 17,
+          "wrong": 7
+        },
+        "credit_card": {
+          "n": 20,
+          "wrong": 3,
+          "correct": 17
+        },
+        "jacket": {
+          "n": 23,
+          "correct": 19,
+          "wrong": 4
+        },
+        "jeans": {
+          "n": 11,
+          "wrong": 4,
+          "correct": 7
+        },
+        "manage": {
+          "n": 15,
+          "correct": 9,
+          "wrong": 6
+        },
+        "manage_cancel": {
+          "n": 12,
+          "correct": 12
+        },
+        "manage_change_address": {
+          "n": 3,
+          "wrong": 3
+        },
+        "manage_change_name": {
+          "n": 2,
+          "wrong": 2
+        },
+        "manage_change_phone": {
+          "n": 4,
+          "wrong": 3,
+          "correct": 1
+        },
+        "manage_create": {
+          "n": 8,
+          "correct": 8
+        },
+        "manage_dispute_bill": {
+          "n": 18,
+          "correct": 17,
+          "wrong": 1
+        },
+        "manage_downgrade": {
+          "n": 8,
+          "correct": 6,
+          "wrong": 2
+        },
+        "manage_extension": {
+          "n": 11,
+          "correct": 7,
+          "wrong": 4
+        },
+        "manage_pay_bill": {
+          "n": 11,
+          "wrong": 5,
+          "correct": 6
+        },
+        "manage_payment_method": {
+          "n": 1,
+          "correct": 1
+        },
+        "manage_upgrade": {
+          "n": 7,
+          "correct": 6,
+          "wrong": 1
+        },
+        "membership": {
+          "n": 24,
+          "correct": 21,
+          "wrong": 3
+        },
+        "missing": {
+          "n": 22,
+          "correct": 17,
+          "wrong": 5
+        },
+        "mistimed_billing_already_returned": {
+          "n": 9,
+          "wrong": 4,
+          "correct": 5
+        },
+        "mistimed_billing_never_bought": {
+          "n": 10,
+          "wrong": 4,
+          "correct": 6
+        },
+        "out_of_stock_general": {
+          "n": 7,
+          "wrong": 3,
+          "correct": 4
+        },
+        "out_of_stock_one_item": {
+          "n": 10,
+          "correct": 6,
+          "wrong": 4
+        },
+        "policy": {
+          "n": 23,
+          "correct": 20,
+          "wrong": 3
+        },
+        "pricing": {
+          "n": 23,
+          "correct": 15,
+          "wrong": 8
+        },
+        "promo_code_invalid": {
+          "n": 11,
+          "wrong": 7,
+          "correct": 4
+        },
+        "promo_code_out_of_date": {
+          "n": 13,
+          "correct": 3,
+          "wrong": 10
+        },
+        "recover_password": {
+          "n": 20,
+          "wrong": 17,
+          "correct": 3
+        },
+        "recover_username": {
+          "n": 21,
+          "wrong": 18,
+          "correct": 3
+        },
+        "refund_initiate": {
+          "n": 13,
+          "wrong": 3,
+          "correct": 10
+        },
+        "refund_status": {
+          "n": 15,
+          "correct": 13,
+          "wrong": 2
+        },
+        "refund_update": {
+          "n": 14,
+          "correct": 6,
+          "wrong": 8
+        },
+        "reset_2fa": {
+          "n": 18,
+          "wrong": 13,
+          "correct": 5
+        },
+        "return_color": {
+          "n": 15,
+          "wrong": 7,
+          "correct": 8
+        },
+        "return_size": {
+          "n": 14,
+          "correct": 9,
+          "wrong": 5
+        },
+        "return_stain": {
+          "n": 9,
+          "correct": 7,
+          "wrong": 2
+        },
+        "search_results": {
+          "n": 24,
+          "correct": 20,
+          "wrong": 4
+        },
+        "shirt": {
+          "n": 24,
+          "correct": 15,
+          "wrong": 9
+        },
+        "shopping_cart": {
+          "n": 22,
+          "correct": 19,
+          "wrong": 3
+        },
+        "slow_speed": {
+          "n": 26,
+          "correct": 24,
+          "wrong": 2
+        },
+        "status": {
+          "n": 11,
+          "correct": 7,
+          "wrong": 4
+        },
+        "status_credit_missing": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 1
+        },
+        "status_delivery_time": {
+          "n": 14,
+          "correct": 12,
+          "wrong": 2
+        },
+        "status_due_amount": {
+          "n": 24,
+          "correct": 13,
+          "wrong": 11
+        },
+        "status_due_date": {
+          "n": 12,
+          "correct": 5,
+          "wrong": 7
+        },
+        "status_mystery_fee": {
+          "n": 4,
+          "correct": 4
+        },
+        "status_payment_method": {
+          "n": 13,
+          "wrong": 4,
+          "correct": 9
+        },
+        "status_quantity": {
+          "n": 4,
+          "wrong": 4
+        },
+        "status_service_added": {
+          "n": 8,
+          "correct": 6,
+          "wrong": 2
+        },
+        "status_service_removed": {
+          "n": 6,
+          "correct": 2,
+          "wrong": 4
+        },
+        "status_shipping_question": {
+          "n": 15,
+          "correct": 10,
+          "wrong": 5
+        },
+        "timing": {
+          "n": 19,
+          "correct": 14,
+          "wrong": 5
+        }
+      }
+    },
+    "conversation": {
+      "accuracy": 0.8013422818791947,
+      "macro_f1": 0.7366957785950876,
+      "by_flow": {
+        "account_access": {
+          "n": 59,
+          "correct": 19
+        },
+        "manage_account": {
+          "n": 43,
+          "correct": 26
+        },
+        "order_issue": {
+          "n": 70,
+          "correct": 60
+        },
+        "product_defect": {
+          "n": 80,
+          "correct": 71
+        },
+        "purchase_dispute": {
+          "n": 85,
+          "correct": 51
+        },
+        "shipping_issue": {
+          "n": 72,
+          "correct": 60
+        },
+        "single_item_query": {
+          "n": 79,
+          "correct": 72
+        },
+        "storewide_query": {
+          "n": 89,
+          "correct": 82
+        },
+        "subscription_inquiry": {
+          "n": 76,
+          "correct": 66
+        },
+        "troubleshoot_site": {
+          "n": 92,
+          "correct": 90
+        }
+      },
+      "by_intent": {
+        "bad_price_competitor": {
+          "n": 17,
+          "correct": 12,
+          "wrong": 5
+        },
+        "bad_price_yesterday": {
+          "n": 8,
+          "correct": 4,
+          "wrong": 4
+        },
+        "boots": {
+          "n": 21,
+          "correct": 19,
+          "wrong": 2
+        },
+        "cost": {
+          "n": 24,
+          "correct": 24
+        },
+        "credit_card": {
+          "n": 20,
+          "correct": 20
+        },
+        "jacket": {
+          "n": 23,
+          "correct": 21,
+          "wrong": 2
+        },
+        "jeans": {
+          "n": 11,
+          "wrong": 1,
+          "correct": 10
+        },
+        "manage": {
+          "n": 15,
+          "correct": 12,
+          "wrong": 3
+        },
+        "manage_cancel": {
+          "n": 12,
+          "correct": 11,
+          "wrong": 1
+        },
+        "manage_change_address": {
+          "n": 3,
+          "wrong": 3
+        },
+        "manage_change_name": {
+          "n": 2,
+          "wrong": 2
+        },
+        "manage_change_phone": {
+          "n": 4,
+          "wrong": 3,
+          "correct": 1
+        },
+        "manage_create": {
+          "n": 8,
+          "correct": 8
+        },
+        "manage_dispute_bill": {
+          "n": 18,
+          "correct": 17,
+          "wrong": 1
+        },
+        "manage_downgrade": {
+          "n": 8,
+          "correct": 7,
+          "wrong": 1
+        },
+        "manage_extension": {
+          "n": 11,
+          "correct": 9,
+          "wrong": 2
+        },
+        "manage_pay_bill": {
+          "n": 11,
+          "correct": 9,
+          "wrong": 2
+        },
+        "manage_payment_method": {
+          "n": 1,
+          "wrong": 1
+        },
+        "manage_upgrade": {
+          "n": 7,
+          "correct": 7
+        },
+        "membership": {
+          "n": 24,
+          "correct": 23,
+          "wrong": 1
+        },
+        "missing": {
+          "n": 22,
+          "correct": 18,
+          "wrong": 4
+        },
+        "mistimed_billing_already_returned": {
+          "n": 9,
+          "correct": 7,
+          "wrong": 2
+        },
+        "mistimed_billing_never_bought": {
+          "n": 10,
+          "correct": 8,
+          "wrong": 2
+        },
+        "out_of_stock_general": {
+          "n": 7,
+          "wrong": 3,
+          "correct": 4
+        },
+        "out_of_stock_one_item": {
+          "n": 10,
+          "correct": 6,
+          "wrong": 4
+        },
+        "policy": {
+          "n": 23,
+          "correct": 22,
+          "wrong": 1
+        },
+        "pricing": {
+          "n": 23,
+          "correct": 20,
+          "wrong": 3
+        },
+        "promo_code_invalid": {
+          "n": 11,
+          "wrong": 4,
+          "correct": 7
+        },
+        "promo_code_out_of_date": {
+          "n": 13,
+          "wrong": 10,
+          "correct": 3
+        },
+        "recover_password": {
+          "n": 20,
+          "correct": 5,
+          "wrong": 15
+        },
+        "recover_username": {
+          "n": 21,
+          "correct": 7,
+          "wrong": 14
+        },
+        "refund_initiate": {
+          "n": 13,
+          "correct": 11,
+          "wrong": 2
+        },
+        "refund_status": {
+          "n": 15,
+          "correct": 14,
+          "wrong": 1
+        },
+        "refund_update": {
+          "n": 14,
+          "correct": 10,
+          "wrong": 4
+        },
+        "reset_2fa": {
+          "n": 18,
+          "wrong": 11,
+          "correct": 7
+        },
+        "return_color": {
+          "n": 15,
+          "wrong": 2,
+          "correct": 13
+        },
+        "return_size": {
+          "n": 14,
+          "correct": 14
+        },
+        "return_stain": {
+          "n": 9,
+          "correct": 9
+        },
+        "search_results": {
+          "n": 24,
+          "correct": 23,
+          "wrong": 1
+        },
+        "shirt": {
+          "n": 24,
+          "correct": 22,
+          "wrong": 2
+        },
+        "shopping_cart": {
+          "n": 22,
+          "correct": 22
+        },
+        "slow_speed": {
+          "n": 26,
+          "correct": 25,
+          "wrong": 1
+        },
+        "status": {
+          "n": 11,
+          "correct": 6,
+          "wrong": 5
+        },
+        "status_credit_missing": {
+          "n": 4,
+          "correct": 3,
+          "wrong": 1
+        },
+        "status_delivery_time": {
+          "n": 14,
+          "correct": 13,
+          "wrong": 1
+        },
+        "status_due_amount": {
+          "n": 24,
+          "correct": 23,
+          "wrong": 1
+        },
+        "status_due_date": {
+          "n": 12,
+          "correct": 8,
+          "wrong": 4
+        },
+        "status_mystery_fee": {
+          "n": 4,
+          "correct": 4
+        },
+        "status_payment_method": {
+          "n": 13,
+          "wrong": 4,
+          "correct": 9
+        },
+        "status_quantity": {
+          "n": 4,
+          "wrong": 3,
+          "correct": 1
+        },
+        "status_service_added": {
+          "n": 8,
+          "correct": 6,
+          "wrong": 2
+        },
+        "status_service_removed": {
+          "n": 6,
+          "correct": 3,
+          "wrong": 3
+        },
+        "status_shipping_question": {
+          "n": 15,
+          "wrong": 2,
+          "correct": 13
+        },
+        "timing": {
+          "n": 19,
+          "correct": 17,
+          "wrong": 2
+        }
+      }
+    }
+  },
+  "use": "external_english_routing_research_only",
+  "action_authority": false
+}

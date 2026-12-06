@@ -1,0 +1,18 @@
+[
+  ["k3-key-ratio", "RETAIL-keychron-44953191448665", "和办公那种全尺寸硬键盘比，这把的配列比例是多大？", "键盘布局"],
+  ["k3-no-dongle", "RETAIL-keychron-44953191448665", "不打算把接收器插电脑，桌面这个键盘还能用哪些办法连接？", "连接方式"],
+  ["k3-distance", "RETAIL-keychron-44953191448665", "键盘和接收器隔着一堵墙能稳定接收几米，品牌测过吗？", null],
+  ["b40-key-ratio", "RETAIL-keychron-44554000957529", "按键配列是全尺寸还是少一部分，官网写的百分比是多少？", "键盘布局"],
+  ["b40-pairing", "RETAIL-keychron-44554000957529", "主机常常换位置，离开 USB 接收器时还可以用什么方式配对连接？", "连接方式"],
+  ["b40-save-hosts", "RETAIL-keychron-44554000957529", "用蓝牙的时候，这把同时保持几台电脑不掉线？", null],
+  ["j15-transport", "RETAIL-keychron-44260681449561", "无线接收器不在手上，有没有列出其他连接方法？", "连接方式"],
+  ["j15-poll-bluetooth", "RETAIL-keychron-44260681449561", "蓝牙模式每秒实际上报多少次，能核对那个数吗？", null],
+  ["q6-scale", "RETAIL-keychron-42069797568601", "这把键盘的布局算全尺寸还是某种缩减比例？", "键盘布局"],
+  ["q6-external-size", "RETAIL-keychron-42069797568601", "需要量我抽屉净空，键盘左右最外边的实际尺寸几厘米？", null],
+  ["nape-pro-transport", "RETAIL-keychron-43466058661977", "那个小接收器留公司了，鼠标还能经哪些方式和电脑配对？", "连接方式"],
+  ["nape-pro-sensor", "RETAIL-keychron-43466058661977", "帮助底下滚动操作的那颗追踪感应芯片，厂家标了哪个型号？", "传感器"],
+  ["nape-pro-latency", "RETAIL-keychron-43466058661977", "开了无线模式拖动光标，实测到屏幕上大概慢几毫秒？", null],
+  ["k10-scale", "RETAIL-keychron-43331246555225", "想找带完整按键区的款，品牌标的配列比例是多大？", "键盘布局"],
+  ["k10-wired-choices", "RETAIL-keychron-43331246555225", "无线接收器要留给另一台设备，我还有什么途径能连接这把键盘？", "连接方式"],
+  ["k10-mode-delay", "RETAIL-keychron-43331246555225", "插 USB 线和用蓝牙时，哪种模式的实测按键延迟低多少毫秒？", null]
+]

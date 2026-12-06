@@ -1,0 +1,614 @@
+{
+  "/api/chat": {
+    "counts": {
+      "supported": 12,
+      "original_inline": 6,
+      "original_offers_new_session": 4,
+      "reachable_after_offered_reset": 0,
+      "original_any_visible_path": 6,
+      "homepage_reachable": 6
+    },
+    "home_product_names": [
+      "Brother HL-L2405W",
+      "Brother HL-L2460DW",
+      "Canon EOS R50",
+      "De'Longhi Magnifica Evo ECAM29043SB",
+      "De'Longhi Magnifica Evo LatteCrema ECAM29084SB",
+      "Haworth Fern Office Chair",
+      "Humanscale Freedom Headrest",
+      "Humanscale Freedom Task",
+      "Makita XPH14T",
+      "Makita XPH14Z",
+      "Osprey Daylite 13L",
+      "Osprey Daylite Plus 20L",
+      "TP-Link Archer AX21 V5",
+      "TP-Link Archer AX55"
+    ],
+    "unique_field_paths": {
+      "brother-hl-l2405w-paper_input_capacity": null,
+      "brother-hl-l2405w-print_speed": null,
+      "brother-hl-l2460dw-output_capacity": null,
+      "brother-hl-l2460dw-print_speed": null,
+      "canon-r50-effective-pixels": [
+        "Canon EOS R50",
+        "尺寸",
+        "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+      ],
+      "canon-r50-total-pixels": [
+        "Canon EOS R50",
+        "尺寸",
+        "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+      ],
+      "canon-r50-body-battery-card-black": [
+        "Canon EOS R50",
+        "重量",
+        "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+      ],
+      "canon-r50-body-battery-card-white": [
+        "Canon EOS R50",
+        "重量",
+        "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+      ],
+      "canon-r50-body-only-black": [
+        "Canon EOS R50",
+        "重量",
+        "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+      ]
+    },
+    "rows": [
+      {
+        "case": "p01",
+        "arm": 0,
+        "target": "brother-hl-l2460dw-print_speed",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p01",
+        "arm": 1,
+        "target": "brother-hl-l2405w-print_speed",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p02",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-black",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p02",
+        "arm": 1,
+        "target": "canon-r50-body-only-black",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p03",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-white",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p04",
+        "arm": 0,
+        "target": "brother-hl-l2405w-paper_input_capacity",
+        "inline_path": null,
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p04",
+        "arm": 1,
+        "target": "brother-hl-l2405w-paper_input_capacity",
+        "inline_path": null,
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p05",
+        "arm": 0,
+        "target": "canon-r50-total-pixels",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "尺寸",
+          "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p05",
+        "arm": 1,
+        "target": "canon-r50-effective-pixels",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "尺寸",
+          "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p06",
+        "arm": 0,
+        "target": "brother-hl-l2460dw-output_capacity",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p06",
+        "arm": 1,
+        "target": "brother-hl-l2460dw-output_capacity",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p07",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-white",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      }
+    ]
+  },
+  "/api/commerce/knowledge": {
+    "counts": {
+      "supported": 12,
+      "original_inline": 6,
+      "original_offers_new_session": 4,
+      "reachable_after_offered_reset": 0,
+      "original_any_visible_path": 6,
+      "homepage_reachable": 6
+    },
+    "home_product_names": [
+      "Brother HL-L2405W",
+      "Brother HL-L2460DW",
+      "Canon EOS R50",
+      "De'Longhi Magnifica Evo ECAM29043SB",
+      "De'Longhi Magnifica Evo LatteCrema ECAM29084SB",
+      "Haworth Fern Office Chair",
+      "Humanscale Freedom Headrest",
+      "Humanscale Freedom Task",
+      "Makita XPH14T",
+      "Makita XPH14Z",
+      "Osprey Daylite 13L",
+      "Osprey Daylite Plus 20L",
+      "TP-Link Archer AX21 V5",
+      "TP-Link Archer AX55"
+    ],
+    "unique_field_paths": {
+      "brother-hl-l2405w-paper_input_capacity": null,
+      "brother-hl-l2405w-print_speed": null,
+      "brother-hl-l2460dw-output_capacity": null,
+      "brother-hl-l2460dw-print_speed": null,
+      "canon-r50-effective-pixels": [
+        "Canon EOS R50",
+        "尺寸",
+        "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+      ],
+      "canon-r50-total-pixels": [
+        "Canon EOS R50",
+        "尺寸",
+        "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+      ],
+      "canon-r50-body-battery-card-black": [
+        "Canon EOS R50",
+        "重量",
+        "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+      ],
+      "canon-r50-body-battery-card-white": [
+        "Canon EOS R50",
+        "重量",
+        "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+      ],
+      "canon-r50-body-only-black": [
+        "Canon EOS R50",
+        "重量",
+        "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+      ]
+    },
+    "rows": [
+      {
+        "case": "p01",
+        "arm": 0,
+        "target": "brother-hl-l2460dw-print_speed",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p01",
+        "arm": 1,
+        "target": "brother-hl-l2405w-print_speed",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p02",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-black",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p02",
+        "arm": 1,
+        "target": "canon-r50-body-only-black",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p03",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-white",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p04",
+        "arm": 0,
+        "target": "brother-hl-l2405w-paper_input_capacity",
+        "inline_path": null,
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Brother HL-L2405W 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p04",
+        "arm": 1,
+        "target": "brother-hl-l2405w-paper_input_capacity",
+        "inline_path": null,
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Brother HL-L2405W 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p05",
+        "arm": 0,
+        "target": "canon-r50-total-pixels",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "尺寸",
+          "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p05",
+        "arm": 1,
+        "target": "canon-r50-effective-pixels",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "尺寸",
+          "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p06",
+        "arm": 0,
+        "target": "brother-hl-l2460dw-output_capacity",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p06",
+        "arm": 1,
+        "target": "brother-hl-l2460dw-output_capacity",
+        "inline_path": null,
+        "reset_offered": true,
+        "via_reset": false,
+        "homepage_path": null,
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "new_public_inquiry",
+            "另开厂商资料，选择商品"
+          ]
+        ],
+        "legacy_product_select": false
+      },
+      {
+        "case": "p07",
+        "arm": 0,
+        "target": "canon-r50-body-battery-card-white",
+        "inline_path": [
+          "另查 Canon EOS R50 的厂商资料",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "reset_offered": false,
+        "via_reset": false,
+        "homepage_path": [
+          "Canon EOS R50",
+          "重量",
+          "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+        ],
+        "product_in_home": true,
+        "response_controls": [
+          [
+            "reply",
+            "另查 Canon EOS R50 的厂商资料"
+          ]
+        ],
+        "legacy_product_select": false
+      }
+    ]
+  }
+}

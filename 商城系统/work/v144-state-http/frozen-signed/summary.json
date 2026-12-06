@@ -1,0 +1,507 @@
+[
+  {
+    "version": "v143-state-http",
+    "key": "whole",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "topic": "payment",
+      "action": "answer",
+      "text": "整笔订单记录实付 93.00 元（模拟）。",
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      },
+      "facts": {
+        "paid": true,
+        "paid_cents": 9300,
+        "amount_scope": "order"
+      }
+    },
+    "exact": false
+  },
+  {
+    "version": "v143-state-http",
+    "key": "reversed",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "topic": "payment",
+      "action": "answer",
+      "text": "整笔订单记录实付 93.00 元（模拟）。",
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      },
+      "facts": {
+        "paid": true,
+        "paid_cents": 9300,
+        "amount_scope": "order"
+      }
+    },
+    "exact": false
+  },
+  {
+    "version": "v143-state-http",
+    "key": "historical",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "topic": "shipping",
+      "action": "answer",
+      "text": "订单 CO-1007 的记录状态为运输中。",
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-10"
+      },
+      "facts": {
+        "status": "运输中",
+        "events": [
+          {
+            "date": "2026-11-09",
+            "status": "待发货"
+          },
+          {
+            "date": "2026-11-10",
+            "status": "运输中",
+            "tracking": "DEMO-P31007"
+          }
+        ],
+        "shipment_scope": "original_order"
+      }
+    },
+    "exact": false
+  },
+  {
+    "version": "v143-state-http",
+    "key": "item",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "topic": "payment",
+      "action": "answer",
+      "text": "远帆标准读卡器（L1）每件实付 46.50 元，2 件共实付 93.00 元（模拟）。",
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      },
+      "facts": {
+        "paid": true,
+        "line_id": "L1",
+        "product_id": "SKU011",
+        "quantity": 2,
+        "paid_unit_cents": 4650,
+        "line_paid_cents": 9300,
+        "amount_scope": "line"
+      }
+    },
+    "exact": false
+  },
+  {
+    "version": "v143-state-http",
+    "key": "refund",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "topic": "after_sales",
+      "action": "answer",
+      "text": "该订单暂无关联的退货退款申请记录。本地模拟账本只能确认商城记录阶段，实际到账以支付渠道或银行账单为准。",
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      },
+      "facts": {
+        "claims": []
+      }
+    },
+    "exact": false
+  },
+  {
+    "version": "v143-state-http",
+    "key": "unknown",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "topic": "payment",
+      "action": "clarify",
+      "text": "请确认要核对的订单商品行，或说明要查整单实付。",
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      },
+      "facts": {},
+      "missing": [
+        "amount_scope"
+      ]
+    },
+    "exact": false
+  },
+  {
+    "version": "v143-state-http",
+    "key": "other_customer",
+    "get": 404,
+    "chat": 404,
+    "response": {
+      "code": "order_not_found",
+      "error": "未找到该订单。"
+    },
+    "exact": false
+  },
+  {
+    "version": "v143-state-http",
+    "key": "anonymous",
+    "get": 401,
+    "chat": 401,
+    "response": {
+      "code": "unauthorized",
+      "error": "客户会话无效或已过期，请重新领取会话令牌。"
+    },
+    "exact": false
+  },
+  {
+    "version": "v144-state-http",
+    "key": "whole",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "action": "answer",
+      "text": "订单 CO-1007 的记录状态为已签收。\n整笔订单记录实付 93.00 元（模拟）。",
+      "parts": [
+        {
+          "topic": "shipping",
+          "action": "answer",
+          "text": "订单 CO-1007 的记录状态为已签收。",
+          "source": {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          },
+          "facts": {
+            "status": "已签收",
+            "events": [
+              {
+                "date": "2026-11-09",
+                "status": "待发货"
+              },
+              {
+                "date": "2026-11-10",
+                "status": "运输中",
+                "tracking": "DEMO-P31007"
+              },
+              {
+                "date": "2026-11-11",
+                "status": "已签收",
+                "tracking": "DEMO-P31007"
+              }
+            ],
+            "shipment_scope": "original_order"
+          }
+        },
+        {
+          "topic": "payment",
+          "action": "answer",
+          "source": {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          },
+          "facts": {
+            "paid": true,
+            "paid_cents": 9300,
+            "amount_scope": "order"
+          },
+          "text": "整笔订单记录实付 93.00 元（模拟）。"
+        }
+      ],
+      "facts": {
+        "status": "已签收",
+        "events": [
+          {
+            "date": "2026-11-09",
+            "status": "待发货"
+          },
+          {
+            "date": "2026-11-10",
+            "status": "运输中",
+            "tracking": "DEMO-P31007"
+          },
+          {
+            "date": "2026-11-11",
+            "status": "已签收",
+            "tracking": "DEMO-P31007"
+          }
+        ],
+        "shipment_scope": "original_order",
+        "paid": true,
+        "paid_cents": 9300,
+        "amount_scope": "order"
+      },
+      "next_actions": [],
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      }
+    },
+    "exact": true
+  },
+  {
+    "version": "v144-state-http",
+    "key": "reversed",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "action": "answer",
+      "text": "整笔订单记录实付 93.00 元（模拟）。\n订单 CO-1007 的记录状态为已签收。",
+      "parts": [
+        {
+          "topic": "payment",
+          "action": "answer",
+          "source": {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          },
+          "facts": {
+            "paid": true,
+            "paid_cents": 9300,
+            "amount_scope": "order"
+          },
+          "text": "整笔订单记录实付 93.00 元（模拟）。"
+        },
+        {
+          "topic": "shipping",
+          "action": "answer",
+          "text": "订单 CO-1007 的记录状态为已签收。",
+          "source": {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-21"
+          },
+          "facts": {
+            "status": "已签收",
+            "events": [
+              {
+                "date": "2026-11-09",
+                "status": "待发货"
+              },
+              {
+                "date": "2026-11-10",
+                "status": "运输中",
+                "tracking": "DEMO-P31007"
+              },
+              {
+                "date": "2026-11-11",
+                "status": "已签收",
+                "tracking": "DEMO-P31007"
+              }
+            ],
+            "shipment_scope": "original_order"
+          }
+        }
+      ],
+      "facts": {
+        "paid": true,
+        "paid_cents": 9300,
+        "amount_scope": "order",
+        "status": "已签收",
+        "events": [
+          {
+            "date": "2026-11-09",
+            "status": "待发货"
+          },
+          {
+            "date": "2026-11-10",
+            "status": "运输中",
+            "tracking": "DEMO-P31007"
+          },
+          {
+            "date": "2026-11-11",
+            "status": "已签收",
+            "tracking": "DEMO-P31007"
+          }
+        ],
+        "shipment_scope": "original_order"
+      },
+      "next_actions": [],
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      }
+    },
+    "exact": true
+  },
+  {
+    "version": "v144-state-http",
+    "key": "historical",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "action": "answer",
+      "text": "订单 CO-1007 的记录状态为运输中。\n整笔订单记录实付 93.00 元（模拟）。",
+      "parts": [
+        {
+          "topic": "shipping",
+          "action": "answer",
+          "text": "订单 CO-1007 的记录状态为运输中。",
+          "source": {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-10"
+          },
+          "facts": {
+            "status": "运输中",
+            "events": [
+              {
+                "date": "2026-11-09",
+                "status": "待发货"
+              },
+              {
+                "date": "2026-11-10",
+                "status": "运输中",
+                "tracking": "DEMO-P31007"
+              }
+            ],
+            "shipment_scope": "original_order"
+          }
+        },
+        {
+          "topic": "payment",
+          "action": "answer",
+          "source": {
+            "kind": "customer_order",
+            "id": "CO-1007",
+            "as_of": "2026-11-10"
+          },
+          "facts": {
+            "paid": true,
+            "paid_cents": 9300,
+            "amount_scope": "order"
+          },
+          "text": "整笔订单记录实付 93.00 元（模拟）。"
+        }
+      ],
+      "facts": {
+        "status": "运输中",
+        "events": [
+          {
+            "date": "2026-11-09",
+            "status": "待发货"
+          },
+          {
+            "date": "2026-11-10",
+            "status": "运输中",
+            "tracking": "DEMO-P31007"
+          }
+        ],
+        "shipment_scope": "original_order",
+        "paid": true,
+        "paid_cents": 9300,
+        "amount_scope": "order"
+      },
+      "next_actions": [],
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-10"
+      }
+    },
+    "exact": true
+  },
+  {
+    "version": "v144-state-http",
+    "key": "item",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "topic": "payment",
+      "action": "answer",
+      "text": "远帆标准读卡器（L1）每件实付 46.50 元，2 件共实付 93.00 元（模拟）。",
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      },
+      "facts": {
+        "paid": true,
+        "line_id": "L1",
+        "product_id": "SKU011",
+        "quantity": 2,
+        "paid_unit_cents": 4650,
+        "line_paid_cents": 9300,
+        "amount_scope": "line"
+      }
+    },
+    "exact": false
+  },
+  {
+    "version": "v144-state-http",
+    "key": "refund",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "topic": "after_sales",
+      "action": "answer",
+      "text": "该订单暂无关联的退货退款申请记录。本地模拟账本只能确认商城记录阶段，实际到账以支付渠道或银行账单为准。",
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      },
+      "facts": {
+        "claims": []
+      }
+    },
+    "exact": false
+  },
+  {
+    "version": "v144-state-http",
+    "key": "unknown",
+    "get": 200,
+    "chat": 200,
+    "response": {
+      "topic": "payment",
+      "action": "clarify",
+      "text": "请确认要核对的订单商品行，或说明要查整单实付。",
+      "source": {
+        "kind": "customer_order",
+        "id": "CO-1007",
+        "as_of": "2026-11-21"
+      },
+      "facts": {},
+      "missing": [
+        "amount_scope"
+      ]
+    },
+    "exact": false
+  },
+  {
+    "version": "v144-state-http",
+    "key": "other_customer",
+    "get": 404,
+    "chat": 404,
+    "response": {
+      "code": "order_not_found",
+      "error": "未找到该订单。"
+    },
+    "exact": false
+  },
+  {
+    "version": "v144-state-http",
+    "key": "anonymous",
+    "get": 401,
+    "chat": 401,
+    "response": {
+      "code": "unauthorized",
+      "error": "客户会话无效或已过期，请重新领取会话令牌。"
+    },
+    "exact": false
+  }
+]

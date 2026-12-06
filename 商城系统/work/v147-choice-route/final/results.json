@@ -1,0 +1,340 @@
+[
+  {
+    "route": "/api/chat",
+    "case": "matrix",
+    "target": "canon-r50-body-only-black",
+    "status": 200,
+    "reads": {
+      "PUBLIC/canon-r50-body-only-black": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "exact": true
+  },
+  {
+    "route": "/api/chat",
+    "case": "matrix",
+    "target": "canon-r50-body-only-white",
+    "status": 200,
+    "reads": {
+      "PUBLIC/canon-r50-body-only-white": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "exact": true
+  },
+  {
+    "route": "/api/chat",
+    "case": "matrix",
+    "target": "canon-r50-body-battery-card-black",
+    "status": 200,
+    "reads": {
+      "PUBLIC/canon-r50-body-battery-card-black": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "exact": true
+  },
+  {
+    "route": "/api/chat",
+    "case": "matrix",
+    "target": "canon-r50-body-battery-card-white",
+    "status": 200,
+    "reads": {
+      "PUBLIC/canon-r50-body-battery-card-white": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "exact": true
+  },
+  {
+    "route": "/api/chat",
+    "case": "scope_fault",
+    "status": 200,
+    "reads": {}
+  },
+  {
+    "route": "/api/chat",
+    "case": "scope_fault",
+    "status": 200,
+    "reads": {}
+  },
+  {
+    "route": "/api/chat",
+    "case": "scope_fault",
+    "status": 200,
+    "reads": {}
+  },
+  {
+    "route": "/api/chat",
+    "case": "scope_fault",
+    "status": 200,
+    "reads": {}
+  },
+  {
+    "route": "/api/chat",
+    "case": "two_clicks",
+    "first_status": 200,
+    "first_refs": {},
+    "alternate_offer": true,
+    "first_labels": [
+      "第2问 · 产品编号 · Model · 厂商规格表",
+      "第2问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses (direct mount) · 厂商规格表",
+      "第2问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第2问 · 明确排除项 · Lens exclusion with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第2问 · 接合镜头与相机机体的机械安装接口 · Lens mount · 厂商规格表",
+      "第2问 · 尺寸 · Effective pixels · 厂商规格表",
+      "第2问 · 尺寸 · Total pixels · 厂商规格表"
+    ],
+    "alternate_refs": {},
+    "menu_labels": [
+      "第1问 · 此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+      "第1问 · 此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+      "第1问 · 物体本身的外部形状尺寸 · Dimensions (W x H x D) · 厂商规格表",
+      "第1问 · 只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+      "第1问 · 只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+      "第1问 · 厂商明确排除或不接受的记忆卡类别 · Unsupported cards · 厂商规格表",
+      "第1问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第1问 · 尺寸 · Effective pixels · 厂商规格表",
+      "第1问 · 明确排除项 · Lens exclusion with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第1问 · 产品编号 · Model · 厂商规格表",
+      "第1问 · 接合镜头与相机机体的机械安装接口 · Lens mount · 厂商规格表",
+      "第1问 · 尺寸 · Working humidity range · 厂商规格表",
+      "第1问 · 运行和通电使用期间允许的周围温度条件 · Working temperature range · 厂商规格表",
+      "第1问 · 感光芯片上一对邻接像素中心的间隔 · Pixel unit · 厂商规格表",
+      "第1问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses (direct mount) · 厂商规格表",
+      "第1问 · 尺寸 · Total pixels · 厂商规格表",
+      "第1问 · 机体能接受的闪存记忆卡标准 · Recording media · sd · 厂商规格表",
+      "第2问 · 此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+      "第2问 · 此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+      "第2问 · 物体本身的外部形状尺寸 · Dimensions (W x H x D) · 厂商规格表",
+      "第2问 · 只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+      "第2问 · 只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+      "第2问 · 厂商明确排除或不接受的记忆卡类别 · Unsupported cards · 厂商规格表",
+      "第2问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第2问 · 尺寸 · Effective pixels · 厂商规格表",
+      "第2问 · 明确排除项 · Lens exclusion with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第2问 · 产品编号 · Model · 厂商规格表",
+      "第2问 · 接合镜头与相机机体的机械安装接口 · Lens mount · 厂商规格表",
+      "第2问 · 尺寸 · Working humidity range · 厂商规格表",
+      "第2问 · 运行和通电使用期间允许的周围温度条件 · Working temperature range · 厂商规格表",
+      "第2问 · 感光芯片上一对邻接像素中心的间隔 · Pixel unit · 厂商规格表",
+      "第2问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses (direct mount) · 厂商规格表",
+      "第2问 · 尺寸 · Total pixels · 厂商规格表",
+      "第2问 · 机体能接受的闪存记忆卡标准 · Recording media · sd · 厂商规格表"
+    ],
+    "first_read": {
+      "PUBLIC/canon-r50-effective-pixels": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "stale_rejected": true,
+    "both_reads": {
+      "PUBLIC/canon-r50-effective-pixels": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      },
+      "PUBLIC/canon-r50-mount": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.1 / Lens Mount",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "cross_rejected": true,
+    "altered_rejected": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "matrix",
+    "target": "canon-r50-body-only-black",
+    "status": 200,
+    "reads": {
+      "PUBLIC/canon-r50-body-only-black": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "exact": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "matrix",
+    "target": "canon-r50-body-only-white",
+    "status": 200,
+    "reads": {
+      "PUBLIC/canon-r50-body-only-white": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "exact": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "matrix",
+    "target": "canon-r50-body-battery-card-black",
+    "status": 200,
+    "reads": {
+      "PUBLIC/canon-r50-body-battery-card-black": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "exact": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "matrix",
+    "target": "canon-r50-body-battery-card-white",
+    "status": 200,
+    "reads": {
+      "PUBLIC/canon-r50-body-battery-card-white": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "exact": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "scope_fault",
+    "status": 200,
+    "reads": {}
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "scope_fault",
+    "status": 200,
+    "reads": {}
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "scope_fault",
+    "status": 200,
+    "reads": {}
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "scope_fault",
+    "status": 200,
+    "reads": {}
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "two_clicks",
+    "first_status": 200,
+    "first_refs": {},
+    "alternate_offer": true,
+    "first_labels": [
+      "第2问 · 产品编号 · Model · 厂商规格表",
+      "第2问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses (direct mount) · 厂商规格表",
+      "第2问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第2问 · 明确排除项 · Lens exclusion with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第2问 · 接合镜头与相机机体的机械安装接口 · Lens mount · 厂商规格表",
+      "第2问 · 尺寸 · Effective pixels · 厂商规格表",
+      "第2问 · 尺寸 · Total pixels · 厂商规格表"
+    ],
+    "alternate_refs": {},
+    "menu_labels": [
+      "第1问 · 此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+      "第1问 · 此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+      "第1问 · 物体本身的外部形状尺寸 · Dimensions (W x H x D) · 厂商规格表",
+      "第1问 · 只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+      "第1问 · 只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+      "第1问 · 厂商明确排除或不接受的记忆卡类别 · Unsupported cards · 厂商规格表",
+      "第1问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第1问 · 尺寸 · Effective pixels · 厂商规格表",
+      "第1问 · 明确排除项 · Lens exclusion with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第1问 · 产品编号 · Model · 厂商规格表",
+      "第1问 · 接合镜头与相机机体的机械安装接口 · Lens mount · 厂商规格表",
+      "第1问 · 尺寸 · Working humidity range · 厂商规格表",
+      "第1问 · 运行和通电使用期间允许的周围温度条件 · Working temperature range · 厂商规格表",
+      "第1问 · 感光芯片上一对邻接像素中心的间隔 · Pixel unit · 厂商规格表",
+      "第1问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses (direct mount) · 厂商规格表",
+      "第1问 · 尺寸 · Total pixels · 厂商规格表",
+      "第1问 · 机体能接受的闪存记忆卡标准 · Recording media · sd · 厂商规格表",
+      "第2问 · 此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+      "第2问 · 此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+      "第2问 · 物体本身的外部形状尺寸 · Dimensions (W x H x D) · 厂商规格表",
+      "第2问 · 只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+      "第2问 · 只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+      "第2问 · 厂商明确排除或不接受的记忆卡类别 · Unsupported cards · 厂商规格表",
+      "第2问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第2问 · 尺寸 · Effective pixels · 厂商规格表",
+      "第2问 · 明确排除项 · Lens exclusion with adapter · mount adapter ef-eos r · 厂商规格表",
+      "第2问 · 产品编号 · Model · 厂商规格表",
+      "第2问 · 接合镜头与相机机体的机械安装接口 · Lens mount · 厂商规格表",
+      "第2问 · 尺寸 · Working humidity range · 厂商规格表",
+      "第2问 · 运行和通电使用期间允许的周围温度条件 · Working temperature range · 厂商规格表",
+      "第2问 · 感光芯片上一对邻接像素中心的间隔 · Pixel unit · 厂商规格表",
+      "第2问 · 拍摄机身可配用的光学镜头类别或系统 · Compatible lenses (direct mount) · 厂商规格表",
+      "第2问 · 尺寸 · Total pixels · 厂商规格表",
+      "第2问 · 机体能接受的闪存记忆卡标准 · Recording media · sd · 厂商规格表"
+    ],
+    "first_read": {
+      "PUBLIC/canon-r50-effective-pixels": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "stale_rejected": true,
+    "both_reads": {
+      "PUBLIC/canon-r50-effective-pixels": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      },
+      "PUBLIC/canon-r50-mount": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.1 / Lens Mount",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "cross_rejected": true,
+    "altered_rejected": true
+  }
+]

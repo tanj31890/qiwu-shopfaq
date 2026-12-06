@@ -1,0 +1,97 @@
+{
+  "schema": 1,
+  "catalogues": [
+    {
+      "facts": {
+        "path": "catalogue-reviewed/facts.jsonl",
+        "sha256": "6aba72aefa976c77d08519a2375488d555f73363011e64973ae57ef46ad25b88"
+      },
+      "records": {
+        "path": "catalogue-reviewed/catalogue-records.json",
+        "sha256": "b059165f318021d66d8c1837758422215c413124f31c31c84bc5bb84236913bd"
+      }
+    },
+    {
+      "facts": {
+        "path": "catalogue-installed/facts.jsonl",
+        "sha256": "9b4c1c773b561dc7bfee811cffea5214b1396018f889e2facbead321e02e6d15"
+      },
+      "records": {
+        "path": "catalogue-installed/catalogue-records.json",
+        "sha256": "0409e0985d8fb14cc7f6332dbee4b312c69a1faa54095ab96aa02ea6941649a7"
+      },
+      "contracts": {
+        "path": "catalogue-installed/field-contracts.json",
+        "sha256": "94c1c0d9e7750d12013d9dc911813fb7c6d931e30a675bb71f9cef364a19892f"
+      },
+      "inventory": {
+        "path": "catalogue-installed/source-inventory.json",
+        "sha256": "b3a000443eb2d63497b51e23b21f5bc6ff4f54d763a135be0568306f7eca5b7b"
+      }
+    },
+    {
+      "facts": {
+        "path": "catalogue-installed/v118-manufacturer-reviewed/facts.jsonl",
+        "sha256": "bfd7c0dde9dfb819516f8f0b5ac85a0bb95adc294319f919a0d0d745f7f1b1be"
+      },
+      "records": {
+        "path": "catalogue-installed/v118-manufacturer-reviewed/catalogue-records.json",
+        "sha256": "a3f97e8c588a48bd1cad5836f4d914bd6c19bfbe98689354ca67398c2ca4292a"
+      },
+      "contracts": {
+        "path": "catalogue-installed/v118-manufacturer-reviewed/field-contracts.json",
+        "sha256": "d3191386994bd93b8752cbe76255b188406010c6eded6fde7069b43e06a3e59d"
+      },
+      "inventory": {
+        "path": "catalogue-installed/v118-manufacturer-reviewed/source-inventory.json",
+        "sha256": "da1580daca4e59749e0250094f5d5a25c153f07920d575a9a337ddafae093b6c"
+      }
+    },
+    {
+      "facts": {
+        "path": "catalogue-installed/v119-independent-verified/facts.jsonl",
+        "sha256": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a"
+      },
+      "records": {
+        "path": "catalogue-installed/v119-independent-verified/catalogue-records.json",
+        "sha256": "172db1833fe0478449ae2336268a81d96b276cbeecac3617124399da6bcdc6ab"
+      },
+      "contracts": {
+        "path": "catalogue-installed/v119-independent-verified/field-contracts.json",
+        "sha256": "9c4b595482925ab913efd7ec9f4c56bf16b6462599694ad98184d737e69a1bb4"
+      },
+      "inventory": {
+        "path": "catalogue-installed/v119-independent-verified/source-inventory.json",
+        "sha256": "84bc5e3348e740ddd2876ea316fa6b7fdc204b69ace4e64a767a2fd198af5396"
+      }
+    },
+    {
+      "facts": {
+        "path": "catalogue-installed/v120-product-reviewed/facts.jsonl",
+        "sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c"
+      },
+      "records": {
+        "path": "catalogue-installed/v120-product-reviewed/catalogue-records.json",
+        "sha256": "21af643b3cc0863a7e595564d7699f2a1d911a0c2e4994e8990042219ea99e0c"
+      },
+      "contracts": {
+        "path": "catalogue-installed/v120-product-reviewed/field-contracts.json",
+        "sha256": "9c4a984aa466d67afaacd499acf2f1876b65e72029eae52930177f03ea51a9b1"
+      },
+      "inventory": {
+        "path": "catalogue-installed/v120-product-reviewed/source-inventory.json",
+        "sha256": "d9a094142485301bf78a48c2b40aa58dfd35caa5b9607c6187ada5cc5df233d2"
+      }
+    },
+    {
+      "facts": {
+        "path": "supplemental/facts.jsonl",
+        "sha256": "e567e0413b3a08e3b6127ab60c9ab0468783e68bd0b69d8340cff5030a151796"
+      },
+      "records": {
+        "path": "supplemental/catalogue-records.json",
+        "sha256": "75f19bb5ecc9b319b3ca264e5c9c8df24173a8eba6c2a5cabc7fa66d6b991a2d"
+      }
+    }
+  ]
+}

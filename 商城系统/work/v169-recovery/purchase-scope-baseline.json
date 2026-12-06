@@ -1,0 +1,741 @@
+{
+  "panel_sha256": "5454fcdd88e08e1bb4d912dd5d1589f74b318388ed0ca1a7c56ed1860c738ece",
+  "rows": 48,
+  "actual_http": true,
+  "examples": [
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "帮我查儿童雨衣的包裹物流到哪了",
+      "target": "L3",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查小朋友那件防雨衣的退款记账金额",
+      "target": "L3",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L3",
+      "q": "帮我核对晾衣架的退款金额是多少",
+      "target": "L2",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L3"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L3",
+      "q": "想看看折叠晒衣架的运单号",
+      "target": "L2",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L3"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "核对这单原味麦片饼干的退款金额",
+      "target": "L1",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "看一下那盒燕麦饼干的退货申请审核进度",
+      "target": "L1",
+      "intent": "claim",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "claim"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查这个儿童雨披的运单号",
+      "target": "L3",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L1",
+      "q": "查双翼晒衣架的物流状态",
+      "target": "L2",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L1"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L1",
+      "q": "我想查 M 码雨衣的包裹运单号",
+      "target": "L3",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L1"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1102",
+      "current": "L1",
+      "q": "看看大童L号雨衣的物流运单号",
+      "target": "L2",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L1"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1102",
+      "current": "L2",
+      "q": "给我查冷藏豆饮的退款金额",
+      "target": "L3",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1102",
+      "current": "L3",
+      "q": "查冷藏那瓶豆乳饮品的快递到哪了",
+      "target": "L3",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L3"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1103",
+      "current": "L1",
+      "q": "想查电动玩具船的运单号",
+      "target": "L2",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L1"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1103",
+      "current": "L2",
+      "q": "查挖沙筛子工具盒的快递单号",
+      "target": "L1",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1103",
+      "current": "L1",
+      "q": "核对会发声的小船模型的退款记账金额",
+      "target": "L2",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L1"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1104",
+      "current": "L1",
+      "q": "帮我查两孔活页夹的退款金额",
+      "target": "L2",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1104",
+          "line_id": "L1"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1104",
+      "current": "L2",
+      "q": "查看细款首饰链的物流状态",
+      "target": "L1",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1104",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1105",
+      "current": "L1",
+      "q": "查猫砂垫板的退款记账金额",
+      "target": "L2",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L1"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1105",
+      "current": "L2",
+      "q": "看一下车载收纳托盘的物流状态",
+      "target": "L3",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1105",
+      "current": "L3",
+      "q": "看左侧滚轮座配件的快递到哪儿了",
+      "target": "L1",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L3"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1106",
+      "current": "L2",
+      "q": "查速冻蔬菜饺子的退款入账明细",
+      "target": "L1",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1106",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1106",
+      "current": "L1",
+      "q": "看看四一码攀爬鞋的退款金额",
+      "target": "L2",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1106",
+          "line_id": "L1"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1002",
+      "current": "L1",
+      "q": "看看那个充电数据线的包裹物流",
+      "target": "L2",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1002",
+          "line_id": "L1"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1002",
+      "current": "L2",
+      "q": "帮我查有线耳塞的运单号",
+      "target": "L1",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1002",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L1",
+      "q": "这单第二个商品的运单号能查吗",
+      "target": "L2",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L1"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L3",
+      "q": "请核对商品行 L2 的退款金额",
+      "target": "L2",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L3"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L3",
+      "q": "查 SKU203 的物流单号",
+      "target": "L2",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L3"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查下单里第一项的实退金额",
+      "target": "L1",
+      "intent": "settlement",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L3",
+      "q": "查一下这个 L 码雨衣的运单号",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L3"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1102",
+      "current": "L2",
+      "q": "查一下这件 M 码雨衣的运单号",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1106",
+      "current": "L2",
+      "q": "帮我查四十二码攀爬鞋的退款金额",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1106",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "请查空气炸锅的退款金额",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查一下仓库另一笔订单雨衣的退款金额",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查第三个快递包裹的运单号",
+      "target": "L2",
+      "intent": "parcel",
+      "mode": "plain",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "请查我妹妹买的儿童雨衣的退款金额",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "想查雨衣和晾衣架的退款金额",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查我刚才说的另一个商品的退款金额",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查第六个商品的运单号",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "给我查 CO-1102 的雨衣运单号",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "举例说雨衣的物流单号怎么查",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "帮我取消雨衣的退货申请",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查儿童雨衣的包裹运单号然后帮我把收货地址改了",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1105",
+      "current": "L1",
+      "q": "查轮座修理件的运单号",
+      "target": "L1",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L1"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查这件原来的包裹运单号",
+      "target": "L2",
+      "intent": "parcel",
+      "mode": "plain",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "请查这件的退款金额和换发运单号",
+      "target": "L2",
+      "intent": [
+        "settlement",
+        "parcel"
+      ],
+      "mode": "plain",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "intents": [
+          "settlement",
+          "parcel"
+        ]
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L3",
+      "q": "儿童雨衣的物流状态，想请人核对一下",
+      "target": "L3",
+      "intent": "parcel",
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L3"
+        },
+        "intent": null
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1101",
+      "current": "L2",
+      "q": "查晾衣架和雨衣对应的退款金额分别多少",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      },
+      "confirmed": null
+    },
+    {
+      "order": "CO-1103",
+      "current": "L2",
+      "q": "核对朋友名下的模型船的退款到账没",
+      "target": null,
+      "intent": null,
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      },
+      "confirmed": null
+    }
+  ]
+}

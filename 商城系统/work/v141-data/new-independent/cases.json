@@ -1,0 +1,663 @@
+[
+  {
+    "id": "v141-hold/9fecfe41be2b",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "先把原厂豆仓容量抄给我行吗？",
+            "ref": "PUBLIC/delonghi-ecam29043sb-bean-hopper"
+          }
+        ],
+        "turns": [
+          "工作室准备囤豆，我表格这行记的是 ECAM29043SB。",
+          "先把原厂豆仓容量抄给我行吗？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "先把原厂豆仓容量抄给我行吗？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "我替工作室做表，收了两张图，ECAM29043SB 和 ECAM29084SB 那两行的机型没对好。",
+          "先把原厂豆仓容量抄给我行吗？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "delonghi"
+  },
+  {
+    "id": "v141-hold/ed0e51d67d3b",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "水箱那格填多少盎司？",
+            "ref": "PUBLIC/delonghi-ecam29043sb-water"
+          }
+        ],
+        "turns": [
+          "我要给 ECAM29043SB 留出加水的位置，容量那栏先按这台产品页来。",
+          "水箱那格填多少盎司？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "水箱那格填多少盎司？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "手边两台是 ECAM29043SB 和 ECAM29084SB，我刚发现要记哪台还没人定。",
+          "水箱那格填多少盎司？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "delonghi"
+  },
+  {
+    "id": "v141-hold/6adadc4ec7b7",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "官网写的最大杯高给我一下。",
+            "ref": "PUBLIC/delonghi-ecam29043sb-cup-height"
+          }
+        ],
+        "turns": [
+          "吧台先定 ECAM29043SB，这次看的是杯子能塞多高，和杯子容量无关。",
+          "官网写的最大杯高给我一下。"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "官网写的最大杯高给我一下。",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "ECAM29043SB 和 ECAM29084SB 都有人提议，吧台最后装哪台还没拍板。",
+          "官网写的最大杯高给我一下。"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "delonghi"
+  },
+  {
+    "id": "v141-hold/d963aaecb9d7",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "原厂列出的产品重量是多少磅来着？",
+            "ref": "PUBLIC/delonghi-ecam29043sb-weight"
+          }
+        ],
+        "turns": [
+          "我借来的机器是 ECAM29043SB，别按装箱计费重，我现在记商品本身。",
+          "原厂列出的产品重量是多少磅来着？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "原厂列出的产品重量是多少磅来着？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "借来的是这两款里的一个，ECAM29043SB、ECAM29084SB，借条没写明。",
+          "原厂列出的产品重量是多少磅来着？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "delonghi"
+  },
+  {
+    "id": "v141-hold/f7bcff249da6",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "泵压那一项标多少 bar？",
+            "ref": "PUBLIC/delonghi-ecam29043sb-pump"
+          }
+        ],
+        "turns": [
+          "打烊前就核一台，ECAM29043SB。只要厂家标称的数字。",
+          "泵压那一项标多少 bar？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "泵压那一项标多少 bar？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "有人给了 ECAM29043SB 和 ECAM29084SB 两个货号，说晚点再告诉我最终这张单对应哪台。",
+          "泵压那一项标多少 bar？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "delonghi"
+  },
+  {
+    "id": "v141-hold/3c135d4e61ca",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "它用的奶泡系统厂家怎么叫？",
+            "ref": "PUBLIC/delonghi-ecam29084sb-system"
+          }
+        ],
+        "turns": [
+          "我说的是同事换的 ECAM29084SB，想把这个版本的打奶配置登记一下。",
+          "它用的奶泡系统厂家怎么叫？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "它用的奶泡系统厂家怎么叫？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "我还约了看 ECAM29043SB 和 ECAM29084SB，具体哪台是同事换的，我晚点才能核实。",
+          "它用的奶泡系统厂家怎么叫？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "delonghi"
+  },
+  {
+    "id": "v141-hold/b2b3ca6242a4",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "我要填一键饮品数量，这格填几？",
+            "ref": "PUBLIC/delonghi-ecam29084sb-drink-count"
+          }
+        ],
+        "turns": [
+          "新订的 ECAM29084SB，网络截图的菜单先不算，按厂商商品页。",
+          "我要填一键饮品数量，这格填几？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "我要填一键饮品数量，这格填几？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "ECAM29084SB、ECAM29043SB 两台都在备选，采购还没说最后订哪台。",
+          "我要填一键饮品数量，这格填几？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "delonghi"
+  },
+  {
+    "id": "v141-hold/228803b4ec4a",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "规格页上这个方向的整椅尺寸是多少？",
+            "ref": "PUBLIC/fern-office-chair-overall_depth"
+          }
+        ],
+        "turns": [
+          "我要找的是 Haworth Fern，桌底预留空间先按原厂整椅的标法来。",
+          "前后完整的深度我需要先知道。",
+          "规格页上这个方向的整椅尺寸是多少？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "规格页上这个方向的整椅尺寸是多少？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "准备量 Haworth Fern，不过图纸写了两个方向，我没记下来是横向还是前后。",
+          "规格页上这个方向的整椅尺寸是多少？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "haworth"
+  },
+  {
+    "id": "v141-hold/1f411d058750",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "先报一下官网的整椅尺寸这一格吧。",
+            "ref": "PUBLIC/fern-office-chair-overall_width"
+          }
+        ],
+        "turns": [
+          "门边摆的就是 Haworth Fern 我现查整把椅子从左到右的最大宽度。",
+          "先报一下官网的整椅尺寸这一格吧。"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "先报一下官网的整椅尺寸这一格吧。",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "Haworth Fern 要过一个门口。我需要的是前后还是左右那条尺寸，得问搬运的人。",
+          "先报一下官网的整椅尺寸这一格吧。"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "haworth"
+  },
+  {
+    "id": "v141-hold/a86c3bc80c30",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "这个高度范围原厂那儿怎么列的？",
+            "ref": "PUBLIC/fern-office-chair-overall_height"
+          }
+        ],
+        "turns": [
+          "用的是 Haworth Fern，采购表需要整把椅子的最低最高高度，不是坐面高度。",
+          "这个高度范围原厂那儿怎么列的？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "这个高度范围原厂那儿怎么列的？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "是 Haworth Fern，我现在还不知道表上的高度是整椅高度还是座面离地高度。",
+          "这个高度范围原厂那儿怎么列的？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "haworth"
+  },
+  {
+    "id": "v141-hold/ee40388fc5f5",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "这项动作在官方资料里怎么写？",
+            "ref": "PUBLIC/fern-office-chair-forward-tilt"
+          }
+        ],
+        "turns": [
+          "Haworth Fern 我问坐板向前压那项，可别把后仰调节算进去。",
+          "这项动作在官方资料里怎么写？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "这项动作在官方资料里怎么写？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "Haworth Fern有前倾也有后仰。我听到的调节到底指前边还是后边，记混了。",
+          "这项动作在官方资料里怎么写？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "haworth"
+  },
+  {
+    "id": "v141-hold/bc54b9f2a29a",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "工位采购表那条原厂怎么描述？",
+            "ref": "PUBLIC/fern-office-chair-back-stop"
+          }
+        ],
+        "turns": [
+          "Haworth Fern 这次在核靠背后仰锁定档，椅背倾斜联动的介绍先不用。",
+          "工位采购表那条原厂怎么描述？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "工位采购表那条原厂怎么描述？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "Haworth Fern 的椅背那里，我还没搞清要记录的是停止档位还是同步后仰机构。",
+          "工位采购表那条原厂怎么描述？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "haworth"
+  },
+  {
+    "id": "v141-hold/3161edd15467",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "官方对这个部件的调节是怎么说的？",
+            "ref": "PUBLIC/fern-office-chair-lumbar-adjustment"
+          }
+        ],
+        "turns": [
+          "Haworth Fern，主要想核对腰托能不能上下调，扶手先不管。",
+          "官方对这个部件的调节是怎么说的？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "官方对这个部件的调节是怎么说的？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "Haworth Fern 这次记录高度调节，但申请单漏了部件名，我不知道是腰托还是扶手。",
+          "官方对这个部件的调节是怎么说的？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "haworth"
+  },
+  {
+    "id": "v141-hold/5b36cd653e32",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "这页有哪些可选的？",
+            "ref": "PUBLIC/fern-office-chair-upholstery-options"
+          }
+        ],
+        "turns": [
+          "Haworth Fern，我在整理表面包覆材料那列，能选什么材质以规格页为准。",
+          "这页有哪些可选的？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "这页有哪些可选的？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "Haworth Fern 选配表我拿到两列，一列面料另一列防污处理，采购没圈该填哪列。",
+          "这页有哪些可选的？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "haworth"
+  },
+  {
+    "id": "v141-hold/6b5bfd985c18",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "给我对一下这只包的侧压缩带配置。",
+            "ref": "PUBLIC/osprey-daylite-13l-compression_straps"
+          }
+        ],
+        "turns": [
+          "我最后拿的是 Osprey Daylite 普通 13L，Plus 留给别人。侧边收紧带这项我看正经产品规格。",
+          "给我对一下这只包的侧压缩带配置。"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "给我对一下这只包的侧压缩带配置。",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "普通 Daylite 13L 跟 Daylite Plus 20L 一起放柜台，我那张选款纸没写最后挑了哪一款。",
+          "给我对一下这只包的侧压缩带配置。"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "osprey"
+  },
+  {
+    "id": "v141-hold/b9c4da8afc75",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "这张原厂页说水壶袋怎么配置的？",
+            "ref": "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets"
+          }
+        ],
+        "turns": [
+          "这张零售页归到 Osprey Daylite Plus 20L，先按它看两侧水壶袋。",
+          "这张原厂页说水壶袋怎么配置的？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "这张原厂页说水壶袋怎么配置的？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "Osprey Daylite 13L 和 Daylite Plus 20L 两张页面只发来局部截图，搞不清这张对应哪一个。",
+          "这张原厂页说水壶袋怎么配置的？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "osprey"
+  },
+  {
+    "id": "v141-hold/57a2edcce03a",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "哪段提手能不能当拉杆箱穿套，厂商有说吗？",
+            "ref": "PUBLIC/osprey-daylite-13l-luggage_pass_through"
+          }
+        ],
+        "turns": [
+          "我买的 Osprey Daylite 13L，不是那个 Plus；出门要把背包装到拉杆上。",
+          "哪段提手能不能当拉杆箱穿套，厂商有说吗？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "哪段提手能不能当拉杆箱穿套，厂商有说吗？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "对象是 Osprey 的 Daylite，不过柜台给我拿过普通 13L 和 Plus 20L 两个。我还没决定买哪只。",
+          "哪段提手能不能当拉杆箱穿套，厂商有说吗？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "osprey"
+  },
+  {
+    "id": "v141-hold/f76cda8c07e0",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "原厂对这个前袋配的东西怎么写？",
+            "ref": "PUBLIC/osprey-daylite-plus-20l-front_organization_pocket"
+          }
+        ],
+        "turns": [
+          "Osprey Daylite Plus 20L 我确定了，查外面带分隔和钥匙扣的前袋，我手上不看最外那条拉链。",
+          "原厂对这个前袋配的东西怎么写？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "原厂对这个前袋配的东西怎么写？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "同是 Daylite Plus 20L，店员说有前面板拉链袋也有整理袋，展示页想对哪一个，他待会儿才回我。",
+          "原厂对这个前袋配的东西怎么写？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "osprey"
+  },
+  {
+    "id": "v141-hold/ee8797ec65dd",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "那一层厂家说有没有拉链？",
+            "ref": "PUBLIC/osprey-daylite-plus-20l-front_slash_pocket"
+          }
+        ],
+        "turns": [
+          "我选的是 Osprey Daylite Plus 20L，现在只核前面板最外面的独立开口。",
+          "那一层厂家说有没有拉链？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "那一层厂家说有没有拉链？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "Daylite Plus 20L 是产品名没错，我一时没搞清图片指的是前片独立袋还是里面那个分区整理袋。",
+          "那一层厂家说有没有拉链？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "osprey"
+  },
+  {
+    "id": "v141-hold/d30b777e5780",
+    "pair": [
+      {
+        "asks": [
+          {
+            "action": "answer",
+            "anchor": "当副包挂在主包上这一项，原厂怎么标？",
+            "ref": "PUBLIC/osprey-daylite-plus-20l-compatible_target"
+          }
+        ],
+        "turns": [
+          "新货确认 Osprey Daylite Plus 20L，我想跟别的主包搭着，不是拿拉杆箱。",
+          "当副包挂在主包上这一项，原厂怎么标？"
+        ]
+      },
+      {
+        "asks": [
+          {
+            "action": "clarify",
+            "anchor": "当副包挂在主包上这一项，原厂怎么标？",
+            "ref": null
+          }
+        ],
+        "turns": [
+          "要搭主包的是 Osprey Daylite 13L 还是 Daylite Plus 20L，我得再核对，两个现在都还可能。",
+          "当副包挂在主包上这一项，原厂怎么标？"
+        ]
+      }
+    ],
+    "provenance": "new_human_review_pending_authored_dialogues_existing_public_sources",
+    "publisher": "osprey"
+  }
+]

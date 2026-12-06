@@ -1,0 +1,31 @@
+{
+  "extension": {
+    "counts": {
+      "missing": 60,
+      "supported": 300
+    },
+    "extension_sha256": "016aff11b4f1a30a2b783cb542e112fab1dcbe2228c1bfdc0d7108efc9c9c42f",
+    "families": 20,
+    "fit_source_sha256": "025f06c6bad942c21eea6937bcae0c997d742c1b9a9c67653fbe9f42f9f5ddd6",
+    "rows": 360
+  },
+  "files": {
+    "cards.json": "fde3e1e96c158e9a952a58ecd826836f2feedb6c703dcdc6b8040e663af62b08",
+    "descriptions.json": "5f28da1d7299c2b84ca46ba1bb71beeb9d94b5f6543c54b3866eafd4c58fcac0",
+    "dev.jsonl": "49d68a67a564316869145ca29f0b67d025a1253a3da3ea4cb5ce26fa6054c6a7",
+    "train.jsonl": "14569b84009544dce27ec52ea461db036650af2e3a4740aa37b4b9a77164cf39"
+  },
+  "inherited_v169": {
+    "cards.json": "fde3e1e96c158e9a952a58ecd826836f2feedb6c703dcdc6b8040e663af62b08",
+    "descriptions.json": "5f28da1d7299c2b84ca46ba1bb71beeb9d94b5f6543c54b3866eafd4c58fcac0",
+    "dev.jsonl": "49d68a67a564316869145ca29f0b67d025a1253a3da3ea4cb5ce26fa6054c6a7",
+    "train.jsonl": "025f06c6bad942c21eea6937bcae0c997d742c1b9a9c67653fbe9f42f9f5ddd6"
+  },
+  "parent_data_receipt_sha256": "822212ba72ef7d3daf0bb415c11de3e2fbea5774d5a7b2d7ce9e6c50aa2262da",
+  "purpose": "v169 consolidated continuation preparation",
+  "release_training_authorization": false,
+  "rows": {
+    "dev": 924,
+    "train": 54300
+  }
+}

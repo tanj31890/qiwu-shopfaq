@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf4eb">
+  <title>商城客服 · 客服工作台</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body class="desk-page">
+  <a class="skip" href="#main">跳至主要内容</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#desk" class="brand" aria-label="商城客服首页"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name"><b>ShopFAQ</b><span>商城客服</span></span></a>
+      <nav aria-label="主导航"><a id="nav-desk" href="#desk" aria-current="page">客服工作台</a><!-- service-navigation --><a id="nav-knowledge" href="#knowledge">知识与评测</a></nav>
+      <span class="connection"><i id="connection-dot" class="dot"></i><span id="connection-text" role="status">正在连接</span></span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="page-head">
+      <div><h1 id="page-title">客服工作台</h1><p class="page-description desk-description">查询商品规格、订单物流与售后进度。</p></div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="hero-orbit"></span>
+        <i class="hero-sparkle"></i><i class="hero-sparkle"></i><i class="hero-sparkle"></i>
+        <img class="desk-mascot" src="/shopfaq-mascot.webp" width="228" height="154" alt="" decoding="async">
+      </div>
+      <div class="snapshot"><span class="store-label">本地模拟商城</span><span class="snapshot-date"><span>咨询参考日</span><time id="as-of">—</time></span></div>
+    </div>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <section id="desk" aria-label="客服工作区" class="work-grid">
+      <section class="card chat-card" aria-labelledby="chat-heading">
+        <div class="card-head chat-head">
+          <div class="head-group"><span class="head-icon speech-icon" aria-hidden="true"></span><h2 id="chat-heading">客服对话</h2></div>
+          <button class="quiet-button mobile-context" id="jump-context" type="button">咨询设置</button>
+          <button class="quiet-button" id="new-chat" type="button">＋ 新会话</button>
+        </div>
+        <div id="chat-scroll" class="chat-scroll" tabindex="0" aria-label="聊天记录"><div id="chat-body"></div></div>
+        <div id="chat-status" class="sr-only" aria-live="polite"></div>
+        <div class="composer-area">
+          <div id="chat-error" class="chat-error" role="alert" hidden></div>
+          <form id="compose" class="composer">
+            <label class="sr-only" for="question">咨询内容</label>
+            <textarea id="question" rows="2" maxlength="1200" placeholder="输入商品、订单或售后问题…"></textarea>
+            <button class="send" id="send" type="submit" disabled>发送 <span aria-hidden="true">↑</span></button>
+          </form>
+          <p class="keys composer-hint">Enter 发送 · Shift + Enter 换行</p>
+        </div>
+      </section>
+      <aside class="sidebar" aria-label="会话设置">
+        <section class="card context-card">
+          <div class="card-head"><h2>咨询上下文</h2></div>
+          <div class="side-content">
+            <label class="field" for="product">商品<select id="product"><option value="">未指定商品</option></select></label>
+            <label class="field" for="order">模拟订单<select id="order"><option value="">未指定订单</option></select></label>
+            <label class="field" for="policy-date">咨询参考日<input id="policy-date" type="date"></label>
+            <div id="context-detail" class="context-detail"></div>
+            <button class="quiet-button mobile-context" id="back-to-chat" type="button">返回对话输入</button>
+          </div>
+        </section>
+        <section class="card history-card">
+          <div class="card-head"><h2>会话记录</h2></div>
+          <div class="side-content"><label class="field"><span class="sr-only">切换会话</span><select id="sessions"></select></label><p id="session-note" class="caption"></p></div>
+        </section>
+        <section class="card support-card">
+          <div class="card-head"><h2>模拟人工客服</h2></div>
+          <div class="side-content support-links"><button id="open-ticket" type="button" class="quiet-button">新建模拟工单</button><button id="my-tickets" type="button" class="quiet-button">我的工单</button></div>
+        </section>
+        <a class="knowledge-link" href="#knowledge"><span>查看条款与评测记录</span><span aria-hidden="true">↗</span></a>
+      </aside>
+    </section>
+    <section id="knowledge" aria-label="知识与评测" hidden>
+      <div class="view-switch" aria-label="切换知识与评测内容"><button type="button" id="rules-tab" aria-pressed="true">知识条款</button><button type="button" id="results-tab" aria-pressed="false">评测记录</button></div>
+      <section id="rules-panel" class="card library">
+        <div class="card-head"><h2>政策条款</h2><span id="policy-count" class="caption"></span></div>
+        <div class="library-tools">
+          <label class="field"><span>查找条款</span><input id="rule-search" type="search" placeholder="输入标题、主题或版本"></label>
+          <label class="field"><span>主题</span><select id="topic"><option value="">全部主题</option></select></label>
+          <label class="field"><span>条款版本</span><select id="policy-scope"><option value="all">所有版本</option><option value="active">参考日生效</option><option value="past">历史版本</option></select></label>
+          <button class="quiet-button" type="button" id="open-compare">对照条款</button>
+        </div>
+        <div id="policy-list" class="policy-list"></div>
+      </section>
+      <section id="results-panel" class="card library" hidden>
+        <div class="card-head"><h2>评测记录</h2><button id="reload-results" class="quiet-button" type="button">刷新记录</button></div>
+        <div id="report-list" class="report-list" aria-live="polite"></div>
+      </section>
+    </section>
+  </main>
+  <dialog id="reader" aria-labelledby="reader-title">
+    <div class="reader-head"><div><span class="reader-kicker" id="reader-kind">引用依据</span><h2 id="reader-title">条款原文</h2></div><button id="close-reader" type="button" class="close" aria-label="关闭原文">×</button></div>
+    <div id="reader-content" class="reader-content"></div>
+  </dialog>
+  <dialog id="ticket-dialog" aria-labelledby="ticket-title">
+    <div class="reader-head"><div><span class="reader-kicker">本地模拟商城</span><h2 id="ticket-title">新建模拟工单</h2></div><button type="button" id="close-ticket" class="close" aria-label="关闭工单窗口">×</button></div>
+    <div class="reader-content support-body">
+      <p id="ticket-privacy" class="caption"></p>
+      <form id="ticket-form">
+        <label class="field">工单类别<select id="ticket-topic"><option value="order">订单与物流</option><option value="returns">退换与退款</option><option value="product">商品咨询</option><option value="other">其他问题</option></select></label>
+        <label class="field">问题摘要<textarea id="ticket-summary" rows="5" maxlength="1000" aria-describedby="ticket-status" required></textarea></label>
+        <p id="ticket-context" class="caption"></p>
+        <button id="ticket-submit" class="send" type="submit">确认提交工单</button>
+      </form>
+      <p id="ticket-status" role="status" tabindex="-1"></p>
+      <section id="ticket-records" hidden><div class="ticket-list-head"><h3>我的工单</h3><button id="refresh-tickets" type="button" class="quiet-button">刷新工单</button></div><p id="ticket-sync" class="caption" role="status"></p><div id="ticket-list"></div></section>
+    </div>
+  </dialog>
+  <noscript>请启用 JavaScript 后使用客服工作台。</noscript>
+</body>
+</html>

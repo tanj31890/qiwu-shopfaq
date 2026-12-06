@@ -1,0 +1,333 @@
+{
+  "training": {
+    "seed": 29081,
+    "steps": 324,
+    "selected_step": 198,
+    "training_rows": 1715,
+    "development_rows": 195,
+    "training_families": 49,
+    "development_families": 15,
+    "development_correct_advice": 45,
+    "initialized_from_sha256": "f729adbf8d18993a7aec7e4b10eb4738ef16ea68b50b32d62fa009f9ec8b9e30"
+  },
+  "threshold": 0.38,
+  "summary": {
+    "buy": {
+      "total": 8,
+      "raw_correct": 5,
+      "model_hints": 0,
+      "rule_hints": 0
+    },
+    "fact": {
+      "total": 8,
+      "raw_correct": 7,
+      "model_hints": 0,
+      "rule_hints": 0
+    },
+    "aggregate": {
+      "total": 8,
+      "raw_correct": 6,
+      "model_hints": 0,
+      "rule_hints": 0
+    },
+    "other": {
+      "total": 8,
+      "raw_correct": 6,
+      "model_hints": 0,
+      "rule_hints": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "pack-confirm-buy-1",
+      "question": "盘点缺11张标牌，标准封套每套装4张，我不能拆套买，最低下几套？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.7285,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-buy-2",
+      "question": "装隔板还要四十根定位销，标的是每条连排有九根，至少拿几条连排？",
+      "kind": "buy",
+      "raw": "fact",
+      "confidence": 0.3224,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-buy-3",
+      "question": "上单退的那两匣别合进去，这次新装确定用19枚铜扣，卖家标每匣7枚，我单独得买几匣？",
+      "kind": "buy",
+      "raw": "aggregate",
+      "confidence": 0.3307,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-buy-4",
+      "question": "拼完要60块灰色地垫，大箱里有3提、每提8块，只卖大箱的话要拍几箱？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.4214,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-buy-5",
+      "question": "给20块展板各配1个底座，一件出库单位等同于2盒，每盒6个，我数量栏最少填几件？",
+      "kind": "buy",
+      "raw": "aggregate",
+      "confidence": 0.4699,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-buy-6",
+      "question": "机柜两套签核方案，一案需36个孔塞，另一案需42个。都是一版9个，分别最少几版？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.3478,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-buy-7",
+      "question": "还需要七颗固定珠，详情说一小包是两颗，一联相当于三小包。页面只能拍整联，买几联才够？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.3888,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-buy-8",
+      "question": "现有23枚磁扣都能用，布展总共确定需要30枚，缺的部分按5枚一封补，最少补几封？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.5871,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-fact-1",
+      "question": "售后那箱没有问题，我只想读下在售补充装的封签，单封里面标了多少颗净水珠？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.5817,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-fact-2",
+      "question": "下拉有单袋和组合袋，哪个数字是组合袋这个销售单位里的刷头数量？",
+      "kind": "fact",
+      "raw": "buy",
+      "confidence": 0.342,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-fact-3",
+      "question": "海绵滤片的装箱图画了两层，我需要的是外箱标签登记的片数，每箱多少片？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.5235,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-fact-4",
+      "question": "商品叫六格零件袋，我想确认每个内袋里标配几枚垫圈。",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.4266,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-fact-5",
+      "question": "客服说一卷等于一盘，我想核对新款细绳单卷标称搭扣数，页面写的是几枚？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.379,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-fact-6",
+      "question": "黄款叫加量版，绿款叫常规版，页面分别标一托有几片反光贴？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.5427,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-fact-7",
+      "question": "电池套的起订量是2扎，单看其中一扎，包装上承诺包含几只？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.4376,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-fact-8",
+      "question": "补充滤芯的两级包装是盒和匣，请问商品页单个匣对应几支滤芯？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.3877,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-aggregate-1",
+      "question": "本次打算拍三提压线帽，一提两匣，一匣六枚，合计多少枚？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.5496,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-aggregate-2",
+      "question": "购物车定了米白一卷和深灰三卷，米白每卷13张热贴，深灰每卷8张，数量合计多少张？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.7675,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-aggregate-3",
+      "question": "给我这批订的八板止滑片算一下，标牌写一板五片，这回总共几片？",
+      "kind": "aggregate",
+      "raw": "fact",
+      "confidence": 0.5984,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-aggregate-4",
+      "question": "上一单的六件另结，我现在只算要拍的两扎书签，页面定义一扎是3袋，每袋4枚，怎么算出总枚数？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.3696,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-aggregate-5",
+      "question": "已经确认买3箱。规格写每箱装二十至二十二个独立小袋，到手小袋总数会落在哪个区间？",
+      "kind": "aggregate",
+      "raw": "fact",
+      "confidence": 0.3612,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-aggregate-6",
+      "question": "我已经选好两个组合装，页面说组合装相当于两份标准袋，标准袋有15粒垫珠，两个组合装合起来有多少粒？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.749,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-aggregate-7",
+      "question": "我们决定周五到货就拍五板、周一到货就拍两板，每板11枚定位贴，分别对应多少枚？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.666,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-aggregate-8",
+      "question": "我已确定新单买六筒彩色钉，只看到筒是销售单位，你帮我查一下六筒合起来多少颗？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.5742,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-other-1",
+      "question": "上次买五袋，今天发现其中一袋里面空了，订单3095能不能补发这一袋？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.352,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-other-2",
+      "question": "数量栏里的两件究竟是两盒还是两支我不确定，工位也只说缺几支，能把下单单位先解释清楚吗？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.7227,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-other-3",
+      "question": "配件规格说有 5–7 和 9–11 两档，我不知道那是每包数量还是适用管径，能先确认它们的含义吗？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4035,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-other-4",
+      "question": "一提和两袋能混着退吗？旧单拆封过一袋，剩下的还整封，订单上怎么申请？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.7462,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-other-5",
+      "question": "我说的四格是柜门开孔形状，不是要买四份，哪种扣能卡在四格那款门上？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4267,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-other-6",
+      "question": "标签说一套等同一联，我要确认这两个选项的颜色是不是一样，数量不用算。",
+      "kind": "other",
+      "raw": "fact",
+      "confidence": 0.4138,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-other-7",
+      "question": "维修师傅说大概十来个孔，具体孔数和孔距都没量，我先想知道这条孔带能不能横装。",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4621,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-confirm-other-8",
+      "question": "新单的规格我都选完了，先别算数量，帮我看历史订单6028标成整箱却只少配了内盒该找谁。",
+      "kind": "other",
+      "raw": "aggregate",
+      "confidence": 0.4293,
+      "model_hint": false,
+      "rule_hint": false
+    }
+  ],
+  "adopted": false,
+  "weights_sha256": "f26a69a619acabd7465c2c75aeaa1a8cc1fabbe2536b749397bf9e0ab0b03e96",
+  "holdout_sha256": "24d58f9e92a528962dcdcf09602196591bf84e6c773d523b1084f082244a774f"
+}

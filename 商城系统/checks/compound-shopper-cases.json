@@ -1,0 +1,16 @@
+[
+  {"id":"tea-quantity-separation","sku":"RETAIL-rishi-47738462535930","question":"三盒一共有多少个茶包？我实际只买两盒，需要付多少钱？","price_quantity":2,"part":{"field":"包装规格","text":"30"}},
+  {"id":"pencil-quantity-separation","sku":"RETAIL-eeboo-45853848371398","question":"买两盒可以分到多少支完整的彩铅？买三盒需要付多少钱？","price_quantity":3,"part":{"field":"每份笔支数","text":"24"}},
+  {"id":"organizer-quantity-separation","sku":"RETAIL-eaglecreek-48360523399305","question":"四份共几个整理包？那我只买两份合计多少钱？","price_quantity":2,"part":{"field":"内含物品","text":"8"}},
+  {"id":"tea-stock-and-content","sku":"RETAIL-rishi-47738462535930","question":"我想买四盒，还有库存吗？盒子里面一盒是几包茶？","stock_quantity":4,"part":{"field":"包装规格","text":"10"}},
+  {"id":"mixed-label-and-stock","sku":"RETAIL-wilderdog-42400829669549","question":"贴狗毛那一面是什么布？我先看一下能不能买四件，有现货吗？","stock_quantity":4,"part":{"field":"内层"}},
+  {"id":"dimensions-and-quote","sku":"RETAIL-yamazaki-40998949847127","question":"这架子长宽和高分别多少？先按两件算我得付多少钱？","price_quantity":2,"part":{"field":"长 × 宽 × 高"}},
+  {"id":"unknown-capacity-and-quote","sku":"RETAIL-eastfork-46293686190159","question":"我想查这罐子装满是多少毫升？买两只加起来多少钱？","price_quantity":2,"part":{"text":"未列出标称容积","unavailable":true}},
+  {"id":"price-for-other-color","sku":"RETAIL-yamazaki-40998949847127","question":"白色这款的长宽高在哪里看？黑色那款买两件多少钱？","switch_sku":"RETAIL-yamazaki-40998949814359","part":{"field":"长 × 宽 × 高"}},
+  {"id":"unspecified-other-variant","sku":"RETAIL-primary-43821397606459","question":"这件的面料成分标签写的啥？其他尺码的价格多少？","no_buying":true,"part":{"field":"品牌页标示成分"}},
+  {"id":"missing-part-with-price","sku":"RETAIL-yamazaki-44231589298263","question":"随货螺丝的螺距有写吗？买两份一共多少钱？","price_quantity":2,"part":{"text":"未列出所问的紧固件尺寸","unavailable":true}},
+  {"id":"bare-other-item-control","sku":"RETAIL-primary-43821397606459","question":"另一款完全不同的衬衫多少钱？","no_buying":true},
+  {"id":"indefinite-price-control","sku":"RETAIL-eeboo-45853848371398","question":"两三盒合计多少钱？我还没想好数量。","no_total":true},
+  {"id":"four-subtasks","sku":"RETAIL-wilderdog-42400829669549","question":"防雨外层标的水压是多少？贴身内层用的什么布料？三件有没有现货？买两件多少钱？","price_quantity":2,"stock_quantity":3,"parts":[{"field":"外层防水标示"},{"field":"内层"}]},
+  {"id":"alternative-sizes-control","sku":"RETAIL-primary-43821397606459","question":"现在是这件的4码，我还没选想换的尺码。其他尺码的价格多少？","no_buying":true}
+]

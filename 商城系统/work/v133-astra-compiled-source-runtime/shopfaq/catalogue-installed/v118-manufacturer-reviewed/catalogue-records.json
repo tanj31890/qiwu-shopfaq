@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "bfd7c0dde9dfb819516f8f0b5ac85a0bb95adc294319f919a0d0d745f7f1b1be",
+  "documents": {
+    "canon-eos-r50": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "canon",
+      "publisher_host": "downloads.canon.com",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+    },
+    "makita-xph14z": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "makita",
+      "publisher_host": "makitatools.com",
+      "source_url": "https://makitatools.com/products/details/XPH14Z",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+    },
+    "makita-xph14t": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "makita",
+      "publisher_host": "makitatools.com",
+      "source_url": "https://makitatools.com/products/details/XPH14T",
+      "source_sha256": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+    },
+    "makita-xph14-overview": {
+      "issuer": "manufacturer",
+      "publication": "manual",
+      "publisher_id": "makita",
+      "publisher_host": "cdn.makitatools.com",
+      "source_url": "https://cdn.makitatools.com/apps/cms/doc/prod/XPH/68c5fd16-2ec8-4350-a6d9-a0e24fa095e5_XPH14_NTFE.pdf",
+      "source_sha256": "79806305ccb516dc7f4af16b1e6fa5a1ae2d3ce7bd516ab58483ca2accc29efb"
+    }
+  }
+}

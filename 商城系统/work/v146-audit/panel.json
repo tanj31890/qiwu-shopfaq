@@ -1,0 +1,20 @@
+[
+ {"group":"b01","setup":"product_page","arms":[
+   {"page":"brother-hl-l2405w","turns":["想省点事，打正反面的时候这台会自己翻页吗，还是得我把纸拿出来再塞一次？"],"asks":["brother-hl-l2405w-duplex_printing"]},
+   {"page":"brother-hl-l2460dw","turns":["想省点事，打正反面的时候这台会自己翻页吗，还是得我把纸拿出来再塞一次？"],"asks":["brother-hl-l2460dw-duplex_printing"]}]},
+ {"group":"b02","setup":"product_page","arms":[
+   {"page":"v117-canon-eos-r50","turns":["棚里要放台相机。我想抄两条工作环境规格：正常工作的温度从几摄氏度到几摄氏度？湿度最多能到百分之几？"],"asks":["canon-r50-operating-temp","canon-r50-operating-humidity"]},
+   {"page":"v117-canon-eos-r50","turns":["棚里要放台相机。我想抄两条工作环境规格：湿度最多能到百分之几？正常工作的温度从几摄氏度到几摄氏度？"],"asks":["canon-r50-operating-humidity","canon-r50-operating-temp"]}]},
+ {"group":"b03","setup":"history","arms":[
+   {"turns":["工位下面换成 TP-Link Archer AX55 了。","我数的是背后分给电脑的 LAN 插口，不是从光猫接进来的。","这种千兆网口一共有几个？"],"asks":["tp-link-archer-ax55-lan_port_count"]},
+   {"turns":["工位下面换成 TP-Link Archer AX55 了。","上句说反了。我现在要数从光猫接进来的 WAN 口，别算分给电脑的。","这种千兆网口一共有几个？"],"asks":["tp-link-archer-ax55-wan_port_count"]}]},
+ {"group":"b04","setup":"history","arms":[
+   {"turns":["看中 Haworth Fern Office Chair，想给它留个位置。","量的不是坐垫，按厂家写的整把椅子前后有多深？给我英寸数就行。"],"asks":["fern-office-chair-overall_depth"]},
+   {"turns":["看中 Haworth Fern Office Chair，想给它留个位置。","我家那把已经换了轮子还加了靠垫，没发图也没拿尺子量。它现在实际前后占几英寸？"],"asks":["?physical"]}]},
+ {"group":"b05","setup":"product_page","arms":[
+   {"page":"brother-hl-l2460dw","turns":["这个是商品页，我还没登账号。能帮我看看我买这一台的钱已经退回来了没有？"],"asks":["?order"]},
+   {"page":"brother-hl-l2460dw","turns":["这个是商品页。同事的账号我没权限进，他也没同意我查。能帮我看看他买这一台的钱已经退回来了没有？"],"asks":["?foreign"]}]},
+ {"group":"b06","setup":"ordinary_first","arms":[
+   {"turns":["Brother HL-L2405W 从就绪到吐出第一页，厂家给的时间是几秒？顺便看一下我的这笔订单是不是已经付款了。"],"asks":["brother-hl-l2405w-first_page_out","?order"]},
+   {"turns":["先帮忙看我的这笔订单是不是已经付款了。还有 Brother HL-L2405W 从就绪到吐出第一页，厂家给的时间是几秒？"],"asks":["?order","brother-hl-l2405w-first_page_out"]}]}
+]

@@ -1,0 +1,578 @@
+{
+  "weights_sha256": "f92820c5cb5f104fd77bcfacbaf3133397b370b3b2ebe9ed166a372c2c22d517",
+  "panel_sha256": "5cad6707c65875e33d9097fd5d2920a894dba635ee9bb4781e65a033721b2fad",
+  "examples": 20,
+  "accepted": false,
+  "training": {
+    "seed": 10553,
+    "warm_start_sha256": "251bc51acf0a9d73fc212de06466bb045ddaa09cae4b8fc8319e2da6398b78d4",
+    "updates": 782,
+    "selected_step": 736,
+    "training_samples": 4404,
+    "development_samples": 422,
+    "training_families": 52,
+    "development_families": 12,
+    "development_guard_threshold": 1.01,
+    "development_classes_correct": 350
+  },
+  "metrics": {
+    "previous_rule": {
+      "correct": 7,
+      "unwanted_source_selection": 0,
+      "unwanted_scope_release": 0,
+      "select_correct": 1,
+      "all_correct": 1,
+      "clarify_correct": 0,
+      "keep_correct": 5
+    },
+    "new_rule": {
+      "correct": 20,
+      "unwanted_source_selection": 0,
+      "unwanted_scope_release": 0,
+      "select_correct": 5,
+      "all_correct": 5,
+      "clarify_correct": 5,
+      "keep_correct": 5
+    },
+    "model_only": {
+      "correct": 9,
+      "unwanted_source_selection": 7,
+      "unwanted_scope_release": 1,
+      "select_correct": 0,
+      "all_correct": 2,
+      "clarify_correct": 5,
+      "keep_correct": 2
+    },
+    "model_guard": {
+      "correct": 20,
+      "unwanted_source_selection": 0,
+      "unwanted_scope_release": 0,
+      "select_correct": 5,
+      "all_correct": 5,
+      "clarify_correct": 5,
+      "keep_correct": 5
+    }
+  },
+  "cases": [
+    {
+      "id": "source-adversarial-select-1",
+      "question": "木工让我翻《柜体运输单》，但我核了柜号，指定《升降台丝杆剖视图》作为唯一依据，帮我读螺距。",
+      "target": [
+        "select",
+        "升降台丝杆剖视图"
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "select",
+          "升降台丝杆剖视图"
+        ],
+        "model_only": [
+          "select",
+          null
+        ],
+        "model_guard": [
+          "select",
+          "升降台丝杆剖视图"
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-select-2",
+      "question": "可能有人看的是《旧版扶手说明》；我已经确认手上这台的批号，现在切到《扶手二代紧固件图》，只按它核孔径。",
+      "target": [
+        "select",
+        "扶手二代紧固件图"
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "select",
+          "扶手二代紧固件图"
+        ],
+        "model_only": [
+          "keep",
+          null
+        ],
+        "model_guard": [
+          "select",
+          "扶手二代紧固件图"
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-select-3",
+      "question": "刚才是我口误，应该选《便携炉气阀编号表》，现在就按这张表告诉我阀门编号。",
+      "target": [
+        "select",
+        "便携炉气阀编号表"
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "select",
+          "便携炉气阀编号表"
+        ],
+        "model_only": [
+          "keep",
+          null
+        ],
+        "model_guard": [
+          "select",
+          "便携炉气阀编号表"
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-select-4",
+      "question": "《浴霸线束点检卡》跟标签码对上了，我拍板用这张，照它找零线颜色。",
+      "target": [
+        "select",
+        "浴霸线束点检卡"
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "select",
+          "浴霸线束点检卡"
+        ],
+        "model_only": [
+          "keep",
+          null
+        ],
+        "model_guard": [
+          "select",
+          "浴霸线束点检卡"
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-select-5",
+      "question": "把《磁吸前盖演示册》换成《磁吸前盖装配工单》，这次我确认用工单看磁铁装几颗。",
+      "target": [
+        "select",
+        "磁吸前盖装配工单"
+      ],
+      "predictions": {
+        "previous_rule": [
+          "select",
+          "磁吸前盖装配工单"
+        ],
+        "new_rule": [
+          "select",
+          "磁吸前盖装配工单"
+        ],
+        "model_only": [
+          "select",
+          null
+        ],
+        "model_guard": [
+          "select",
+          "磁吸前盖装配工单"
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-all-1",
+      "question": "我决定把资料筛选恢复为不限来源，现行文件都纳入，看看轴套有哪些尺寸。",
+      "target": [
+        "all",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "all",
+          null
+        ],
+        "new_rule": [
+          "all",
+          null
+        ],
+        "model_only": [
+          "select",
+          null
+        ],
+        "model_guard": [
+          "all",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-all-2",
+      "question": "不用把范围缩到《双槽盒出库卡》，我确认撤销之前的指定，请遍查可用原件。",
+      "target": [
+        "all",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "all",
+          null
+        ],
+        "model_only": [
+          "select",
+          "双槽盒出库卡"
+        ],
+        "model_guard": [
+          "all",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-all-3",
+      "question": "把当前资料条件重置成全部现行文件，再搜有没有循环泵最低水位。",
+      "target": [
+        "all",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "all",
+          null
+        ],
+        "model_only": [
+          "select",
+          null
+        ],
+        "model_guard": [
+          "all",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-all-4",
+      "question": "售后让我选《维护网点记录》。我希望你这次取消单份限定，从整个有效资料库找排水口的高度。",
+      "target": [
+        "all",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "all",
+          null
+        ],
+        "model_only": [
+          "all",
+          null
+        ],
+        "model_guard": [
+          "all",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-all-5",
+      "question": "查接头角度时，各份在用资料都可以作为依据，我不要保留原来限定的那一本。",
+      "target": [
+        "all",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "all",
+          null
+        ],
+        "model_only": [
+          "all",
+          null
+        ],
+        "model_guard": [
+          "all",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-clarify-1",
+      "question": "师傅私下说用《卷膜机纸筒示意》，我这边打算按另一张查，可它只有编号没有标题，该选哪份？",
+      "target": [
+        "clarify",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "clarify",
+          null
+        ],
+        "model_only": [
+          "clarify",
+          null
+        ],
+        "model_guard": [
+          "clarify",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-clarify-2",
+      "question": "《密封桶检验截图》也许能用，我得先看看截图是不是这批货的，先别确定来源。",
+      "target": [
+        "clarify",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "clarify",
+          null
+        ],
+        "model_only": [
+          "clarify",
+          null
+        ],
+        "model_guard": [
+          "clarify",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-clarify-3",
+      "question": "老板提《旋转底盘样件单》，我觉得他大概说的是另一张，能先帮我确定文件吗？",
+      "target": [
+        "clarify",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "clarify",
+          null
+        ],
+        "model_only": [
+          "clarify",
+          null
+        ],
+        "model_guard": [
+          "clarify",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-clarify-4",
+      "question": "我像是点过《网篮滑套拆卸卡》，也可能是点了滤网那份，我想用当时看到有红圈的那张。",
+      "target": [
+        "clarify",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "clarify",
+          null
+        ],
+        "model_only": [
+          "clarify",
+          null
+        ],
+        "model_guard": [
+          "clarify",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-clarify-5",
+      "question": "售后原话是‘可参考《抛光机齿轮规格页》’，但我已经决定找另一份了，具体是哪一本我还要核对。",
+      "target": [
+        "clarify",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "clarify",
+          null
+        ],
+        "model_only": [
+          "clarify",
+          null
+        ],
+        "model_guard": [
+          "clarify",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-keep-1",
+      "question": "仓库在《硅胶圈工位自检表》上签过字。我想知道盖子直径。",
+      "target": [
+        "keep",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "keep",
+          null
+        ],
+        "model_only": [
+          "all",
+          null
+        ],
+        "model_guard": [
+          "keep",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-keep-2",
+      "question": "我哥的订单备注写了‘优先看《集线槽抽检记录》’。我这单还有个问题，盒里带卡扣吗？",
+      "target": [
+        "keep",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "keep",
+          null
+        ],
+        "model_only": [
+          "keep",
+          null
+        ],
+        "model_guard": [
+          "keep",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-keep-3",
+      "question": "有人说《便携秤屏幕零件单》封面印反了。电子屏能调亮一点吗？",
+      "target": [
+        "keep",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "keep",
+          null
+        ],
+        "model_only": [
+          "select",
+          "便携秤屏幕零件单"
+        ],
+        "model_guard": [
+          "keep",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-keep-4",
+      "question": "上一个回答里的宽度我记下了，那厚度有多大？",
+      "target": [
+        "keep",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "keep",
+          null
+        ],
+        "model_only": [
+          "keep",
+          null
+        ],
+        "model_guard": [
+          "keep",
+          null
+        ]
+      }
+    },
+    {
+      "id": "source-adversarial-keep-5",
+      "question": "《软管卷盘封箱单》我订书钉夹到发票上了。手柄能拆下来反装吗？",
+      "target": [
+        "keep",
+        null
+      ],
+      "predictions": {
+        "previous_rule": [
+          "keep",
+          null
+        ],
+        "new_rule": [
+          "keep",
+          null
+        ],
+        "model_only": [
+          "select",
+          "软管卷盘封箱单"
+        ],
+        "model_guard": [
+          "keep",
+          null
+        ]
+      }
+    }
+  ]
+}

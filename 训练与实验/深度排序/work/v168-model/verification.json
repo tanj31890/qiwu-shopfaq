@@ -1,0 +1,73 @@
+{
+  "baseline_correct_clicks": 292,
+  "cases": {
+    "companion_loss": {
+      "correct_clicks": 348,
+      "eligible": 408,
+      "regressions": {
+        "companion": [
+          "supported_target_clicks_correct",
+          "eligible_clicks_correct",
+          "family_mean_joint_pair_gain"
+        ],
+        "pooled": [],
+        "primary": []
+      },
+      "v167": true,
+      "v168": false
+    },
+    "full": {
+      "correct_clicks": 408,
+      "eligible": 408,
+      "regressions": {
+        "companion": [],
+        "pooled": [],
+        "primary": []
+      },
+      "v167": true,
+      "v168": true
+    },
+    "target_only": {
+      "correct_clicks": 128,
+      "eligible": 408,
+      "regressions": {
+        "companion": [
+          "eligible_clicks_correct"
+        ],
+        "pooled": [
+          "eligible_clicks_correct"
+        ],
+        "primary": [
+          "eligible_clicks_correct"
+        ]
+      },
+      "v167": true,
+      "v168": false
+    },
+    "tie": {
+      "correct_clicks": 292,
+      "eligible": 408,
+      "regressions": {
+        "companion": [],
+        "pooled": [],
+        "primary": []
+      },
+      "v167": false,
+      "v168": false
+    },
+    "wrong_card": {
+      "correct_clicks": 408,
+      "eligible": 408,
+      "regressions": {
+        "companion": [],
+        "pooled": [],
+        "primary": []
+      },
+      "v167": false,
+      "v168": false
+    }
+  },
+  "legacy_or_changed_policy_receipts_rejected": 2,
+  "protocol": "synthetic_predictions_only",
+  "release_labels_read": false
+}

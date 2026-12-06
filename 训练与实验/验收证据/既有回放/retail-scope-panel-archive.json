@@ -1,0 +1,883 @@
+[
+  {
+    "label": "灯柱材料",
+    "sku": "RETAIL-pablo-53318191120664",
+    "question": "撑起灯头的那根木杆用的哪种木料？我问立柱。",
+    "target": "木质灯柱",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "木质灯柱",
+        "品牌",
+        "灯罩饰面",
+        "品牌货号",
+        "托盘饰面"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Nivél Floor + Pedestal"
+          ],
+          [
+            "condition",
+            "Oak / Slate Blue / Black"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "木质灯柱"
+        ]
+      }
+    },
+    "top": "木质灯柱",
+    "passed": true
+  },
+  {
+    "label": "灯罩饰面",
+    "sku": "RETAIL-pablo-53318191120664",
+    "question": "朝上看，灯泡外面那个罩本身选中的是哪个颜色？",
+    "target": "灯罩饰面",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "灯罩饰面",
+        "托盘饰面",
+        "品牌货号",
+        "品牌",
+        "木质灯柱"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Nivél Floor + Pedestal"
+          ],
+          [
+            "condition",
+            "Oak / Slate Blue / Black"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "灯罩饰面"
+        ]
+      }
+    },
+    "top": "灯罩饰面",
+    "passed": true
+  },
+  {
+    "label": "灯内电池未知",
+    "sku": "RETAIL-pablo-53318191120664",
+    "question": "这盏充满一次能亮几小时？我打算不用插头。",
+    "target": null,
+    "answer": {
+      "mode": "directory",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "托盘饰面",
+        "木质灯柱",
+        "灯罩饰面"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Nivél Floor + Pedestal"
+          ],
+          [
+            "condition",
+            "Oak / Slate Blue / Black"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "message": "暂未定位到资料，可从下方目录核对。"
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "犬衣外层",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "看娃的雨衣，挡雨那层的水压数字到底标的多少？",
+    "target": "外层防水标示",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "外层防水标示",
+        "尺寸",
+        "品牌货号",
+        "品牌",
+        "内层",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "外层防水标示"
+        ]
+      }
+    },
+    "top": "外层防水标示",
+    "passed": true
+  },
+  {
+    "label": "犬衣内层",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "贴狗毛那一面是啥料？先别管外面防不防雨。",
+    "target": "内层",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "内层"
+        ]
+      }
+    },
+    "top": "内层",
+    "passed": true
+  },
+  {
+    "label": "犬衣腹围未知",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "它吃完晚饭胸口一圈大约三十九，这个扣到头最大能围多少？",
+    "target": null,
+    "answer": {
+      "mode": "directory",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "message": "暂未定位到资料，可从下方目录核对。"
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "冰箱隔架外形",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "我拿尺子比一下，麻烦把这个架子的三个方向的长短都列出来。",
+    "target": "长 × 宽 × 高",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "长 × 宽 × 高",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Two-Way Adjustable Refrigerator Shelf"
+          ],
+          [
+            "condition",
+            "White"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "长 × 宽 × 高"
+        ]
+      }
+    },
+    "top": "长 × 宽 × 高",
+    "passed": true
+  },
+  {
+    "label": "隔架承重未知",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "上头压两锅刚炖完的汤，架子最多顶得住几公斤？",
+    "target": null,
+    "answer": {
+      "mode": "directory",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "长 × 宽 × 高",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Two-Way Adjustable Refrigerator Shelf"
+          ],
+          [
+            "condition",
+            "White"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "message": "暂未定位到资料，可从下方目录核对。"
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "滑板架固定方式",
+    "sku": "RETAIL-yamazaki-44231589298263",
+    "question": "这东西是靠墙锁上去的，还是底下长脚自个站的？",
+    "target": "品牌页标示安装方式",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "品牌页标示安装方式",
+        "颜色",
+        "品牌货号",
+        "品牌"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Wall-Mounted Skateboard Holder - Steel"
+          ],
+          [
+            "condition",
+            "Black"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "品牌页标示安装方式",
+          "颜色"
+        ]
+      }
+    },
+    "top": "品牌页标示安装方式",
+    "passed": true
+  },
+  {
+    "label": "滑板架螺丝未知",
+    "sku": "RETAIL-yamazaki-44231589298263",
+    "question": "我墙是空心的，盒内那包螺钉的牙距和长度哪儿写了？",
+    "target": null,
+    "answer": {
+      "mode": "clarify",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "品牌页标示安装方式",
+        "颜色"
+      ],
+      "message": "当前规格资料未列出所问的紧固件尺寸。安装方式一栏可用于核对固定位置。",
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Wall-Mounted Skateboard Holder - Steel"
+          ],
+          [
+            "condition",
+            "Black"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      }
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "装备袋容积",
+    "sku": "RETAIL-eaglecreek-41274726187145",
+    "question": "把拉链拉上能装多少升东西，想对一下页面那个标称值。",
+    "target": "品牌标示容量",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "品牌标示容量",
+        "品牌",
+        "品牌货号",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Migrate 90L Duffel Bag"
+          ],
+          [
+            "condition",
+            "Midnight Black"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "品牌标示容量"
+        ]
+      }
+    },
+    "top": "品牌标示容量",
+    "passed": true
+  },
+  {
+    "label": "装备袋自重未知",
+    "sku": "RETAIL-eaglecreek-41274726187145",
+    "question": "出门托运限重，我还没往里装，空包自己多重？",
+    "target": null,
+    "answer": {
+      "mode": "directory",
+      "fields": [
+        "品牌",
+        "品牌标示容量",
+        "品牌货号",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Migrate 90L Duffel Bag"
+          ],
+          [
+            "condition",
+            "Midnight Black"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "message": "暂未定位到资料，可从下方目录核对。"
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "花果茶包装",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "给同事一人泡一杯，一盒能撕出多少小袋？",
+    "target": "包装规格",
+    "answer": {
+      "mode": "directory",
+      "fields": [
+        "包装规格",
+        "产品形态",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "quantity_topic": "tea_bags",
+      "qualification": "当前规格每份含 10 个茶包。",
+      "recommendation": {
+        "basis": "matched",
+        "fields": [
+          "包装规格"
+        ]
+      }
+    },
+    "top": "包装规格",
+    "passed": true
+  },
+  {
+    "label": "花果茶形态",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "我手头没滤网，这个买来是零散的叶子还是一包一包可以直接泡的？",
+    "target": "产品形态",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "产品形态",
+        "咖啡因标示",
+        "品牌货号",
+        "包装规格",
+        "品牌"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "产品形态"
+        ]
+      }
+    },
+    "top": "产品形态",
+    "passed": true
+  },
+  {
+    "label": "花果茶咖啡因",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "瓶瓶罐罐今天都靠边，我只读这款袋泡茶的咖啡因标注，有写含还是不含吗？",
+    "target": "咖啡因标示",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "咖啡因标示",
+        "品牌货号",
+        "品牌",
+        "产品形态",
+        "包装规格"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "咖啡因标示"
+        ]
+      }
+    },
+    "top": "咖啡因标示",
+    "passed": true
+  },
+  {
+    "label": "杯数不等于浓度",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "用一杯常温水泡好，杯里的咖啡因有没有具体毫克数能查？",
+    "target": null,
+    "answer": {
+      "mode": "clarify",
+      "fields": [
+        "产品形态",
+        "包装规格",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "message": "品牌资料仅给出咖啡因标示，未列明每杯或每份的具体含量。"
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "床单规格标签",
+    "sku": "RETAIL-brooklinen-43900040249434",
+    "question": "我现在点的这套是哪个床型的字样？页面选中那个读一下。",
+    "target": "尺寸",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Essential Sheet Set"
+          ],
+          [
+            "condition",
+            "White / Queen"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "尺寸"
+        ]
+      }
+    },
+    "top": "尺寸",
+    "passed": true
+  },
+  {
+    "label": "床单深袋未知",
+    "sku": "RETAIL-brooklinen-43900040249434",
+    "question": "床垫叠了一层乳胶，这个床笠的口袋能兜到多深？",
+    "target": null,
+    "answer": {
+      "mode": "directory",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Essential Sheet Set"
+          ],
+          [
+            "condition",
+            "White / Queen"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "message": "暂未定位到资料，可从下方目录核对。"
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "涂色本作者",
+    "sku": "RETAIL-eeboo-45853849518278",
+    "question": "里头的动物是谁画的？我想找同一个画师出的。",
+    "target": "插画作者",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "插画作者",
+        "纸面设计",
+        "图案数量",
+        "品牌货号",
+        "品牌"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Wild Animals Square Coloring Book"
+          ],
+          [
+            "condition",
+            "标准款"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "插画作者"
+        ]
+      }
+    },
+    "top": "插画作者",
+    "passed": true
+  },
+  {
+    "label": "涂色本纸张未知",
+    "sku": "RETAIL-eeboo-45853849518278",
+    "question": "用水彩会不会透到背面，纸的克重写了没？",
+    "target": null,
+    "answer": {
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "图案数量",
+        "插画作者",
+        "纸面设计"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Wild Animals Square Coloring Book"
+          ],
+          [
+            "condition",
+            "标准款"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "mode": "clarify",
+      "message": "现有资料无法确认所问的整本重量、纸厚或防渗效果。"
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "雨靴选中尺码",
+    "sku": "RETAIL-tenlittle-40598102900841",
+    "question": "我怕点成隔壁一档，这双目前选中的是几号？",
+    "target": "尺码",
+    "answer": {
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "尺码",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Rain Boots"
+          ],
+          [
+            "condition",
+            "Yellow / 6"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "mode": "directory",
+      "qualification": "这款雨靴有品牌码可选，现有资料尚未核实本款对应的脚长和鞋内长。请从品牌商品页核对所选尺码。让脚跟贴着纸上基准线，量到最长脚趾，两只脚量完取较长的实测值。",
+      "brand_reference": true,
+      "recommendation": {
+        "basis": "matched",
+        "fields": [
+          "尺码"
+        ]
+      }
+    },
+    "top": "尺码",
+    "passed": true
+  },
+  {
+    "label": "雨靴内长未知",
+    "sku": "RETAIL-tenlittle-40598102900841",
+    "question": "娃穿厚袜子，想知道这双从脚尖到后跟在鞋里量有几厘米。",
+    "target": null,
+    "answer": {
+      "mode": "clarify",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "尺码",
+        "颜色"
+      ],
+      "message": "当前只有品牌尺码标示，资料未给出这双鞋从脚尖到后跟的实测内长。",
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Rain Boots"
+          ],
+          [
+            "condition",
+            "Yellow / 6"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      }
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "储物罐容量未知",
+    "sku": "RETAIL-eastfork-46293686190159",
+    "question": "这罐子准备放干面粉，装满是多少毫升？",
+    "target": null,
+    "answer": {
+      "mode": "clarify",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "颜色"
+      ],
+      "message": "当前规格的品牌资料未列出标称容积。",
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Tall Jar"
+          ],
+          [
+            "condition",
+            "Longleaf"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      }
+    },
+    "top": null,
+    "passed": true
+  },
+  {
+    "label": "餐刀颜色",
+    "sku": "RETAIL-mushie-53655332946285",
+    "question": "购物车里想分开两套，这件我现在看的是哪一色？",
+    "target": "颜色",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "颜色",
+        "品牌货号",
+        "品牌"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Training Knife Set"
+          ],
+          [
+            "condition",
+            "鼠尾草绿"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "颜色",
+          "品牌货号"
+        ]
+      }
+    },
+    "top": "颜色",
+    "passed": true
+  }
+]

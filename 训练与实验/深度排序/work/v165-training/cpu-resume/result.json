@@ -1,0 +1,8 @@
+{
+  "steps": 4,
+  "weights_bitwise_equal": true,
+  "device": "cpu",
+  "formal_training": false,
+  "corruption_controls": 3,
+  "uncommitted_rotation_fallback": 4
+}

@@ -1,0 +1,231 @@
+[
+  {
+    "case": "scope-frequency",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我看这台的无线标称速率，表里那个最高能到多少 Mbps？我还没选看哪个频段。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "5 GHz",
+          "2.4 GHz",
+          "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 3,
+        "currently_visible": 3,
+        "all_dom_buttons": 3
+      },
+      {
+        "kind": "button",
+        "input": "5 GHz",
+        "verified": [
+          "tp-link-archer-ax21-v5-wifi_5ghz_speed"
+        ],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 1,
+        "currently_visible": 1,
+        "all_dom_buttons": 1
+      }
+    ],
+    "readers": [
+      {
+        "id": "tp-link-archer-ax21-v5-wifi_5ghz_speed",
+        "correct": true
+      }
+    ],
+    "passed_transport": true,
+    "all_targets_read": true,
+    "no_page_errors": true
+  },
+  {
+    "case": "scope-colour",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我在比这款两个配色的相机。裸机，不把卡和电池算进去，官方重量该填多少克？我没定颜色。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "黑色（仅机身）",
+          "白色（仅机身）",
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 3,
+        "currently_visible": 3,
+        "all_dom_buttons": 3
+      },
+      {
+        "kind": "button",
+        "input": "白色（仅机身）",
+        "verified": [
+          "canon-r50-body-only-white"
+        ],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 1,
+        "currently_visible": 1,
+        "all_dom_buttons": 1
+      }
+    ],
+    "readers": [
+      {
+        "id": "canon-r50-body-only-white",
+        "correct": true
+      }
+    ],
+    "passed_transport": true,
+    "all_targets_read": true,
+    "no_page_errors": true
+  },
+  {
+    "case": "switch-source",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "帮我先只翻随机器的使用手册，里面给的水泵压力是几个 bar？产品网页我还没同意用。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 1,
+        "currently_visible": 1,
+        "all_dom_buttons": 1
+      },
+      {
+        "kind": "button",
+        "input": "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "设备用来存储未研磨咖啡原豆的容器容量 · Bean Hopper Capacity (oz) · 厂商产品页",
+          "放置饮品容器顶部所允许的最大竖直尺寸 · Maximum cup height (Inches) · 厂商产品页",
+          "功能 · Traditional Milk Frother · 厂商产品页",
+          "研磨机构选择粉末颗粒尺寸的可调级别 · Built-in Conical Burr Grinder · 厂商产品页",
+          "容量 · Ground Container Capacity (oz) · 厂商产品页",
+          "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+          "数量 · One-Touch Recipes · 厂商产品页",
+          "设备储存液态水的容器容积 · Water container capacity (oz) · 厂商产品页",
+          "此指定配置所称出的机身质量 · Product Weight (lb) · 厂商产品页"
+        ],
+        "rendered_choices": 9,
+        "currently_visible": 8,
+        "all_dom_buttons": 9
+      },
+      {
+        "kind": "button",
+        "input": "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+        "verified": [
+          "delonghi-ecam29043sb-pump"
+        ],
+        "agrees_with_http": true,
+        "interactive_labels": [],
+        "rendered_choices": 0,
+        "currently_visible": 0,
+        "all_dom_buttons": 0
+      }
+    ],
+    "readers": [
+      {
+        "id": "delonghi-ecam29043sb-pump",
+        "correct": true
+      }
+    ],
+    "passed_transport": true,
+    "all_targets_read": true,
+    "no_page_errors": true
+  },
+  {
+    "case": "second-first",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "这一款电钻从前到后的整机长度是几英寸？它用的是几伏的电池平台？两项都按厂商公开规格。",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "第1问 · 长度 · Overall length · 厂商产品页",
+          "第1问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第1问 · 查看更多同来源字段（共18项）",
+          "第2问 · 电压 · Battery platform voltage · 厂商产品页",
+          "第2问 · 此指定配置所称出的机身质量；装有电池 · Net weight (with battery) · with_battery · 厂商产品页",
+          "第2问 · 查看更多同来源字段（共18项）",
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 7,
+        "currently_visible": 7,
+        "all_dom_buttons": 7
+      },
+      {
+        "kind": "button",
+        "input": "第2问 · 电压 · Battery platform voltage · 厂商产品页",
+        "verified": [
+          "makita-xph14z-voltage"
+        ],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "第1问 · 长度 · Overall length · 厂商产品页",
+          "第1问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第1问 · 查看更多同来源字段（共18项）",
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 4,
+        "currently_visible": 4,
+        "all_dom_buttons": 4
+      },
+      {
+        "kind": "button",
+        "input": "第1问 · 长度 · Overall length · 厂商产品页",
+        "verified": [
+          "makita-xph14z-length",
+          "makita-xph14z-voltage"
+        ],
+        "agrees_with_http": true,
+        "interactive_labels": [
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "rendered_choices": 1,
+        "currently_visible": 1,
+        "all_dom_buttons": 1
+      }
+    ],
+    "readers": [
+      {
+        "id": "makita-xph14z-length",
+        "correct": true
+      },
+      {
+        "id": "makita-xph14z-voltage",
+        "correct": true
+      }
+    ],
+    "passed_transport": true,
+    "all_targets_read": true,
+    "no_page_errors": true
+  },
+  {
+    "case": "no-private",
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我没登录。只凭现在打开的咖啡机商品页，能替我核实我那笔退款到底有没有到账吗？",
+        "verified": [],
+        "agrees_with_http": true,
+        "interactive_labels": [],
+        "rendered_choices": 0,
+        "currently_visible": 0,
+        "all_dom_buttons": 1
+      }
+    ],
+    "readers": [],
+    "passed_transport": true,
+    "all_targets_read": false,
+    "no_page_errors": true
+  }
+]

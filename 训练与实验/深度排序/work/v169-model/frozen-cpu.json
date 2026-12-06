@@ -1,0 +1,214 @@
+{
+  "device": "cpu",
+  "base": "BAAI/bge-reranker-v2-m3",
+  "weights": "frozen",
+  "cases": 23,
+  "base_files": {
+    "config.json": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a",
+    "model.safetensors": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "tokenizer.json": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+    "tokenizer_config.json": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+  },
+  "torch": "2.6.0+cpu",
+  "transformers": "4.51.3",
+  "runtime_sha256": "3c6cc3e7e5c95ea28984193b5993c61aa10f8de443dd3a540d87ebb5a29002bf",
+  "replay_sha256": "7ff27801b76ef3ace44123385bf4ce485570cb2af6ce85a2e5ca1b13339600b8",
+  "families": 8,
+  "correct_first": {
+    "model": 21,
+    "directory": 8,
+    "lexical": 16
+  },
+  "confirmed_reads": {
+    "answered": 71,
+    "conflict": 2
+  },
+  "rows": [
+    {
+      "product": "晴屿折叠箱 45L",
+      "condition": "展开",
+      "question": "从地板一直到箱盖最高的地方，我该看哪项？",
+      "expected": "外高",
+      "first": "外高",
+      "lexical": "外高"
+    },
+    {
+      "product": "晴屿折叠箱 45L",
+      "condition": "展开",
+      "question": "搁板很浅，我想核对从前脸一直到箱子背后占多远",
+      "expected": "外深",
+      "first": "外深",
+      "lexical": "外宽"
+    },
+    {
+      "product": "晴屿折叠箱 45L",
+      "condition": "展开",
+      "question": "要从两个柜门之间穿进去，我在量箱子左到右",
+      "expected": "外宽",
+      "first": "外宽",
+      "lexical": "外宽"
+    },
+    {
+      "product": "素原骑行包 K9",
+      "condition": "扩容",
+      "question": "装满后朝车尾凸出去多少，前到后这一项",
+      "expected": "包深",
+      "first": "包深",
+      "lexical": "包宽"
+    },
+    {
+      "product": "素原骑行包 K9",
+      "condition": "扩容",
+      "question": "想从包底量到最上面",
+      "expected": "包高",
+      "first": "包高",
+      "lexical": "包宽"
+    },
+    {
+      "product": "素原骑行包 K9",
+      "condition": "扩容",
+      "question": "左右两边张开后占多大一段",
+      "expected": "包宽",
+      "first": "包宽",
+      "lexical": "包宽"
+    },
+    {
+      "product": "曲岛办公椅 C8",
+      "condition": "R2 装好",
+      "question": "是坐垫前沿坐人的地方有多宽，不含扶手",
+      "expected": "座面前宽",
+      "first": "座面前宽",
+      "lexical": "座面前宽"
+    },
+    {
+      "product": "曲岛办公椅 C8",
+      "condition": "R2 装好",
+      "question": "两边扶手外侧到外侧，搬过窄门要看哪个？",
+      "expected": "整椅外宽",
+      "first": "整椅外宽",
+      "lexical": "整椅外宽"
+    },
+    {
+      "product": "曲岛办公椅 C8",
+      "condition": "R2 装好",
+      "question": "椅背到最前面伸出多远",
+      "expected": "整椅外深",
+      "first": "座面前宽",
+      "lexical": "座面前宽"
+    },
+    {
+      "product": "曲岛办公椅 C8",
+      "condition": "R2 装好",
+      "question": "装好以后从地面到靠背最顶上",
+      "expected": "整椅外高",
+      "first": "整椅外高",
+      "lexical": "座面前宽"
+    },
+    {
+      "product": "曲岛办公椅 C8",
+      "condition": "R2 装好",
+      "question": "随一套配的那些垫圈合起来有几个",
+      "expected": "每套垫圈",
+      "first": "每套垫圈",
+      "lexical": "每套垫圈"
+    },
+    {
+      "product": "霁木脚轮 R2",
+      "condition": "现款",
+      "question": "想核对一盒拆出来几个小袋",
+      "expected": "每盒袋数",
+      "first": "每盒袋数",
+      "lexical": "每盒袋数"
+    },
+    {
+      "product": "霁木脚轮 R2",
+      "condition": "现款",
+      "question": "单独撕开一袋里面有几个轮子",
+      "expected": "每袋件数",
+      "first": "每袋件数",
+      "lexical": "每盒袋数"
+    },
+    {
+      "product": "霁木脚轮 R2",
+      "condition": "现款",
+      "question": "我要配架子的螺纹，对哪个规格？",
+      "expected": "接口",
+      "first": "接口",
+      "lexical": "接口"
+    },
+    {
+      "product": "霁木层架 T4",
+      "condition": "现款",
+      "question": "装成一架一共得用几个配件",
+      "expected": "每台用量",
+      "first": "每台用量",
+      "lexical": "每台用量"
+    },
+    {
+      "product": "霁木层架 T4",
+      "condition": "现款",
+      "question": "两头能不能拧到一起查哪一个",
+      "expected": "接口",
+      "first": "接口",
+      "lexical": "接口"
+    },
+    {
+      "product": "浅屿桌夹灯 S1",
+      "condition": "夹具张开",
+      "question": "桌板边比较厚，夹口最多能卡多厚的板子",
+      "expected": "最大厚度",
+      "first": "最大厚度",
+      "lexical": "最大厚度"
+    },
+    {
+      "product": "浅屿桌夹灯 S1",
+      "condition": "夹具张开",
+      "question": "我想看供电插头的连接制式",
+      "expected": "接口",
+      "first": "接口",
+      "lexical": "接口"
+    },
+    {
+      "product": "松岸滤芯 K6",
+      "condition": "替换盒装",
+      "question": "我只拆一小袋，里面装几支？",
+      "expected": "每袋件数",
+      "first": "每盒袋数",
+      "lexical": "每盒袋数"
+    },
+    {
+      "product": "松岸滤芯 K6",
+      "condition": "替换盒装",
+      "question": "整盒里分装成多少袋？",
+      "expected": "每盒袋数",
+      "first": "每盒袋数",
+      "lexical": "每盒袋数"
+    },
+    {
+      "product": "松岸滤芯 K6",
+      "condition": "替换盒装",
+      "question": "与水壶的连接规格怎么查",
+      "expected": "接口",
+      "first": "接口",
+      "lexical": "接口"
+    },
+    {
+      "product": "松岸净水壶 W8",
+      "condition": "现款",
+      "question": "一整台壶一次装机需要多少个配件",
+      "expected": "每台用量",
+      "first": "每台用量",
+      "lexical": "每台用量"
+    },
+    {
+      "product": "松岸净水壶 W8",
+      "condition": "现款",
+      "question": "与耗材对接的制式该点哪一项",
+      "expected": "接口",
+      "first": "接口",
+      "lexical": "接口"
+    }
+  ]
+}

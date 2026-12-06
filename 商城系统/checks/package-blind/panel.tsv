@@ -1,0 +1,19 @@
+# group	order	line	question	field	required tokens
+packaged_contents	CO-1101	L1	盒子拆开后，小袋装的饼干一共有多少袋？	每盒独立袋数	6袋
+packaged_contents	CO-1102	L1	一盒里，小包装是几个？	每盒独立袋数	6袋
+packaged_contents	CO-1103	L1	筛沙用的这些东西，一盒配齐了是几件？	每盒筛具数	5件
+packaged_contents	CO-1103	L1	每盒配多少个筛具呀	每盒筛具数	5件
+packaged_contents	CO-1105	L1	拿一套出来，螺栓能数到几个？	每套螺栓数	4件
+packaged_contents	CO-1105	L1	螺栓这项，一套里头给几件？	每套螺栓数	4件
+unspecified_contents	CO-1101	L2	这架子装盒时会配几个防滑脚垫？	-	脚垫
+unspecified_contents	CO-1103	L2	电池舱的盖板还有备用的随盒给么？	-	盖板|电池盖
+unspecified_contents	CO-1104	L1	带个擦银布不？	-	擦银布|擦拭布
+unspecified_contents	CO-1104	L2	活页夹套装里放了几张分隔页？	-	分隔页|分隔纸
+unspecified_contents	CO-1105	L3	装车要用的胶贴，买这件会附送吗？	-	胶贴|胶粘贴|粘贴
+unspecified_contents	CO-1106	L1	饺子这盒有没有另外放蘸料？	-	蘸料
+control	CO-1101	L1	我下单这款勾了多少盒？	已购数量	2盒
+control	CO-1104	L2	订单上这个活页夹我拍了几个？	已购数量	3个
+control	CO-1103	L1	查这件的发货运单现在显示什么状态	@parcel	
+control	CO-1106	L2	我想看看这件商品还能不能申请退货	@eligibility	
+control	CO-1105	L2	这件商品的退货申请现在办到哪一步了	@claim	
+control	CO-1102	L3	这单这件实际退了多少给我	@settlement	

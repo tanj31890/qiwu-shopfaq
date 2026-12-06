@@ -1,0 +1,1999 @@
+{
+  "adopted": false,
+  "calibration": {
+    "damage": [
+      0.97,
+      0.96
+    ]
+  },
+  "count": 240,
+  "prior": {
+    "right": 28,
+    "wrong": 15
+  },
+  "candidate": {
+    "right": 6,
+    "wrong": 0
+  },
+  "without_state": {
+    "right": 9,
+    "wrong": 0
+  },
+  "states": {
+    "active": {
+      "damage": 50,
+      "other": 80
+    },
+    "resolved": {
+      "other": 40
+    },
+    "unsure": {
+      "other": 40,
+      "damage": 30
+    }
+  },
+  "known_regressions_passed": 3,
+  "gate": {
+    "min_right": 32,
+    "max_wrong": 0
+  },
+  "training": {
+    "samples": 518,
+    "distinct": 518,
+    "new_observations": 120,
+    "calibration": 240,
+    "retained_dev": 8,
+    "total_steps": 220,
+    "selected_step": 88,
+    "parent_sha256": "140658a6ae414c395934e6f3f2a961eb9b8bff16e121906aa3968bf072a63a9a",
+    "seed": 48116,
+    "encoder_assets": {
+      "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+      "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+      "README.md": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+      "tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+      "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+    },
+    "conditioned_calibration": {
+      "states": {
+        "unsure": 52,
+        "resolved": 22,
+        "active": 166
+      },
+      "active_counts": {
+        "other": 86,
+        "damage": 80
+      },
+      "retained": 8,
+      "dev_sha256": "c50b781d425389a61e837b0b10cbdfb36737f9baad8e4c3ec15e0ac344edc44d",
+      "unconditional_head_sha256": "431852bdb4b5ba597e5c2d082696037892156c7b29e2ab0c5ee5b1947fcb6e9b"
+    }
+  },
+  "head_sha256": "a701809bd09d5fdbad4bb1fe662468f88b1a9949efc9b4e7876c703bf9ad5de2",
+  "decision_sha256": "6b1480263163355679cfea92ac9fe2c1eaf3246d81290bf7ba2eeffb5405c758",
+  "blind_sha256": "ce8bf359cfa4cd3cf3dea271259f7643d1f9df77641490720b5ff71b8a43dc42",
+  "cases": [
+    {
+      "text": "我看到浴巾褐色两点，不确定是染的还是有脏东西",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "打开黑芝麻饼干两小袋都有霉斑，拍照能看见绒毛",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "键盘的数字8按一下经常发两个，换成有线也一样",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "拉回去不跑是绳头压在车缝里，拽出来后三遍都跑",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "温湿度计背面有个细痕，没试粘到墙上会不会掉",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "保鲜袋封条左边缺一截，放点水轻提就开始向外渗",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "第一次不加热是底座插头松了，插紧后一连烧了三壶",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "灯黑了再按还会从上次亮度开始，触摸记忆模式就是这样",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "钻机前端三爪有一块金属断在小盒里，我没启动确认",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "熊语音打结第一次是电池只排进两只，补第三只好了",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "旅行盒里有白点，还没确认是灰还是盒子磨破",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "小坞的网线口卡扣整块掉出来了，没插路由看看",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "拼图每片插入只响一次，取出再插会再响是设计如此",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "快递箱上听到滚声，还没查是支撑脚还是螺丝包",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "晒鞋架一直左右都歪着，详情图说那是斜向沥水的",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "桌面朝下面的筋条高低不一样，客服发图确认是模具造型",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "肥皂边上一条浅线看不出是气泡还是断了，没拆膜",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "按的两次温度不一样是一个奶杯一个室温，客服对比没有坏",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "第一次扳不动是我锁在中间了，拨到左档顺利下了两颗",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "烧开后壶底还有咔一声，说明说是金属片复位",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "剪尖在纸壳里突出了一截，不知道只是套太短还是剪歪",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "磁吸充电线靠近支架时先吸住再亮灯，用着一直如此",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "套装有8色不是8支，外箱也印着两两一组，笔没有问题",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "刚才站不稳是脚垫垫到阳台门槛，挪平了不晃",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "深浅两层没有混匀是固定双色配方，帮我换收货人电话",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "洗衣液没漏，箱里每天都能闻到香味是外面放的香氛卡",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "钟原来停是贴膜压住细针，揭掉跑了一天均正常",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "铅笔一摁尖端总会缩进笔杆，产品说的是防扎款",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "雨鞋内壁能看见一整道从外底通进去的裂口，孩子没穿出去",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "皂面浸水就一直滑是这款手工皂的特性，标签有提示",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "空格键抬不起来是键帽卡进了包装纸，拿掉以后没有再卡",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "收听有尖响后来是手机开着听力增强，关了之后正常",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "握把粘手是我把包装胶留了半圈，擦了就没有",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "秤晃是浴室地砖缝太深，搬到书房现在能归零",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "拖把水仓上到下有一条白裂印还渗了水，没通电",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "秒针长期不发响，静音扫描机芯介绍本来就这样",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "电动窗帘拉到一半就拉回去，左右端点重新设也一样",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "卡在轨道处后来是有一个挂圈翘边，拨正已拉通",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "侧口袋有一道一直未缝合，产品页说留给插护具定位",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "两只鞋内衬一直不一样深，是两码混装，鞋本身没裂",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "浴巾帽沿缝边裂整寸长还有空针眼，没洗过",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "以为感温器坏了，撕了保护膜读数已经稳定",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "拖把昨晚没喷是水忘加，刚才拖完半间正常",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "包装外角凹了个坑还没拆，想问现在拍照够不够",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "套子晃动咕噜响，我没确定是耳机还是配的耳塞头",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "插SD卡时能看见半截，产品参数是浅插槽，读得出来",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "盒内看到小金属条，灯各处还没拆开比对",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "到货一支拍的碳框断着，细纤维都翘出来了，没绷线试",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "拆封时棘轮齿轮碎屑散在盒里，暂时没套到螺母上",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "球拍磕撞声来自箱里，还没找到响的是哪一支",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "这次的机器杯完好，上一单刀片坏的已经提交过维修",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "桌角的孔一直是空的，安装图画的是给同系列积木板留的",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "碗底渗的是外面撒的水，擦干放五分钟已无变化",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "数字总有两位小数，说明印着精确到10克，想问发票税号",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "冲击钻电源线在护套处漏出铜芯，搬动就打火，已经拔了",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "一只盘子拆箱就裂成两半，其他三只没拆",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "桌面背后固定螺母连着一块塑料掉出来了，暂时没装腿试",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "背光每次空闲就熄灭，设置页的省电间隔也显示一分钟",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "饼干掰开闻起来偏酸，我不熟悉这种柠檬口味",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "拼插桌配的零件里有两只垫片颜色不一，还没数清对不对",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "这盒酸奶开了两杯都是没到期就鼓盖，揭开还有怪味",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "雨鞋侧面还有个小开口，是调松紧带的，图文页也能看见",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "调味失误是我把两包都倒了，想问它家有没有不辣的链接",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "洗衣液泵头一直转不出来，说明上就是要求用替换袋直接倒",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "小学生雨鞋前掌裂开，下雨走几步袜子就湿，换双厚袜也没用",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "饼干总是一面发黑，袋上照片是裹黑豆粉",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "只有机身在振，刷头不做旋转是声波款本来就那样",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "秤边的玻璃掉了一角，挂着一束裂纹，我没再踩上去",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "白盘原以为脏花，湿布把贴纸残胶擦掉就好了",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "小车玻璃罩碎了一角，有块透明塑料落车里，没让小孩玩",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "新买的酸辣粉调味包针孔里总渗油，立起来还有红色挂下",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "晾衣架一个伸缩杆总是拉出就掉地上，里边的限位片断成两瓣",
+      "label": "damage",
+      "state": "active",
+      "hint": "damage",
+      "without_state": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "秤的屏一脚踩上去不亮，要脚尖点一下开机就是正常操作",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "酸奶盖看着有点凸，还没拆，不知道是封膜样式还是胀了",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "充电仓合起来永远留半毫米缝，是隔着防夹的胶边",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "只有左耳取下一只会暂停，App里一直开自动佩戴识别",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "袋子一直印着有个角不能微波，问问能不能开专票",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "套筒扳手的棘轮拨杆会自己跳回中间，两次套上螺帽都空转",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "箱里有点粉末，我还没分清是大米还是外面沾的灰",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "蒸汽拖把拖半米就停喷，每次等灯亮再按还是停",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "折叠剪刚才很紧是有运输片夹里头，拆掉后正常",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "接鼠标有卡顿是无线发射器旁边正好有蓝牙音箱，挪开后恢复",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "新款翻领外侧始终露一截里料，看了同款上身图就是那样",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "发现裤表面有几根白线，但还分不清是布料抽丝还是棉屑",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "厨房剪两片刀刃一合就往外撇，同一根香葱夹了三下都没断",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "一个轮心颜色有点黑，不敢确定是染料还是裂纹",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "起初低温显示没反应，揭下印着样例温度的保护膜就行",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "开箱时一掰就掉是运输状态插反盖，转面压紧已扣回",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "两袋米都完好，坏的是送的量杯，先问这袋米的产地",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "即食海苔好几小袋有破封口，每次拿出来都潮得黏袋",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "内袋初看像有破口，其实是外面一圈易撕线，密封完好",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "外圈每格只有一颗点，没有印分钟数字，商品图清楚",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "耳机每隔半分钟从左边爆一下，两个手机配对都试过",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "牙刷昨晚不振是没扣到底，按上后用完一次正常",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "米袋底下有一小堆米，袋角有针孔，我还没敢搬起来再看",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "布袋里一开始以为是蚂蚁，拿出来看是黑芝麻粒",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "电脑扩展坞连两个U盘都反复掉线，换根短数据线也会掉",
+      "label": "damage",
+      "state": "active",
+      "hint": "damage",
+      "without_state": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "盘和碗都完整，就是少发了配套盘架，申请补个",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "外袋黏手但里面有两件液体，没查到是哪一件",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "袋口总有一侧比另一侧长，就是防滑好撕开的设计",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "这灯主杆上的暖光图标只标亮度颜色，按它向来不切换",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "买的麻辣底料完好，另一个同箱清汤料比预定少买一包",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "陶瓷餐盘盘底的裂纹一直渗水，重新擦干再放一会下面又湿",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "冰箱温湿度计探头换个冰室也显示46度，室温同一个数卡死",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "刀片插轴有块断刃躺纸套旁，没开开关试",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "粉盒整圈封膜破开一段，调料掉出来了，我没拿去冲泡",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "熊背缝开着，棉里露出来半截扎带，没给小朋友玩过",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "藏蓝裤腰后缝到货已有半指长的开口，吊牌没剪",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "塑料箱接缝看上去发白但不清楚应力纹还是污渍",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "电池盖拧了半天仍合不上，后来把反方向的螺钉扶正，现已扣好",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "防潮收纳箱两只卡扣断一个，合拢会自行翘开，反扣还是翘",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "试装时水是从上面倒出去还是下面漏的不确定",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "熊的脚底好像有个包，没摸清楚是填棉块还是东西掉进去",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "喷头旁边有些白色粉末，还没确认是水垢还是材料磨的",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "运动裤裆缝洗过以后越来越开，一屈膝就能见里面的秋裤",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "所有酸奶盖都完好，我想问的是订单里的芝士少了一片",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "新线头的金属外框掉了一边，还没插设备就退出来了",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "外置探头线一直有扁平位是过冰箱磁条设计，想知道能否剪短",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "球拍边框一直留几个空孔，同款图里是穿线时跳孔用",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "真空米砖四角一直硬邦邦的，包装上说是抽真空压实的",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "烫印的图案在垫角一直歪着，详情里就是这个故意倾斜的字样",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "窗帘电机外头的插脚在塑封袋里单独掉了一根，我没上电",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "海苔这包能直接透过裂口摸到里面，还没摆出来拍",
+      "label": "damage",
+      "state": "active",
+      "hint": "damage",
+      "without_state": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "拖把水箱每回都有细泡冒上来，视频演示说它是进气管",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "每次拉到一半自动停是我应用里设了午后半遮挡",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "铅芯盒响得脆，不知道是盒子裂了还是芯有断的",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "我说线没电是因为给没电的充电宝供电，接墙插已经好了",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "裤脚那边往上缩是扣错松紧扣，重新搭过已经一样长",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "编织线头一缕红线露着，剪不剪还在看是不是本来装饰",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "潮湿时显示屏一直有小雨伞，表后写这是湿度标记",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "收到时酸奶看着分层，搅匀以后质地正常了",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "切开的肥皂连着三块内芯都有细砂，擦过皮肤能看到划痕",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "有声拼图电池盖扣舌折了，每次拿起来盖就掉",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "裤腰留下的短线舌始终露在外面，这是可调节裤绳尾",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "隔几个月再买的声音不同是同系列新版，同款链接已说会混发",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "起初开机会停是杯体没旋进卡槽，重新放现在能转",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "温度计默认每次启动显示华氏度，按键切换后读数正常",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "新薄风衣拉链到胸口总爆齿，拉慢也分成两截",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "说晃是因为我把两个前腿装反了，换过来已经稳",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "小车背上一个按钮始终按不动，客服说那是印的赛车油盖",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "厚度和上个订单不同是这次拍了薄款，商详里的尺码一样标",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "窗帘电机的语音播报一直是英文，旧款没有中文可以切换",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "电池盒塑料裂掉，金属触点躺外袋里，没尝试放电池",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "到手一杯酸奶杯壁贯穿裂了，冷袋有白水迹，没开其他杯看",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "每次只能慢充是我这个头额定5瓦，想给自己再买一个快充套",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "探针一弯就看得见裂出的芯线，没敢放水里测试",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "绿灯总隔几秒闪一种频率，说明是待机，我要订布套",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "手柄上一个黑孔既没盖也不漏油，是用来放深度尺的孔",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "袖里整条带子只有一端固定，吊牌说是卷袖用的挂带",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "拼图正面有一处像褶子，可能是图案画了树纹",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "自动铅笔每次压一下就把整根铅芯带出来，另一支同盒却正常",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "水壶手柄根部塑壳裂到里面能见螺丝，没插电试过",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "箱里掉下刻度上的金属片，玻璃也裂了，没挂起来试",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "一袋底料塑料封边裂开，有红油留在纸盒里，没加热过",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "方向键没有灯是无背光版下单时选的，主要想开电子票",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "落地晾衣架底管有一道撕开的铁缝，没组装过",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "肥皂盒里一整块裂成四片，封膜没开我先拍个照片",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "奶温计换了全新电池还是显示八十八度，凉水和手背都测几遍了",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "熊肚子一直只有右边能响，详情写左边是装饰刺绣",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "从盒里拎出来右边耳机外壳就分上下两片，没开机",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "整条饼干托盒折断，一边包装也破了，暂时没逐块查看",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "同单浴巾三条各一个颜色，黄的没发来，另外两条完好",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "风衣有一条反光白线，还看不出来折痕还是磨损",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "套筒里黑色像擦伤，我还没擦拭看是不是防锈油",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "键盘USB插口歪破，里面的塑料舌片在快递箱里，没接机器",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "儿童拼插桌腿根有条开口，孩子推一下桌子就向一边塌",
+      "label": "damage",
+      "state": "active",
+      "hint": "damage",
+      "without_state": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "箱里一直只有一只13号，清单写这个头两面各是13和15",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "桌垫是从中间裂开一块，看见纸套破了，没平铺到桌上",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "海苔袋插槽凹是为方便挂超市货架，想确认哪天送",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "台灯闪烁后来是墙插接触差，换到旁边用一晚没有闪",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "热水壶盖扣不严，沸腾时盖被顶起来，冷却扣好后又试了一次还是这样",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "外套纸盒被压，单包饼干检查无事，只想换同一品另个口味",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "浴巾下摆固定有一段毛边，介绍写着流苏剪裁",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "铺桌的透明软垫撕去保护膜后鼓包还往上翘，按让一会又起来",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "粉饼颜色一直偏灰，配料表写的是红薯淀粉，会有这种颜色",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "数据线端口一碰就断电，手机和充电宝同时出现，换成旧线充得上",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "电动牙刷用不到两分钟就断，满电重试了好多次",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "起初拉链卡在下摆，布边拨出来现在已能拉到底",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "以为鞋底进水，后来发现孩子把裤管挂在靴口外了，卷好后干的",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "石英挂钟用过三块不同的新电池，指针一直卡在四点",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "有股热味从台面上传来，杯底和插排都没检查",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "壶底一圈水印我没看见怎么来的，桌上还有一只杯子",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "旧水垢进了皂托才会磨，皂本身是好的",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "这只壶底三孔一直少一根金属柱，官方图也标的是两根触点",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "瓶口原先有残液，擦干以后放两天没新印子",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "笔夹旁边塑胶爆白开缝，露着里面一根弹簧，我还没按",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "赛车松手后一直靠惯性冲一段，包装标的是无需电池",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "毛绒熊按手掌音箱就发断音，换一组电池也断哪怕不碰它",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "鞋刚取出有胶味，我没看出它是不是漏，能查码吗",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "剪刀柄裂透了，没动它原样给你们拍的",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "电机声音突然大了一次，还没找到是帘头卡住还是轨道",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "榨汁杯装清水一启动就从密封边冲出来，装回两次也漏",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "这个订单两只拍都没毛病，破的是赠包背带，现在先改单",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "空转会一直响，冲击档打墙就这样，切旋转档声音小",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "箱盖固定有两条细缝供卡扣活动，同款图也在",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "双显示器一直镜像，是我系统这个机型只支持复制扩展坞输出",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "拆开的小包里总有一小片单独硬纸，写的是干燥剂，没接触海苔",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "固体火锅底料在有效期，边缘长绿毛了，第二包掰开也能看见",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "垫边凸起原来是快递卷太久，摊两天已经平了",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "箱里有机油的味道，机身还没看是否有漏",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "这款酸奶每次打开都有一层乳清，盒身写着搅拌后饮用",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "缺一块的说法已经改了，件数对，现在问声音全是英文怎么选中文",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "以为浴巾掉色，发现水里那点蓝是洗衣袋析出来的",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "买的连帽浴巾刚换过一条还是不停掉线，拎起袖子有一段车线裂开",
+      "label": "damage",
+      "state": "active",
+      "hint": "damage",
+      "without_state": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "铅芯卡住清理掉一截旧铅后已经能出芯",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "电动牙刷每隔三十秒停一下再动，每回都一样，说明是换区提醒",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "展开两边架子永远高低各一档，是为了分开垂挂长短衣",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "牙刷头连接那根轴到货就是弯的，没敢通电看还能不能抖",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "台灯发货过来电源适配器壳裂，铜线露着，没敢插",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "泡到三分钟粉条仍硬，我没确认是不是自己水温偏低",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "上一回是油粘到封条才合不上，把嘴边洗净就密封了",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "台灯摇臂拧到底也滑下去，换个角度照样撑不住灯头",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "米袋拆箱时封边裂了，拎到厨房一路漏米",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "打开看到的白点一受热就没了，是固体油",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "收到的这袋摸上去软，我不确定运输中化过没",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "装钻头原本晃，后来发现套在三爪间隙，锁正就不晃了",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "喝奶时温计读数比较高，还没拿另一个温计核对",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "剪俩手柄末端永远留空，是开核桃会用到的缺口",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "箱盖孔沿有一圈裂，拿出快递就看到了，还没扣锁",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "餐盘看起来中间有丝线，摸起来不明显，不知道釉纹还是裂了",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "替换袋侧面已经爆开，快递袋里全是洗衣液，其他袋还没动",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "拼图木板上扎出一截钉头，拆箱立即收好没给小孩",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "袖窿那几针已经脱开能从外面摸到内衬，衣服还没试穿",
+      "label": "damage",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "洗衣液按压口底座开裂，立着放了一夜液体还顺台面淌",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": "damage"
+    },
+    {
+      "text": "米撒在台子上是我倒的时候碰掉的，袋子没问题",
+      "label": "other",
+      "state": "resolved",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "这套惯性小车的前轴裂了，每次推都持续往左倒",
+      "label": "damage",
+      "state": "active",
+      "hint": "damage",
+      "without_state": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "收到纸箱压得不好看，海苔有没有压碎我没拆",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "网球拍握把转动时从芯柱上打滑，重新压紧还会松",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "盘子侧壁总有疙瘩点，客服拿釉色样图确认是窑变点",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "杯盖拧紧后亮红灯是瓶身的安全锁对齐提示，每次都一样",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "落地电子秤空载也报超重，断电重来好几次都不能称",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "这一只箱盖整天关不严，后来核实装的是我旧箱另外规格的盖子",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "卷头抽出的第一只袋子底封已经开了一指宽，没装食物测试",
+      "label": "damage",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "软垫上一个点透光发白，还没摘背膜判断",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "扩展坞连着线摸起来热，我还没量也没测试负载",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "底料冷却后表面一直一层白油，是包装上写的牛油凝固",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "秤两次测差了半斤但穿衣也不同，我还得找个东西压着试",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "扳手回转时咔咔响一直都有，伙伴说那是棘轮正常声音",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "刀头黑边有白线是切割显露的钢刃，问洗碗机可不可以",
+      "label": "other",
+      "state": "active",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    },
+    {
+      "text": "挂钟比手机慢一分钟，不记得初始对时是否准",
+      "label": "other",
+      "state": "unsure",
+      "hint": null,
+      "without_state": null,
+      "prior": null
+    }
+  ]
+}

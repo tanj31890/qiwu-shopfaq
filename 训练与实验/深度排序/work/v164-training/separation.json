@@ -1,0 +1,23 @@
+{
+  "case_count": 232,
+  "categories": 29,
+  "counts": {
+    "dev_checked": 870,
+    "dialogue_overlap": 0,
+    "family_overlap": 0,
+    "named_product_overlap_in_evidence": 0,
+    "named_product_overlap_in_turns": 0,
+    "terminal_overlap": 0,
+    "train_checked": 53040,
+    "training_cards_checked": 354874
+  },
+  "data_receipt_sha256": "ae8db89710f628c9d815a4a54af11437289a8c90b366d9a6c28c64bde6c3f7af",
+  "families": 29,
+  "fit_and_model_panel_disjoint": true,
+  "model_panel_labels_read": false,
+  "panel_seal_sha256": "48f8366cef05b1c1e1bce42c35da419c596e43454850cf12b1cc5778ddb893d5",
+  "public_pins": {
+    "cases.jsonl": "d046eae51cd0adf436b1cb484aef1ad6a43e7e41133da105a3e2250f21e59064",
+    "catalogue.json": "2f987619dfe8e2a2de41e5ff89514c775003ab88a0e6a03581ff9a9f681f1516"
+  }
+}

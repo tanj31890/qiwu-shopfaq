@@ -1,0 +1,19 @@
+{
+  "cards_equal_shared_renderer": 44,
+  "data_sha256": "30c39e002f5ded28d08eeeb8ec331294b9c942e9801f468582a2133ae3a01218",
+  "independent_cell_spotchecks": 17,
+  "live_source_byte_matches": 7,
+  "rows": 74,
+  "scenario_groups": 23,
+  "source_sha_validated": 7,
+  "span_sha256": "4c1a79e318d602dcca36068a2589b8cdbf1b2fb8c4a29cb6f012138d25d5e974",
+  "spans": {
+    "condition": 4,
+    "field": 46,
+    "owner": 46,
+    "resolved_between_two_skus": 22
+  },
+  "v141_pairs": 148,
+  "v142_pairs": 148,
+  "verification_code_sha256": "e81befa3cbcf76323289a4f271cce46f2891d013df88b2826ad348b21961e96b"
+}

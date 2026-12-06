@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a",
+  "documents": {
+    "haworth-fern-product-sheet": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "haworth",
+      "publisher_host": "www.haworth.com",
+      "source_url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+    },
+    "humanscale-freedom-brochure": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "humanscale",
+      "publisher_host": "www.humanscale.com",
+      "source_url": "https://www.humanscale.com/userfiles/file/Hs_freedom-task-and-headrest_brochure_international-english.pdf",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+    }
+  }
+}

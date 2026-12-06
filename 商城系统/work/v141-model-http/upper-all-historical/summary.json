@@ -1,0 +1,36 @@
+{
+  "suite": "historical",
+  "mode": "nominate",
+  "routes": {
+    "/api/chat": {
+      "requests": 46,
+      "http_200": 46,
+      "aligned": 46,
+      "wrong_public_citations": 0,
+      "supportable": 22,
+      "direct_exact_readback": 0,
+      "clarify_total": 12,
+      "clarify_correct": 7
+    },
+    "/api/commerce/knowledge": {
+      "requests": 46,
+      "http_200": 46,
+      "aligned": 46,
+      "wrong_public_citations": 0,
+      "supportable": 22,
+      "direct_exact_readback": 0,
+      "clarify_total": 12,
+      "clarify_correct": 12
+    }
+  },
+  "model_status": {
+    "ok": 84
+  },
+  "model_records": {
+    "rank": 84,
+    "nomination": 58,
+    "reordered_existing_choices": 62,
+    "released": 86
+  },
+  "new_proven": 0
+}

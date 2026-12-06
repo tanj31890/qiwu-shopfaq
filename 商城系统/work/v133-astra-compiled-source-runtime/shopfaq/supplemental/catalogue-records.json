@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "e567e0413b3a08e3b6127ab60c9ab0468783e68bd0b69d8340cff5030a151796",
+  "documents": {
+    "sony-ilce6400-help-specifications": {
+      "issuer": "manufacturer",
+      "publication": "manual",
+      "publisher_id": "sony",
+      "publisher_host": "helpguide.sony.net",
+      "source_url": "https://helpguide.sony.net/ilc/1810/v1/en/contents/TP0002280326.html",
+      "source_sha256": "07ef97ec342273b5c0cf12cb9ebe7f67ae4762be371e99d00abb352fd2639884"
+    },
+    "steelcase-seating-april-2022": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "steelcase",
+      "publisher_host": "www.steelcase.com",
+      "source_url": "https://www.steelcase.com/content/uploads/2022/06/seating.pdf",
+      "source_sha256": "05b23a247eb7e4eabe287e48aae92ad116a7167bd8d60f8a623f66fcb35eb210",
+      "year": "2022",
+      "month": "4"
+    },
+    "steelcase-seating-october-2026": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "steelcase",
+      "publisher_host": "www.steelcase.com",
+      "source_url": "https://www.steelcase.com/content/uploads/2026/11/seating-spec-guide.pdf",
+      "source_sha256": "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca",
+      "year": "2026",
+      "month": "10"
+    },
+    "steelcase-series1-asia-pacific": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "steelcase",
+      "publisher_host": "www.steelcase.com",
+      "source_url": "https://www.steelcase.com/asia-en/products/office-chairs/steelcase-series-1/",
+      "source_sha256": "b43488e0055e5820e61891d21e9a4372ebd2cc382bcdd90ac26001b44856a461",
+      "region": "apac"
+    },
+    "cisco-business-150ax-data-sheet": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "cisco",
+      "publisher_host": "www.cisco.com",
+      "source_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/business-100-series-access-points/business-access-point-ds.pdf",
+      "source_sha256": "2bcb1d50d8fef47c1afd7a2c92a3bf8f3e11621997247fe303cc947d95d78357"
+    }
+  }
+}

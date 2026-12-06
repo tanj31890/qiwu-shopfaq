@@ -1,0 +1,47 @@
+{
+  "train_limit": 0,
+  "dev_limit": 0,
+  "test_limit": 0,
+  "layers": 1,
+  "batch": 24,
+  "epochs": 2,
+  "length": 160,
+  "seed": 401,
+  "task": "evidence",
+  "lr": 0.00012,
+  "base": {
+    "model": "hfl/rbt3",
+    "revision": "0aa0527ff4170f29e1dfd3eb6ef60dc67e1bf75c",
+    "files": {
+      "added_tokens.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "config.json": "e27980144e165b5842a6cebd327d0cbf197e5ea26ebe27a85352d0c02d02f406",
+      "pytorch_model.bin": "3e04f7477f55dffce2a2fbc4d0ba35068415162a9e92e3d5cc74a49781ba4eb0",
+      "special_tokens_map.json": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "tokenizer.json": "53ff61207898738bbdc000f38abebef01041c8d23b6270c11855fc692d0a3ad6",
+      "tokenizer_config.json": "61785aeaba176fba6d6489f27dccfd2ddee6aee2af0e590451cab7d8b57e0874",
+      "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+    }
+  },
+  "inputs": [
+    "f5f8e1d52deacf3662fcf005d3cc89bc221bd7daf491e512940a866ba84f7169",
+    "ca84b85454508558d5be8f3a9949499450d790bcfd59583e094382afa4453943",
+    "d4c374d85da1721bfdf1561fca518139cdac5892d67065b2bec15bd04bc2058e",
+    "613c7d18ca4358def07c7920a3209c4f511e47b906839e4dc36b2a25421d53e0",
+    "a6244d9b5148904cc8aa3b33751e8422b74c3d9a69faf4e743c4b4293fb1961d",
+    "06b383c8d09ce4fbc153c4786172cb838fb77a763a5ca5246b3e49dff6a663e1",
+    "366c797ea3b4e1104d2b7bffd15deaa363edf7f6d1a40196defaafbc426770c9",
+    "a0dfe4d53459c5a90f0740f53bc458b60c3dab74cc5223c9e3be73a6c377899b",
+    "74e7e7f4952e96f7d8ce95546d0a0184415a258604c2e999f848475ca501b459"
+  ],
+  "torch": "2.6.0+cpu",
+  "python": [
+    3,
+    12
+  ],
+  "device_type": "cpu",
+  "code": {
+    "fit.py": "6d402c3be1cabd5e9fafd9a26457c8c0835d788a9f186ffcfda23b5a811ddef6",
+    "examples.py": "7a7df3aa2dce0ab28b3d66100876be8bd7516d821e918d55c8407c39cce15fb6",
+    "state_net.py": "1fe0bce5248e3bbef3b801628ab7c2a4679da3b61f75d3f2f9b4438ed3f9a5ae"
+  }
+}

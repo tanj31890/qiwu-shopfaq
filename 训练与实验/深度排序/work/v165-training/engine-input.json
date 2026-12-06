@@ -1,0 +1,20 @@
+{
+  "train.jsonl": {
+    "groups": 53166,
+    "new_groups": 126,
+    "new_candidate_pairs": 630,
+    "null_targets": 42
+  },
+  "dev.jsonl": {
+    "groups": 924,
+    "new_groups": 54,
+    "new_candidate_pairs": 270,
+    "null_targets": 18
+  },
+  "model_public_inputs": {
+    "cases": 256,
+    "families": 33,
+    "click_options": 536,
+    "labels_copied": false
+  }
+}

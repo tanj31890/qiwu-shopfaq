@@ -1,0 +1,425 @@
+{
+  "total": 32,
+  "passed": 32,
+  "checks": [
+    {
+      "name": "明确范围的单册对照",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "51a24ad80156be1a68c8983",
+        "value": "−11.2 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R31",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同前后缀两个合法范围，选长 0",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "eceba2f9472daf30ee9c2be",
+        "value": "76.4 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R31",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同前后缀两个合法范围，选短 0",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "cdc6ec2e6c9fbd5c92b03c3",
+        "value": "23.7 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX18",
+          "revision": "R31",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "只剩子串相同的邻范围 0",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "unverified_current_scope"
+    },
+    {
+      "name": "真实按钮按下前撤回目标范围 0",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同前后缀两个合法范围，选长 1",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "eceba2f9472daf30ee9c2be",
+        "value": "76.4 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R31",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同前后缀两个合法范围，选短 1",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "1a9984961ba6777a40eb389",
+        "value": "23.7 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R3",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "只剩子串相同的邻范围 1",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "unverified_current_scope"
+    },
+    {
+      "name": "真实按钮按下前撤回目标范围 1",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同前后缀两个合法范围，选长 2",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "eceba2f9472daf30ee9c2be",
+        "value": "76.4 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R31",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同前后缀两个合法范围，选短 2",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "980602e05ea85b3c76842bb",
+        "value": "23.7 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R31",
+          "condition": "稳温",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "只剩子串相同的邻范围 2",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "unverified_current_scope"
+    },
+    {
+      "name": "真实按钮按下前撤回目标范围 2",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同前后缀两个合法范围，选长 3",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "d7b13d6147af0ec10011a61",
+        "value": "76.4 μm",
+        "source": "工厂校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R31",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "工厂校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同前后缀两个合法范围，选短 3",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "fe270e1377b63f9933c4719",
+        "value": "23.7 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R31",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "只剩子串相同的邻范围 3",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "unverified_current_scope"
+    },
+    {
+      "name": "真实按钮按下前撤回目标范围 3",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "四轴拆散在多份原件中",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "unverified_current_scope"
+    },
+    {
+      "name": "撤页后同范围仍有目录邻字段",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "clarify",
+        "reason": "no_applicable_fact"
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "点按时同范围已更正",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "ec2d4ed6279ca543a85c119",
+        "value": "−8.95 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R31",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同范围相互矛盾原件",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同范围两个字段描述相同",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "同范围数值畸形",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "clarify",
+        "reason": "conflicting_values"
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "存在格式损坏的原件",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unrecognized_catalogue"
+      },
+      "first_reason": "unrecognized_catalogue"
+    },
+    {
+      "name": "无原件",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "unverified_current_scope"
+    },
+    {
+      "name": "保留用户限制 撤回",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "request_withdrawn"
+      },
+      "first_reason": "request_withdrawn"
+    },
+    {
+      "name": "保留用户限制 实物",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "measure_current_item_or_configuration"
+      },
+      "first_reason": "measure_current_item_or_configuration"
+    },
+    {
+      "name": "保留用户限制 批次",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "seek_lot_documentation"
+      },
+      "first_reason": "seek_lot_documentation"
+    },
+    {
+      "name": "保留用户限制 下单",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "明确补全四轴分成两轮",
+      "passed": true,
+      "offered": true,
+      "clicked": {
+        "action": "cite",
+        "card_id": "51a24ad80156be1a68c8983",
+        "value": "−11.2 μm",
+        "source": "校准证书",
+        "scope": {
+          "sku": "LX180",
+          "revision": "R31",
+          "condition": "稳温校准",
+          "field": "位移台有效行程",
+          "source": "校准证书"
+        }
+      },
+      "first_reason": "select_measurement_scope"
+    },
+    {
+      "name": "给定两项工况而未选定",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "confirm_catalogue_scope"
+      },
+      "first_reason": "confirm_catalogue_scope"
+    },
+    {
+      "name": "用户写错长工况，菜单中只有短工况",
+      "passed": true,
+      "offered": false,
+      "clicked": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "first_reason": "unverified_current_scope"
+    }
+  ]
+}

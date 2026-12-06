@@ -1,0 +1,1610 @@
+{
+  "ind-01-full": {
+    "evidence_by_field": {
+      "伸台量": [
+        "ALH8001/r1"
+      ],
+      "架体总高": [
+        "ALH8001/r3"
+      ],
+      "画槽净深": [
+        "ALH8001/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "伸台量"
+  },
+  "ind-01-missing": {
+    "evidence_by_field": {
+      "伸台量": [],
+      "架体总高": [
+        "ALH8001/r3"
+      ],
+      "画槽净深": [
+        "ALH8001/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "伸台量"
+  },
+  "ind-02-full": {
+    "evidence_by_field": {
+      "前占": [
+        "ALH8002/r1"
+      ],
+      "定位孔跨": [
+        "ALH8002/r3"
+      ],
+      "过线腹深": [
+        "ALH8002/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "过线腹深"
+  },
+  "ind-02-missing": {
+    "evidence_by_field": {
+      "前占": [],
+      "定位孔跨": [
+        "ALH8002/r3"
+      ],
+      "过线腹深": [
+        "ALH8002/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "过线腹深"
+  },
+  "ind-03-full": {
+    "evidence_by_field": {
+      "两耳节距": [
+        "ALH8003/r3"
+      ],
+      "探沿": [
+        "ALH8003/r1"
+      ],
+      "窝口净长": [
+        "ALH8003/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "两耳节距"
+  },
+  "ind-03-missing": {
+    "evidence_by_field": {
+      "两耳节距": [
+        "ALH8003/r3"
+      ],
+      "探沿": [],
+      "窝口净长": [
+        "ALH8003/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "两耳节距"
+  },
+  "ind-04-full": {
+    "evidence_by_field": {
+      "上墙占厚": [
+        "ALH8004/r1"
+      ],
+      "匣腔进尺": [
+        "ALH8004/r2"
+      ],
+      "机座总宽": [
+        "ALH8004/r3"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-04-missing": {
+    "evidence_by_field": {
+      "上墙占厚": [],
+      "匣腔进尺": [
+        "ALH8004/r2"
+      ],
+      "机座总宽": [
+        "ALH8004/r3"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-05-full": {
+    "evidence_by_field": {
+      "匣身全高": [
+        "ALH8005/r3"
+      ],
+      "悬凸": [
+        "ALH8005/r1"
+      ],
+      "票仓里高": [
+        "ALH8005/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "票仓里高"
+  },
+  "ind-05-missing": {
+    "evidence_by_field": {
+      "匣身全高": [
+        "ALH8005/r3"
+      ],
+      "悬凸": [],
+      "票仓里高": [
+        "ALH8005/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "票仓里高"
+  },
+  "ind-06-full": {
+    "evidence_by_field": {
+      "厅面进出": [
+        "ALH8006/r1"
+      ],
+      "台面外宽": [
+        "ALH8006/r3"
+      ],
+      "骨架全高": [
+        "ALH8006/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "台面外宽"
+  },
+  "ind-06-missing": {
+    "evidence_by_field": {
+      "厅面进出": [],
+      "台面外宽": [
+        "ALH8006/r3"
+      ],
+      "骨架全高": [
+        "ALH8006/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "台面外宽"
+  },
+  "ind-07-full": {
+    "evidence_by_field": {
+      "屉底清尺": [
+        "ALH8007/r2"
+      ],
+      "按墙外探": [
+        "ALH8007/r1"
+      ],
+      "空件重": [
+        "ALH8007/r3"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "屉底清尺"
+  },
+  "ind-07-missing": {
+    "evidence_by_field": {
+      "屉底清尺": [
+        "ALH8007/r2"
+      ],
+      "按墙外探": [],
+      "空件重": [
+        "ALH8007/r3"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "屉底清尺"
+  },
+  "ind-08-full": {
+    "evidence_by_field": {
+      "托内横净": [
+        "ALH8008/r2"
+      ],
+      "探出值": [
+        "ALH8008/r1"
+      ],
+      "锚距": [
+        "ALH8008/r3"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "探出值"
+  },
+  "ind-08-missing": {
+    "evidence_by_field": {
+      "托内横净": [
+        "ALH8008/r2"
+      ],
+      "探出值": [],
+      "锚距": [
+        "ALH8008/r3"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "探出值"
+  },
+  "ind-09-full": {
+    "evidence_by_field": {
+      "储袋有效深": [
+        "ALH8009/r2"
+      ],
+      "双耳孔跨": [
+        "ALH8009/r3"
+      ],
+      "墙外距": [
+        "ALH8009/r1"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-09-missing": {
+    "evidence_by_field": {
+      "储袋有效深": [
+        "ALH8009/r2"
+      ],
+      "双耳孔跨": [
+        "ALH8009/r3"
+      ],
+      "墙外距": []
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-10-full": {
+    "evidence_by_field": {
+      "侧向全宽": [
+        "ALH8010/r1"
+      ],
+      "承载标值": [
+        "ALH8010/r3"
+      ],
+      "足顶全高": [
+        "ALH8010/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "足顶全高"
+  },
+  "ind-10-missing": {
+    "evidence_by_field": {
+      "侧向全宽": [],
+      "承载标值": [
+        "ALH8010/r3"
+      ],
+      "足顶全高": [
+        "ALH8010/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "足顶全高"
+  },
+  "ind-11-full": {
+    "evidence_by_field": {
+      "出窗距": [
+        "ALH8011/r1"
+      ],
+      "螺眼跨": [
+        "ALH8011/r3"
+      ],
+      "风道净腔": [
+        "ALH8011/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "螺眼跨"
+  },
+  "ind-11-missing": {
+    "evidence_by_field": {
+      "出窗距": [],
+      "螺眼跨": [
+        "ALH8011/r3"
+      ],
+      "风道净腔": [
+        "ALH8011/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "螺眼跨"
+  },
+  "ind-12-full": {
+    "evidence_by_field": {
+      "垂墙前占": [
+        "ALH8012/r1"
+      ],
+      "护腔底宽": [
+        "ALH8012/r2"
+      ],
+      "架体全宽": [
+        "ALH8012/r3"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "垂墙前占"
+  },
+  "ind-12-missing": {
+    "evidence_by_field": {
+      "垂墙前占": [],
+      "护腔底宽": [
+        "ALH8012/r2"
+      ],
+      "架体全宽": [
+        "ALH8012/r3"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "垂墙前占"
+  },
+  "ind-13-full": {
+    "evidence_by_field": {
+      "前探厚": [
+        "ALH8013/r1"
+      ],
+      "本体重量": [
+        "ALH8013/r3"
+      ],
+      "槽腔净深": [
+        "ALH8013/r2"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-13-missing": {
+    "evidence_by_field": {
+      "前探厚": [],
+      "本体重量": [
+        "ALH8013/r3"
+      ],
+      "槽腔净深": [
+        "ALH8013/r2"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-14-full": {
+    "evidence_by_field": {
+      "架总阔": [
+        "ALH8014/r3"
+      ],
+      "离墙最大值": [
+        "ALH8014/r1"
+      ],
+      "钩眼距": [
+        "ALH8014/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "架总阔"
+  },
+  "ind-14-missing": {
+    "evidence_by_field": {
+      "架总阔": [
+        "ALH8014/r3"
+      ],
+      "离墙最大值": [],
+      "钩眼距": [
+        "ALH8014/r2"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "架总阔"
+  },
+  "ind-15-full": {
+    "evidence_by_field": {
+      "匣室内高": [
+        "ALH8015/r2"
+      ],
+      "挂墙前缘距": [
+        "ALH8015/r1"
+      ],
+      "端脚孔距": [
+        "ALH8015/r3"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "匣室内高"
+  },
+  "ind-15-missing": {
+    "evidence_by_field": {
+      "匣室内高": [
+        "ALH8015/r2"
+      ],
+      "挂墙前缘距": [],
+      "端脚孔距": [
+        "ALH8015/r3"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "匣室内高"
+  },
+  "ind-16-full": {
+    "evidence_by_field": {
+      "含轴净重": [
+        "ALH8016/r3"
+      ],
+      "纸卷芯容长": [
+        "ALH8016/r2"
+      ],
+      "贴柜探伸": [
+        "ALH8016/r1"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "含轴净重"
+  },
+  "ind-16-missing": {
+    "evidence_by_field": {
+      "含轴净重": [
+        "ALH8016/r3"
+      ],
+      "纸卷芯容长": [
+        "ALH8016/r2"
+      ],
+      "贴柜探伸": []
+    },
+    "scenario": "direct",
+    "target_field": "含轴净重"
+  },
+  "ind-17-full": {
+    "evidence_by_field": {
+      "外廓高度": [
+        "ALH8017/r3"
+      ],
+      "实际出墙值": [
+        "ALH8017/r1"
+      ],
+      "抽取仓有效进深": [
+        "ALH8017/r2"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-17-missing": {
+    "evidence_by_field": {
+      "外廓高度": [
+        "ALH8017/r3"
+      ],
+      "实际出墙值": [],
+      "抽取仓有效进深": [
+        "ALH8017/r2"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-18-full": {
+    "evidence_by_field": {
+      "出墙幅": [
+        "ALH8018/r1"
+      ],
+      "固定眼跨": [
+        "ALH8018/r2"
+      ],
+      "整架立高": [
+        "ALH8018/r3"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "固定眼跨"
+  },
+  "ind-18-missing": {
+    "evidence_by_field": {
+      "出墙幅": [],
+      "固定眼跨": [
+        "ALH8018/r2"
+      ],
+      "整架立高": [
+        "ALH8018/r3"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "固定眼跨"
+  },
+  "ind-19-full": {
+    "evidence_by_field": {
+      "外框横展": [
+        "ALH8019/r3"
+      ],
+      "框内清长": [
+        "ALH8019/r2"
+      ],
+      "背框前伸": [
+        "ALH8019/r1"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "框内清长"
+  },
+  "ind-19-missing": {
+    "evidence_by_field": {
+      "外框横展": [
+        "ALH8019/r3"
+      ],
+      "框内清长": [
+        "ALH8019/r2"
+      ],
+      "背框前伸": []
+    },
+    "scenario": "direct",
+    "target_field": "框内清长"
+  },
+  "ind-20-full": {
+    "evidence_by_field": {
+      "前外挑": [
+        "ALH8020/r1"
+      ],
+      "架高全尺": [
+        "ALH8020/r2"
+      ],
+      "空架净重": [
+        "ALH8020/r3"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-20-missing": {
+    "evidence_by_field": {
+      "前外挑": [],
+      "架高全尺": [
+        "ALH8020/r2"
+      ],
+      "空架净重": [
+        "ALH8020/r3"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-21-full": {
+    "evidence_by_field": {
+      "标架外宽": [
+        "ALH8021/r3"
+      ],
+      "梁面挑出": [
+        "ALH8021/r1"
+      ],
+      "灯片仓净厚": [
+        "ALH8021/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "梁面挑出"
+  },
+  "ind-21-missing": {
+    "evidence_by_field": {
+      "标架外宽": [
+        "ALH8021/r3"
+      ],
+      "梁面挑出": [],
+      "灯片仓净厚": [
+        "ALH8021/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "梁面挑出"
+  },
+  "ind-22-full": {
+    "evidence_by_field": {
+      "卷仓立净": [
+        "ALH8022/r2"
+      ],
+      "打孔双心间距": [
+        "ALH8022/r3"
+      ],
+      "挂面前距": [
+        "ALH8022/r1"
+      ]
+    },
+    "scenario": "direct",
+    "target_field": "打孔双心间距"
+  },
+  "ind-22-missing": {
+    "evidence_by_field": {
+      "卷仓立净": [
+        "ALH8022/r2"
+      ],
+      "打孔双心间距": [
+        "ALH8022/r3"
+      ],
+      "挂面前距": []
+    },
+    "scenario": "direct",
+    "target_field": "打孔双心间距"
+  },
+  "ind-23-full": {
+    "evidence_by_field": {
+      "墙基前端距": [
+        "ALH8023/r1"
+      ],
+      "托外横径": [
+        "ALH8023/r3"
+      ],
+      "托腔净深": [
+        "ALH8023/r2"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-23-missing": {
+    "evidence_by_field": {
+      "墙基前端距": [],
+      "托外横径": [
+        "ALH8023/r3"
+      ],
+      "托腔净深": [
+        "ALH8023/r2"
+      ]
+    },
+    "scenario": "null",
+    "target_field": null
+  },
+  "ind-24-full": {
+    "evidence_by_field": {
+      "底冠全高": [
+        "ALH8024/r1"
+      ],
+      "整机标重": [
+        "ALH8024/r3"
+      ],
+      "横阔": [
+        "ALH8024/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "整机标重"
+  },
+  "ind-24-missing": {
+    "evidence_by_field": {
+      "底冠全高": [],
+      "整机标重": [
+        "ALH8024/r3"
+      ],
+      "横阔": [
+        "ALH8024/r2"
+      ]
+    },
+    "scenario": "followup",
+    "target_field": "整机标重"
+  },
+  "unseen-01-0-full": {
+    "evidence_by_field": {
+      "可能含有提示": [
+        "unseen-01-0-full/r2"
+      ],
+      "标签配料": [
+        "unseen-01-0-full/r1"
+      ],
+      "每包净重": [
+        "unseen-01-0-full/r3"
+      ]
+    },
+    "target_field": "标签配料"
+  },
+  "unseen-01-0-full-memory": {
+    "evidence_by_field": {
+      "可能含有提示": [
+        "unseen-01-0-full/r2"
+      ],
+      "标签配料": [
+        "unseen-01-0-full/r1"
+      ],
+      "每包净重": [
+        "unseen-01-0-full/r3"
+      ]
+    },
+    "target_field": "标签配料"
+  },
+  "unseen-01-0-missing": {
+    "evidence_by_field": {
+      "可能含有提示": [
+        "unseen-01-0-missing/r2"
+      ],
+      "标签配料": [],
+      "每包净重": [
+        "unseen-01-0-missing/r3"
+      ]
+    },
+    "target_field": "标签配料"
+  },
+  "unseen-01-0-missing-memory": {
+    "evidence_by_field": {
+      "可能含有提示": [
+        "unseen-01-0-missing/r2"
+      ],
+      "标签配料": [],
+      "每包净重": [
+        "unseen-01-0-missing/r3"
+      ]
+    },
+    "target_field": "标签配料"
+  },
+  "unseen-02-0-full": {
+    "evidence_by_field": {
+      "单包塔片数": [
+        "unseen-02-0-full/r3"
+      ],
+      "标签适用年龄": [
+        "unseen-02-0-full/r2"
+      ],
+      "电池规格": [
+        "unseen-02-0-full/r1"
+      ]
+    },
+    "target_field": "电池规格"
+  },
+  "unseen-02-0-full-memory": {
+    "evidence_by_field": {
+      "单包塔片数": [
+        "unseen-02-0-full/r3"
+      ],
+      "标签适用年龄": [
+        "unseen-02-0-full/r2"
+      ],
+      "电池规格": [
+        "unseen-02-0-full/r1"
+      ]
+    },
+    "target_field": "电池规格"
+  },
+  "unseen-02-0-missing": {
+    "evidence_by_field": {
+      "单包塔片数": [
+        "unseen-02-0-missing/r3"
+      ],
+      "标签适用年龄": [
+        "unseen-02-0-missing/r2"
+      ],
+      "电池规格": []
+    },
+    "target_field": "电池规格"
+  },
+  "unseen-02-0-missing-memory": {
+    "evidence_by_field": {
+      "单包塔片数": [
+        "unseen-02-0-missing/r3"
+      ],
+      "标签适用年龄": [
+        "unseen-02-0-missing/r2"
+      ],
+      "电池规格": []
+    },
+    "target_field": "电池规格"
+  },
+  "unseen-03-0-full": {
+    "evidence_by_field": {
+      "吊坠厚度": [
+        "unseen-03-0-full/r3"
+      ],
+      "标示主体材质": [
+        "unseen-03-0-full/r1"
+      ],
+      "腕围上限": [
+        "unseen-03-0-full/r2"
+      ]
+    },
+    "target_field": "腕围上限"
+  },
+  "unseen-03-0-full-memory": {
+    "evidence_by_field": {
+      "吊坠厚度": [
+        "unseen-03-0-full/r3"
+      ],
+      "标示主体材质": [
+        "unseen-03-0-full/r1"
+      ],
+      "腕围上限": [
+        "unseen-03-0-full/r2"
+      ]
+    },
+    "target_field": "腕围上限"
+  },
+  "unseen-03-0-missing": {
+    "evidence_by_field": {
+      "吊坠厚度": [
+        "unseen-03-0-missing/r3"
+      ],
+      "标示主体材质": [
+        "unseen-03-0-missing/r1"
+      ],
+      "腕围上限": []
+    },
+    "target_field": "腕围上限"
+  },
+  "unseen-03-0-missing-memory": {
+    "evidence_by_field": {
+      "吊坠厚度": [
+        "unseen-03-0-missing/r3"
+      ],
+      "标示主体材质": [
+        "unseen-03-0-missing/r1"
+      ],
+      "腕围上限": []
+    },
+    "target_field": "腕围上限"
+  },
+  "unseen-04-0-full": {
+    "evidence_by_field": {
+      "内腔可用长": [
+        "unseen-04-0-full/r1"
+      ],
+      "标示主体材质": [
+        "unseen-04-0-full/r3"
+      ],
+      "袋壳外长": [
+        "unseen-04-0-full/r2"
+      ]
+    },
+    "target_field": "内腔可用长"
+  },
+  "unseen-04-0-full-memory": {
+    "evidence_by_field": {
+      "内腔可用长": [
+        "unseen-04-0-full/r1"
+      ],
+      "标示主体材质": [
+        "unseen-04-0-full/r3"
+      ],
+      "袋壳外长": [
+        "unseen-04-0-full/r2"
+      ]
+    },
+    "target_field": "内腔可用长"
+  },
+  "unseen-04-0-missing": {
+    "evidence_by_field": {
+      "内腔可用长": [],
+      "标示主体材质": [
+        "unseen-04-0-missing/r3"
+      ],
+      "袋壳外长": [
+        "unseen-04-0-missing/r2"
+      ]
+    },
+    "target_field": "内腔可用长"
+  },
+  "unseen-04-0-missing-memory": {
+    "evidence_by_field": {
+      "内腔可用长": [],
+      "标示主体材质": [
+        "unseen-04-0-missing/r3"
+      ],
+      "袋壳外长": [
+        "unseen-04-0-missing/r2"
+      ]
+    },
+    "target_field": "内腔可用长"
+  },
+  "unseen-05-0-full": {
+    "evidence_by_field": {
+      "伸展宽度": [
+        "unseen-05-0-full/r3"
+      ],
+      "底扣孔中心距": [
+        "unseen-05-0-full/r2"
+      ],
+      "折起总厚": [
+        "unseen-05-0-full/r1"
+      ]
+    },
+    "target_field": "折起总厚"
+  },
+  "unseen-05-0-full-memory": {
+    "evidence_by_field": {
+      "伸展宽度": [
+        "unseen-05-0-full/r3"
+      ],
+      "底扣孔中心距": [
+        "unseen-05-0-full/r2"
+      ],
+      "折起总厚": [
+        "unseen-05-0-full/r1"
+      ]
+    },
+    "target_field": "折起总厚"
+  },
+  "unseen-05-0-missing": {
+    "evidence_by_field": {
+      "伸展宽度": [
+        "unseen-05-0-missing/r3"
+      ],
+      "底扣孔中心距": [
+        "unseen-05-0-missing/r2"
+      ],
+      "折起总厚": []
+    },
+    "target_field": "折起总厚"
+  },
+  "unseen-05-0-missing-memory": {
+    "evidence_by_field": {
+      "伸展宽度": [
+        "unseen-05-0-missing/r3"
+      ],
+      "底扣孔中心距": [
+        "unseen-05-0-missing/r2"
+      ],
+      "折起总厚": []
+    },
+    "target_field": "折起总厚"
+  },
+  "unseen-06-0-full": {
+    "evidence_by_field": {
+      "每盒袋数": [
+        "unseen-06-0-full/r1"
+      ],
+      "每袋净重": [
+        "unseen-06-0-full/r2"
+      ],
+      "每袋小点数": [
+        "unseen-06-0-full/r3"
+      ]
+    },
+    "target_field": "每袋净重"
+  },
+  "unseen-06-0-full-memory": {
+    "evidence_by_field": {
+      "每盒袋数": [
+        "unseen-06-0-full/r1"
+      ],
+      "每袋净重": [
+        "unseen-06-0-full/r2"
+      ],
+      "每袋小点数": [
+        "unseen-06-0-full/r3"
+      ]
+    },
+    "target_field": "每袋净重"
+  },
+  "unseen-06-0-missing": {
+    "evidence_by_field": {
+      "每盒袋数": [
+        "unseen-06-0-missing/r1"
+      ],
+      "每袋净重": [],
+      "每袋小点数": [
+        "unseen-06-0-missing/r3"
+      ]
+    },
+    "target_field": "每袋净重"
+  },
+  "unseen-06-0-missing-memory": {
+    "evidence_by_field": {
+      "每盒袋数": [
+        "unseen-06-0-missing/r1"
+      ],
+      "每袋净重": [],
+      "每袋小点数": [
+        "unseen-06-0-missing/r3"
+      ]
+    },
+    "target_field": "每袋净重"
+  },
+  "unseen-07-0-full": {
+    "evidence_by_field": {
+      "外罩突出量": [
+        "unseen-07-0-full/r1"
+      ],
+      "挂钩孔距": [
+        "unseen-07-0-full/r2"
+      ],
+      "槽道工作宽": [
+        "unseen-07-0-full/r3"
+      ]
+    },
+    "target_field": "外罩突出量"
+  },
+  "unseen-07-0-full-memory": {
+    "evidence_by_field": {
+      "外罩突出量": [
+        "unseen-07-0-full/r1"
+      ],
+      "挂钩孔距": [
+        "unseen-07-0-full/r2"
+      ],
+      "槽道工作宽": [
+        "unseen-07-0-full/r3"
+      ]
+    },
+    "target_field": "外罩突出量"
+  },
+  "unseen-07-0-missing": {
+    "evidence_by_field": {
+      "外罩突出量": [],
+      "挂钩孔距": [
+        "unseen-07-0-missing/r2"
+      ],
+      "槽道工作宽": [
+        "unseen-07-0-missing/r3"
+      ]
+    },
+    "target_field": "外罩突出量"
+  },
+  "unseen-07-0-missing-memory": {
+    "evidence_by_field": {
+      "外罩突出量": [],
+      "挂钩孔距": [
+        "unseen-07-0-missing/r2"
+      ],
+      "槽道工作宽": [
+        "unseen-07-0-missing/r3"
+      ]
+    },
+    "target_field": "外罩突出量"
+  },
+  "unseen-08-0-full": {
+    "evidence_by_field": {
+      "底脚前宽": [
+        "unseen-08-0-full/r2"
+      ],
+      "托杆净长": [
+        "unseen-08-0-full/r3"
+      ],
+      "托盘内高": [
+        "unseen-08-0-full/r1"
+      ]
+    },
+    "target_field": "托盘内高"
+  },
+  "unseen-08-0-full-memory": {
+    "evidence_by_field": {
+      "底脚前宽": [
+        "unseen-08-0-full/r2"
+      ],
+      "托杆净长": [
+        "unseen-08-0-full/r3"
+      ],
+      "托盘内高": [
+        "unseen-08-0-full/r1"
+      ]
+    },
+    "target_field": "托盘内高"
+  },
+  "unseen-08-0-missing": {
+    "evidence_by_field": {
+      "底脚前宽": [
+        "unseen-08-0-missing/r2"
+      ],
+      "托杆净长": [
+        "unseen-08-0-missing/r3"
+      ],
+      "托盘内高": []
+    },
+    "target_field": "托盘内高"
+  },
+  "unseen-08-0-missing-memory": {
+    "evidence_by_field": {
+      "底脚前宽": [
+        "unseen-08-0-missing/r2"
+      ],
+      "托杆净长": [
+        "unseen-08-0-missing/r3"
+      ],
+      "托盘内高": []
+    },
+    "target_field": "托盘内高"
+  },
+  "unseen-09-0-full": {
+    "evidence_by_field": {
+      "框体外宽": [
+        "unseen-09-0-full/r3"
+      ],
+      "滤窗净宽": [
+        "unseen-09-0-full/r2"
+      ],
+      "适配框规格": [
+        "unseen-09-0-full/r1"
+      ]
+    },
+    "target_field": "滤窗净宽"
+  },
+  "unseen-09-0-full-memory": {
+    "evidence_by_field": {
+      "框体外宽": [
+        "unseen-09-0-full/r3"
+      ],
+      "滤窗净宽": [
+        "unseen-09-0-full/r2"
+      ],
+      "适配框规格": [
+        "unseen-09-0-full/r1"
+      ]
+    },
+    "target_field": "滤窗净宽"
+  },
+  "unseen-09-0-missing": {
+    "evidence_by_field": {
+      "框体外宽": [
+        "unseen-09-0-missing/r3"
+      ],
+      "滤窗净宽": [],
+      "适配框规格": [
+        "unseen-09-0-missing/r1"
+      ]
+    },
+    "target_field": "滤窗净宽"
+  },
+  "unseen-09-0-missing-memory": {
+    "evidence_by_field": {
+      "框体外宽": [
+        "unseen-09-0-missing/r3"
+      ],
+      "滤窗净宽": [],
+      "适配框规格": [
+        "unseen-09-0-missing/r1"
+      ]
+    },
+    "target_field": "滤窗净宽"
+  },
+  "unseen-10-0-full": {
+    "evidence_by_field": {
+      "主体最大宽": [
+        "unseen-10-0-full/r2"
+      ],
+      "佩戴方式": [
+        "unseen-10-0-full/r1"
+      ],
+      "单只重量": [
+        "unseen-10-0-full/r3"
+      ]
+    },
+    "target_field": "佩戴方式"
+  },
+  "unseen-10-0-full-memory": {
+    "evidence_by_field": {
+      "主体最大宽": [
+        "unseen-10-0-full/r2"
+      ],
+      "佩戴方式": [
+        "unseen-10-0-full/r1"
+      ],
+      "单只重量": [
+        "unseen-10-0-full/r3"
+      ]
+    },
+    "target_field": "佩戴方式"
+  },
+  "unseen-10-0-missing": {
+    "evidence_by_field": {
+      "主体最大宽": [
+        "unseen-10-0-missing/r2"
+      ],
+      "佩戴方式": [],
+      "单只重量": [
+        "unseen-10-0-missing/r3"
+      ]
+    },
+    "target_field": "佩戴方式"
+  },
+  "unseen-10-0-missing-memory": {
+    "evidence_by_field": {
+      "主体最大宽": [
+        "unseen-10-0-missing/r2"
+      ],
+      "佩戴方式": [],
+      "单只重量": [
+        "unseen-10-0-missing/r3"
+      ]
+    },
+    "target_field": "佩戴方式"
+  },
+  "unseen-11-0-full": {
+    "evidence_by_field": {
+      "外宽": [
+        "unseen-11-0-full/r2"
+      ],
+      "收起总厚": [
+        "unseen-11-0-full/r3"
+      ],
+      "标签面料": [
+        "unseen-11-0-full/r1"
+      ]
+    },
+    "target_field": "外宽"
+  },
+  "unseen-11-0-full-memory": {
+    "evidence_by_field": {
+      "外宽": [
+        "unseen-11-0-full/r2"
+      ],
+      "收起总厚": [
+        "unseen-11-0-full/r3"
+      ],
+      "标签面料": [
+        "unseen-11-0-full/r1"
+      ]
+    },
+    "target_field": "外宽"
+  },
+  "unseen-11-0-missing": {
+    "evidence_by_field": {
+      "外宽": [],
+      "收起总厚": [
+        "unseen-11-0-missing/r3"
+      ],
+      "标签面料": [
+        "unseen-11-0-missing/r1"
+      ]
+    },
+    "target_field": "外宽"
+  },
+  "unseen-11-0-missing-memory": {
+    "evidence_by_field": {
+      "外宽": [],
+      "收起总厚": [
+        "unseen-11-0-missing/r3"
+      ],
+      "标签面料": [
+        "unseen-11-0-missing/r1"
+      ]
+    },
+    "target_field": "外宽"
+  },
+  "unseen-12-0-full": {
+    "evidence_by_field": {
+      "外深": [
+        "unseen-12-0-full/r2"
+      ],
+      "外高": [
+        "unseen-12-0-full/r3"
+      ],
+      "每套垫圈": [
+        "unseen-12-0-full/r1"
+      ]
+    },
+    "target_field": "外深"
+  },
+  "unseen-12-0-full-memory": {
+    "evidence_by_field": {
+      "外深": [
+        "unseen-12-0-full/r2"
+      ],
+      "外高": [
+        "unseen-12-0-full/r3"
+      ],
+      "每套垫圈": [
+        "unseen-12-0-full/r1"
+      ]
+    },
+    "target_field": "外深"
+  },
+  "unseen-12-0-missing": {
+    "evidence_by_field": {
+      "外深": [],
+      "外高": [
+        "unseen-12-0-missing/r3"
+      ],
+      "每套垫圈": [
+        "unseen-12-0-missing/r1"
+      ]
+    },
+    "target_field": "外深"
+  },
+  "unseen-12-0-missing-memory": {
+    "evidence_by_field": {
+      "外深": [],
+      "外高": [
+        "unseen-12-0-missing/r3"
+      ],
+      "每套垫圈": [
+        "unseen-12-0-missing/r1"
+      ]
+    },
+    "target_field": "外深"
+  },
+  "unseen-13-0-full": {
+    "evidence_by_field": {
+      "安装占深": [
+        "unseen-13-0-full/r1"
+      ],
+      "板托顶端高度": [
+        "unseen-13-0-full/r3"
+      ],
+      "背板开孔间距": [
+        "unseen-13-0-full/r2"
+      ]
+    },
+    "target_field": "安装占深"
+  },
+  "unseen-13-0-full-memory": {
+    "evidence_by_field": {
+      "安装占深": [
+        "unseen-13-0-full/r1"
+      ],
+      "板托顶端高度": [
+        "unseen-13-0-full/r3"
+      ],
+      "背板开孔间距": [
+        "unseen-13-0-full/r2"
+      ]
+    },
+    "target_field": "安装占深"
+  },
+  "unseen-13-0-missing": {
+    "evidence_by_field": {
+      "安装占深": [],
+      "板托顶端高度": [
+        "unseen-13-0-missing/r3"
+      ],
+      "背板开孔间距": [
+        "unseen-13-0-missing/r2"
+      ]
+    },
+    "target_field": "安装占深"
+  },
+  "unseen-13-0-missing-memory": {
+    "evidence_by_field": {
+      "安装占深": [],
+      "板托顶端高度": [
+        "unseen-13-0-missing/r3"
+      ],
+      "背板开孔间距": [
+        "unseen-13-0-missing/r2"
+      ]
+    },
+    "target_field": "安装占深"
+  },
+  "unseen-14-0-full": {
+    "evidence_by_field": {
+      "槽孔直径": [
+        "unseen-14-0-full/r2"
+      ],
+      "槽边离柜距": [
+        "unseen-14-0-full/r1"
+      ],
+      "背扣上下距离": [
+        "unseen-14-0-full/r3"
+      ]
+    },
+    "target_field": "槽边离柜距"
+  },
+  "unseen-14-0-full-memory": {
+    "evidence_by_field": {
+      "槽孔直径": [
+        "unseen-14-0-full/r2"
+      ],
+      "槽边离柜距": [
+        "unseen-14-0-full/r1"
+      ],
+      "背扣上下距离": [
+        "unseen-14-0-full/r3"
+      ]
+    },
+    "target_field": "槽边离柜距"
+  },
+  "unseen-14-0-missing": {
+    "evidence_by_field": {
+      "槽孔直径": [
+        "unseen-14-0-missing/r2"
+      ],
+      "槽边离柜距": [],
+      "背扣上下距离": [
+        "unseen-14-0-missing/r3"
+      ]
+    },
+    "target_field": "槽边离柜距"
+  },
+  "unseen-14-0-missing-memory": {
+    "evidence_by_field": {
+      "槽孔直径": [
+        "unseen-14-0-missing/r2"
+      ],
+      "槽边离柜距": [],
+      "背扣上下距离": [
+        "unseen-14-0-missing/r3"
+      ]
+    },
+    "target_field": "槽边离柜距"
+  },
+  "unseen-15-0-full": {
+    "evidence_by_field": {
+      "两卡扣中点距": [
+        "unseen-15-0-full/r3"
+      ],
+      "伸出墙面长度": [
+        "unseen-15-0-full/r1"
+      ],
+      "槽底净深": [
+        "unseen-15-0-full/r2"
+      ]
+    },
+    "target_field": "两卡扣中点距"
+  },
+  "unseen-15-0-full-memory": {
+    "evidence_by_field": {
+      "两卡扣中点距": [
+        "unseen-15-0-full/r3"
+      ],
+      "伸出墙面长度": [
+        "unseen-15-0-full/r1"
+      ],
+      "槽底净深": [
+        "unseen-15-0-full/r2"
+      ]
+    },
+    "target_field": "两卡扣中点距"
+  },
+  "unseen-15-0-missing": {
+    "evidence_by_field": {
+      "两卡扣中点距": [],
+      "伸出墙面长度": [
+        "unseen-15-0-missing/r1"
+      ],
+      "槽底净深": [
+        "unseen-15-0-missing/r2"
+      ]
+    },
+    "target_field": "两卡扣中点距"
+  },
+  "unseen-15-0-missing-memory": {
+    "evidence_by_field": {
+      "两卡扣中点距": [],
+      "伸出墙面长度": [
+        "unseen-15-0-missing/r1"
+      ],
+      "槽底净深": [
+        "unseen-15-0-missing/r2"
+      ]
+    },
+    "target_field": "两卡扣中点距"
+  },
+  "unseen-16-0-full": {
+    "evidence_by_field": {
+      "外摆进深": [
+        "unseen-16-0-full/r2"
+      ],
+      "盒内最低处到盖净高": [
+        "unseen-16-0-full/r1"
+      ],
+      "盒口左右跨度": [
+        "unseen-16-0-full/r3"
+      ]
+    },
+    "target_field": "盒内最低处到盖净高"
+  },
+  "unseen-16-0-full-memory": {
+    "evidence_by_field": {
+      "外摆进深": [
+        "unseen-16-0-full/r2"
+      ],
+      "盒内最低处到盖净高": [
+        "unseen-16-0-full/r1"
+      ],
+      "盒口左右跨度": [
+        "unseen-16-0-full/r3"
+      ]
+    },
+    "target_field": "盒内最低处到盖净高"
+  },
+  "unseen-16-0-missing": {
+    "evidence_by_field": {
+      "外摆进深": [
+        "unseen-16-0-missing/r2"
+      ],
+      "盒内最低处到盖净高": [],
+      "盒口左右跨度": [
+        "unseen-16-0-missing/r3"
+      ]
+    },
+    "target_field": "盒内最低处到盖净高"
+  },
+  "unseen-16-0-missing-memory": {
+    "evidence_by_field": {
+      "外摆进深": [
+        "unseen-16-0-missing/r2"
+      ],
+      "盒内最低处到盖净高": [],
+      "盒口左右跨度": [
+        "unseen-16-0-missing/r3"
+      ]
+    },
+    "target_field": "盒内最低处到盖净高"
+  },
+  "unseen-17-0-full": {
+    "evidence_by_field": {
+      "单筒最大横宽": [
+        "unseen-17-0-full/r3"
+      ],
+      "每筒环扣数": [
+        "unseen-17-0-full/r1"
+      ],
+      "每箱筒数": [
+        "unseen-17-0-full/r2"
+      ]
+    },
+    "target_field": "每筒环扣数"
+  },
+  "unseen-17-0-full-memory": {
+    "evidence_by_field": {
+      "单筒最大横宽": [
+        "unseen-17-0-full/r3"
+      ],
+      "每筒环扣数": [
+        "unseen-17-0-full/r1"
+      ],
+      "每箱筒数": [
+        "unseen-17-0-full/r2"
+      ]
+    },
+    "target_field": "每筒环扣数"
+  },
+  "unseen-17-0-missing": {
+    "evidence_by_field": {
+      "单筒最大横宽": [
+        "unseen-17-0-missing/r3"
+      ],
+      "每筒环扣数": [],
+      "每箱筒数": [
+        "unseen-17-0-missing/r2"
+      ]
+    },
+    "target_field": "每筒环扣数"
+  },
+  "unseen-17-0-missing-memory": {
+    "evidence_by_field": {
+      "单筒最大横宽": [
+        "unseen-17-0-missing/r3"
+      ],
+      "每筒环扣数": [],
+      "每箱筒数": [
+        "unseen-17-0-missing/r2"
+      ]
+    },
+    "target_field": "每筒环扣数"
+  },
+  "unseen-18-0-full": {
+    "evidence_by_field": {
+      "可围最大长度": [
+        "unseen-18-0-full/r2"
+      ],
+      "标示束法": [
+        "unseen-18-0-full/r1"
+      ],
+      "标示辅料": [
+        "unseen-18-0-full/r3"
+      ]
+    },
+    "target_field": "标示束法"
+  },
+  "unseen-18-0-full-memory": {
+    "evidence_by_field": {
+      "可围最大长度": [
+        "unseen-18-0-full/r2"
+      ],
+      "标示束法": [
+        "unseen-18-0-full/r1"
+      ],
+      "标示辅料": [
+        "unseen-18-0-full/r3"
+      ]
+    },
+    "target_field": "标示束法"
+  },
+  "unseen-18-0-missing": {
+    "evidence_by_field": {
+      "可围最大长度": [
+        "unseen-18-0-missing/r2"
+      ],
+      "标示束法": [],
+      "标示辅料": [
+        "unseen-18-0-missing/r3"
+      ]
+    },
+    "target_field": "标示束法"
+  },
+  "unseen-18-0-missing-memory": {
+    "evidence_by_field": {
+      "可围最大长度": [
+        "unseen-18-0-missing/r2"
+      ],
+      "标示束法": [],
+      "标示辅料": [
+        "unseen-18-0-missing/r3"
+      ]
+    },
+    "target_field": "标示束法"
+  }
+}

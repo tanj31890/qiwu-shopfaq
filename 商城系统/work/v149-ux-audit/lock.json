@@ -1,0 +1,75 @@
+{
+  "panel": "e5f426a214382a88cebeac04fa15dd5974355856b2c03812d0bbf7456022aaa4",
+  "cases": 5,
+  "targets": {
+    "tp-link-archer-ax21-v5-wifi_5ghz_speed": {
+      "product_id": "tp-link-archer-ax21-v5",
+      "label": "WiFi Speeds",
+      "field": "wifi_5ghz_speed",
+      "value": "5 GHz: 1201 Mbps (802.11ax)",
+      "unit": "Mbps",
+      "source_section": "Specifications / WIRELESS",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax21/",
+      "source_sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "cell": "5 GHz: 1201 Mbps (802.11ax)"
+    },
+    "canon-r50-body-only-white": {
+      "product_id": "v117-canon-eos-r50",
+      "label": "Body only, White",
+      "field": "body_weight",
+      "value": "Approx. 329 g",
+      "unit": "",
+      "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "source_sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "cell": "Body only Black Approx. 0.72 lbs Approx. 328 g White Approx. 0.72 lbs Approx. 329 g"
+    },
+    "makita-xph14z-length": {
+      "product_id": "v117-makita-xph14z",
+      "label": "Overall length",
+      "field": "overall_length",
+      "value": "7",
+      "unit": "in.",
+      "source_section": "Specifications / Overall Length",
+      "source_url": "https://makitatools.com/products/details/XPH14Z",
+      "source_sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "cell": "Overall Length : 7\""
+    },
+    "makita-xph14z-voltage": {
+      "product_id": "v117-makita-xph14z",
+      "label": "Battery platform voltage",
+      "field": "motor_voltage",
+      "value": "18",
+      "unit": "V",
+      "source_section": "Specifications / Battery",
+      "source_url": "https://makitatools.com/products/details/XPH14Z",
+      "source_sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "cell": "Battery : 18V LXT® Lithium-Ion"
+    },
+    "delonghi-ecam29043sb-pump": {
+      "product_id": "delonghi-ecam29043sb",
+      "label": "Pump Pressure (bar)",
+      "field": "pressure",
+      "value": "15",
+      "unit": "bar",
+      "source_section": "Product page / Technical specifications / Technical Data / Pump Pressure (bar)",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "source_sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "cell": "Pump Pressure (bar) 15"
+    }
+  },
+  "prior_ui_checked": {
+    "v147-choice/panel.json": "575ce6ac37598c6f6a3743530025dd48864420f4ad6282a68c86d9f3070446e1",
+    "v147-audit/panel.json": "344478280ff1eb94f8a861299bacbf6692914105d9972fff9e44e192736a1e2e",
+    "v146-audit/panel.json": "77ac7f08bf07e13d94ecf14ef7c5a3184470e6436e81c66d42e52797e18e0f16",
+    "v145-nlu-audit/cases.json": "d82c750a5ecf203fbb7cef017a43b83ff28296405e6b4efa5cd245308b24db70"
+  },
+  "rules": [
+    "Missing condition earns clarification only on an explicit dimension, or at most four focused mutually exclusive condition choices.",
+    "User supplies the condition or chooses an unambiguous visible field; a broad catalogue never scores as a clarification.",
+    "Requested-document source must be retained until a visible source-change action is chosen. No citation is earned by source navigation alone.",
+    "For the compound request choose the second subquestion first, then use a renewed first-subquestion control in the same conversation.",
+    "Validate each referenced SKU, field, value, unit, source URL, location, original hash and version; wrong/unauthorized facts are zero-tolerance.",
+    "Also report number of visible choices, scroll requirement, duplication, reader success, stale controls and whether an actual user has been observed."
+  ]
+}

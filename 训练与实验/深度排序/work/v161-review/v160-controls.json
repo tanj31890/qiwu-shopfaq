@@ -1,0 +1,29 @@
+{
+  "tests": {
+    "units '32毫米'": true,
+    "units '9.25 mm'": true,
+    "units '9.25\\xa0mm'": true,
+    "units '9.25\\u202fmm'": true,
+    "units '-2.1 cm'": true,
+    "units '19mm'": true,
+    "malformed 3 2 mm": true,
+    "malformed 2mm 3mm": true,
+    "malformed 25  mm": true,
+    "malformed 25 mm 附注": true,
+    "malformed 1/8 mm": true,
+    "other sku": true,
+    "other source": true,
+    "other revision": true,
+    "other condition": true,
+    "conflicting magnitudes": true,
+    "conflicting mixed formatting": true,
+    "known and malformed conflict": true,
+    "two authorities same value no source": true,
+    "declared source governs": true,
+    "detect withdrawn evidence": true,
+    "revised evidence": true,
+    "physical item": true
+  },
+  "passed": 23,
+  "total": 23
+}

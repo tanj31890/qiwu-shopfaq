@@ -1,0 +1,1495 @@
+{
+  "adopted": false,
+  "candidate": {
+    "correct": 35,
+    "wrong": 8
+  },
+  "prior": {
+    "correct": 38,
+    "wrong": 16
+  },
+  "count": 240,
+  "positives": 80,
+  "controls": 160,
+  "known_regressions_passed": 3,
+  "gate": {
+    "min_positive": 32,
+    "max_wrong": 0,
+    "known_regressions": 3
+  },
+  "training": {
+    "train_views": 870,
+    "distinct_train_views": 730,
+    "new_contrast_rows": 140,
+    "training_labels": {
+      "other": 70,
+      "damage": 70
+    },
+    "calibration_rows": 240,
+    "calibration_correct": 24,
+    "steps": 456,
+    "selected_step": 152,
+    "seed": 83253,
+    "parent_sha256": "10a94c09bdb34109fcc8c4e9b3b827ff7d216a8a6ea1e23c72a7c318e8d68064",
+    "encoder_assets": {
+      "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+      "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+      "README.md": "c48a4eeea77f6b1d38b48ec1c5b8d4f86d5550cc43fa345a0db1b2ca1d082369",
+      "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+      "tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+      "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+    }
+  },
+  "thresholds": {
+    "damage": [
+      0.9,
+      0.8
+    ]
+  },
+  "head_sha256": "140658a6ae414c395934e6f3f2a961eb9b8bff16e121906aa3968bf072a63a9a",
+  "decision_sha256": "2356a91ef3a837fddd3bd423376eb27e5589c8445d8fd5c1fceb681f0ecbc175",
+  "blind_sha256": "911c9b71ebec2925181ecd626dd7234c82f3895e31d1e9b26a9957309e8af1e7",
+  "cases": [
+    {
+      "text": "一个手机号下单上限几回？说明页说限购我没看懂。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "镜片靠光下能看到一条虹纹，摘了贴膜后消失，想问怎么清洁。",
+      "label": "other",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "自动铅笔尾部多一条口能卡住备用芯盒，按压一直出芯，想确认兼容规格。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "开箱无异样，清洁机启动后下面的滚刷卡死，取下滚刷手拧仍然转不动。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "电话里面刚才听不到人，调高听筒音量后连着三通都听清了。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "包装揭过的感觉是一段能反复贴的拆口，盒里零件和清单正好。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "充好电打开，筋膜枪有声音没动作，接口内的摆臂出来半根。",
+      "label": "damage",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "粗布上散着几处浅线是纱支混织的花色，跟网上图一样，用着挺舒服。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "橱柜把手贴了层起皱的保护膜，撕掉以后表面顺滑，想选深一点的。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "上个订单我说耳机不响，今天这个是一切正常，能把订单分开开票么？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "买的烤盘表面有一处釉皮卷起，手一碰已经落下一块。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "这个盒子太花，不适合公司活动，请问可换牛皮纸包装？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "外盒连磕印都没有，电水壶一插电底座就冒烟。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "收件的是我姐姐，她说先不要动，要等下周回来。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "挂画买多了一幅，同款快递签收了但还在袋里。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刚照着链接重置遥控器就正常了，你把之前的报修撤一下吧。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "橱柜后板上方割好两条抽风孔，边缘都包好了，抽油烟机能正常工作。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "防水袋还没用，骑行活动取消了，我要取消这笔采购。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "玻璃边发青是本色，采光和上周买的一块一样，我要问厚度。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "箱子肩带有两个空孔位预留给别的型号，现有肩带很牢，能发说明吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "滑板鞋后皮蹭得发白是商品详情里的做旧效果，两只都均匀，我是想问保养。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "体脂秤背面多的那颗脚明显更短，那是备用脚垫卡在收纳位，四颗正式的脚量过一样高。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我要的是两只水碗，订单怎么只显示一只？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "昨晚我点错地址已经自助改过了，能核实配送单是否同步吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "手串每颗都略扁，是我要的算盘珠样式，能告诉我怎么松一格吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "楼上自提柜扫不开，我的鞋还在柜子里。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "之前寄回的碎镜已经结案，这单这个镜子照得好。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "保温杯旋盖前要掀开一片锁片，我按视频操作已经顺了。",
+      "label": "other",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "柜门留了一道均匀的指缝，手伸进去就能拉开，想问能反向安装吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "自行车新脚踏从轴上滑落，和轴连接的内螺牙都碎了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "行李箱顶把手才提一下就抽出来了，两边各剩半截塑料。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这盏灯看着有一截线没接，其实是拉绳开关，拉过亮得正常。",
+      "label": "other",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "这几盒上面都印了撕裂的画，其实纸箱完好，帮我问问活动还剩几天。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "装进滤芯就开始漏，打开看到机器接口已从底板上断下。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "桌垫上原有边线之外多了一道割穿的口子，水直接顺线漏到桌上。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "雨篷左右前后略有落差是引流需要，昨晚雨没积在中间。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "煮蛋器灯会亮，就是盘里的水一直冷的。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我问过水杯有没有裂纹，仓库视频里实拍完整，我下单时能加刻字吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "电压力锅边上凹着的小洞是压力阀出口，饭煮好开盖也顺利。",
+      "label": "other",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "白板支架里空孔是选角度用的，移一格能立稳，想买额外的夹子。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "右边眼镜腿直接掉下来了，合页里还有半颗螺钉。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "拆完套装确认都在，其中一盒只是给备用件留的空挡。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "看了参数想买长线版本，这笔还没出库。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "准备过节送人，包装能拆掉售价贴吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "快递袋上的三段透明胶是店里给礼盒加封签，盒里都齐全。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "洗衣机的桶执行脱水前会停顿，一两秒就继续走完了，我核对了运行步骤。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "轮胎打满放一刻钟就扁，水里一放能看见胎壁冒泡。",
+      "label": "damage",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "蒸锅按下去立刻跳闸，换插座重试也是一样。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "水槽滤网上有一块故意没打孔，正好插提手，拦渣很正常。",
+      "label": "other",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "咖啡机小挡板拿掉之后能放进去高杯，大杯小杯都做过一杯。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "三脚架最下面一节有一个留白，收拢时压住胶扣的地方，旋锁都拧得紧。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "不锈钢餐盒外盖一粒凹点用来找泄压阀，我实际压紧后没有跑气。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "有意做成磨毛的那面起着细细一层绒，挺舒服，问下哪面靠身。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "收纳包要是有手持的新版我补差价，旧版根本没从袋里拿出。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "边几的桌腿带一点外八，放上书也稳，想了解有没更高的。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "脚架上的灰色印是对位刻度，夹紧很稳，帮我查另一个型号。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "壳很漂亮，电饭锅煮饭模式没问题，保温一进入就断电，已经连试两顿。",
+      "label": "damage",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "折椅坐面有一点弧度是给坐姿做的，坐上左右都稳，能顺带发个说明吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "紧急页面一直说相机找不到卡，我换成相机支持的卡就读到了。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "不粘锅柄金属和锅身那两点连接松脱，一拉手柄就离开了锅。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "电脑风扇能转，扇叶现在还在擦护网上那条凸起，每圈一下。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "系统默认的州选错了，原订单地址是否能换？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这款碗的碗口缺了一小块，拿出来险些割到手。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "袋子是口留得较长，折两次后用内置扣就封严，米已经分装好了。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "窗纱贴边一整圈都短了一点，边上有地方塞磁条，安装好了能关密。",
+      "label": "other",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "想改价签金额，原付款还是走信用卡。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "睡袋脚底摸着有一条凸缝，翻出说明是外缝压边，洗后保温也好。",
+      "label": "other",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "儿童手表定位好着，屏幕左半边实际一直触不到，恢复设置以后还是。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "布包拉上了以后后半截齿自己分开，手机从口子滑出来。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "灯顶左右有两道切边是为了进支架，安装起来以后能正着照。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "购物篮收到沾了一点水，物品洗了用着正常，想改下次的默认收货点。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这把椅子的靠背孔旁边木料碎了，螺丝拧不住。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "外层膜没破，书到手内页却从书脊脱下来一叠。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "盒子四角各缺一个月牙，是撬盒盖的槽，东西已经全部试过。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "背面划了一条线用来裁切，原厂印色，不打算剪的话也能贴住。",
+      "label": "other",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "阅读灯现在全功率下依然一闪一闪，换过电源头和线也没变化。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这次下单的玻璃杯我买来装笔，预计后天能送吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "机身挺干净，右声道接上哪台设备都是静音。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我选的是礼盒吗，付款后只看到一个包装选项。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "耳麦播放声音清楚，录音里一直只有噪点，系统和两个设备都试过。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "车锁电量警告加满电已消失，重新刷开三次都顺，能配备用钥匙吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "装上上回没找到的电池后称又可以用了，给我说下满量程。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "雨靴后跟凹进去是给提环让位置的，穿出去没进水。",
+      "label": "other",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "瑜伽柱整个从中腰开了两段，刚从袋里拿出来。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "笔杆尾巴黑线对准中线后刚好锁紧，是我刚开始没看见的标记。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "锅柄我起先怕松，试过自带卡扣扣上提满锅水也稳，问小一号库存。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "试衣时侧缝从腋下劈到腰上，衣料现在裂开一掌长。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "足浴桶标线不是刻歪了，是为了让水沿斜侧倒，多试两次没洒。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刀柄那块凹面原来就是放拇指的，和样品一样可以正常切菜。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "新扫描仪的上盖没有碰痕，放哪份文件扫出来中间都缺一条。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "地毯颜色偏冷，和房间不搭，材质手感可接受。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "手机壳没加挂绳圈，这就是本订单的标准款吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "显示器刚收到以为内部没点亮，拔掉绝缘片之后亮起来了，一点问题没有。",
+      "label": "other",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "家里没有插线板暂时没用扫地机，想查下适配器电压。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "新买的电池仓盖合不上，因为锁舌断在盒内了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "镜头罩这次缺寄，下箱给加进去可以吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "扫地机上坡的塑料轮端断掉了，开机只会绕着断轮转圈。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "电动橡皮壳内有一节塑料齿轮落出来，开关会响但笔头不转。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "皮夹上的干纹是压花，掀开看内里很平整，能装多少张卡？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "压缩衣开箱时候一侧皱成团，挂一晚就展开了，没地方开线。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "新地址配送了错的小区，能把快递员号码给我吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "音响格栅那几个洞中间有一颗不透的是灯位，播放和灯都好。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "乐器箱侧边拉链完好，提起时底板却整个朝下掉了，箱和底座之间的线都断了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "葡萄剪上把手看着像短了点，照设计握着还挺舒服，我想给家里补一把。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "泡面碗外盒的虚线撕成开口就是能挂筷子，用着没事，要买第二只。",
+      "label": "other",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "礼品会分给三个人，能帮我买三张延保服务吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "窗帘杆一伸就收不回去，里面顶出来半根弹簧。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "麻烦给个处理办法，书桌底下横撑和腿脱焊了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "木托盘拿起来才看到背面一条裂口，已经通到托盘里面。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "鞋盒侧有一排打散的小圆点是识别颜色用，鞋面都完整。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "滑雪镜戴上挡不住风，镜片左端整个脱出镜框了。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "电热毯接头的缺口给卡钩留位置，插住之后升温正常。",
+      "label": "other",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "花盆在桌上轻轻一转分开了，底座和外壁之间有整圈断口。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "请帮我解绑已经转给朋友的旧电子表，外观完好。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "厂商答应额外给个钥匙环，我收货拍的清单上还没写。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "充电仓百分百，左耳机装进去一天还显示零，右边随放随充。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "相机盖边那根弹力绳专门防掉，我装上正常，另购长版怎么付？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "请问组装服务是按件还是按车？我买了一组鞋柜。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "接通后机顶闪两次就停，说明书说这是连网成功，帮我绑定另一部手机。",
+      "label": "other",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "别派人上门了，我要把订单收件号码改给家里人。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "没有装置盒，客服页面看着给我推荐了一个插板，型号对得上吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "上次差点把背板当成掉下来，后来装上原来是滑入式的，柜子好用。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "菜刀没拆封，这个月不做饭了，想把钱退回。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "发夹打开后两瓣彻底分了，里面找得到断掉的簧丝。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "两板合起来留圆孔是穿线的，桌面不晃，配一个走线夹多少钱？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "园艺钳连着手柄的那根铆钉裂了，钳头从包装里掉出来。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "微波炉门一合又弹开，卡钩被截掉一半。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "饮水机外观完整，接水键一松水仍不停，关电才止住。",
+      "label": "damage",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "小推车空着也往一边倒，前轴肉眼就能看出折弯了。",
+      "label": "damage",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "我的包拉链头碰在一起有声，两个孔就是给挂锁留的，都拉得顺。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "杯壁那些小点是烧制工艺，里面装热水也正常，我想换成白的。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "拉开纸盒才看见汤盘从中间成两瓣了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "蓝牙音箱到尾音时停一下是我开了自动关机，关闭后连续播没问题。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "商品都收齐了，积分什么时候到账？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "包的底角有颗螺栓多露一圈是脚钉做高，桌上站得平。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "包裹按备注到了物业，麻烦帮我补录一下签收时间。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "发货发成了橙色，订单上选的是柠檬黄。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "安装前试过，感应灯怎么靠近都不亮，手动模式却能点亮。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这袋豆买来担心封口漏气，料理时才拆开，里面一直是紧的。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "收货备注里的笑脸能去掉吗，我要正式的。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "录音棒绿色灯隔一会就亮一下，是定时采集已经设好，我回放有声音。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "风衣下摆两个缺口对称，是款式里的侧开衩，麻烦补开张票。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "琴罩戴着略松，是我把宽度量大了，请问可换号码吗。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "买的锅盖玻璃碎成放射状，抓着提钮能拎起中间一小圈。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "油壶倒油时盖子会抬起来一点，说明上写的自动翻盖，实际没有洒。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "鞋面这一排开口沿图案排，实际是透气的，我想换一个尺码。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "清洁巾规格我想从三十条换成五十条，价格给我算下。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "图纸到手是英文，件数是够的，给一份中文电子版。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "切菜板一个角低是沥水嘴，台面没漏，给我找带把手的型号。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "杯子杯口那一圈颜色比杯身深，和你们详情图一模一样，可以配个盖吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "杯盖上方那条活动缝是用来确认开关位置的，装了水倒过来不漏。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "冰箱开门底角会滴两下水，是我把里面化霜接水的小槽拉出来了，装回后不滴。",
+      "label": "other",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "客服问是否有商品问题，我这次只想确认换货邮费。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "洗完第一次发现保温杯底下有一线水，擦了又顺着接缝渗。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "这个收纳筐进门时还套着膜，去膜发现底网绷断了两根。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "去标版还能定制企业字样吗？现成样我确认很好。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "整把锁的漆一点没碰，钥匙正常转但里面锁舌怎么都伸不出来。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "拆到最后一包拼图，三块有图案的一层和纸板分离了。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "找购买记录，只记得买过一个折叠雨伞。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "没有外伤，但拿手机靠着才能连上这个路由器，放到一米外直接掉线，重置也没变。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "新买的洗衣液配的是按压头，我还想多带几个替用。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "活页夹扣是闭着的，金属中间的固定座从板上断脱。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "同一只插座，旧吹风机好用，这只上电只有热味没有风。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "喷雾瓶吸管故意留得偏长拐到边上，喷起来很均匀，能订补充装吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "配料里有没有乳制品？这袋还封在原袋。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "雨衣吊牌都还在，左肩那道线已经全脱开了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "这个奶瓶空着看不出，摇匀时奶液从下半截的细纹喷了出来。",
+      "label": "damage",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "剪刀旁边的齿是夹核桃用的，刀刃合上齐整，我想问是否能洗碗机洗。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "旅行枕充满后嘶嘶响，耳边的接缝在放气。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "发票公司全称少了括号，要重新开一张。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "新剪刀的中间连接件断开了，两片剪刃散着。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "客服刚给解释了，盒盖连着的是开封检查标签，瓶子功能都好。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "可不可以买单支马克笔，我不用一整筒。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "麦克风底下线槽露一块，正好绕出电源线，接电脑收声清楚。",
+      "label": "other",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "我刚拧开花洒，软管中间就往地上喷水。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "这次地址没问题，麻烦把订单号复制给我。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "铁盒图案上的一角像擦伤，我收到两盒图都印在同一个地方，里面完好。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "缝纫机脚踏用手摁到底也不跑，其余按钮能切模式。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "新买的儿童画板翻到背面，支架根部已经折了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": null
+    },
+    {
+      "text": "上下错开一点点是错落积木玩法，我按图搭好了，问还有哪个主题。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "榨汁杯装水试了没有十秒，螺纹上边已经往外滴水。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "收到时网球拍丝线已经断了三道，打不了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "台灯灯罩的接缝是透光线，跟门店样品一样，我想买替换灯泡。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "烧烤用的钢叉说好的今天出，怎么物流一直只显示下单？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "柜体运来没撞过似的，可右边抽屉轨道凝在中间哪头都推不动。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "快递纸管故意给挂画的轴穿出去一小截，画面取出来没压到。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "放杯子的柜门玻璃底部出现了贯穿的细缝，开关门两边会晃。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "套袋里的硬条是撑型用，先抽出去衣服就软下来了，洗衣机放多少水？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "刚把快递胶揭掉，表盘上面的显示少了一整列，重设也一样。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "猫砂盆现在托不住，底边那个卡耳已经崩掉。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "打印机刚才卡纸，清掉并放正纸后连打十页都出来了，我找一下驱动。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "花园灯白天能充进去，灯体也完整，入夜只有一侧发光，测试按钮也是同样一侧黑着。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "抽屉怎么加购分格板？现有六个轮子都转得顺。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "电脑支架放上去一边就沉下去，支撑挡块少了一截。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "送来的巧克力太甜啦，我想知道有没有无糖款。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "快递箱湿了些，隔水袋里纸和物件全都干爽，我要查配送站电话。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "罩杯侧的印子随着揉一揉就平了，昨天洗完也没再有。",
+      "label": "other",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "检测笔外面看不出异常，普通电压档有数字，连通档用同一截线却一直无读数。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "眼罩鼻梁处特意留的三角开口，戴的时候盖得住眼睛，也不勒。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "电吹风吹热风没有问题，冷风键按不动了，拆开附件袋底里滚出按键的半截卡脚。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "平台补贴怎么先到账又扣掉一笔，我重复付了吗。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "桌面上对纹的一道粗线是天然木色，这单问赠的养护油哪天送。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我这盒墨水瓶裂了个小角，同箱的垫纸已经染蓝。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "袋里的滤水壶没缺角，但内置的液晶完全亮不起来，换新电池也一样。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "湿度计数字一直卡在 99，取电重来、换房间还是这个数。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "看起来像车门内衬短一截，和安装图一致是给开启行程腾让，开合了几次没事。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "凉鞋左右外观看着一样，右脚穿上第一步鞋底就开合了。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "耳钉背面一件带卡口一件带短杆，本来就可以互扣上，想问是否有银色。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "耳机戴上听得挺清楚，线上的分叉本来就是这样，我来问延保价。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "还在路上的门锁听说默认内开，我家想要外开，问下能否改。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "纸巾从那个十字口抽，一开始怕割手，手摸确认边都收得圆。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "手持风扇停止转动是电已耗尽，充满又正常了，问你家有没有同色的。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "塑料壳上那几个浅槽看着不顺眼但型号照片也有，拿它称了几次都准。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "请处理这个小冰箱，外面没一点划痕，里面彻底不制冷。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "盘子内外两个釉色交界一圈，图上也是这个颜色，店里能自提吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "茶包小棉线在装箱时故意绕了个弯，展开能挂我杯耳上，比旧款方便。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "罩衣扣子在左边是这个系列的设计，开合正常，如何量胸围？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "比着说明做了三轮配对，键盘的回车依然没反应，别的键都好使。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "厨房秤放满半秒才显示数，我按店员说的等一下后读数正确，问最大称量。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这一只手表表扣合上也扣不住，扣舌实际剩半格。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "这台笔记本我把触摸板键锁定了，解锁后试了拖动点击都正常。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "帽檐不是整圆是侧分版，拿到我照镜子挺正常，问发货还能加一顶吗。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "烤箱内壁那几条压筋是正常的，上下火实测也可以，想要菜谱。",
+      "label": "other",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "换下的胎压表没问题，新买这个指针卡在四格，空载也一样。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "台钟曾被小孩调乱了，目前与手机走时一致，要一份闹铃说明。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "篮球刚拆膜，气嘴旁边的皮鼓成了一个包，摸得到里面空了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "快递发件状态显示异常，但我打给站里说今天会放回驿站。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "吸尘器加电指示正常，手持模式也吸得动，接长杆后确认刷头的塑料轴崩断了。",
+      "label": "damage",
+      "hint": null,
+      "prior": "damage"
+    },
+    {
+      "text": "收到的两枚镜片有一枚中心豁开一块。",
+      "label": "damage",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "热水瓶按压费劲的情况已经好了，是包装泡棉没取净，想问怎么除水垢。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我要报销这单菜板和磨刀器，能各开一张吗？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "陶杯底那块无釉防滑，刷洗后安稳放着，想要四只同款。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "保温壶口有两块高低不同的小台阶，正好分别停在开口和关口上。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "镜子边沿感觉斜，和商品图的倒角一样，照起来脸是正常的。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我分开领了两个套餐券，请问可在一笔订单一起用吗。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "附送的相框没有清漆，买的就是本色胚，下次打算刷漆。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "针织毯上有个洞，往两侧拉能看到几针已经散了。",
+      "label": "damage",
+      "hint": "damage",
+      "prior": "damage"
+    },
+    {
+      "text": "发件前能换成幼儿码吗，孩子的脚比我估得小。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "炉子一圈火只到半圆是开着省气的半环功能，调成全火正常燃烧。",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    },
+    {
+      "text": "我买的钢琴罩料子正常，页面上写包安装，师傅怎么没有联系？",
+      "label": "other",
+      "hint": null,
+      "prior": null
+    }
+  ]
+}

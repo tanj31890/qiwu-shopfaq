@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "sony-ilce6400-help-specifications": {
+      "issuer": "manufacturer",
+      "publication": "manual",
+      "publisher_id": "sony",
+      "publisher_host": "helpguide.sony.net",
+      "source_url": "https://helpguide.sony.net/ilc/1810/v1/en/contents/TP0002280326.html",
+      "source_sha256": "07ef97ec342273b5c0cf12cb9ebe7f67ae4762be371e99d00abb352fd2639884",
+      "archive": "raw/sony-ilce-6400-help.html",
+      "byte_count": 75657,
+      "facts": [
+        {
+          "ref": "PUBLIC/sony-ilce-6400-effective_sensor_pixels",
+          "product_id": "sony-ilce-6400",
+          "source_section": "Specifications / Image sensor / Effective pixel number of camera"
+        },
+        {
+          "ref": "PUBLIC/sony-ilce-6400-total_sensor_pixels",
+          "product_id": "sony-ilce-6400",
+          "source_section": "Specifications / Image sensor / Total pixel number of camera"
+        }
+      ]
+    },
+    "steelcase-seating-april-2022": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "steelcase",
+      "publisher_host": "www.steelcase.com",
+      "source_url": "https://www.steelcase.com/content/uploads/2022/06/seating.pdf",
+      "source_sha256": "05b23a247eb7e4eabe287e48aae92ad116a7167bd8d60f8a623f66fcb35eb210",
+      "year": "2022",
+      "month": "4",
+      "archive": "raw/steelcase-seating-2022-04.pdf",
+      "byte_count": 48372156,
+      "facts": [
+        {
+          "ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022",
+          "product_id": "steelcase-series1-chair",
+          "source_section": "p.113 / Dimensions / Series 1 / Chair—Arms (row title on p.112) / Width Between Adjustable Arms"
+        },
+        {
+          "ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022",
+          "product_id": "steelcase-series1-chair",
+          "source_section": "p.113 / Dimensions / Series 1 / Chair—Arms (row title on p.112) / Arm Height from Seat"
+        },
+        {
+          "ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022",
+          "product_id": "steelcase-series1-chair",
+          "source_section": "p.112 / Dimensions / Series 1 / front view / Width between Arms"
+        }
+      ]
+    },
+    "steelcase-seating-october-2026": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "steelcase",
+      "publisher_host": "www.steelcase.com",
+      "source_url": "https://www.steelcase.com/content/uploads/2026/11/seating-spec-guide.pdf",
+      "source_sha256": "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca",
+      "year": "2026",
+      "month": "10",
+      "archive": "raw/steelcase-seating-2026-10.pdf",
+      "byte_count": 41726668,
+      "facts": [
+        {
+          "ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026",
+          "product_id": "steelcase-series1-chair",
+          "source_section": "p.195 / Dimensions / Series 1 / Chair—Arms (row title on p.194) / Width Between Adjustable Arms"
+        },
+        {
+          "ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026",
+          "product_id": "steelcase-series1-chair",
+          "source_section": "p.195 / Dimensions / Series 1 / Chair—Arms (row title on p.194) / Arm Height from Seat"
+        },
+        {
+          "ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026",
+          "product_id": "steelcase-series1-chair",
+          "source_section": "p.195 / Dimensions / Series 1 / Chair—Arms (row title on p.194) / Arm to Floor"
+        },
+        {
+          "ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026",
+          "product_id": "steelcase-series1-stool",
+          "source_section": "p.195 / Dimensions / Series 1 / Stool—Arms (row title on p.194) / Arm to Floor"
+        }
+      ]
+    },
+    "steelcase-series1-asia-pacific": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "steelcase",
+      "publisher_host": "www.steelcase.com",
+      "source_url": "https://www.steelcase.com/asia-en/products/office-chairs/steelcase-series-1/",
+      "source_sha256": "b43488e0055e5820e61891d21e9a4372ebd2cc382bcdd90ac26001b44856a461",
+      "region": "apac",
+      "archive": "raw/steelcase-series1-ap.html",
+      "byte_count": 223246,
+      "facts": [
+        {
+          "ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac",
+          "product_id": "steelcase-series1-chair",
+          "source_section": "Specifications / Dimensions / Chair / Width Between Arms / including pivot"
+        },
+        {
+          "ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac",
+          "product_id": "steelcase-series1-chair",
+          "source_section": "Specifications / Dimensions / Chair / Width Between Arms / unparenthesized range"
+        }
+      ]
+    },
+    "cisco-business-150ax-data-sheet": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "cisco",
+      "publisher_host": "www.cisco.com",
+      "source_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/business-100-series-access-points/business-access-point-ds.pdf",
+      "source_sha256": "2bcb1d50d8fef47c1afd7a2c92a3bf8f3e11621997247fe303cc947d95d78357",
+      "archive": "raw/cisco-cbw150ax.pdf",
+      "byte_count": 629887,
+      "facts": [
+        {
+          "ref": "PUBLIC/cisco-cbw150ax-humidity_operating",
+          "product_id": "cisco-cbw150ax",
+          "source_section": "p.8 / Specifications / Environmental / Operating / Humidity"
+        },
+        {
+          "ref": "PUBLIC/cisco-cbw150ax-temperature_operating",
+          "product_id": "cisco-cbw150ax",
+          "source_section": "p.8 / Specifications / Environmental / Operating / Temperature"
+        },
+        {
+          "ref": "PUBLIC/cisco-cbw150ax-altitude_operating",
+          "product_id": "cisco-cbw150ax",
+          "source_section": "p.8 / Specifications / Environmental / Operating / Maximum altitude"
+        },
+        {
+          "ref": "PUBLIC/cisco-cbw150ax-humidity_storage_transport",
+          "product_id": "cisco-cbw150ax",
+          "source_section": "p.8 / Specifications / Environmental / Nonoperating (storage and transportation) / Humidity"
+        },
+        {
+          "ref": "PUBLIC/cisco-cbw150ax-temperature_storage_transport",
+          "product_id": "cisco-cbw150ax",
+          "source_section": "p.8 / Specifications / Environmental / Nonoperating (storage and transportation) / Temperature"
+        },
+        {
+          "ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport",
+          "product_id": "cisco-cbw150ax",
+          "source_section": "p.8 / Specifications / Environmental / Nonoperating (storage and transportation) / Maximum altitude"
+        },
+        {
+          "ref": "PUBLIC/cisco-cbw150ax-bare_access_point_mass",
+          "product_id": "cisco-cbw150ax",
+          "source_section": "p.8 / Specifications / Weight"
+        },
+        {
+          "ref": "PUBLIC/cisco-cbw150ax-bare_access_point_dimensions",
+          "product_id": "cisco-cbw150ax",
+          "source_section": "p.8 / Specifications / Dimensions (W x L x H)"
+        }
+      ]
+    }
+  }
+}

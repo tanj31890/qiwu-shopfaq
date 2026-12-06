@@ -1,0 +1,246 @@
+{
+  "additional_sha256": "47adcef4f9ca0558f656aff2208cede7ccce10e79981e4cf1a809ba9c9904259",
+  "base_sha256": "90005a9b4a45d139e905d55cc0ef524b8eb7d7bb0202cd070b84674b199824a7",
+  "combined_sha256": "6aba72aefa976c77d08519a2375488d555f73363011e64973ae57ef46ad25b88",
+  "deferred": {
+    "ordering-versus-overview": "系列概述 3 英寸具有独立系列和章节范围，不能绑定 435A00 订购资料或默认座深。",
+    "tilt-settings-versus-angles": "北美尺寸页为系列尺寸，未作为精确订购款号或亚太手册档位导入。",
+    "travel-versus-posture-clearance": "亚太手册给的是特定坐姿建议。需单独处理人体测量对象、建议与机械行程。"
+  },
+  "documents": {
+    "ergotron-lx-contract-2020-12-15": {
+      "date_basis": "12.15.2020 printed in single-arm specification footer; no regional inference from address.",
+      "file_size": 3822813,
+      "issuer": "Ergotron",
+      "kind": "datasheet",
+      "market": null,
+      "pdf_sha256": "af28388406c55e72ba90d9142f04b183426e43559e403a924a36812310416658",
+      "published": "2020-12-15",
+      "review_rechecked_pages": [
+        2
+      ],
+      "revision": null,
+      "source_group": "ergotron-contract",
+      "title": "LX Desk Monitor Arm • Ergotron Contract",
+      "url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf",
+      "visually_verified_pages": [
+        2
+      ]
+    },
+    "steelcase-seating-2026-10": {
+      "date_basis": "October 2026 in footer; November upload path is not the edition date.",
+      "file_size": 41726668,
+      "issuer": "Steelcase",
+      "kind": "catalogue",
+      "market": "north_america",
+      "pdf_sha256": "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca",
+      "published": "2026-10",
+      "review_rechecked_pages": [
+        188,
+        189,
+        194,
+        198,
+        199
+      ],
+      "revision": null,
+      "source_group": "steelcase-na",
+      "title": "Seating Specification Guide • Steel Seating",
+      "url": "https://www.steelcase.com/content/uploads/2026/11/seating-spec-guide.pdf",
+      "visually_verified_pages": [
+        188,
+        198,
+        199
+      ]
+    },
+    "steelcase-series1-apac-2017-05-rev-b": {
+      "date_basis": "Rev. B and 5/17 printed on PDF page 1; document number identifies the publication.",
+      "document_number": "1068390003",
+      "file_size": 2447851,
+      "issuer": "Steelcase",
+      "kind": "manual",
+      "linked_from": "https://www.steelcase.com/asia-en/assembly-instructions/",
+      "market": "asia_pacific",
+      "pdf_sha256": "e52d2e311a2012ac6661e581768d2126c0674745fe0b700be45e3b303d4b20a6",
+      "published": "2017-05",
+      "review_rechecked_pages": [
+        1,
+        2
+      ],
+      "revision": "B",
+      "source_group": "steelcase-apac",
+      "title": "Steelcase Series 1 User Guide",
+      "url": "https://www.steelcase.com/content/uploads/sites/15/2020/02/steelcase-series-1-user-guide-r11-ap.pdf",
+      "visually_verified_pages": [
+        1
+      ]
+    }
+  },
+  "public_review_sha256": "927885e2dd3e6c1ca4a1e52709c55b844bc633568637a16daead3c4b82e59b06",
+  "rows": {
+    "v61-ergotron-45-241-224-grommet_mount_in_box": {
+      "anchor": {
+        "page": 2,
+        "section": "LX Desk Monitor Arm • Includes"
+      },
+      "conditions": [
+        "Ergotron 2020-12-15 资料中货号 45-241-224 的原厂包装清单"
+      ],
+      "document": "ergotron-lx-contract-2020-12-15",
+      "linked_article_or_style": "45-241-224",
+      "public_review_unit": "two-regular-package-skus",
+      "selection": null,
+      "source_article_or_style": "45-241-224",
+      "source_value_as_reviewed": "清单含穿孔固定件",
+      "stored_value": "随箱附穿孔固定件",
+      "supporting_anchors": [],
+      "unit": ""
+    },
+    "v61-ergotron-45-295-026-vesa_plate_hole_patterns": {
+      "anchor": {
+        "page": 2,
+        "section": "LX Desk Monitor Arm, Tall Pole • VESA"
+      },
+      "conditions": [
+        "Ergotron 2020-12-15 资料中货号 45-295-026 的原厂挂板"
+      ],
+      "document": "ergotron-lx-contract-2020-12-15",
+      "linked_article_or_style": "45-295-026",
+      "public_review_unit": "two-vesa-skus",
+      "selection": null,
+      "source_article_or_style": "45-295-026",
+      "source_value_as_reviewed": "75 × 75 或 100 × 100",
+      "stored_value": "75 × 75 或 100 × 100",
+      "supporting_anchors": [],
+      "unit": "毫米"
+    },
+    "v61-ergotron-45-537-216-grommet_mount_in_box": {
+      "anchor": {
+        "page": 2,
+        "section": "LX Desk Monitor Arm, Tall Pole • Includes"
+      },
+      "conditions": [
+        "Ergotron 2020-12-15 资料中货号 45-537-216 的原厂包装清单"
+      ],
+      "document": "ergotron-lx-contract-2020-12-15",
+      "linked_article_or_style": "45-537-216",
+      "public_review_unit": "two-tall-package-skus",
+      "selection": null,
+      "source_article_or_style": "45-537-216",
+      "source_value_as_reviewed": "清单未列穿孔固定件",
+      "stored_value": "原箱清单未列穿孔固定件",
+      "supporting_anchors": [],
+      "unit": ""
+    },
+    "v61-steelcase-435a00-seat_height_from_floor-short": {
+      "anchor": {
+        "page": 194,
+        "section": "Dimensions • Chair • Seat Height from Floor"
+      },
+      "conditions": [
+        "435A00 在北美下单时选用原厂短行程气压升降配置。"
+      ],
+      "document": "steelcase-seating-2026-10",
+      "linked_article_or_style": "435A00",
+      "public_review_unit": "standard-versus-short-cylinder",
+      "selection": {
+        "axis": "chair-pneumatic-cylinder",
+        "default": false,
+        "terms": [
+          "短行程气杆",
+          "短气杆",
+          "短行程气压升降",
+          "短行程气压调节",
+          "短气压杆",
+          "short range pneumatic"
+        ],
+        "value": "short"
+      },
+      "source_article_or_style": null,
+      "source_value_as_reviewed": "14⅛–17⅛",
+      "stored_value": "14.125–17.125",
+      "supporting_anchors": [
+        {
+          "page": 189,
+          "section": "Seat Adjustments • Seat height"
+        },
+        {
+          "page": 198,
+          "section": "Options • Seat Height"
+        },
+        {
+          "page": 199,
+          "section": "Specification Information • Style Number"
+        }
+      ],
+      "unit": "英寸"
+    },
+    "v61-steelcase-435a00-seat_height_from_floor-tall": {
+      "anchor": {
+        "page": 194,
+        "section": "Dimensions • Chair • Seat Height from Floor"
+      },
+      "conditions": [
+        "435A00 在北美下单时选用原厂高位气压升降配置。"
+      ],
+      "document": "steelcase-seating-2026-10",
+      "linked_article_or_style": "435A00",
+      "public_review_unit": "standard-versus-tall-cylinder",
+      "selection": {
+        "axis": "chair-pneumatic-cylinder",
+        "default": false,
+        "terms": [
+          "高位气杆",
+          "加高气杆",
+          "高位气压升降",
+          "高位气压调节",
+          "高位气压杆",
+          "tall pneumatic"
+        ],
+        "value": "tall"
+      },
+      "source_article_or_style": null,
+      "source_value_as_reviewed": "17¼–22¼",
+      "stored_value": "17.25–22.25",
+      "supporting_anchors": [
+        {
+          "page": 189,
+          "section": "Seat Adjustments • Seat height"
+        },
+        {
+          "page": 198,
+          "section": "Options • Seat Height"
+        },
+        {
+          "page": 199,
+          "section": "Specification Information • Style Number"
+        }
+      ],
+      "unit": "英寸"
+    },
+    "v61-steelcase-435a00-seat_upholstery": {
+      "anchor": {
+        "page": 198,
+        "section": "Standard Includes • Seat upholstery"
+      },
+      "conditions": [
+        "435A00 下单规格表所列标配座面覆面"
+      ],
+      "document": "steelcase-seating-2026-10",
+      "linked_article_or_style": "435A00",
+      "public_review_unit": "back-cover-versus-seat-cover",
+      "selection": null,
+      "source_article_or_style": "435A00",
+      "source_value_as_reviewed": "第 1 级价格组的布料",
+      "stored_value": "第 1 级价格组的布料",
+      "supporting_anchors": [
+        {
+          "page": 199,
+          "section": "Specification Information • Style Number"
+        }
+      ],
+      "unit": ""
+    }
+  },
+  "schema_version": 1,
+  "source_manifest_sha256": "ae337b9511d36f3a8a7246543f0a265d176efad50e1e06f1b1530a10b528fa31"
+}

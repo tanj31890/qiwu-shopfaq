@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.key
+*.sqlite3*
+/商城系统/local-run/
+/runs/
+/商城系统/models/*/model.safetensors
+*.partial

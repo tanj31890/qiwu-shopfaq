@@ -1,0 +1,8 @@
+{
+  "buttons": 800,
+  "freeze_sha256": "ee34d3256b593b181a7dab0303d52e54e64d32b9a8110ffa1b83aa05f9dd6e66",
+  "labels_read_for_prediction": false,
+  "panel_binding_sha256": "bb952a19174ea465aa5f72cc7ca99ba3d7ba8585d82a365e487a58d3dbee4c9b",
+  "predictions_sha256": "ec0966473574bd2a9a4dae7e60c064169271e94787f1114e1ed586135e4f37e5",
+  "rows": 400
+}

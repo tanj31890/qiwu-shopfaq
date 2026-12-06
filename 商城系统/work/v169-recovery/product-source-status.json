@@ -1,0 +1,23 @@
+{
+  "https://www.kleankanteen.com/products/20oz-tkwide-insulated-water-bottle-twist-cap-straw-heart-lake-graphic": {
+    "status": "retired",
+    "sku_ids": [
+      "RETAIL-kleankanteen-54303866159476"
+    ],
+    "replacement_url": null
+  },
+  "https://www.kleankanteen.com/products/18oz-classic-with-loop-cap": {
+    "status": "retired",
+    "sku_ids": [
+      "RETAIL-kleankanteen-54611525239156"
+    ],
+    "replacement_url": null
+  },
+  "https://www.kleankanteen.com/products/insulated-water-bottle-20oz-tkwide-with-twist-cap-straw-fall-flowers": {
+    "status": "retired",
+    "sku_ids": [
+      "RETAIL-kleankanteen-56161702969716"
+    ],
+    "replacement_url": null
+  }
+}

@@ -1,0 +1,42 @@
+# product records store exact singleton fields from the shipped /api/store/catalogue snapshot
+# product	{"brand":"Paddywax","category":"香薰蜡烛","edition":"标准款","fields":{"品牌":{"unit":"code","value":"Paddywax"},"品牌货号":{"unit":"code","value":"PK0607Z"},"容器":{"unit":"code","value":"金属罐"},"标示重量":{"unit":"code","value":"6 盎司"}},"name":"Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）","product":"RETAIL-paddywax-7361419837613","sku":"RETAIL-paddywax-42236313338029","source_url":"https://paddywax.com/products/parks-6oz-candle-pacific-moss-mist"}
+# product	{"brand":"eeBoo","category":"拼图","edition":"标准款","fields":{"品牌":{"unit":"code","value":"eeBoo"},"品牌货号":{"unit":"code","value":"PZT843"},"拼成尺寸":{"unit":"code","value":"23 × 23 英寸"},"插画作者":{"unit":"code","value":"Uta Krogmann"},"片数":{"unit":"code","value":"1000 片"}},"name":"圣诞飞行 1000 片拼图","product":"RETAIL-eeboo-8882093064390","sku":"RETAIL-eeboo-45853852205254","source_url":"https://eeboo.com/products/christmas-flight-1000-piece-jigsaw-puzzle"}
+# product	{"brand":"Keychron","category":"电脑外设","edition":"ISO-DE / Black / Keychron Super Red","fields":{"品牌":{"unit":"code","value":"Keychron"},"品牌货号":{"unit":"code","value":"V5W-D1-DE"},"轴体安装":{"unit":"code","value":"支持热插拔"},"轴体选项":{"unit":"code","value":"Keychron Super Red"},"键位版本":{"unit":"code","value":"ISO-DE"},"键盘布局":{"unit":"code","value":"96%"},"颜色":{"unit":"code","value":"Black"}},"name":"V5 8K QMK 有线机械键盘（ISO 布局）","product":"RETAIL-keychron-9679400239193","sku":"RETAIL-keychron-47719961133145","source_url":"https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard-iso-layout"}
+# product	{"brand":"Klean Kanteen","category":"随行杯壶","edition":"标准款","fields":{"不锈钢再生料比例":{"unit":"code","value":"90% 消费后再生料"},"品牌":{"unit":"code","value":"Klean Kanteen"},"品牌货号":{"unit":"code","value":"1011834"},"容量":{"unit":"code","value":"20 液量盎司"},"杯壶结构":{"unit":"code","value":"双层真空隔热"},"盖型":{"unit":"code","value":"旋转吸管盖"}},"name":"TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）","product":"RETAIL-kleankanteen-15017930424692","sku":"RETAIL-kleankanteen-54303866159476","source_url":"https://www.kleankanteen.com/products/20oz-tkwide-insulated-water-bottle-twist-cap-straw-heart-lake-graphic"}
+# product	{"brand":"Blackwing","category":"书写文具","edition":"标准款","fields":{"内页页数":{"unit":"code","value":"48 页"},"品牌":{"unit":"code","value":"Blackwing"},"品牌货号":{"unit":"code","value":"108129"},"纸张定量":{"unit":"code","value":"100 克/平方米"}},"name":"Volume 5 迷彩点阵便签本三册组","product":"RETAIL-blackwing-15449383076212","sku":"RETAIL-blackwing-56736541573492","source_url":"https://blackwing602.com/products/blackwing-volume-5-camo-memo-book-set-of-3"}
+# product	{"brand":"gorjana","category":"戒指","edition":"18K 镀金 / 椭圆形 / 5","fields":{"品牌":{"unit":"code","value":"gorjana"},"品牌货号":{"unit":"code","value":"2611-3005-02-G"},"尺寸":{"unit":"code","value":"5"},"金属材质":{"unit":"code","value":"18K 镀金"},"镶石":{"unit":"code","value":"立方氧化锆"},"镶石形状":{"unit":"code","value":"椭圆形"}},"name":"Lennox 满圈锆石戒指","product":"RETAIL-gorjana-15466151903363","sku":"RETAIL-gorjana-67988771045507","source_url":"https://www.gorjana.com/products/lennox-eternity-ring"}
+# product	{"brand":"UGREEN","category":"移动电源","edition":"标准款","fields":{"品牌":{"unit":"code","value":"UGREEN"},"品牌货号":{"unit":"code","value":"usa-16884"},"标示功率":{"unit":"code","value":"25 W"},"标示容量":{"unit":"code","value":"10000 mAh"}},"name":"MagFlow Air 10000 mAh 磁吸移动电源","product":"RETAIL-ugreen-10393387565275","sku":"RETAIL-ugreen-51032339316955","source_url":"https://www.ugreen.com/products/usa-16884"}
+# product	{"brand":"ALPAKA","category":"双肩背包","edition":"Black / Axoflux 400D Ripstop Nylon","fields":{"品牌":{"unit":"code","value":"ALPAKA"},"品牌货号":{"unit":"code","value":"AA010620124"},"容量":{"unit":"code","value":"24 升"},"电脑舱":{"unit":"code","value":"16 英寸"},"面料":{"unit":"code","value":"Axoflux 400D Ripstop Nylon"},"颜色":{"unit":"code","value":"Black"},"高 × 宽 × 深":{"unit":"code","value":"49 × 28 × 18 厘米"}},"name":"Metro Backpack Pro V2 24 升通勤背包","product":"RETAIL-alpaka-10391279567010","sku":"RETAIL-alpaka-50867555467426","source_url":"https://alpakagear.com/products/metro-backpack-pro"}
+# product	{"brand":"Fly By Jing","category":"食品","edition":"6-Pack","fields":{"品牌":{"unit":"code","value":"Fly By Jing"},"品牌货号":{"unit":"code","value":"RETAILS_NOODLES_SCC"},"官网烹调时间":{"unit":"code","value":"6 分钟"},"尺寸":{"unit":"code","value":"6-Pack"},"面条工艺":{"unit":"code","value":"日晒、非油炸"}},"name":"四川香脆辣油刀削面","product":"RETAIL-flybyjing-7562656612410","sku":"RETAIL-flybyjing-41490177622074","source_url":"https://flybyjing.com/products/original-chili-crisp-noodles"}
+# product	{"brand":"Tuft & Paw","category":"猫用餐具","edition":"Mint","fields":{"品牌":{"unit":"code","value":"Tuft & Paw"},"品牌货号":{"unit":"code","value":"ME-DSB-O-GE"},"护理":{"unit":"code","value":"陶瓷碗可用洗碗机"},"支架":{"unit":"code","value":"金属"},"碗体":{"unit":"code","value":"陶瓷"},"颜色":{"unit":"code","value":"Mint"}},"name":"Dock 陶瓷猫碗与增高架","product":"RETAIL-tuftandpaw-6554449379401","sku":"RETAIL-tuftandpaw-39272448229449","source_url":"https://www.tuftandpaw.com/products/dock-bowl-and-stand"}
+# group	product	sku	question	field	required tokens
+paraphrase	RETAIL-paddywax-7361419837613	RETAIL-paddywax-42236313338029	这罐蜡烛罐身是铁皮一类的还是玻璃的？	容器	金属罐
+paraphrase	RETAIL-paddywax-7361419837613	RETAIL-paddywax-42236313338029	挑同等大小的蜡烛，外面写了多少盎司？	标示重量	6 盎司
+unsupported	RETAIL-paddywax-7361419837613	RETAIL-paddywax-42236313338029	只点一根烛芯，厂商估计这罐总共可以烧多久？	-	
+paraphrase	RETAIL-eeboo-8882093064390	RETAIL-eeboo-45853852205254	准备把每一块先按边角分开，这套拆散的纸块一共有几块？	片数	1000 片
+paraphrase	RETAIL-eeboo-8882093064390	RETAIL-eeboo-45853852205254	拼好想做相框，完整画面横竖各占多大？	拼成尺寸	23 × 23 英寸
+unsupported	RETAIL-eeboo-8882093064390	RETAIL-eeboo-45853852205254	单块纸板大约多厚？我想选能压住它的相框。	-	
+paraphrase	RETAIL-keychron-9679400239193	RETAIL-keychron-47719961133145	我挑紧凑配置，想知道这把在全配列里算百分之多少的？	键盘布局	96%
+paraphrase	RETAIL-keychron-9679400239193	RETAIL-keychron-47719961133145	以后要试别的手感，可不可以不用焊锡就把开关弄下来换？	轴体安装	支持热插拔
+unsupported	RETAIL-keychron-9679400239193	RETAIL-keychron-47719961133145	随盒那条接电脑的线伸直以后有多少厘米？	-	
+paraphrase	RETAIL-kleankanteen-15017930424692	RETAIL-kleankanteen-54303866159476	打算用它装水放车上，一整杯可装多少液体？	容量	20 液量盎司
+paraphrase	RETAIL-kleankanteen-15017930424692	RETAIL-kleankanteen-54303866159476	喝水时上面那一件是怎么开的，有吸管吗？	盖型	旋转吸管盖
+unsupported	RETAIL-kleankanteen-15017930424692	RETAIL-kleankanteen-54303866159476	从桌上立着量到底座以上最高的地方有多高？	-	
+paraphrase	RETAIL-blackwing-15449383076212	RETAIL-blackwing-56736541573492	这一本翻开，写东西的那叠纸一共算多少页？	内页页数	48 页
+paraphrase	RETAIL-blackwing-15449383076212	RETAIL-blackwing-56736541573492	想比较纸薄不薄，换算成一平方米是几克的纸？	纸张定量	100 克/平方米
+unsupported	RETAIL-blackwing-15449383076212	RETAIL-blackwing-56736541573492	我想做书衣，封皮从左边到右边是多少厘米？	-	
+paraphrase	RETAIL-gorjana-15466151903363	RETAIL-gorjana-67988771045507	圈上外面那层金具体是什么处理？是镀层吗？	金属材质	18K 镀金
+paraphrase	RETAIL-gorjana-15466151903363	RETAIL-gorjana-67988771045507	圈上亮晶晶镶进去的那种石头是用什么做的？	镶石	立方氧化锆
+unsupported	RETAIL-gorjana-15466151903363	RETAIL-gorjana-67988771045507	戴在手上靠皮肤那一条戒圈有几毫米宽？	-	
+paraphrase	RETAIL-ugreen-10393387565275	RETAIL-ugreen-51032339316955	出门之前比一下设备自带的电量，这款有多少毫安时？	标示容量	10000 mAh
+paraphrase	RETAIL-ugreen-10393387565275	RETAIL-ugreen-51032339316955	只看品牌给这个充电宝标的瓦数，能查到多少？	标示功率	25 W
+unsupported	RETAIL-ugreen-10393387565275	RETAIL-ugreen-51032339316955	拿墙插给充电宝自己补电，品牌写的输入瓦数上限是多少？	-	
+paraphrase	RETAIL-alpaka-10391279567010	RETAIL-alpaka-50867555467426	笔记本打算放进专门那一格，最大适配到几寸？	电脑舱	16 英寸
+paraphrase	RETAIL-alpaka-10391279567010	RETAIL-alpaka-50867555467426	下单选的这款织物是哪一种？我想核对外面那种布的名称。	面料	Axoflux 400D Ripstop Nylon
+unsupported	RETAIL-alpaka-10391279567010	RETAIL-alpaka-50867555467426	放笔记本那一格，从外口到内底的净深是多少厘米？	-	
+paraphrase	RETAIL-flybyjing-7562656612410	RETAIL-flybyjing-41490177622074	包装上这个面是晒干的，还是为了方便快煮先用油炸的？	面条工艺	日晒|非油炸
+paraphrase	RETAIL-flybyjing-7562656612410	RETAIL-flybyjing-41490177622074	开水里把面下了以后，品牌说要煮多久？	官网烹调时间	6 分钟
+unsupported	RETAIL-flybyjing-7562656612410	RETAIL-flybyjing-41490177622074	假设淋上整包酱，营养资料一份标了多少毫克的钠？	-	
+paraphrase	RETAIL-tuftandpaw-6554449379401	RETAIL-tuftandpaw-39272448229449	把猫碗抬离地面的那个底架是用什么做的？	支架	金属
+paraphrase	RETAIL-tuftandpaw-6554449379401	RETAIL-tuftandpaw-39272448229449	内碗拿下来能直接丢进洗碗机吗？	护理	陶瓷碗可用洗碗机
+unsupported	RETAIL-tuftandpaw-6554449379401	RETAIL-tuftandpaw-39272448229449	这个吃饭套装的碗与底座加起来称出来多重？	-	

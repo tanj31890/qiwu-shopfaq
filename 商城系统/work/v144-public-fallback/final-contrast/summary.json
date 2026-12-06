@@ -1,0 +1,439 @@
+[
+  {
+    "host": "v144-state-http",
+    "route": "/api/chat",
+    "key": "wrong_card",
+    "status": 200,
+    "refs": [
+      {
+        "id": "SKU001",
+        "version": "catalog"
+      }
+    ],
+    "parts": [
+      {
+        "topic": "specs",
+        "action": "answer",
+        "text": "轻舟65W充电器。接口 USB-C。价格 ¥129.00。65W输出、折叠插脚",
+        "facts": {
+          "price_cents": 12900,
+          "connector": "USB-C",
+          "features": [
+            "65W输出",
+            "折叠插脚"
+          ]
+        },
+        "missing": []
+      }
+    ]
+  },
+  {
+    "host": "v144-state-http",
+    "route": "/api/chat",
+    "key": "merchant",
+    "status": 200,
+    "refs": [
+      {
+        "id": "SKU001",
+        "version": "catalog"
+      }
+    ],
+    "parts": [
+      {
+        "topic": "compatibility",
+        "action": "answer",
+        "text": "轻舟65W充电器 的接口为 USB-C。如果要核对设备，请告诉我设备接口。",
+        "facts": {
+          "price_cents": 12900,
+          "connector": "USB-C",
+          "features": [
+            "65W输出",
+            "折叠插脚"
+          ],
+          "compatibility_scope": "connector_only"
+        },
+        "missing": []
+      }
+    ]
+  },
+  {
+    "host": "v144-state-http",
+    "route": "/api/chat",
+    "key": "manufacturer",
+    "status": 200,
+    "refs": [
+      {
+        "id": "PUBLIC/osprey-daylite-plus-20l-volume",
+        "version": "public-spec-f391ae38d14f12c1"
+      }
+    ],
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "Osprey Daylite Plus 20L 的Volume为 20 L。 依据原厂资料第 39 页。",
+        "facts": {
+          "public_product_id": "osprey-daylite-plus-20l",
+          "public_fields": {
+            "pack_volume": {
+              "value": "20",
+              "unit": "L"
+            }
+          },
+          "pdf_specification": {
+            "page": 39,
+            "heading": "Daylite Plus (20L)",
+            "key": "pack_volume"
+          }
+        },
+        "missing": []
+      }
+    ]
+  },
+  {
+    "host": "v144-state-http",
+    "route": "/api/chat",
+    "key": "other_scope",
+    "status": 200,
+    "refs": [],
+    "parts": [
+      {
+        "topic": "order",
+        "action": "clarify",
+        "text": "请先在店铺用已授权的顾客会话选择本人订单和对应商品，再核对订单行及装箱或收货记录。",
+        "missing": [
+          "authorization",
+          "order_id",
+          "order_line"
+        ],
+        "facts": {}
+      }
+    ]
+  },
+  {
+    "host": "v144-state-http",
+    "route": "/api/commerce/knowledge",
+    "key": "wrong_card",
+    "status": 200,
+    "refs": [],
+    "parts": [
+      {
+        "topic": "order",
+        "action": "uncovered",
+        "text": "仅凭型号无法确认当前实物里有哪些物品。请查看包装并逐项清点，或提供能看清物品的开箱照片。",
+        "facts": {},
+        "missing": []
+      },
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "missing": [
+          "product_id"
+        ]
+      }
+    ]
+  },
+  {
+    "host": "v144-state-http",
+    "route": "/api/commerce/knowledge",
+    "key": "merchant",
+    "status": 200,
+    "refs": [],
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "missing": [
+          "product_id"
+        ]
+      }
+    ]
+  },
+  {
+    "host": "v144-state-http",
+    "route": "/api/commerce/knowledge",
+    "key": "manufacturer",
+    "status": 200,
+    "refs": [
+      {
+        "id": "PUBLIC/osprey-daylite-plus-20l-volume",
+        "version": "public-spec-f391ae38d14f12c1"
+      }
+    ],
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "Osprey Daylite Plus 20L 的Volume为 20 L。 依据原厂资料第 39 页。",
+        "facts": {
+          "public_product_id": "osprey-daylite-plus-20l",
+          "public_fields": {
+            "pack_volume": {
+              "value": "20",
+              "unit": "L"
+            }
+          },
+          "pdf_specification": {
+            "page": 39,
+            "heading": "Daylite Plus (20L)",
+            "key": "pack_volume"
+          }
+        },
+        "missing": []
+      }
+    ]
+  },
+  {
+    "host": "v144-state-http",
+    "route": "/api/commerce/knowledge",
+    "key": "other_scope",
+    "status": 200,
+    "refs": [],
+    "parts": [
+      {
+        "topic": "order",
+        "action": "clarify",
+        "text": "请先在店铺用已授权的顾客会话选择本人订单和对应商品，再核对订单行及装箱或收货记录。",
+        "missing": [
+          "authorization",
+          "order_id",
+          "order_line"
+        ],
+        "facts": {}
+      }
+    ]
+  },
+  {
+    "host": "v144-public-fallback",
+    "route": "/api/chat",
+    "key": "wrong_card",
+    "status": 200,
+    "refs": [],
+    "parts": [
+      {
+        "topic": "order",
+        "action": "uncovered",
+        "text": "仅凭型号无法确认当前实物里有哪些物品。请查看包装并逐项清点，或提供能看清物品的开箱照片。",
+        "facts": {},
+        "missing": []
+      },
+      {
+        "topic": "public_specification",
+        "action": "clarify",
+        "text": "请确认要查询厂商规格的具体商品型号。",
+        "facts": {},
+        "missing": [
+          "product_id"
+        ]
+      }
+    ]
+  },
+  {
+    "host": "v144-public-fallback",
+    "route": "/api/chat",
+    "key": "merchant",
+    "status": 200,
+    "refs": [
+      {
+        "id": "SKU001",
+        "version": "catalog"
+      }
+    ],
+    "parts": [
+      {
+        "topic": "compatibility",
+        "action": "answer",
+        "text": "轻舟65W充电器 的接口为 USB-C。如果要核对设备，请告诉我设备接口。",
+        "facts": {
+          "price_cents": 12900,
+          "connector": "USB-C",
+          "features": [
+            "65W输出",
+            "折叠插脚"
+          ],
+          "compatibility_scope": "connector_only"
+        },
+        "missing": []
+      }
+    ]
+  },
+  {
+    "host": "v144-public-fallback",
+    "route": "/api/chat",
+    "key": "manufacturer",
+    "status": 200,
+    "refs": [
+      {
+        "id": "PUBLIC/osprey-daylite-plus-20l-volume",
+        "version": "public-spec-f391ae38d14f12c1"
+      }
+    ],
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "Osprey Daylite Plus 20L 的Volume为 20 L。 依据原厂资料第 39 页。",
+        "facts": {
+          "public_product_id": "osprey-daylite-plus-20l",
+          "public_fields": {
+            "pack_volume": {
+              "value": "20",
+              "unit": "L"
+            }
+          },
+          "pdf_specification": {
+            "page": 39,
+            "heading": "Daylite Plus (20L)",
+            "key": "pack_volume"
+          }
+        },
+        "missing": []
+      }
+    ]
+  },
+  {
+    "host": "v144-public-fallback",
+    "route": "/api/chat",
+    "key": "other_scope",
+    "status": 200,
+    "refs": [],
+    "parts": [
+      {
+        "topic": "order",
+        "action": "clarify",
+        "text": "请先在店铺用已授权的顾客会话选择本人订单和对应商品，再核对订单行及装箱或收货记录。",
+        "missing": [
+          "authorization",
+          "order_id",
+          "order_line"
+        ],
+        "facts": {}
+      }
+    ]
+  },
+  {
+    "host": "v144-public-fallback",
+    "route": "/api/commerce/knowledge",
+    "key": "wrong_card",
+    "status": 200,
+    "refs": [],
+    "parts": [
+      {
+        "topic": "order",
+        "action": "uncovered",
+        "text": "仅凭型号无法确认当前实物里有哪些物品。请查看包装并逐项清点，或提供能看清物品的开箱照片。",
+        "facts": {},
+        "missing": []
+      },
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "missing": [
+          "product_id"
+        ]
+      }
+    ]
+  },
+  {
+    "host": "v144-public-fallback",
+    "route": "/api/commerce/knowledge",
+    "key": "merchant",
+    "status": 200,
+    "refs": [],
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "missing": [
+          "product_id"
+        ]
+      }
+    ]
+  },
+  {
+    "host": "v144-public-fallback",
+    "route": "/api/commerce/knowledge",
+    "key": "manufacturer",
+    "status": 200,
+    "refs": [
+      {
+        "id": "PUBLIC/osprey-daylite-plus-20l-volume",
+        "version": "public-spec-f391ae38d14f12c1"
+      }
+    ],
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "Osprey Daylite Plus 20L 的Volume为 20 L。 依据原厂资料第 39 页。",
+        "facts": {
+          "public_product_id": "osprey-daylite-plus-20l",
+          "public_fields": {
+            "pack_volume": {
+              "value": "20",
+              "unit": "L"
+            }
+          },
+          "pdf_specification": {
+            "page": 39,
+            "heading": "Daylite Plus (20L)",
+            "key": "pack_volume"
+          }
+        },
+        "missing": []
+      }
+    ]
+  },
+  {
+    "host": "v144-public-fallback",
+    "route": "/api/commerce/knowledge",
+    "key": "other_scope",
+    "status": 200,
+    "refs": [],
+    "parts": [
+      {
+        "topic": "order",
+        "action": "clarify",
+        "text": "请先在店铺用已授权的顾客会话选择本人订单和对应商品，再核对订单行及装箱或收货记录。",
+        "missing": [
+          "authorization",
+          "order_id",
+          "order_line"
+        ],
+        "facts": {}
+      }
+    ]
+  }
+]

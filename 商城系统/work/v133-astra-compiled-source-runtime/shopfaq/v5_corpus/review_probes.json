@@ -1,0 +1,18 @@
+[
+  {"id":"a01","query":"把巷口穿鞋凳软垫款抬到二楼，空凳子的克数帮我报一下。","want":"fact","target":["巷口穿鞋凳","软垫款"],"fields":["net_weight"],"value":3560},
+  {"id":"a02","query":"席间发言钟磁吸版，这只钟的主体主要拿什么做的？","want":"fact","target":["席间发言钟","磁吸版"],"fields":["material"],"value":"聚碳酸酯"},
+  {"id":"a03","query":"映泉分享壶圈柄版，拿来装710毫升的冷萃，可以装完吗？","want":"check_limit","target":["映泉分享壶","圈柄版"],"fields":["fill_limit"],"value":false},
+  {"id":"a04","query":"苇线画纸夹翻页款打算装一张宽30厘米的卡纸，会超过适配宽度吗？","want":"check_limit","target":["苇线画纸夹","翻页款"],"fields":["fit_limit"],"value":true},
+  {"id":"a05","query":"溪门储物架网层款，承重的数和架子自己称出来的数，两项分别给我。","want":"multi_fact","target":["溪门储物架","网层款"],"fields":["load_limit","net_weight"]},
+  {"id":"a06","history":["我要栖崖滤咖壶，木柄版。","您想查哪个参数？"],"query":"还是刚说那把，能接几毫升？","want":"fact","target":["栖崖滤咖壶","木柄版"],"fields":["fill_limit"],"value":760},
+  {"id":"a07","history":["请同时找棠里门厅凳和巷口穿鞋凳，都是平板款。","找到这两个了。"],"query":"排在头一个的，自重多少？","want":"fact","target":["棠里门厅凳","平板款"],"fields":["net_weight"],"value":3370},
+  {"id":"a08","query":"禾巷库房架整板款，单独一层允许装多重？查不到每层的就说查不到。","want":"unknown_field","fields":[]},
+  {"id":"a09","query":"岸序会议钟支脚版，响铃会响多久？没问单次计时上限。","want":"unknown_field","fields":[]},
+  {"id":"a10","query":"拾光素描夹翻页款，问的是夹子外面那一圈的宽度，不是放进去的纸有多宽。","want":"unknown_field","fields":[]},
+  {"id":"a11","query":"映泉分享壶圈柄版可以装几克咖啡豆，按这包豆子的密度算？我没记得密度。","want":"unknown_field","fields":[]},
+  {"id":"a12","query":"溪门储物架网层款的承重做的是哪家检测？","want":"unknown_field","fields":[]},
+  {"id":"a13","query":"拿到的棠里门厅凳是布艺款，没写软垫还是平板。请查它的材质。","want":"clarify_variant","fields":[]},
+  {"id":"a14","query":"巷口穿鞋凳软垫款，一个包重3千克，还要再放一个没称过的箱子，加起来在承重内吗？","want":"clarify_value","fields":[]},
+  {"id":"a15","query":"栖崖滤咖壶，版本我还在想，能告诉我这把空壶多沉吗？","want":"clarify_variant","fields":[]},
+  {"id":"a16","query":"我想送朋友一个磁吸版，看中了席间发言钟、岸序会议钟，它的机身材质是什么？","want":"clarify_product","fields":[]}
+]

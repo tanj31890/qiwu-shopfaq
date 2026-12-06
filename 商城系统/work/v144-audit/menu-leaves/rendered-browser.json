@@ -1,0 +1,52 @@
+[
+  {
+    "ref": "canon-r50-effective-pixels",
+    "labels": [
+      "Canon EOS R50",
+      "尺寸",
+      "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  },
+  {
+    "ref": "canon-r50-total-pixels",
+    "labels": [
+      "Canon EOS R50",
+      "尺寸",
+      "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  },
+  {
+    "ref": "canon-r50-body-battery-card-black",
+    "labels": [
+      "Canon EOS R50",
+      "重量",
+      "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  },
+  {
+    "ref": "canon-r50-body-battery-card-white",
+    "labels": [
+      "Canon EOS R50",
+      "重量",
+      "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  },
+  {
+    "ref": "canon-r50-body-only-black",
+    "labels": [
+      "Canon EOS R50",
+      "重量",
+      "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  }
+]

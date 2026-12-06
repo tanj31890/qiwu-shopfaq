@@ -1,0 +1,16 @@
+[
+  {
+    "backbone": "bge",
+    "optimizer_steps": 2,
+    "equal_resume": true,
+    "ranked": 5,
+    "overlong_http_400": true
+  },
+  {
+    "backbone": "qwen",
+    "optimizer_steps": 2,
+    "equal_resume": true,
+    "ranked": 5,
+    "overlong_http_400": true
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "manifest_files": 824,
+  "archive_sha256": "047d28fe11b97600bca4f6c27c469826e25a65e0f9a89e50d0216c7af9d6e741",
+  "panels": 12,
+  "catalogue": {
+    "/api/chat": {
+      "verified": 149,
+      "products": 14
+    },
+    "/api/commerce/knowledge": {
+      "verified": 149,
+      "products": 14
+    }
+  },
+  "expanded": {
+    "expanded_products": 64,
+    "interaction_families": 4,
+    "actual_frozen_model": true,
+    "history_and_risk": true,
+    "private_scope": true,
+    "active_source_followups": true,
+    "source_conflict_and_withdrawal": true,
+    "corrected_field_followups": true,
+    "installation_scenarios": 4,
+    "confusable_installation_queries": 3,
+    "clicked_field_followups": true,
+    "explicit_correction_recovery": true
+  },
+  "bundled_model": {
+    "loaded": true,
+    "sha256": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+    "through_start_py": true
+  },
+  "browser": {
+    "mobile": true,
+    "remembered_source": true,
+    "conflict_explained": true,
+    "withdrawn_source_rejected": true,
+    "clicked_field_memory": true,
+    "new_question_replaces_clicked_field": true,
+    "conflicted_field_memory": true,
+    "scope_cleared": true,
+    "geometry_cited": true
+  },
+  "correction_replay": {
+    "cases": [
+      {
+        "case": "independent-02",
+        "recovered": "里面能走线的前后余量",
+        "before": 3,
+        "after": 1
+      },
+      {
+        "case": "independent-06",
+        "recovered": "得看最左到最右能不能卡进隔间",
+        "before": 2,
+        "after": 1
+      },
+      {
+        "case": "independent-24",
+        "recovered": "装订机本身去掉箱子以后有多重",
+        "before": 3,
+        "after": 1
+      }
+    ],
+    "reference_without_single_resolved_intent": 1,
+    "old_top1": 0,
+    "new_top1": 3,
+    "n": 3
+  }
+}

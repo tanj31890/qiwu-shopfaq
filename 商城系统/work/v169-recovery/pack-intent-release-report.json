@@ -1,0 +1,333 @@
+{
+  "training": {
+    "seed": 29081,
+    "steps": 324,
+    "selected_step": 198,
+    "training_rows": 1715,
+    "development_rows": 195,
+    "training_families": 49,
+    "development_families": 15,
+    "development_correct_advice": 45,
+    "initialized_from_sha256": "f729adbf8d18993a7aec7e4b10eb4738ef16ea68b50b32d62fa009f9ec8b9e30"
+  },
+  "threshold": 0.38,
+  "summary": {
+    "buy": {
+      "total": 8,
+      "raw_correct": 8,
+      "model_hints": 5,
+      "rule_hints": 3
+    },
+    "fact": {
+      "total": 8,
+      "raw_correct": 7,
+      "model_hints": 0,
+      "rule_hints": 0
+    },
+    "aggregate": {
+      "total": 8,
+      "raw_correct": 4,
+      "model_hints": 0,
+      "rule_hints": 0
+    },
+    "other": {
+      "total": 8,
+      "raw_correct": 5,
+      "model_hints": 0,
+      "rule_hints": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "pack-release-buy-01",
+      "question": "压条已经裁好，确认还要28个端盖，零售一封装11个。最少得买几封？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.8025,
+      "model_hint": true,
+      "rule_hint": true
+    },
+    {
+      "id": "pack-release-buy-02",
+      "question": "这次备料要十九枚托架销，每盒标五枚，购物车盒数填多少才够？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.4768,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-buy-03",
+      "question": "上回说少到两只已经处理了，我现在新做一批需要31只胶脚，成包每包8只，另拍几包够用？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.4192,
+      "model_hint": true,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-buy-04",
+      "question": "地漏滤网确定要四十片，链接上的一提就是两袋，每袋六片，最少订几提？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.4048,
+      "model_hint": true,
+      "rule_hint": true
+    },
+    {
+      "id": "pack-release-buy-05",
+      "question": "维修单上两台机器一共要18个锁片，柜台按9个一联卖，买多少联才能配齐？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.7452,
+      "model_hint": true,
+      "rule_hint": true
+    },
+    {
+      "id": "pack-release-buy-06",
+      "question": "不打算混型号，蓝匣每匣7颗，白匣每匣12颗。同样要凑足27颗，两款单买各要几匣？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.5189,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-buy-07",
+      "question": "清单确定要添25张软木片，这货只整扎卖，帮我查要下几扎才够。",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.6277,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-buy-08",
+      "question": "准备好给37把椅子各换一只脚轮，整箱10只，报采购量时最少该填几箱？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.7288,
+      "model_hint": true,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-fact-01",
+      "question": "牛角扣的单匣包装写的是多少枚？我看到起订两匣，但想知道每匣装量。",
+      "kind": "fact",
+      "raw": "other",
+      "confidence": 0.497,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-fact-02",
+      "question": "喷瓶替换嘴货号里有个12，商品表上每袋标配几只嘴？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.5446,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-fact-03",
+      "question": "两种胶片一款叫折页一款叫拼联，拼联按一联出售的话一联标了几张？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.462,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-fact-04",
+      "question": "这款标签纸单卷有几张，整托含多少卷是另一个事。",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.6428,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-fact-05",
+      "question": "白色和本色两档，一提餐巾各含几小包？我在看包装标签。",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.7452,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-fact-06",
+      "question": "铝扣密封纸套在选项里叫一封，一封里包装数量写的是多少粒？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.5876,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-fact-07",
+      "question": "三寸是外径。我想查这个封边轮的标准装箱量，一箱是几个轮？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.6258,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-fact-08",
+      "question": "商品图同时拍了内盒和塑封包，说明书里每个内盒配多少枚螺帽？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.542,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-aggregate-01",
+      "question": "我确定订五联，一联四片护角板，单上总片数填多少？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.5495,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-aggregate-02",
+      "question": "会直接拍二匣修补钉，规格是每匣十七枚，两个匣一共几枚？",
+      "kind": "aggregate",
+      "raw": "fact",
+      "confidence": 0.5558,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-aggregate-03",
+      "question": "新柜台已经选定要三封，封套里有2卡、每卡6片抹布，三封总共有几片？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.4564,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-aggregate-04",
+      "question": "组合款和标准款各订一提，组合款一提18袋、标准款一提12袋，这单共几袋？",
+      "kind": "aggregate",
+      "raw": "buy",
+      "confidence": 0.3496,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-aggregate-05",
+      "question": "我还是下四箱，页面写一箱列作两提，一提有五只内盒，四箱拆出来总共几盒？",
+      "kind": "aggregate",
+      "raw": "fact",
+      "confidence": 0.4759,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-aggregate-06",
+      "question": "我这边已定先拿七扎防尘罩，产品资料里的每扎数量能帮我查出来，再算一下七扎总共几个吗？",
+      "kind": "aggregate",
+      "raw": "fact",
+      "confidence": 0.41,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-aggregate-07",
+      "question": "两种出货时间都行，周末方案订2卷、下周方案订5卷，一卷35张，两个已定方案各有多少张？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.5011,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-aggregate-08",
+      "question": "本次订购数量固定是6盒，每盒公开标注二到三只内袋，合起来内袋数在哪个区间？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.6205,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-other-01",
+      "question": "今天实收少了一封，物流单上却标了已交付，订单尾号4742能开缺件单吗？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4952,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-other-02",
+      "question": "供应商说差不多要几袋，我连具体片数都没问清，页面两个单位怎么对应也不知道，能先说怎么分辨规格？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4728,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-other-03",
+      "question": "一联防撞条的孔位对不上柜门，能把连着的那两片翻过来安装吗？",
+      "kind": "other",
+      "raw": "buy",
+      "confidence": 0.2828,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-other-04",
+      "question": "我前天拆了一提，里面有两包封口开了，能只换那两包吗？",
+      "kind": "other",
+      "raw": "fact",
+      "confidence": 0.4347,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-other-05",
+      "question": "包装上的6和9是两个型号还是两种容量我还不清楚，先问哪一个能插进2厘米的槽。",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.5666,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-other-06",
+      "question": "我说了一匣，是手边这一匣旧配件要检修，想问匣壳能不能单独换。",
+      "kind": "other",
+      "raw": "buy",
+      "confidence": 0.4485,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-other-07",
+      "question": "实收两纸箱都到了，其中一箱明显轻，开箱录像在订单详情哪里上传？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4819,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-release-other-08",
+      "question": "要不要补货还没决定，报价单写3~5却没有单位，你能帮忙判断它指有效期还是托盘直径吗？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.454,
+      "model_hint": false,
+      "rule_hint": false
+    }
+  ],
+  "adopted": true,
+  "weights_sha256": "f26a69a619acabd7465c2c75aeaa1a8cc1fabbe2536b749397bf9e0ab0b03e96",
+  "holdout_sha256": "b9151a1c1692e83f007d9d42694cf6b5852d03b19b85456a22a390e65596b311"
+}

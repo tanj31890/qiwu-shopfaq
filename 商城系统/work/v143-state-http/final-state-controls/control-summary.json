@@ -1,0 +1,1655 @@
+{
+  "counts": {
+    "off_http": 28,
+    "shadow_http": 28,
+    "verified_http": 106,
+    "applied_volume": 2,
+    "applied_wood": 2,
+    "applied_steel": 2,
+    "applied_prior_field": 2,
+    "applied_prior_material": 2
+  },
+  "private_transmitted": 0,
+  "rows": [
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "ambiguous_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "withdrawn_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "suspect_owner",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "unknown_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "extra_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "contradictory_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "wrong_unit",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "order",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "instance",
+      "action": "uncovered",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "ambiguous_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "withdrawn_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "suspect_owner",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "unknown_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "extra_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "contradictory_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "wrong_unit",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "order",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "off",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "instance",
+      "action": "uncovered",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "ambiguous_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "withdrawn_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "suspect_owner",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "unknown_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "extra_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "contradictory_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "wrong_unit",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "order",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "instance",
+      "action": "uncovered",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "ambiguous_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "withdrawn_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "suspect_owner",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "unknown_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "extra_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "contradictory_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "wrong_unit",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "order",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "shadow",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "instance",
+      "action": "uncovered",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "volume",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/osprey-daylite-plus-20l-volume"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "wood",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/makita-xph14z-wood-capacity"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "steel",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/makita-xph14z-steel-capacity"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "prior_field",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/osprey-daylite-plus-20l-volume"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "prior_material",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/makita-xph14z-wood-capacity"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "ambiguous_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "withdrawn_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "suspect_owner",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "unknown_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "extra_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "contradictory_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "wrong_unit",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "order",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/chat",
+      "key": "instance",
+      "action": "uncovered",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/chat",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/chat",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/chat",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/chat",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/chat",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/chat",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/chat",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/chat",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/chat",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/chat",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/chat",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/chat",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/chat",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/chat",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/chat",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/chat",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/chat",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/chat",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/chat",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/chat",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/chat",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/chat",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/chat",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/chat",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/chat",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/chat",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/chat",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/chat",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/chat",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/chat",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/chat",
+      "key": "ambiguous_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/chat",
+      "key": "withdrawn_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/chat",
+      "key": "suspect_owner",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/chat",
+      "key": "unknown_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/chat",
+      "key": "extra_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/chat",
+      "key": "contradictory_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/chat",
+      "key": "wrong_unit",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/chat",
+      "key": "order",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/chat",
+      "key": "instance",
+      "action": "uncovered",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "volume",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/osprey-daylite-plus-20l-volume"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "wood",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/makita-xph14z-wood-capacity"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "steel",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/makita-xph14z-steel-capacity"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_field",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/osprey-daylite-plus-20l-volume"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_material",
+      "action": "answer",
+      "refs": [
+        "PUBLIC/makita-xph14z-wood-capacity"
+      ],
+      "applied": true,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "ambiguous_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "withdrawn_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "suspect_owner",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "unknown_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "extra_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "contradictory_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "wrong_unit",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "order",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "correct",
+      "route": "/api/commerce/knowledge",
+      "key": "instance",
+      "action": "uncovered",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/commerce/knowledge",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/commerce/knowledge",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/commerce/knowledge",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_field",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/commerce/knowledge",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/commerce/knowledge",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/commerce/knowledge",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "different_sku",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/commerce/knowledge",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/commerce/knowledge",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/commerce/knowledge",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "retired_span",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "missing_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_condition",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/commerce/knowledge",
+      "key": "volume",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/commerce/knowledge",
+      "key": "wood",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/commerce/knowledge",
+      "key": "steel",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_field",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "wrong_span",
+      "route": "/api/commerce/knowledge",
+      "key": "prior_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/commerce/knowledge",
+      "key": "ambiguous_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/commerce/knowledge",
+      "key": "withdrawn_prior",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/commerce/knowledge",
+      "key": "suspect_owner",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/commerce/knowledge",
+      "key": "unknown_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/commerce/knowledge",
+      "key": "extra_condition",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/commerce/knowledge",
+      "key": "contradictory_material",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/commerce/knowledge",
+      "key": "wrong_unit",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/commerce/knowledge",
+      "key": "order",
+      "action": "clarify",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    },
+    {
+      "mode": "verified",
+      "fault": "force",
+      "route": "/api/commerce/knowledge",
+      "key": "instance",
+      "action": "uncovered",
+      "refs": [],
+      "applied": false,
+      "verified_evidence": true
+    }
+  ]
+}

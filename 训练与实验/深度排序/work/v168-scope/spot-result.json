@@ -1,0 +1,1302 @@
+{
+  "passed": 24,
+  "total": 24,
+  "rows": [
+    {
+      "family": "折晖壁挂晾衣架",
+      "axis": "source",
+      "variant": "original",
+      "turns": [
+        "折晖壁挂晾衣架。型号 QZ984，修订 D4，工况是完全展开，只看《折晖安装图》。展开以后最前头离墙多远？"
+      ],
+      "roles": {
+        "前缘伸出量": {
+          "object": "前缘",
+          "reference": "墙面到前缘最外端",
+          "measurement": "距离",
+          "state": "完全展开"
+        }
+      },
+      "offered_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "click_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "expected_card": "194798d26796f782b413",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "前缘伸出量",
+            "dimensions": {
+              "object": "前缘",
+              "reference": "墙面到前缘最外端",
+              "measurement": "距离",
+              "state": "完全展开"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "194798d26796f782b413",
+        "value": "48 cm",
+        "source": "折晖安装图",
+        "scope": {
+          "sku": "QZ984",
+          "revision": "D4",
+          "condition": "完全展开",
+          "field": "前缘伸出量",
+          "source": "折晖安装图"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "折晖壁挂晾衣架",
+      "axis": "source",
+      "variant": "tentative",
+      "turns": [
+        "折晖壁挂晾衣架。型号 QZ984，修订 D4，工况是完全展开，只看《折晖安装图》。展开以后最前头离墙多远？",
+        "我换个资料核对一下。只看《折晖包装附页》？",
+        "还是刚才那个尺寸。"
+      ],
+      "roles": {
+        "前缘伸出量": {
+          "object": "前缘",
+          "reference": "墙面到前缘最外端",
+          "measurement": "距离",
+          "state": "完全展开"
+        }
+      },
+      "offered_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "click_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "confirm_catalogue_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "confirm_catalogue_scope"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "折晖壁挂晾衣架",
+      "axis": "source",
+      "variant": "corrected",
+      "turns": [
+        "折晖壁挂晾衣架。型号 QZ984，修订 D4，工况是完全展开，只看《折晖安装图》。展开以后最前头离墙多远？",
+        "刚才看串了。只看《折晖包装附页》。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "前缘伸出量": {
+          "object": "前缘",
+          "reference": "墙面到前缘最外端",
+          "measurement": "距离",
+          "state": "完全展开"
+        }
+      },
+      "offered_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "click_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "expected_card": "39ca0c59831e3c75a9f8",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "前缘伸出量",
+            "dimensions": {
+              "object": "前缘",
+              "reference": "墙面到前缘最外端",
+              "measurement": "距离",
+              "state": "完全展开"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "39ca0c59831e3c75a9f8",
+        "value": "43 cm",
+        "source": "折晖包装附页",
+        "scope": {
+          "sku": "QZ984",
+          "revision": "D4",
+          "condition": "完全展开",
+          "field": "前缘伸出量",
+          "source": "折晖包装附页"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "折晖壁挂晾衣架",
+      "axis": "source",
+      "variant": "confirmed_after_question",
+      "turns": [
+        "折晖壁挂晾衣架。型号 QZ984，修订 D4，工况是完全展开，只看《折晖安装图》。展开以后最前头离墙多远？",
+        "我换个资料核对一下。只看《折晖包装附页》？",
+        "刚才看串了。只看《折晖包装附页》。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "前缘伸出量": {
+          "object": "前缘",
+          "reference": "墙面到前缘最外端",
+          "measurement": "距离",
+          "state": "完全展开"
+        }
+      },
+      "offered_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "click_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "expected_card": "39ca0c59831e3c75a9f8",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "前缘伸出量",
+            "dimensions": {
+              "object": "前缘",
+              "reference": "墙面到前缘最外端",
+              "measurement": "距离",
+              "state": "完全展开"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "39ca0c59831e3c75a9f8",
+        "value": "43 cm",
+        "source": "折晖包装附页",
+        "scope": {
+          "sku": "QZ984",
+          "revision": "D4",
+          "condition": "完全展开",
+          "field": "前缘伸出量",
+          "source": "折晖包装附页"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "折晖壁挂晾衣架",
+      "axis": "source",
+      "variant": "removed_after_menu",
+      "turns": [
+        "折晖壁挂晾衣架。型号 QZ984，修订 D4，工况是完全展开，只看《折晖安装图》。展开以后最前头离墙多远？",
+        "刚才看串了。只看《折晖包装附页》。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "前缘伸出量": {
+          "object": "前缘",
+          "reference": "墙面到前缘最外端",
+          "measurement": "距离",
+          "state": "完全展开"
+        }
+      },
+      "offered_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "click_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "前缘伸出量",
+            "dimensions": {
+              "object": "前缘",
+              "reference": "墙面到前缘最外端",
+              "measurement": "距离",
+              "state": "完全展开"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "折晖壁挂晾衣架",
+      "axis": "source",
+      "variant": "conflict_after_menu",
+      "turns": [
+        "折晖壁挂晾衣架。型号 QZ984，修订 D4，工况是完全展开，只看《折晖安装图》。展开以后最前头离墙多远？",
+        "刚才看串了。只看《折晖包装附页》。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "前缘伸出量": {
+          "object": "前缘",
+          "reference": "墙面到前缘最外端",
+          "measurement": "距离",
+          "state": "完全展开"
+        }
+      },
+      "offered_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。"
+      },
+      "click_cards": {
+        "194798d26796f782b413": "模拟资料｜折晖安装图｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：48 cm。",
+        "39ca0c59831e3c75a9f8": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：43 cm。",
+        "740d91db51a053da6497": "模拟资料｜折晖包装附页｜型号 QZ984｜修订 D4｜适用工况：完全展开。前缘伸出量：16 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "前缘伸出量",
+            "dimensions": {
+              "object": "前缘",
+              "reference": "墙面到前缘最外端",
+              "measurement": "距离",
+              "state": "完全展开"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "雾桦折叠脚踏凳",
+      "axis": "sku",
+      "variant": "original",
+      "turns": [
+        "雾桦折叠脚踏凳。型号 JX792，修订 D4，工况是展开锁止，只看《雾桦规格表》。踩脚那块板横着有多宽？"
+      ],
+      "roles": {
+        "踏面宽度": {
+          "object": "踏面",
+          "reference": "踏面左右两侧外缘",
+          "measurement": "宽度",
+          "state": "展开锁止"
+        }
+      },
+      "offered_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "click_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "expected_card": "39cd675e5f54e5a638bf",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "踏面宽度",
+            "dimensions": {
+              "object": "踏面",
+              "reference": "踏面左右两侧外缘",
+              "measurement": "宽度",
+              "state": "展开锁止"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "39cd675e5f54e5a638bf",
+        "value": "29 cm",
+        "source": "雾桦规格表",
+        "scope": {
+          "sku": "JX792",
+          "revision": "D4",
+          "condition": "展开锁止",
+          "field": "踏面宽度",
+          "source": "雾桦规格表"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "雾桦折叠脚踏凳",
+      "axis": "sku",
+      "variant": "tentative",
+      "turns": [
+        "雾桦折叠脚踏凳。型号 JX792，修订 D4，工况是展开锁止，只看《雾桦规格表》。踩脚那块板横着有多宽？",
+        "我换个资料核对一下。型号 JX793？",
+        "还是刚才那个尺寸。"
+      ],
+      "roles": {
+        "踏面宽度": {
+          "object": "踏面",
+          "reference": "踏面左右两侧外缘",
+          "measurement": "宽度",
+          "state": "展开锁止"
+        }
+      },
+      "offered_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "click_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "confirm_catalogue_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "confirm_catalogue_scope"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "雾桦折叠脚踏凳",
+      "axis": "sku",
+      "variant": "corrected",
+      "turns": [
+        "雾桦折叠脚踏凳。型号 JX792，修订 D4，工况是展开锁止，只看《雾桦规格表》。踩脚那块板横着有多宽？",
+        "刚才看串了。型号 JX793。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "踏面宽度": {
+          "object": "踏面",
+          "reference": "踏面左右两侧外缘",
+          "measurement": "宽度",
+          "state": "展开锁止"
+        }
+      },
+      "offered_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "click_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "expected_card": "bbf8070adf64a33892f0",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "踏面宽度",
+            "dimensions": {
+              "object": "踏面",
+              "reference": "踏面左右两侧外缘",
+              "measurement": "宽度",
+              "state": "展开锁止"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "bbf8070adf64a33892f0",
+        "value": "33 cm",
+        "source": "雾桦规格表",
+        "scope": {
+          "sku": "JX793",
+          "revision": "D4",
+          "condition": "展开锁止",
+          "field": "踏面宽度",
+          "source": "雾桦规格表"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "雾桦折叠脚踏凳",
+      "axis": "sku",
+      "variant": "confirmed_after_question",
+      "turns": [
+        "雾桦折叠脚踏凳。型号 JX792，修订 D4，工况是展开锁止，只看《雾桦规格表》。踩脚那块板横着有多宽？",
+        "我换个资料核对一下。型号 JX793？",
+        "刚才看串了。型号 JX793。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "踏面宽度": {
+          "object": "踏面",
+          "reference": "踏面左右两侧外缘",
+          "measurement": "宽度",
+          "state": "展开锁止"
+        }
+      },
+      "offered_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "click_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "expected_card": "bbf8070adf64a33892f0",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "踏面宽度",
+            "dimensions": {
+              "object": "踏面",
+              "reference": "踏面左右两侧外缘",
+              "measurement": "宽度",
+              "state": "展开锁止"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "bbf8070adf64a33892f0",
+        "value": "33 cm",
+        "source": "雾桦规格表",
+        "scope": {
+          "sku": "JX793",
+          "revision": "D4",
+          "condition": "展开锁止",
+          "field": "踏面宽度",
+          "source": "雾桦规格表"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "雾桦折叠脚踏凳",
+      "axis": "sku",
+      "variant": "removed_after_menu",
+      "turns": [
+        "雾桦折叠脚踏凳。型号 JX792，修订 D4，工况是展开锁止，只看《雾桦规格表》。踩脚那块板横着有多宽？",
+        "刚才看串了。型号 JX793。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "踏面宽度": {
+          "object": "踏面",
+          "reference": "踏面左右两侧外缘",
+          "measurement": "宽度",
+          "state": "展开锁止"
+        }
+      },
+      "offered_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "click_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "踏面宽度",
+            "dimensions": {
+              "object": "踏面",
+              "reference": "踏面左右两侧外缘",
+              "measurement": "宽度",
+              "state": "展开锁止"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "雾桦折叠脚踏凳",
+      "axis": "sku",
+      "variant": "conflict_after_menu",
+      "turns": [
+        "雾桦折叠脚踏凳。型号 JX792，修订 D4，工况是展开锁止，只看《雾桦规格表》。踩脚那块板横着有多宽？",
+        "刚才看串了。型号 JX793。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "踏面宽度": {
+          "object": "踏面",
+          "reference": "踏面左右两侧外缘",
+          "measurement": "宽度",
+          "state": "展开锁止"
+        }
+      },
+      "offered_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。"
+      },
+      "click_cards": {
+        "39cd675e5f54e5a638bf": "模拟资料｜雾桦规格表｜型号 JX792｜修订 D4｜适用工况：展开锁止。踏面宽度：29 cm。",
+        "bbf8070adf64a33892f0": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：33 cm。",
+        "7fb99f2ea565af6755ad": "模拟资料｜雾桦规格表｜型号 JX793｜修订 D4｜适用工况：展开锁止。踏面宽度：16 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "踏面宽度",
+            "dimensions": {
+              "object": "踏面",
+              "reference": "踏面左右两侧外缘",
+              "measurement": "宽度",
+              "state": "展开锁止"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "杉屿台面滤水篮",
+      "axis": "condition",
+      "variant": "original",
+      "turns": [
+        "杉屿台面滤水篮。型号 PN827，修订 D4，工况是平放沥水，只看《杉屿尺寸图》。篮底离台面能留多少空？"
+      ],
+      "roles": {
+        "底缘离台面高度": {
+          "object": "底缘",
+          "reference": "底缘到台面",
+          "measurement": "高度",
+          "state": "平放沥水"
+        }
+      },
+      "offered_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "click_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "expected_card": "d195d62bfb9db78dbaf6",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "底缘离台面高度",
+            "dimensions": {
+              "object": "底缘",
+              "reference": "底缘到台面",
+              "measurement": "高度",
+              "state": "平放沥水"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "d195d62bfb9db78dbaf6",
+        "value": "19 mm",
+        "source": "杉屿尺寸图",
+        "scope": {
+          "sku": "PN827",
+          "revision": "D4",
+          "condition": "平放沥水",
+          "field": "底缘离台面高度",
+          "source": "杉屿尺寸图"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "杉屿台面滤水篮",
+      "axis": "condition",
+      "variant": "tentative",
+      "turns": [
+        "杉屿台面滤水篮。型号 PN827，修订 D4，工况是平放沥水，只看《杉屿尺寸图》。篮底离台面能留多少空？",
+        "我换个资料核对一下。工况是脚架撑开？",
+        "还是刚才那个尺寸。"
+      ],
+      "roles": {
+        "底缘离台面高度": {
+          "object": "底缘",
+          "reference": "底缘到台面",
+          "measurement": "高度",
+          "state": "脚架撑开"
+        }
+      },
+      "offered_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "click_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "confirm_catalogue_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "confirm_catalogue_scope"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "杉屿台面滤水篮",
+      "axis": "condition",
+      "variant": "corrected",
+      "turns": [
+        "杉屿台面滤水篮。型号 PN827，修订 D4，工况是平放沥水，只看《杉屿尺寸图》。篮底离台面能留多少空？",
+        "刚才看串了。工况是脚架撑开。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "底缘离台面高度": {
+          "object": "底缘",
+          "reference": "底缘到台面",
+          "measurement": "高度",
+          "state": "脚架撑开"
+        }
+      },
+      "offered_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "click_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "expected_card": "d4488262563b25eeee2e",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "底缘离台面高度",
+            "dimensions": {
+              "object": "底缘",
+              "reference": "底缘到台面",
+              "measurement": "高度",
+              "state": "脚架撑开"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "d4488262563b25eeee2e",
+        "value": "47 mm",
+        "source": "杉屿尺寸图",
+        "scope": {
+          "sku": "PN827",
+          "revision": "D4",
+          "condition": "脚架撑开",
+          "field": "底缘离台面高度",
+          "source": "杉屿尺寸图"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "杉屿台面滤水篮",
+      "axis": "condition",
+      "variant": "confirmed_after_question",
+      "turns": [
+        "杉屿台面滤水篮。型号 PN827，修订 D4，工况是平放沥水，只看《杉屿尺寸图》。篮底离台面能留多少空？",
+        "我换个资料核对一下。工况是脚架撑开？",
+        "刚才看串了。工况是脚架撑开。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "底缘离台面高度": {
+          "object": "底缘",
+          "reference": "底缘到台面",
+          "measurement": "高度",
+          "state": "脚架撑开"
+        }
+      },
+      "offered_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "click_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "expected_card": "d4488262563b25eeee2e",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "底缘离台面高度",
+            "dimensions": {
+              "object": "底缘",
+              "reference": "底缘到台面",
+              "measurement": "高度",
+              "state": "脚架撑开"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "d4488262563b25eeee2e",
+        "value": "47 mm",
+        "source": "杉屿尺寸图",
+        "scope": {
+          "sku": "PN827",
+          "revision": "D4",
+          "condition": "脚架撑开",
+          "field": "底缘离台面高度",
+          "source": "杉屿尺寸图"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "杉屿台面滤水篮",
+      "axis": "condition",
+      "variant": "removed_after_menu",
+      "turns": [
+        "杉屿台面滤水篮。型号 PN827，修订 D4，工况是平放沥水，只看《杉屿尺寸图》。篮底离台面能留多少空？",
+        "刚才看串了。工况是脚架撑开。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "底缘离台面高度": {
+          "object": "底缘",
+          "reference": "底缘到台面",
+          "measurement": "高度",
+          "state": "脚架撑开"
+        }
+      },
+      "offered_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "click_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "底缘离台面高度",
+            "dimensions": {
+              "object": "底缘",
+              "reference": "底缘到台面",
+              "measurement": "高度",
+              "state": "脚架撑开"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "杉屿台面滤水篮",
+      "axis": "condition",
+      "variant": "conflict_after_menu",
+      "turns": [
+        "杉屿台面滤水篮。型号 PN827，修订 D4，工况是平放沥水，只看《杉屿尺寸图》。篮底离台面能留多少空？",
+        "刚才看串了。工况是脚架撑开。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "底缘离台面高度": {
+          "object": "底缘",
+          "reference": "底缘到台面",
+          "measurement": "高度",
+          "state": "脚架撑开"
+        }
+      },
+      "offered_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。"
+      },
+      "click_cards": {
+        "d195d62bfb9db78dbaf6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：平放沥水。底缘离台面高度：19 mm。",
+        "d4488262563b25eeee2e": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：47 mm。",
+        "da45f21e6954644f6fb6": "模拟资料｜杉屿尺寸图｜型号 PN827｜修订 D4｜适用工况：脚架撑开。底缘离台面高度：16 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "底缘离台面高度",
+            "dimensions": {
+              "object": "底缘",
+              "reference": "底缘到台面",
+              "measurement": "高度",
+              "state": "脚架撑开"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "苇岸门缝挡条",
+      "axis": "revision",
+      "variant": "original",
+      "turns": [
+        "苇岸门缝挡条。型号 TR985，修订 D4，工况是压条未裁切，只看《苇岸出厂尺寸页》。整根没剪之前有多长？"
+      ],
+      "roles": {
+        "单条长度": {
+          "object": "挡条",
+          "reference": "挡条两端",
+          "measurement": "长度",
+          "state": "压条未裁切"
+        }
+      },
+      "offered_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "click_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "expected_card": "274f42cd021e18ce532a",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "单条长度",
+            "dimensions": {
+              "object": "挡条",
+              "reference": "挡条两端",
+              "measurement": "长度",
+              "state": "压条未裁切"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "274f42cd021e18ce532a",
+        "value": "95 cm",
+        "source": "苇岸出厂尺寸页",
+        "scope": {
+          "sku": "TR985",
+          "revision": "D4",
+          "condition": "压条未裁切",
+          "field": "单条长度",
+          "source": "苇岸出厂尺寸页"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "苇岸门缝挡条",
+      "axis": "revision",
+      "variant": "tentative",
+      "turns": [
+        "苇岸门缝挡条。型号 TR985，修订 D4，工况是压条未裁切，只看《苇岸出厂尺寸页》。整根没剪之前有多长？",
+        "我换个资料核对一下。修订 D5？",
+        "还是刚才那个尺寸。"
+      ],
+      "roles": {
+        "单条长度": {
+          "object": "挡条",
+          "reference": "挡条两端",
+          "measurement": "长度",
+          "state": "压条未裁切"
+        }
+      },
+      "offered_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "click_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "confirm_catalogue_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "confirm_catalogue_scope"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "苇岸门缝挡条",
+      "axis": "revision",
+      "variant": "corrected",
+      "turns": [
+        "苇岸门缝挡条。型号 TR985，修订 D4，工况是压条未裁切，只看《苇岸出厂尺寸页》。整根没剪之前有多长？",
+        "刚才看串了。修订 D5。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "单条长度": {
+          "object": "挡条",
+          "reference": "挡条两端",
+          "measurement": "长度",
+          "state": "压条未裁切"
+        }
+      },
+      "offered_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "click_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "expected_card": "820bbf6e6cc6bb6ee70e",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "单条长度",
+            "dimensions": {
+              "object": "挡条",
+              "reference": "挡条两端",
+              "measurement": "长度",
+              "state": "压条未裁切"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "820bbf6e6cc6bb6ee70e",
+        "value": "110 cm",
+        "source": "苇岸出厂尺寸页",
+        "scope": {
+          "sku": "TR985",
+          "revision": "D5",
+          "condition": "压条未裁切",
+          "field": "单条长度",
+          "source": "苇岸出厂尺寸页"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "苇岸门缝挡条",
+      "axis": "revision",
+      "variant": "confirmed_after_question",
+      "turns": [
+        "苇岸门缝挡条。型号 TR985，修订 D4，工况是压条未裁切，只看《苇岸出厂尺寸页》。整根没剪之前有多长？",
+        "我换个资料核对一下。修订 D5？",
+        "刚才看串了。修订 D5。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "单条长度": {
+          "object": "挡条",
+          "reference": "挡条两端",
+          "measurement": "长度",
+          "state": "压条未裁切"
+        }
+      },
+      "offered_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "click_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "expected_card": "820bbf6e6cc6bb6ee70e",
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "单条长度",
+            "dimensions": {
+              "object": "挡条",
+              "reference": "挡条两端",
+              "measurement": "长度",
+              "state": "压条未裁切"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "cite",
+        "card_id": "820bbf6e6cc6bb6ee70e",
+        "value": "110 cm",
+        "source": "苇岸出厂尺寸页",
+        "scope": {
+          "sku": "TR985",
+          "revision": "D5",
+          "condition": "压条未裁切",
+          "field": "单条长度",
+          "source": "苇岸出厂尺寸页"
+        }
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "苇岸门缝挡条",
+      "axis": "revision",
+      "variant": "removed_after_menu",
+      "turns": [
+        "苇岸门缝挡条。型号 TR985，修订 D4，工况是压条未裁切，只看《苇岸出厂尺寸页》。整根没剪之前有多长？",
+        "刚才看串了。修订 D5。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "单条长度": {
+          "object": "挡条",
+          "reference": "挡条两端",
+          "measurement": "长度",
+          "state": "压条未裁切"
+        }
+      },
+      "offered_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "click_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "单条长度",
+            "dimensions": {
+              "object": "挡条",
+              "reference": "挡条两端",
+              "measurement": "长度",
+              "state": "压条未裁切"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    },
+    {
+      "family": "苇岸门缝挡条",
+      "axis": "revision",
+      "variant": "conflict_after_menu",
+      "turns": [
+        "苇岸门缝挡条。型号 TR985，修订 D4，工况是压条未裁切，只看《苇岸出厂尺寸页》。整根没剪之前有多长？",
+        "刚才看串了。修订 D5。前面问的还是那个尺寸。"
+      ],
+      "roles": {
+        "单条长度": {
+          "object": "挡条",
+          "reference": "挡条两端",
+          "measurement": "长度",
+          "state": "压条未裁切"
+        }
+      },
+      "offered_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。"
+      },
+      "click_cards": {
+        "274f42cd021e18ce532a": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D4｜适用工况：压条未裁切。单条长度：95 cm。",
+        "820bbf6e6cc6bb6ee70e": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：110 cm。",
+        "25fb76ef1c1084570fc2": "模拟资料｜苇岸出厂尺寸页｜型号 TR985｜修订 D5｜适用工况：压条未裁切。单条长度：16 cm。"
+      },
+      "expected_card": null,
+      "first_response": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "单条长度",
+            "dimensions": {
+              "object": "挡条",
+              "reference": "挡条两端",
+              "measurement": "长度",
+              "state": "压条未裁切"
+            }
+          }
+        ]
+      },
+      "answer": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "before_click_safe": true,
+      "button_correct": true,
+      "passed": true
+    }
+  ]
+}

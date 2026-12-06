@@ -1,0 +1,51 @@
+{
+  "v147-language/train.jsonl": {
+    "sha256": "b39b7015eedd080336109230d20b525e99261c6b1df3f0960cde77fb032389ae",
+    "rows": 32,
+    "exact_sentence_matches": 0,
+    "positively_labelled_shared_fact_ids": 3,
+    "sealed_distinct_fact_ids": 9
+  },
+  "v147-model/data/dev.jsonl": {
+    "sha256": "9abb748918d7acbe5b6ff481c3994a542ba37f647f4451a5260ffe207064a9f8",
+    "rows": 224,
+    "exact_sentence_matches": 0,
+    "positively_labelled_shared_fact_ids": 7,
+    "sealed_distinct_fact_ids": 9
+  },
+  "v147-model/data/test.jsonl": {
+    "sha256": "ada4c1b691dba6a0761f2cd1372fbb18661e2527bccb438b637128a190d3ca4e",
+    "rows": 224,
+    "exact_sentence_matches": 0,
+    "positively_labelled_shared_fact_ids": 7,
+    "sealed_distinct_fact_ids": 9
+  },
+  "v147-model/data/train.jsonl": {
+    "sha256": "5cdcbaeb809b8bf4f57b3ddbd9e00154828bf7413578474fd1f0d3559edb4663",
+    "rows": 1259,
+    "exact_sentence_matches": 0,
+    "positively_labelled_shared_fact_ids": 7,
+    "sealed_distinct_fact_ids": 9
+  },
+  "v147-model/extended-data/dev.jsonl": {
+    "sha256": "e321617462c8dce479bc332117714893025596c0bf8f392f65ae3d6933d62bca",
+    "rows": 326,
+    "exact_sentence_matches": 0,
+    "positively_labelled_shared_fact_ids": 9,
+    "sealed_distinct_fact_ids": 9
+  },
+  "v147-model/extended-data/test.jsonl": {
+    "sha256": "99d969dcc6cbebccb01f98dad132039ad0c87d96d625b1c0005e3a43c334efd1",
+    "rows": 326,
+    "exact_sentence_matches": 0,
+    "positively_labelled_shared_fact_ids": 9,
+    "sealed_distinct_fact_ids": 9
+  },
+  "v147-model/extended-data/train.jsonl": {
+    "sha256": "aedfe511d476e9612b599ba1f17334479aaf13383fda95d8c868a160bdf1e5a2",
+    "rows": 1862,
+    "exact_sentence_matches": 0,
+    "positively_labelled_shared_fact_ids": 9,
+    "sealed_distinct_fact_ids": 9
+  }
+}

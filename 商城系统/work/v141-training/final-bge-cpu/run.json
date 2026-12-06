@@ -1,0 +1,67 @@
+{
+  "mode": "lora",
+  "no_history": false,
+  "epochs": 1,
+  "batch": 2,
+  "accumulate": 2,
+  "length": 256,
+  "seed": 24601,
+  "save_every": 10,
+  "lr": 8e-05,
+  "synthetic_weight": 0.35,
+  "model": {
+    "config.json": {
+      "bytes": 795,
+      "sha256": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a"
+    },
+    "model.safetensors": {
+      "bytes": 2271071852,
+      "sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286"
+    },
+    "sentencepiece.bpe.model": {
+      "bytes": 5069051,
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+    },
+    "special_tokens_map.json": {
+      "bytes": 964,
+      "sha256": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835"
+    },
+    "tokenizer.json": {
+      "bytes": 17098273,
+      "sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15"
+    },
+    "tokenizer_config.json": {
+      "bytes": 1173,
+      "sha256": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+    }
+  },
+  "train_sha": "f5f8e1d52deacf3662fcf005d3cc89bc221bd7daf491e512940a866ba84f7169",
+  "dev_sha": "6ee659d7a2e402e87f85043dc45e9b0d98053aa0d68bf59f606d9ad152aac50b",
+  "dev_contrast_sha": "8efe86946f717fee52ef9afa2c6b7d476c0a2b5440362c4540d63ddf031b405f",
+  "augmentation_sha": "3390d01fa35bd9bfecb84d24ffe7201f882ca5ce6dd481b0ce483ce7a8a48be4",
+  "code": {
+    "train.py": "54c55b84ad2ebbbfd953b453387bbcbb7b0207643566d2759b92d3bb55d3bd39",
+    "model.py": "6c066664469d18eeb7cfe1d009baeea46b70140185b459178ef5e0823c7fc025",
+    "protocol.py": "360fbc7bcfea4d67a68948edf1c057c4c3207dc087ae8beb8f294ee49fdb8062"
+  },
+  "torch": "2.6.0+cpu",
+  "packages": {
+    "transformers": "4.51.3",
+    "peft": "0.15.2",
+    "tokenizers": "0.21.1",
+    "safetensors": "0.5.3"
+  },
+  "train_pairs": {
+    "conflict": 31,
+    "support": 70,
+    "no_evidence": 11,
+    "unknown": 59
+  },
+  "dev_pairs": {
+    "support": 39,
+    "conflict": 23,
+    "unknown": 3,
+    "no_evidence": 3
+  },
+  "precision": "fp32"
+}

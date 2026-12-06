@@ -1,0 +1,22 @@
+{
+  "manifest_files": 817,
+  "archive_sha256": "1bd4dfdc6124a27ad7e3711c9a55534a99397a261cb084f527bd5395549ba091",
+  "panels": 12,
+  "catalogue": {
+    "/api/chat": {
+      "verified": 149,
+      "products": 14
+    },
+    "/api/commerce/knowledge": {
+      "verified": 149,
+      "products": 14
+    }
+  },
+  "expanded": {
+    "expanded_products": 60,
+    "interaction_families": 4,
+    "actual_frozen_model": true,
+    "history_and_risk": true,
+    "private_scope": true
+  }
+}

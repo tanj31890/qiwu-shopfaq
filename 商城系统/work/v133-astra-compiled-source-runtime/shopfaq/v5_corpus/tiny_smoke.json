@@ -1,0 +1,51 @@
+{
+  "role": "trainer IO and optimizer integration only",
+  "fingerprint": "cb00ed55ae7c1e86b59fcf9092ab7c15630745eccb617a638b5343907c5036a5",
+  "config": {
+    "base": {
+      "architecture": "cpu-tiny-v1"
+    },
+    "code": {
+      "train.py": "b4532b7445067d09a647ed3ba11ce4ae7e5fe25663e244aa01a0a50fb2e951c5",
+      "train_support.py": "d08af787b2bbdf3d6758ace1e2f0565b4648e99acbafe1c553fe5034baa0179c"
+    },
+    "dev_sha256": "18f77bb4f8bbb8cf04eee7676c3d01a85dcfdd1b46b00afaff18182b1b106cf9",
+    "format": 2,
+    "numpy": "2.5.5",
+    "python": "3.12.14",
+    "settings": {
+      "batch_size": 32,
+      "cpu_threads": 2,
+      "device": "cpu",
+      "epochs": 1,
+      "eval_every": 13,
+      "lr": 1e-05,
+      "max_length": 120,
+      "microbatch": 4,
+      "seed": 17,
+      "selection_metric": "ndcg-at-10",
+      "tiny": true
+    },
+    "torch": "2.8.0+cpu",
+    "train_sha256": "e5d1dca3472a3853bbb6cff8c61df6fa4fb4bf30e273d50c89da7a0ed26ab40a",
+    "training_groups": 405
+  },
+  "observed_initial": {
+    "all_evidence_at_3": 0.2641509433962264,
+    "best_step": 0,
+    "dev_step": 0,
+    "loss": 2.484861115989445,
+    "mrr_at_10": 0.2561844863731657,
+    "ndcg_at_10": 0.3950392112116075,
+    "selection_metric": "ndcg-at-10"
+  },
+  "observed_final": {
+    "all_evidence_at_3": 0.2641509433962264,
+    "best_step": 0,
+    "dev_step": 13,
+    "loss": 2.4848611519771553,
+    "mrr_at_10": 0.2561844863731657,
+    "ndcg_at_10": 0.3950392112116075,
+    "selection_metric": "ndcg-at-10"
+  }
+}

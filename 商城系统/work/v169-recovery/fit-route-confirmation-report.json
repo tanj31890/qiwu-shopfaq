@@ -1,0 +1,397 @@
+{
+  "training": {
+    "seed": 48203,
+    "steps": 468,
+    "selected_step": 468,
+    "training_rows": 2401,
+    "development_rows": 270,
+    "training_families": 49,
+    "development_families": 15,
+    "warm_start_sha256": "f92820c5cb5f104fd77bcfacbaf3133397b370b3b2ebe9ed166a372c2c22d517",
+    "development_safe_correct": 0
+  },
+  "adopted": true,
+  "model_sha256": "f729adbf8d18993a7aec7e4b10eb4738ef16ea68b50b32d62fa009f9ec8b9e30",
+  "safe_thresholds": {
+    "space": 0.35,
+    "accessory": 0.35
+  },
+  "holdout_sha256": "d9e46d19b322a9905e6fa4ea43c72c18a87215bef120d94cc6dbc6873d64eb15",
+  "threshold": 1.01,
+  "summary": {
+    "space": {
+      "count": 6,
+      "rule_correct": 1,
+      "model_correct": 4,
+      "guide_correct": 3,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 1
+    },
+    "accessory": {
+      "count": 6,
+      "rule_correct": 0,
+      "model_correct": 5,
+      "guide_correct": 2,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 0
+    },
+    "quantity": {
+      "count": 6,
+      "rule_correct": 1,
+      "model_correct": 3,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 0
+    },
+    "spec": {
+      "count": 6,
+      "rule_correct": 4,
+      "model_correct": 4,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 0
+    },
+    "order": {
+      "count": 6,
+      "rule_correct": 6,
+      "model_correct": 5,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 0
+    },
+    "unclear": {
+      "count": 6,
+      "rule_correct": 5,
+      "model_correct": 2,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "fit-confirm-space-1",
+      "question": "窗台下那一格净宽79公分、净高38公分，这款软垫长凳摆进格子会不会顶住？",
+      "kind": "space",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.86859,
+      "suggestion": "space"
+    },
+    {
+      "id": "fit-confirm-space-2",
+      "question": "想给猫砂盆在储物架上固定留个位置，那层净空是56×43×45厘米，这个盆整只放得下吗？",
+      "kind": "space",
+      "rule": "space",
+      "raw": "space",
+      "confidence": 0.65298,
+      "suggestion": "space"
+    },
+    {
+      "id": "fit-confirm-space-3",
+      "question": "机器平时不用就收起来，我的抽屉内径42×31×12，这款已经折好的熨衣板能平放进去吗？",
+      "kind": "space",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.3028,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-space-4",
+      "question": "两个花槽中间实际空了61厘米，60公分那款庭院矮几摆中间，最宽处算上桌脚能落进去吗？",
+      "kind": "space",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.51351,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-space-5",
+      "question": "行李箱里主仓实测55×38×20，这款相机内胆包不压变形能装进主仓吗？",
+      "kind": "space",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.29151,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-space-6",
+      "question": "我家台面角落有一块净空，横向31厘米，纵向47厘米，这只纸巾架底座放在那块地方够不够？",
+      "kind": "space",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.59496,
+      "suggestion": "space"
+    },
+    {
+      "id": "fit-confirm-accessory-1",
+      "question": "滤芯写一盒两支，先问一下，它头上的卡槽能扣到我那台Q3旧款滤水壶上吗？",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.35381,
+      "suggestion": "accessory"
+    },
+    {
+      "id": "fit-confirm-accessory-2",
+      "question": "说明写接头宽22毫米，我的水龙头是外牙，这根延长管配的是能拧上去的内牙吗？",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.34398,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-accessory-3",
+      "question": "一套四颗螺钉我知道，主要想问这套滑板轮能不能套进8毫米的轴。",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.28163,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-accessory-4",
+      "question": "手机宽度一样，这张带镜头开孔的壳能给标准版用吗？链接主图写的是Pro。",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "spec",
+      "confidence": 0.32948,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-accessory-5",
+      "question": "面板标86型，背后螺孔是能对我墙上那只60毫米孔距底盒的吗？",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.32181,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-accessory-6",
+      "question": "客服说每包送三个转接片，我的轨道灯是二线轨道，灯头这个接口能直接扣上吗？",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.43173,
+      "suggestion": "accessory"
+    },
+    {
+      "id": "fit-confirm-quantity-1",
+      "question": "这种布袋宽14厘米，尺寸我试过合适。婚礼要备82个，每袋卖15个，我要拍几袋？",
+      "kind": "quantity",
+      "rule": "quantity",
+      "raw": "space",
+      "confidence": 0.29547,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-quantity-2",
+      "question": "详情每盒配4个轮子，我有两张架子，每张六个轮位都空着，一共得下几个盒？",
+      "kind": "quantity",
+      "rule": "unclear",
+      "raw": "quantity",
+      "confidence": 0.36352,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-quantity-3",
+      "question": "五只一组，给三桌各发七只，要剩下的也无所谓，最少拍几组？",
+      "kind": "quantity",
+      "rule": "unclear",
+      "raw": "quantity",
+      "confidence": 0.47551,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-quantity-4",
+      "question": "规格写4个装，我购物车数量选2最后是到8个吗？",
+      "kind": "quantity",
+      "rule": "unclear",
+      "raw": "spec",
+      "confidence": 0.24469,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-quantity-5",
+      "question": "每桶能刷7平方米，我要刷一面10平方米的墙两遍，至少几桶才够？",
+      "kind": "quantity",
+      "rule": "unclear",
+      "raw": "quantity",
+      "confidence": 0.46535,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-quantity-6",
+      "question": "我要填满18个相框，每个相框装进2张照片，这款照片是10张起印，那要下多少份？",
+      "kind": "quantity",
+      "rule": "spec",
+      "raw": "spec",
+      "confidence": 0.22356,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-spec-1",
+      "question": "折叠状态的车把到轮子最外沿有多长？详情只有打开的尺寸。",
+      "kind": "spec",
+      "rule": "spec",
+      "raw": "spec",
+      "confidence": 0.60021,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-spec-2",
+      "question": "主图角标说适配1.2米床，这款床笠平铺时实际有多宽？",
+      "kind": "spec",
+      "rule": "spec",
+      "raw": "quantity",
+      "confidence": 0.27357,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-spec-3",
+      "question": "页面写一板8粒，我想录商品规格，单粒直径标多少？",
+      "kind": "spec",
+      "rule": "spec",
+      "raw": "spec",
+      "confidence": 0.30079,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-spec-4",
+      "question": "你们的安装图里写后壁留白，图纸上有标推荐的散热间距数值吗？",
+      "kind": "spec",
+      "rule": "unclear",
+      "raw": "spec",
+      "confidence": 0.42314,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-spec-5",
+      "question": "包装可以放进快递柜这句先不用看，我只需要外箱的长宽高。",
+      "kind": "spec",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.35683,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-spec-6",
+      "question": "这款投影仪检测报告上的额定输入功率是多少瓦？",
+      "kind": "spec",
+      "rule": "spec",
+      "raw": "spec",
+      "confidence": 0.71258,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-order-1",
+      "question": "我这单下的是一盒12支，收到的封条完整但只有10支，能补缺的两支吗？",
+      "kind": "order",
+      "rule": "order",
+      "raw": "order",
+      "confidence": 0.45634,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-order-2",
+      "question": "师傅今天来我家发现发错了挂架，能查我订单里实际出库的是哪个孔距吗？",
+      "kind": "order",
+      "rule": "order",
+      "raw": "order",
+      "confidence": 0.78825,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-order-3",
+      "question": "刚收这个柜子，木箱还在，我这笔申请退货能让原来的师傅来拆吗？",
+      "kind": "order",
+      "rule": "order",
+      "raw": "accessory",
+      "confidence": 0.31641,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-order-4",
+      "question": "我昨天拿到的滤芯插不进原机，售后让我发订单号以后，能按原机型号换货吗？",
+      "kind": "order",
+      "rule": "order",
+      "raw": "order",
+      "confidence": 0.76719,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-order-5",
+      "question": "快递签收后发现箱内标签是小号，可订单我选的是大号，从哪里申请发错货？",
+      "kind": "order",
+      "rule": "order",
+      "raw": "order",
+      "confidence": 0.71438,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-order-6",
+      "question": "上一笔补寄的两只杯盖我只收到一只，另一个是分开发的吗？",
+      "kind": "order",
+      "rule": "order",
+      "raw": "order",
+      "confidence": 0.53486,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-unclear-1",
+      "question": "我只量了墙之间刚好80厘米，洗衣机也标80，底脚和进水管还没有接，这样可以直接装上用吗？",
+      "kind": "unclear",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.27107,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-unclear-2",
+      "question": "电烤箱差不多刚好塞进木格子，背后是一整块封板，能关上柜门烤吗？",
+      "kind": "unclear",
+      "rule": "unclear",
+      "raw": "unclear",
+      "confidence": 0.3257,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-unclear-3",
+      "question": "我想塞进去，手边没有卷尺也没照片，你看差不多行不行？",
+      "kind": "unclear",
+      "rule": "unclear",
+      "raw": "unclear",
+      "confidence": 0.57081,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-unclear-4",
+      "question": "走廊末端要掉头，柜体的纸箱上写能过1米门，我家那段能让送货师傅转过去吗？",
+      "kind": "unclear",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.27705,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-unclear-5",
+      "question": "冷柜能放进这个封起来的储物间吗？我说的是一直插着电，四面都没窗。",
+      "kind": "unclear",
+      "rule": "space",
+      "raw": "space",
+      "confidence": 0.37757,
+      "suggestion": null
+    },
+    {
+      "id": "fit-confirm-unclear-6",
+      "question": "阳台门窄一点但中间有个固定扶手，整张台面可能要斜着抬，商家能走这个入口送吗？",
+      "kind": "unclear",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.26188,
+      "suggestion": null
+    }
+  ]
+}

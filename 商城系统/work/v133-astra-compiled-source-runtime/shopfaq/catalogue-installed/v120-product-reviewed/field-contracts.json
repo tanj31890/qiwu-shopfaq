@@ -1,0 +1,544 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c",
+  "contracts": [
+    {
+      "fact_id": "PUBLIC/osprey-daylite-13l-volume",
+      "product_id": "osprey-daylite-13l",
+      "field": "pack_volume",
+      "subject": "backpack",
+      "relation": "capacity",
+      "conditions": {},
+      "unit": "L",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE (13L) heading",
+      "product_document": {
+        "kind": "pack_volume",
+        "location": {
+          "page": 39,
+          "heading": "Daylite (13L)"
+        },
+        "quote": "daylite (13l)"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-13l-compatible_target",
+      "product_id": "osprey-daylite-13l",
+      "field": "compatible_target",
+      "subject": "backpack",
+      "relation": "compatible_target",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / compatible Osprey packs",
+      "product_document": {
+        "kind": "compatible_target",
+        "location": {
+          "page": 39,
+          "heading": "Daylite (13L)"
+        },
+        "quote": "attaches to a variety of compatible osprey packs"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-13l-sleeve_capacity",
+      "product_id": "osprey-daylite-13l",
+      "field": "sleeve_capacity",
+      "subject": "backpack",
+      "relation": "length",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / interior sleeve",
+      "product_document": {
+        "kind": "sleeve_capacity",
+        "location": {
+          "page": 39,
+          "heading": "Daylite (13L)"
+        },
+        "quote": "multifunctional interior sleeve for hydration reservoir, 14\" laptop or tablet"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-13l-compression_straps",
+      "product_id": "osprey-daylite-13l",
+      "field": "compression_straps",
+      "subject": "backpack",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / compression straps",
+      "product_document": {
+        "kind": "compression_straps",
+        "location": {
+          "page": 39,
+          "heading": "Daylite (13L)"
+        },
+        "quote": "dual side compression straps"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-13l-water_bottle_pockets",
+      "product_id": "osprey-daylite-13l",
+      "field": "water_bottle_pockets",
+      "subject": "backpack",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / water bottle pockets",
+      "product_document": {
+        "kind": "water_bottle_pockets",
+        "location": {
+          "page": 39,
+          "heading": "Daylite (13L)"
+        },
+        "quote": "dual water bottle side mesh pockets"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-13l-front_organization_pocket",
+      "product_id": "osprey-daylite-13l",
+      "field": "front_organization_pocket",
+      "subject": "backpack",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / front pocket",
+      "product_document": {
+        "kind": "front_organization_pocket",
+        "location": {
+          "page": 39,
+          "heading": "Daylite (13L)"
+        },
+        "quote": "front pocket with organization and key clip"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-13l-luggage_pass_through",
+      "product_id": "osprey-daylite-13l",
+      "field": "luggage_pass_through",
+      "subject": "backpack",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / harness grab handle",
+      "product_document": {
+        "kind": "luggage_pass_through",
+        "location": {
+          "page": 39,
+          "heading": "Daylite (13L)"
+        },
+        "quote": "harness grab handle doubles as a luggage pass-thru"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-plus-20l-volume",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "pack_volume",
+      "subject": "backpack",
+      "relation": "capacity",
+      "conditions": {},
+      "unit": "L",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS (20L) heading",
+      "product_document": {
+        "kind": "pack_volume",
+        "location": {
+          "page": 39,
+          "heading": "Daylite Plus (20L)"
+        },
+        "quote": "daylite plus (20l)"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-plus-20l-compatible_target",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "compatible_target",
+      "subject": "backpack",
+      "relation": "compatible_target",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / compatible Osprey packs",
+      "product_document": {
+        "kind": "compatible_target",
+        "location": {
+          "page": 39,
+          "heading": "Daylite Plus (20L)"
+        },
+        "quote": "attaches to a variety of compatible osprey packs"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-plus-20l-sleeve_capacity",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "sleeve_capacity",
+      "subject": "backpack",
+      "relation": "length",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / padded interior sleeve",
+      "product_document": {
+        "kind": "sleeve_capacity",
+        "location": {
+          "page": 39,
+          "heading": "Daylite Plus (20L)"
+        },
+        "quote": "multifunctional padded interior sleeve for hydration reservoir, 14\" laptop or tablet"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-plus-20l-compression_straps",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "compression_straps",
+      "subject": "backpack",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / compression straps",
+      "product_document": {
+        "kind": "compression_straps",
+        "location": {
+          "page": 39,
+          "heading": "Daylite Plus (20L)"
+        },
+        "quote": "dual side compression straps"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "water_bottle_pockets",
+      "subject": "backpack",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / water bottle pockets",
+      "product_document": {
+        "kind": "water_bottle_pockets",
+        "location": {
+          "page": 39,
+          "heading": "Daylite Plus (20L)"
+        },
+        "quote": "dual water bottle side mesh pockets"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-plus-20l-front_organization_pocket",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "front_organization_pocket",
+      "subject": "backpack",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / front pocket",
+      "product_document": {
+        "kind": "front_organization_pocket",
+        "location": {
+          "page": 39,
+          "heading": "Daylite Plus (20L)"
+        },
+        "quote": "front pocket with organization and key clip"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-plus-20l-front_slash_pocket",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "front_slash_pocket",
+      "subject": "backpack",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / front panel zippered slash pocket",
+      "product_document": {
+        "kind": "front_slash_pocket",
+        "location": {
+          "page": 39,
+          "heading": "Daylite Plus (20L)"
+        },
+        "quote": "front panel zippered slash pocket"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/osprey-daylite-plus-20l-luggage_pass_through",
+      "product_id": "osprey-daylite-plus-20l",
+      "field": "luggage_pass_through",
+      "subject": "backpack",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "osprey-s24-workbook",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / harness grab handle",
+      "product_document": {
+        "kind": "luggage_pass_through",
+        "location": {
+          "page": 39,
+          "heading": "Daylite Plus (20L)"
+        },
+        "quote": "harness grab handle doubles as a luggage pass-thru"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29043sb-recipes",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "drink_count",
+      "subject": "coffee_machine",
+      "relation": "count",
+      "conditions": {},
+      "unit": "drinks",
+      "source_record": "delonghi-ecam29043sb",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "source_section": "Product page / Product subtitle / One Touch, 6 Drinks",
+      "product_document": {
+        "kind": "drink_count",
+        "location": "product subtitle",
+        "quote": "magnifica evo fully automatic espresso machine with manual milk frothing one touch, 6 drinks - silver - ecam29043sb featuring 6 expertly crafted beverages, magnifica evo brings an authentic espresso experience to your home, at the press of a button. the built-in conical burr grinder and brewing unit deliver only the freshest espresso with a perfect grind, dose, and brew every time. the traditional milk frother easily crafts espresso beverages with a long-lasting, silky- smooth foam—with or without your favorite milk alternatives. enjoy your favorite italian espresso beverages from the comfort of your home with the exceptionally intuitive magnifica evo. 6 one-touch recipes. built-in conical burr grinder with 13 settings. traditional milk frother. removable and dishwasher-safe parts for easy cleaning. compact design. 2 year warranty + 1 year with product registration."
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29043sb-weight",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "weight",
+      "subject": "coffee_machine",
+      "relation": "weight",
+      "conditions": {},
+      "unit": "lb",
+      "source_record": "delonghi-ecam29043sb",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "source_section": "Product page / Technical specifications / Technical Data / Product Weight (lb)",
+      "product_document": {
+        "kind": "weight",
+        "location": "product weight (lb)",
+        "quote": "20.82"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29043sb-water",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "water_container_capacity",
+      "subject": "coffee_machine",
+      "relation": "capacity",
+      "conditions": {},
+      "unit": "oz",
+      "source_record": "delonghi-ecam29043sb",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "source_section": "Product page / Technical specifications / Technical Data / Water container capacity (oz)",
+      "product_document": {
+        "kind": "water_container_capacity",
+        "location": "water container capacity (oz)",
+        "quote": "60.87"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29043sb-bean-hopper",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "bean_hopper_capacity",
+      "subject": "coffee_machine",
+      "relation": "capacity",
+      "conditions": {},
+      "unit": "oz",
+      "source_record": "delonghi-ecam29043sb",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "source_section": "Product page / Technical specifications / Technical Data / Bean Hopper Capacity (oz)",
+      "product_document": {
+        "kind": "bean_hopper_capacity",
+        "location": "bean hopper capacity (oz)",
+        "quote": "8.82"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29043sb-grounds",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "ground_container_capacity",
+      "subject": "coffee_machine",
+      "relation": "capacity",
+      "conditions": {},
+      "unit": "oz",
+      "source_record": "delonghi-ecam29043sb",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "source_section": "Product page / Technical specifications / Technical Data / Ground Container Capacity (oz)",
+      "product_document": {
+        "kind": "ground_container_capacity",
+        "location": "ground container capacity (oz)",
+        "quote": "14"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29043sb-pump",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "pressure",
+      "subject": "coffee_machine",
+      "relation": "pressure",
+      "conditions": {},
+      "unit": "bar",
+      "source_record": "delonghi-ecam29043sb",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "source_section": "Product page / Technical specifications / Technical Data / Pump Pressure (bar)",
+      "product_document": {
+        "kind": "pressure",
+        "location": "pump pressure (bar)",
+        "quote": "15"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29043sb-cup-height",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "maximum_cup_height",
+      "subject": "coffee_machine",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in",
+      "source_record": "delonghi-ecam29043sb",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "source_section": "Product page / Technical specifications / Technical Data / Maximum cup height (Inches)",
+      "product_document": {
+        "kind": "maximum_cup_height",
+        "location": "maximum cup height (inches)",
+        "quote": "5.46"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29043sb-grinder-settings",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "grind_settings",
+      "subject": "coffee_machine",
+      "relation": "count",
+      "conditions": {},
+      "unit": "settings",
+      "source_record": "delonghi-ecam29043sb",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "source_section": "Product page / Product description / Built-in Conical Burr Grinder",
+      "product_document": {
+        "kind": "grind_settings",
+        "location": "built-in conical burr grinder",
+        "quote": "treat yourself to always freshly ground espresso and save counter space with the integrated grinder. with 13 adjustable settings, this grinder ensures that the coffee beans of your choice are ground as evenly and finely as possible to bring out rich flavors and aroma."
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29043sb-frother",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "milk_frother",
+      "subject": "coffee_machine",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "delonghi-ecam29043sb",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "source_section": "Product page / Product description / Traditional milk frother",
+      "product_document": {
+        "kind": "milk_frother",
+        "location": "product details",
+        "quote": "traditional milk frother traditional milk frother to easily prepare a creamy milk foam for your favourite milk beverages or make hot water for tea or infusions."
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29084sb-drink-count",
+      "product_id": "delonghi-ecam29084sb",
+      "field": "drink_count",
+      "subject": "coffee_machine",
+      "relation": "count",
+      "conditions": {},
+      "unit": "drinks",
+      "source_record": "delonghi-ecam29084sb",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "source_section": "Product page / Product title / One Touch, 7 drinks",
+      "product_document": {
+        "kind": "drink_count",
+        "location": "product subtitle",
+        "quote": "magnifica evo fully automatic espresso machine with lattecrema system one touch, 7 drinks - silver - ecam29084sb bring the best of de'longhi's expertise and technology to your countertop, now more accessible than ever, with the new magnifica evo. featuring 7 expertly crafted beverages, magnifica evo brings an authentic espresso experience to your home, at the press of a button. the built-in conical burr grinder and brewing unit deliver only the freshest espresso with a perfect grind, dose, and brew every time. our proprietary lattecrematm system is expertly designed to automatically craft espresso beverages with a long-lasting, silky-smooth foam—with milk or your favorite milk alternatives. enjoy your favorite italian espresso beverages from the comfort of your home with the exceptionally intuitive magnifica evo. espresso made right is now just a touch away. receive assisted product set up: set-up your magnifica evo with ease with the 3d instructions. tap, zoom, and rotate with official interactive instructions on the bilt app. download now and search delonghi for faster setup."
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29084sb-system",
+      "product_id": "delonghi-ecam29084sb",
+      "field": "milk_frothing_system",
+      "subject": "coffee_machine",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "delonghi-ecam29084sb",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "source_section": "Product page / Product name / LatteCrema System",
+      "product_document": {
+        "kind": "milk_frothing_system",
+        "location": "product heading",
+        "quote": "magnifica evo fully automatic espresso machine with lattecrema system"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29084sb-recipes",
+      "product_id": "delonghi-ecam29084sb",
+      "field": "drink_options",
+      "subject": "coffee_machine",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "delonghi-ecam29084sb",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "source_section": "Product page / Key Takeaway / 7 One-touch Recipes",
+      "product_document": {
+        "kind": "drink_options",
+        "location": "one-touch recipes",
+        "quote": "7 one-touch or customized coffee drinks: espresso, cappuccino, latte macchiato, iced coffee, coffee, hot water, and my latte"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29084sb-cleaning",
+      "product_id": "delonghi-ecam29084sb",
+      "field": "cleaning_feature",
+      "subject": "coffee_machine",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "delonghi-ecam29084sb",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "source_section": "Product page / Product Details / Easy to clean",
+      "product_document": {
+        "kind": "cleaning_feature",
+        "location": "easy to clean",
+        "quote": "removable and dishwasher-safe parts for easy cleaning."
+      }
+    },
+    {
+      "fact_id": "PUBLIC/delonghi-ecam29084sb-contents",
+      "product_id": "delonghi-ecam29084sb",
+      "field": "box_contents",
+      "subject": "coffee_machine",
+      "relation": "inclusion",
+      "conditions": {},
+      "unit": "",
+      "source_record": "delonghi-ecam29084sb",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "source_section": "Product page / What’s Included",
+      "product_document": {
+        "kind": "box_contents",
+        "location": "what's included",
+        "quote": "de'longhi magnifica evo fully automatic espresso machine, carbon active filter, measuring scoop, total hardness test, cleaning brush, descaler 100ml, instruction manual & quick start guide."
+      }
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+  "scope": "本地模拟商品与客户订单。协议记录仅描述指定接口。",
+  "products": [
+    {
+      "id": "SKU001",
+      "stock": 23,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-C 供电输出",
+        "电源规格": "单口最高 65W，实际功率依设备与线缆协商"
+      },
+      "protocols": {
+        "supported": [
+          "USB PD"
+        ],
+        "unsupported": [
+          "DP Alt Mode",
+          "USB 2.0"
+        ]
+      }
+    },
+    {
+      "id": "SKU002",
+      "stock": 56,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-C 至 USB-C 充电与数据线",
+        "电源规格": "配合兼容电源和设备最高 100W",
+        "数据规格": "USB 2.0 最高 480Mbps"
+      },
+      "protocols": {
+        "supported": [
+          "USB PD",
+          "USB 2.0"
+        ],
+        "unsupported": [
+          "DP Alt Mode",
+          "USB 5Gbps"
+        ]
+      }
+    },
+    {
+      "id": "SKU003",
+      "stock": 12,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "3.5mm 模拟音频输入",
+        "麦克风": "CTIA 四段插头，支持线控麦克风"
+      },
+      "protocols": {
+        "supported": [
+          "CTIA",
+          "模拟音频"
+        ],
+        "unsupported": [
+          "USB Audio"
+        ]
+      }
+    },
+    {
+      "id": "SKU004",
+      "stock": 0,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-A 有线鼠标连接主机",
+        "按键": "静音左右键，滚轮"
+      },
+      "protocols": {
+        "supported": [
+          "USB HID"
+        ],
+        "unsupported": []
+      }
+    },
+    {
+      "id": "SKU005",
+      "stock": 16,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-C 仅供电",
+        "灯光": "三档色温",
+        "电源规格": "5V 输入"
+      },
+      "protocols": {
+        "supported": [],
+        "unsupported": [
+          "USB PD",
+          "USB Audio",
+          "DP Alt Mode",
+          "USB 2.0"
+        ]
+      }
+    },
+    {
+      "id": "SKU006",
+      "stock": 8,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-A 有线键盘连接主机",
+        "按键": "19 键数字区"
+      },
+      "protocols": {
+        "supported": [
+          "USB HID"
+        ],
+        "unsupported": []
+      }
+    },
+    {
+      "id": "SKU007",
+      "stock": 7,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-C 仅用于充电",
+        "音频输入": "蓝牙播放，USB-C 端口不接收音频"
+      },
+      "protocols": {
+        "supported": [],
+        "unsupported": [
+          "USB Audio",
+          "USB 2.0",
+          "DP Alt Mode"
+        ]
+      }
+    },
+    {
+      "id": "SKU008",
+      "stock": 4,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "3.5mm 模拟音频输入",
+        "声道": "立体声，旋钮调音"
+      },
+      "protocols": {
+        "supported": [
+          "模拟音频"
+        ],
+        "unsupported": [
+          "USB Audio"
+        ]
+      }
+    },
+    {
+      "id": "SKU009",
+      "stock": 9,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-C 上行连接电脑",
+        "端口配置": "四个 USB-A 数据口，无视频输出",
+        "数据规格": "共用最高 5Gbps 上行链路"
+      },
+      "protocols": {
+        "supported": [
+          "USB 5Gbps",
+          "USB 2.0"
+        ],
+        "unsupported": [
+          "DP Alt Mode",
+          "Thunderbolt 4"
+        ]
+      }
+    },
+    {
+      "id": "SKU010",
+      "stock": 6,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-C 上行连接电脑",
+        "端口配置": "两个 USB-A、HDMI、千兆网口、SD、TF、USB-C PD 供电口",
+        "显示条件": "HDMI 输出须主机上行口支持 DP Alt Mode，最高 4K 30Hz"
+      },
+      "protocols": {
+        "supported": [
+          "DP Alt Mode",
+          "USB 5Gbps",
+          "USB 2.0",
+          "USB PD"
+        ],
+        "unsupported": [
+          "Thunderbolt 4"
+        ]
+      }
+    },
+    {
+      "id": "SKU011",
+      "stock": 18,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-A 连接主机读取存储卡",
+        "卡槽": "单 SD 卡槽"
+      },
+      "protocols": {
+        "supported": [
+          "USB 2.0",
+          "USB Mass Storage"
+        ],
+        "unsupported": []
+      }
+    },
+    {
+      "id": "SKU012",
+      "stock": 10,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-C 连接主机读取存储卡",
+        "卡槽": "SD、TF 双卡槽",
+        "数据规格": "最高 5Gbps"
+      },
+      "protocols": {
+        "supported": [
+          "USB 5Gbps",
+          "USB 2.0",
+          "USB Mass Storage"
+        ],
+        "unsupported": [
+          "DP Alt Mode"
+        ]
+      }
+    },
+    {
+      "id": "SKU013",
+      "stock": 5,
+      "on_sale": true,
+      "attributes": {
+        "接口用途": "USB-A 无线接收器连接主机",
+        "翻页方式": "触控翻页"
+      },
+      "protocols": {
+        "supported": [
+          "USB HID"
+        ],
+        "unsupported": []
+      }
+    },
+    {
+      "id": "SKU014",
+      "stock": 3,
+      "on_sale": false,
+      "attributes": {
+        "接口用途": "USB-C 无线接收器连接主机",
+        "演示功能": "数显计时，震动提醒"
+      },
+      "protocols": {
+        "supported": [
+          "USB HID"
+        ],
+        "unsupported": [
+          "DP Alt Mode"
+        ]
+      }
+    }
+  ],
+  "customers": [
+    "CUST001",
+    "CUST002"
+  ],
+  "orders": [
+    {
+      "id": "CO-1001",
+      "customer_id": "CUST001",
+      "status": "已签收",
+      "ordered_on": "2026-09-16",
+      "paid_on": "2026-09-17",
+      "signed_on": "2026-09-19",
+      "paid": true,
+      "tracking": "DEMO-P31001",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU001",
+          "quantity": 1,
+          "paid_unit_cents": 11900
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-09-16",
+          "status": "待付款"
+        },
+        {
+          "date": "2026-09-17",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-09-18",
+          "status": "运输中",
+          "tracking": "DEMO-P31001"
+        },
+        {
+          "date": "2026-09-19",
+          "status": "已签收",
+          "tracking": "DEMO-P31001"
+        }
+      ]
+    },
+    {
+      "id": "CO-1007",
+      "customer_id": "CUST001",
+      "status": "已签收",
+      "ordered_on": "2026-11-09",
+      "paid_on": "2026-11-09",
+      "signed_on": "2026-11-11",
+      "paid": true,
+      "tracking": "DEMO-P31007",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU011",
+          "quantity": 2,
+          "paid_unit_cents": 4650
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-09",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-10",
+          "status": "运输中",
+          "tracking": "DEMO-P31007"
+        },
+        {
+          "date": "2026-11-11",
+          "status": "已签收",
+          "tracking": "DEMO-P31007"
+        }
+      ]
+    },
+    {
+      "id": "CO-1002",
+      "customer_id": "CUST002",
+      "status": "已签收",
+      "ordered_on": "2026-11-10",
+      "paid_on": "2026-11-10",
+      "signed_on": "2026-11-12",
+      "paid": true,
+      "tracking": "DEMO-P31002",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU003",
+          "quantity": 1,
+          "paid_unit_cents": 6500
+        },
+        {
+          "line_id": "L2",
+          "product_id": "SKU002",
+          "quantity": 1,
+          "paid_unit_cents": 3600
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-10",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-11",
+          "status": "运输中",
+          "tracking": "DEMO-P31002"
+        },
+        {
+          "date": "2026-11-12",
+          "status": "已签收",
+          "tracking": "DEMO-P31002"
+        }
+      ]
+    },
+    {
+      "id": "CO-1004",
+      "customer_id": "CUST002",
+      "status": "运输中",
+      "ordered_on": "2026-11-19",
+      "paid_on": "2026-11-19",
+      "signed_on": null,
+      "paid": true,
+      "tracking": "DEMO-P31004",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU008",
+          "quantity": 1,
+          "paid_unit_cents": 18900
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-19",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-20",
+          "status": "运输中",
+          "tracking": "DEMO-P31004"
+        }
+      ]
+    },
+    {
+      "id": "CO-1008",
+      "customer_id": "CUST002",
+      "status": "待付款",
+      "ordered_on": "2026-11-20",
+      "paid_on": null,
+      "signed_on": null,
+      "paid": false,
+      "tracking": null,
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU012",
+          "quantity": 1,
+          "paid_unit_cents": 0
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-20",
+          "status": "待付款"
+        }
+      ]
+    },
+    {
+      "id": "CO-1010",
+      "customer_id": "CUST002",
+      "status": "已签收",
+      "ordered_on": "2026-11-10",
+      "paid_on": "2026-11-10",
+      "signed_on": "2026-11-15",
+      "paid": true,
+      "tracking": null,
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU003",
+          "quantity": 2,
+          "paid_unit_cents": 6500
+        },
+        {
+          "line_id": "L2",
+          "product_id": "SKU002",
+          "quantity": 1,
+          "paid_unit_cents": 3600
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-10",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-11",
+          "status": "部分发货"
+        },
+        {
+          "date": "2026-11-12",
+          "status": "运输中"
+        },
+        {
+          "date": "2026-11-14",
+          "status": "部分签收"
+        },
+        {
+          "date": "2026-11-15",
+          "status": "已签收"
+        }
+      ],
+      "parcels": [
+        {
+          "id": "PK-1010O1",
+          "direction": "outbound",
+          "ordinal": 1,
+          "tracking": "DEMO-O1010A",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU003",
+              "quantity": 1
+            },
+            {
+              "line_id": "L2",
+              "product_id": "SKU002",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-11",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-12",
+              "status": "运输中"
+            },
+            {
+              "date": "2026-11-14",
+              "status": "承运商记录妥投"
+            }
+          ]
+        },
+        {
+          "id": "PK-1010O2",
+          "direction": "outbound",
+          "ordinal": 2,
+          "tracking": "DEMO-O1010B",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU003",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-12",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-14",
+              "status": "派送中"
+            },
+            {
+              "date": "2026-11-15",
+              "status": "承运商记录妥投"
+            }
+          ]
+        },
+        {
+          "id": "PK-1010R1",
+          "direction": "return",
+          "ordinal": 1,
+          "tracking": "DEMO-R1010A",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU003",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-16",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-17",
+              "status": "承运商记录妥投"
+            },
+            {
+              "date": "2026-11-18",
+              "status": "仓库实收"
+            }
+          ],
+          "source_parcel_id": "PK-1010O1"
+        },
+        {
+          "id": "PK-1010X1",
+          "direction": "replacement",
+          "ordinal": 1,
+          "tracking": "DEMO-X1010A",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU003",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-19",
+              "status": "已制单"
+            },
+            {
+              "date": "2026-11-20",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-21",
+              "status": "运输中"
+            }
+          ],
+          "source_parcel_id": "PK-1010R1"
+        }
+      ]
+    }
+  ]
+}

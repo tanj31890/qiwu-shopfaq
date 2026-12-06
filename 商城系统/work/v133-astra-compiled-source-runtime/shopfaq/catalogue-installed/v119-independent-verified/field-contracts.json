@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "31a388015eafd1f082f5c6b3df082923217d6872156e060e62df6dee5630446a",
+  "contracts": [
+    {
+      "fact_id": "PUBLIC/freedom-task-overall_width",
+      "product_id": "freedom-task",
+      "field": "overall_width",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Task / Dimensions width",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom task",
+        "right": "standard freedom headrest",
+        "quote": "dimensions: w: 690mm (27.25\") x d: 415-470 mm (16.25\"-18.5\") x h: 850-1055 mm (33.5\"-41.5\")"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-task-overall_depth",
+      "product_id": "freedom-task",
+      "field": "overall_depth",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Task / Dimensions depth",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom task",
+        "right": "standard freedom headrest",
+        "quote": "dimensions: w: 690mm (27.25\") x d: 415-470 mm (16.25\"-18.5\") x h: 850-1055 mm (33.5\"-41.5\")"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-task-overall_height",
+      "product_id": "freedom-task",
+      "field": "overall_height",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Task / Dimensions height",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom task",
+        "right": "standard freedom headrest",
+        "quote": "dimensions: w: 690mm (27.25\") x d: 415-470 mm (16.25\"-18.5\") x h: 850-1055 mm (33.5\"-41.5\")"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-task-product_weight",
+      "product_id": "freedom-task",
+      "field": "product_weight",
+      "subject": "office_chair",
+      "relation": "weight",
+      "conditions": {},
+      "unit": "kg / lb",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Task / Weight",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom task",
+        "right": "standard freedom headrest",
+        "quote": "weight: 19.5kg (42.9 lbs.)"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-headrest-overall_width",
+      "product_id": "freedom-headrest",
+      "field": "overall_width",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Headrest / Dimensions width",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom headrest",
+        "right": "",
+        "quote": "dimensions: w: 690mm (27.25\") x d: 415-470 mm (16.25\"-18.5\") x h: 1090-1345 mm (43\"-53\")"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-headrest-overall_depth",
+      "product_id": "freedom-headrest",
+      "field": "overall_depth",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Headrest / Dimensions depth",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom headrest",
+        "right": "",
+        "quote": "dimensions: w: 690mm (27.25\") x d: 415-470 mm (16.25\"-18.5\") x h: 1090-1345 mm (43\"-53\")"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-headrest-overall_height",
+      "product_id": "freedom-headrest",
+      "field": "overall_height",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Headrest / Dimensions height",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom headrest",
+        "right": "",
+        "quote": "dimensions: w: 690mm (27.25\") x d: 415-470 mm (16.25\"-18.5\") x h: 1090-1345 mm (43\"-53\")"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-headrest-product_weight",
+      "product_id": "freedom-headrest",
+      "field": "product_weight",
+      "subject": "office_chair",
+      "relation": "weight",
+      "conditions": {},
+      "unit": "kg / lb",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Headrest / Weight",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom headrest",
+        "right": "",
+        "quote": "weight: 22.3kg (49.1 lbs.)"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-task-recline_range",
+      "product_id": "freedom-task",
+      "field": "recline_range",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "degree",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Task / recline movement",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom task",
+        "right": "standard freedom headrest",
+        "quote": "self-locking recline mechanism with 20 degrees of movement"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-task-back_tilt",
+      "product_id": "freedom-task",
+      "field": "back_tilt",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "degree",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Task / back tilt",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom task",
+        "right": "standard freedom headrest",
+        "quote": "pivoting backrest with seven-degree back tilt"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-task-arm_vertical_adjustment",
+      "product_id": "freedom-task",
+      "field": "arm_vertical_adjustment",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Task / arm adjustment",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom task",
+        "right": "standard freedom headrest",
+        "quote": "synchronous arms attach to the back frame with 150mm (6\") vertical adjustment"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-task-arm_length",
+      "product_id": "freedom-task",
+      "field": "arm_length",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Task / arm length",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom task",
+        "right": "standard freedom headrest",
+        "quote": "arm length is 330mm (13\")"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-task-arm_spacing",
+      "product_id": "freedom-task",
+      "field": "arm_spacing",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Task / arm spacing",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom task",
+        "right": "standard freedom headrest",
+        "quote": "with 510mm (20\") distance between each synchronous arm"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/freedom-headrest-headrest_vertical_adjustment",
+      "product_id": "freedom-headrest",
+      "field": "headrest_vertical_adjustment",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "source_section": "PDF p.3 / Standard Freedom Headrest / dynamic headrest",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "standard freedom headrest",
+        "right": "",
+        "quote": "dynamic headrest with 125mm (5\") vertical adjustment"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-overall_height",
+      "product_id": "fern-office-chair",
+      "field": "overall_height",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.3 / Statement of Line / Office Chair with or without Arms / Overall height",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "office chair with or without arms",
+        "right": "",
+        "quote": "h: 41.5-47\" d: 28.5\" w: 29\""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-overall_depth",
+      "product_id": "fern-office-chair",
+      "field": "overall_depth",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.3 / Statement of Line / Office Chair with or without Arms / Overall depth",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "office chair with or without arms",
+        "right": "",
+        "quote": "h: 41.5-47\" d: 28.5\" w: 29\""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-overall_width",
+      "product_id": "fern-office-chair",
+      "field": "overall_width",
+      "subject": "office_chair",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.3 / Statement of Line / Office Chair with or without Arms / Overall width",
+      "pdf_panel": {
+        "page": 3,
+        "heading": "office chair with or without arms",
+        "right": "",
+        "quote": "h: 41.5-47\" d: 28.5\" w: 29\""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-forward-tilt",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "subject": "office_chair",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.2 / Details / Forward tilt",
+      "pdf_panel": {
+        "page": 2,
+        "heading": "details",
+        "right": "certifications & awards",
+        "quote": "forward tilt allows the seat pan to tilt 5° forward for upright postures"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-tilt-mechanism",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "subject": "office_chair",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.2 / Details / Synchronized tilt",
+      "pdf_panel": {
+        "page": 2,
+        "heading": "details",
+        "right": "certifications & awards",
+        "quote": "synchronized 3-point tilt enables comfortable, relaxed postures"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-back-stop",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "subject": "office_chair",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.2 / Details / Back stop",
+      "pdf_panel": {
+        "page": 2,
+        "heading": "details",
+        "right": "certifications & awards",
+        "quote": "5-position back stop adjusts from upright to reclined"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-lumbar-adjustment",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "subject": "office_chair",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.2 / Details / Lumbar support",
+      "pdf_panel": {
+        "page": 2,
+        "heading": "details",
+        "right": "certifications & awards",
+        "quote": "height-adjustable lumbar support accommodates any user"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-arm-options",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "subject": "office_chair",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.2 / Details / Arm options",
+      "pdf_panel": {
+        "page": 2,
+        "heading": "details",
+        "right": "certifications & awards",
+        "quote": "fixed arms, height-adjustable arms, 4d arms, and armless options available"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-upholstery-options",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "subject": "office_chair",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.2 / Details / Upholstery materials",
+      "pdf_panel": {
+        "page": 2,
+        "heading": "details",
+        "right": "certifications & awards",
+        "quote": "available in digital knit, mesh, coated fabric, leather, or woven materials"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/fern-office-chair-cleanability-options",
+      "product_id": "fern-office-chair",
+      "field": "features",
+      "subject": "office_chair",
+      "relation": "functions",
+      "conditions": {},
+      "unit": "",
+      "source_record": "haworth-fern-product-sheet",
+      "source_sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "source_section": "PDF p.2 / Details / Cleanability options",
+      "pdf_panel": {
+        "page": 2,
+        "heading": "details",
+        "right": "certifications & awards",
+        "quote": "alta dwrtm stain repellent or alta moisture barrier may be added for enhanced cleanability and protection"
+      }
+    }
+  ]
+}

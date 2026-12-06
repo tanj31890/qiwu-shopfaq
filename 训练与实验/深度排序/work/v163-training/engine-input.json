@@ -1,0 +1,14 @@
+{
+  "train.jsonl": {
+    "all_groups": 52905,
+    "new_groups": 60,
+    "pair_inputs": 240,
+    "null_targets": 30
+  },
+  "dev.jsonl": {
+    "all_groups": 816,
+    "new_groups": 32,
+    "pair_inputs": 128,
+    "null_targets": 16
+  }
+}

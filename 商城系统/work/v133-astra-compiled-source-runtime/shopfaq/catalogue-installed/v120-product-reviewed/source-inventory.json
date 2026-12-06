@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "osprey-s24-workbook": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "osprey",
+      "publisher_host": "www.osprey.com",
+      "source_url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "archive": "raw/osprey-workbook.pdf",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "byte_count": 24105986,
+      "facts": [
+        {
+          "ref": "PUBLIC/osprey-daylite-13l-volume",
+          "product_id": "osprey-daylite-13l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE (13L) heading"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-13l-compatible_target",
+          "product_id": "osprey-daylite-13l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / compatible Osprey packs"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-13l-sleeve_capacity",
+          "product_id": "osprey-daylite-13l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / interior sleeve"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-13l-compression_straps",
+          "product_id": "osprey-daylite-13l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / compression straps"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-13l-water_bottle_pockets",
+          "product_id": "osprey-daylite-13l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / water bottle pockets"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-13l-front_organization_pocket",
+          "product_id": "osprey-daylite-13l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / front pocket"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-13l-luggage_pass_through",
+          "product_id": "osprey-daylite-13l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE / harness grab handle"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-plus-20l-volume",
+          "product_id": "osprey-daylite-plus-20l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS (20L) heading"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-plus-20l-compatible_target",
+          "product_id": "osprey-daylite-plus-20l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / compatible Osprey packs"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-plus-20l-sleeve_capacity",
+          "product_id": "osprey-daylite-plus-20l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / padded interior sleeve"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-plus-20l-compression_straps",
+          "product_id": "osprey-daylite-plus-20l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / compression straps"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets",
+          "product_id": "osprey-daylite-plus-20l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / water bottle pockets"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-plus-20l-front_organization_pocket",
+          "product_id": "osprey-daylite-plus-20l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / front pocket"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-plus-20l-front_slash_pocket",
+          "product_id": "osprey-daylite-plus-20l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / front panel zippered slash pocket"
+        },
+        {
+          "ref": "PUBLIC/osprey-daylite-plus-20l-luggage_pass_through",
+          "product_id": "osprey-daylite-plus-20l",
+          "source_section": "PDF printed p.39 / Lifestyle / Features / DAYLITE PLUS / harness grab handle"
+        }
+      ]
+    },
+    "delonghi-ecam29043sb": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "delonghi",
+      "publisher_host": "www.delonghi.com",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "archive": "raw/delonghi-ecam29043sb.html",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "byte_count": 1533026,
+      "facts": [
+        {
+          "ref": "PUBLIC/delonghi-ecam29043sb-recipes",
+          "product_id": "delonghi-ecam29043sb",
+          "source_section": "Product page / Product subtitle / One Touch, 6 Drinks"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29043sb-weight",
+          "product_id": "delonghi-ecam29043sb",
+          "source_section": "Product page / Technical specifications / Technical Data / Product Weight (lb)"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29043sb-water",
+          "product_id": "delonghi-ecam29043sb",
+          "source_section": "Product page / Technical specifications / Technical Data / Water container capacity (oz)"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29043sb-bean-hopper",
+          "product_id": "delonghi-ecam29043sb",
+          "source_section": "Product page / Technical specifications / Technical Data / Bean Hopper Capacity (oz)"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29043sb-grounds",
+          "product_id": "delonghi-ecam29043sb",
+          "source_section": "Product page / Technical specifications / Technical Data / Ground Container Capacity (oz)"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29043sb-pump",
+          "product_id": "delonghi-ecam29043sb",
+          "source_section": "Product page / Technical specifications / Technical Data / Pump Pressure (bar)"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29043sb-cup-height",
+          "product_id": "delonghi-ecam29043sb",
+          "source_section": "Product page / Technical specifications / Technical Data / Maximum cup height (Inches)"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29043sb-grinder-settings",
+          "product_id": "delonghi-ecam29043sb",
+          "source_section": "Product page / Product description / Built-in Conical Burr Grinder"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29043sb-frother",
+          "product_id": "delonghi-ecam29043sb",
+          "source_section": "Product page / Product description / Traditional milk frother"
+        }
+      ]
+    },
+    "delonghi-ecam29084sb": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "delonghi",
+      "publisher_host": "www.delonghi.com",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine--automatic-milk-frother/ECAM29084SB.html",
+      "archive": "raw/delonghi-ecam29084sb.html",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "byte_count": 1545895,
+      "facts": [
+        {
+          "ref": "PUBLIC/delonghi-ecam29084sb-drink-count",
+          "product_id": "delonghi-ecam29084sb",
+          "source_section": "Product page / Product title / One Touch, 7 drinks"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29084sb-system",
+          "product_id": "delonghi-ecam29084sb",
+          "source_section": "Product page / Product name / LatteCrema System"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29084sb-recipes",
+          "product_id": "delonghi-ecam29084sb",
+          "source_section": "Product page / Key Takeaway / 7 One-touch Recipes"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29084sb-cleaning",
+          "product_id": "delonghi-ecam29084sb",
+          "source_section": "Product page / Product Details / Easy to clean"
+        },
+        {
+          "ref": "PUBLIC/delonghi-ecam29084sb-contents",
+          "product_id": "delonghi-ecam29084sb",
+          "source_section": "Product page / What’s Included"
+        }
+      ]
+    }
+  }
+}

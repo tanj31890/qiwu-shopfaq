@@ -1,0 +1,29 @@
+{
+  "https://www.eaglecreek.com/products/pack-it-reveal-compression-cube-set-sm": [
+    {"count":2,"unit":"个","name":"压缩整理包","sizes":["S 号","M 号"]}
+  ],
+  "https://www.eaglecreek.com/products/pack-it-reveal-cube-set-xssm": [
+    {"count":3,"unit":"个","name":"整理包","sizes":["XS 号","S 号","M 号"]}
+  ],
+  "https://www.eaglecreek.com/products/pack-it-reveal-slim-cube-set-mmm": [
+    {"count":3,"unit":"个","name":"M 号窄型整理包"}
+  ],
+  "https://www.eaglecreek.com/products/pack-it-starter-set": [
+    {"count":2,"unit":"个","name":"Isolate 整理包","sizes":["S 号","M 号"]},
+    {"count":1,"unit":"个","name":"附折衣板的 L 号折衣夹"}
+  ],
+  "https://www.eaglecreek.com/products/pack-it-travel-compression-sack-bags": [
+    {"count":2,"unit":"个","name":"排气压缩袋","sizes":["中号","大号"]}
+  ],
+  "https://kikkerland.com/products/cloud-packing-cubes": [
+    {"count":3,"unit":"个","name":"整理包","sizes":["大号","中号","小号"]}
+  ],
+  "https://kikkerland.com/products/cloud-earplugs": [
+    {"count":4,"unit":"只","name":"记忆泡棉耳塞"},
+    {"count":1,"unit":"个","name":"旅行收纳盒"}
+  ],
+  "https://kikkerland.com/products/inkerie-perfume-atomizer": [
+    {"count":1,"unit":"个","name":"香水分装喷瓶"},
+    {"count":1,"unit":"个","name":"漏斗"}
+  ]
+}

@@ -1,0 +1,570 @@
+[
+  {
+    "group": "S1",
+    "anchor_publisher": "sony",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "96861194dbd1d15c",
+      "9b46c7feffb326a1",
+      "cc34955253bc6731",
+      "f3549756619c92f9"
+    ],
+    "applies_to_models": "Sony ILCE-6400",
+    "all_publishers": [
+      "sony"
+    ],
+    "all_original_documents": [
+      "sony-ilce6400-help-specifications"
+    ],
+    "source_hashes": [
+      "07ef97ec342273b5c0cf12cb9ebe7f67ae4762be371e99d00abb352fd2639884"
+    ],
+    "positive_refs": [
+      "PUBLIC/sony-ilce-6400-effective_sensor_pixels",
+      "PUBLIC/sony-ilce-6400-total_sensor_pixels"
+    ],
+    "measures": [
+      "pixels"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "96861194dbd1d15c",
+        "arm": "supported"
+      },
+      {
+        "id": "9b46c7feffb326a1",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "cc34955253bc6731",
+        "arm": "unknown"
+      },
+      {
+        "id": "f3549756619c92f9",
+        "arm": "additional_supported"
+      }
+    ]
+  },
+  {
+    "group": "S2",
+    "anchor_publisher": "sony",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "d61d9b77b0d23b1e",
+      "fc77f70032918958",
+      "78c00297c72b0b28"
+    ],
+    "applies_to_models": "Sony ILCE-6400",
+    "all_publishers": [
+      "sony"
+    ],
+    "all_original_documents": [
+      "sony-ilce6400-help-specifications"
+    ],
+    "source_hashes": [
+      "07ef97ec342273b5c0cf12cb9ebe7f67ae4762be371e99d00abb352fd2639884"
+    ],
+    "positive_refs": [
+      "PUBLIC/sony-ilce-6400-effective_sensor_pixels"
+    ],
+    "measures": [
+      "pixels"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "d61d9b77b0d23b1e",
+        "arm": "supported"
+      },
+      {
+        "id": "fc77f70032918958",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "78c00297c72b0b28",
+        "arm": "unknown"
+      }
+    ]
+  },
+  {
+    "group": "T1",
+    "anchor_publisher": "steelcase",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "f57548b31dbd7adc",
+      "f98464745b16e526",
+      "34a7891e8d912351",
+      "afb2836a2a01aa57",
+      "0c9ae4a40ab2fbb7"
+    ],
+    "applies_to_models": "Steelcase Series 1",
+    "all_publishers": [
+      "steelcase"
+    ],
+    "all_original_documents": [
+      "steelcase-seating-april-2022",
+      "steelcase-seating-october-2026"
+    ],
+    "source_hashes": [
+      "05b23a247eb7e4eabe287e48aae92ad116a7167bd8d60f8a623f66fcb35eb210",
+      "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca"
+    ],
+    "positive_refs": [
+      "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022",
+      "PUBLIC/steelcase-series1-chair-arm_gap_table_2022",
+      "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    ],
+    "measures": [
+      "separation"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "f57548b31dbd7adc",
+        "arm": "supported"
+      },
+      {
+        "id": "f98464745b16e526",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "34a7891e8d912351",
+        "arm": "unknown"
+      },
+      {
+        "id": "afb2836a2a01aa57",
+        "arm": "additional_supported"
+      },
+      {
+        "id": "0c9ae4a40ab2fbb7",
+        "arm": "additional_supported"
+      }
+    ]
+  },
+  {
+    "group": "T2",
+    "anchor_publisher": "steelcase",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "cbdff91179431174",
+      "c5381a6652330298",
+      "6b6640e845d12bf2",
+      "3e463fd8670b1ffc"
+    ],
+    "applies_to_models": "Steelcase Series 1",
+    "all_publishers": [
+      "steelcase"
+    ],
+    "all_original_documents": [
+      "steelcase-seating-april-2022",
+      "steelcase-seating-october-2026"
+    ],
+    "source_hashes": [
+      "05b23a247eb7e4eabe287e48aae92ad116a7167bd8d60f8a623f66fcb35eb210",
+      "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca"
+    ],
+    "positive_refs": [
+      "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022",
+      "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    ],
+    "measures": [
+      "height"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "cbdff91179431174",
+        "arm": "supported"
+      },
+      {
+        "id": "c5381a6652330298",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "6b6640e845d12bf2",
+        "arm": "unknown"
+      },
+      {
+        "id": "3e463fd8670b1ffc",
+        "arm": "additional_supported"
+      }
+    ]
+  },
+  {
+    "group": "T3",
+    "anchor_publisher": "steelcase",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "a2e549666af99cec",
+      "73654b3e60e9889c",
+      "df9e8331936171b0",
+      "2d6ddb51a832e220"
+    ],
+    "applies_to_models": "Steelcase Series 1",
+    "all_publishers": [
+      "steelcase"
+    ],
+    "all_original_documents": [
+      "steelcase-seating-october-2026"
+    ],
+    "source_hashes": [
+      "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca"
+    ],
+    "positive_refs": [
+      "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026",
+      "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    ],
+    "measures": [
+      "height"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "a2e549666af99cec",
+        "arm": "supported"
+      },
+      {
+        "id": "73654b3e60e9889c",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "df9e8331936171b0",
+        "arm": "unknown"
+      },
+      {
+        "id": "2d6ddb51a832e220",
+        "arm": "additional_supported"
+      }
+    ]
+  },
+  {
+    "group": "T4",
+    "anchor_publisher": "steelcase",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "d11d649ea228010b",
+      "bbd52976fcf3bfd3",
+      "17e44547ebf2e3d8",
+      "805a377e5cacc46e"
+    ],
+    "applies_to_models": "Steelcase Series 1",
+    "all_publishers": [
+      "steelcase"
+    ],
+    "all_original_documents": [
+      "steelcase-seating-october-2026"
+    ],
+    "source_hashes": [
+      "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca"
+    ],
+    "positive_refs": [
+      "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026",
+      "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    ],
+    "measures": [
+      "height"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "d11d649ea228010b",
+        "arm": "supported"
+      },
+      {
+        "id": "bbd52976fcf3bfd3",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "17e44547ebf2e3d8",
+        "arm": "unknown"
+      },
+      {
+        "id": "805a377e5cacc46e",
+        "arm": "additional_supported"
+      }
+    ]
+  },
+  {
+    "group": "T5",
+    "anchor_publisher": "steelcase",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "47df21d52466c848",
+      "0e9d12dd6aa42830",
+      "ff0f2acfd2bc7b37",
+      "cca9a92b0981332b"
+    ],
+    "applies_to_models": "Steelcase Series 1",
+    "all_publishers": [
+      "steelcase"
+    ],
+    "all_original_documents": [
+      "steelcase-series1-asia-pacific"
+    ],
+    "source_hashes": [
+      "b43488e0055e5820e61891d21e9a4372ebd2cc382bcdd90ac26001b44856a461"
+    ],
+    "positive_refs": [
+      "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac",
+      "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    ],
+    "measures": [
+      "separation"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "47df21d52466c848",
+        "arm": "supported"
+      },
+      {
+        "id": "0e9d12dd6aa42830",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "ff0f2acfd2bc7b37",
+        "arm": "unknown"
+      },
+      {
+        "id": "cca9a92b0981332b",
+        "arm": "additional_supported"
+      }
+    ]
+  },
+  {
+    "group": "C1",
+    "anchor_publisher": "cisco",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "e721da29fff9c8aa",
+      "1ebed79cf560acdf",
+      "b98abc1facc407dd",
+      "a773e3bda9b2ae59"
+    ],
+    "applies_to_models": "Cisco CBW150AX",
+    "all_publishers": [
+      "cisco"
+    ],
+    "all_original_documents": [
+      "cisco-business-150ax-data-sheet"
+    ],
+    "source_hashes": [
+      "2bcb1d50d8fef47c1afd7a2c92a3bf8f3e11621997247fe303cc947d95d78357"
+    ],
+    "positive_refs": [
+      "PUBLIC/cisco-cbw150ax-humidity_operating",
+      "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+    ],
+    "measures": [
+      "humidity"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "e721da29fff9c8aa",
+        "arm": "supported"
+      },
+      {
+        "id": "1ebed79cf560acdf",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "b98abc1facc407dd",
+        "arm": "unknown"
+      },
+      {
+        "id": "a773e3bda9b2ae59",
+        "arm": "additional_supported"
+      }
+    ]
+  },
+  {
+    "group": "C2",
+    "anchor_publisher": "cisco",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "f18140bfec0e002d",
+      "2c6f81e7519cdd2f",
+      "fed06e02b9bcda00",
+      "918e3307dd57de57"
+    ],
+    "applies_to_models": "Cisco CBW150AX",
+    "all_publishers": [
+      "cisco"
+    ],
+    "all_original_documents": [
+      "cisco-business-150ax-data-sheet"
+    ],
+    "source_hashes": [
+      "2bcb1d50d8fef47c1afd7a2c92a3bf8f3e11621997247fe303cc947d95d78357"
+    ],
+    "positive_refs": [
+      "PUBLIC/cisco-cbw150ax-temperature_operating",
+      "PUBLIC/cisco-cbw150ax-temperature_storage_transport"
+    ],
+    "measures": [
+      "temperature"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "f18140bfec0e002d",
+        "arm": "supported"
+      },
+      {
+        "id": "2c6f81e7519cdd2f",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "fed06e02b9bcda00",
+        "arm": "unknown"
+      },
+      {
+        "id": "918e3307dd57de57",
+        "arm": "additional_supported"
+      }
+    ]
+  },
+  {
+    "group": "C3",
+    "anchor_publisher": "cisco",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "bd3d86943cdbeda2",
+      "894d274631aca948",
+      "621a74b1b44cb1b6",
+      "98204aa46488c582"
+    ],
+    "applies_to_models": "Cisco CBW150AX",
+    "all_publishers": [
+      "cisco"
+    ],
+    "all_original_documents": [
+      "cisco-business-150ax-data-sheet"
+    ],
+    "source_hashes": [
+      "2bcb1d50d8fef47c1afd7a2c92a3bf8f3e11621997247fe303cc947d95d78357"
+    ],
+    "positive_refs": [
+      "PUBLIC/cisco-cbw150ax-altitude_operating",
+      "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    ],
+    "measures": [
+      "altitude"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "bd3d86943cdbeda2",
+        "arm": "supported"
+      },
+      {
+        "id": "894d274631aca948",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "621a74b1b44cb1b6",
+        "arm": "unknown"
+      },
+      {
+        "id": "98204aa46488c582",
+        "arm": "additional_supported"
+      }
+    ]
+  },
+  {
+    "group": "C4",
+    "anchor_publisher": "cisco",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "bb29b4ee1536392c",
+      "e07154e64ad10eab",
+      "be30efa4bd57f225"
+    ],
+    "applies_to_models": "Cisco CBW150AX",
+    "all_publishers": [
+      "cisco"
+    ],
+    "all_original_documents": [
+      "cisco-business-150ax-data-sheet"
+    ],
+    "source_hashes": [
+      "2bcb1d50d8fef47c1afd7a2c92a3bf8f3e11621997247fe303cc947d95d78357"
+    ],
+    "positive_refs": [
+      "PUBLIC/cisco-cbw150ax-bare_access_point_mass"
+    ],
+    "measures": [
+      "mass"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "bb29b4ee1536392c",
+        "arm": "supported"
+      },
+      {
+        "id": "e07154e64ad10eab",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "be30efa4bd57f225",
+        "arm": "unknown"
+      }
+    ]
+  },
+  {
+    "group": "C5",
+    "anchor_publisher": "cisco",
+    "split": "training_only",
+    "changed_turn": 1,
+    "member_ids": [
+      "967891a085a6f330",
+      "6b1007578ae27624",
+      "3076f9a28837969c"
+    ],
+    "applies_to_models": "Cisco CBW150AX",
+    "all_publishers": [
+      "cisco"
+    ],
+    "all_original_documents": [
+      "cisco-business-150ax-data-sheet"
+    ],
+    "source_hashes": [
+      "2bcb1d50d8fef47c1afd7a2c92a3bf8f3e11621997247fe303cc947d95d78357"
+    ],
+    "positive_refs": [
+      "PUBLIC/cisco-cbw150ax-bare_access_point_dimensions"
+    ],
+    "measures": [
+      "dimensions"
+    ],
+    "same_ending": true,
+    "members": [
+      {
+        "id": "967891a085a6f330",
+        "arm": "supported"
+      },
+      {
+        "id": "6b1007578ae27624",
+        "arm": "inapplicable"
+      },
+      {
+        "id": "3076f9a28837969c",
+        "arm": "unknown"
+      }
+    ]
+  }
+]

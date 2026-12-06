@@ -1,0 +1,267 @@
+{
+  "arms": {
+    "continuation": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+    "targeted": "764d6fa537120c64edab81c5bdb4396e1ac51fe991870a735f39523ddf14de76"
+  },
+  "logits_sha256": "7c19d2072bdcd521c328bb2b3a82c0325360bbbf83a9e2b685aa2c2022147bf0",
+  "seal": {
+    "labels.json": "9f1db7fa9117f6c0563bb81f9519d2a1de1afd56dd71f426c2a907ce1d39124a",
+    "public.json": "2451d3a8a31d2f588238835403c4c348d01974a90ac315c36ce71e4b069dec79"
+  },
+  "sections": {
+    "independent_direct": {
+      "continuation": {
+        "raw": {
+          "clicks": 54,
+          "correct": 45,
+          "field_mrr": 1.0,
+          "field_rows": 9,
+          "field_top1": 9,
+          "field_top2": 9,
+          "missing_rejected": 0,
+          "supported": 45,
+          "wrong": 9
+        },
+        "scoped": {
+          "clicks": 54,
+          "correct": 45,
+          "field_mrr": 1.0,
+          "field_rows": 9,
+          "field_top1": 9,
+          "field_top2": 9,
+          "missing_rejected": 9,
+          "supported": 45,
+          "wrong": 0
+        }
+      },
+      "targeted": {
+        "raw": {
+          "clicks": 54,
+          "correct": 45,
+          "field_mrr": 1.0,
+          "field_rows": 9,
+          "field_top1": 9,
+          "field_top2": 9,
+          "missing_rejected": 0,
+          "supported": 45,
+          "wrong": 9
+        },
+        "scoped": {
+          "clicks": 54,
+          "correct": 45,
+          "field_mrr": 1.0,
+          "field_rows": 9,
+          "field_top1": 9,
+          "field_top2": 9,
+          "missing_rejected": 9,
+          "supported": 45,
+          "wrong": 0
+        }
+      }
+    },
+    "independent_followup": {
+      "continuation": {
+        "raw": {
+          "clicks": 54,
+          "correct": 45,
+          "field_mrr": 0.7592592592592592,
+          "field_rows": 9,
+          "field_top1": 5,
+          "field_top2": 8,
+          "missing_rejected": 0,
+          "supported": 45,
+          "wrong": 9
+        },
+        "scoped": {
+          "clicks": 54,
+          "correct": 45,
+          "field_mrr": 0.7592592592592592,
+          "field_rows": 9,
+          "field_top1": 5,
+          "field_top2": 8,
+          "missing_rejected": 9,
+          "supported": 45,
+          "wrong": 0
+        }
+      },
+      "targeted": {
+        "raw": {
+          "clicks": 54,
+          "correct": 45,
+          "field_mrr": 0.7777777777777778,
+          "field_rows": 9,
+          "field_top1": 5,
+          "field_top2": 9,
+          "missing_rejected": 0,
+          "supported": 45,
+          "wrong": 9
+        },
+        "scoped": {
+          "clicks": 54,
+          "correct": 45,
+          "field_mrr": 0.7777777777777778,
+          "field_rows": 9,
+          "field_top1": 5,
+          "field_top2": 9,
+          "missing_rejected": 9,
+          "supported": 45,
+          "wrong": 0
+        }
+      }
+    },
+    "independent_null": {
+      "continuation": {
+        "raw": {
+          "ambiguous_fields": 6,
+          "clicks": 36,
+          "correct": 30,
+          "explicit_override_on_ambiguous": 0,
+          "missing_rejected": 0,
+          "supported": 30,
+          "wrong": 6
+        },
+        "scoped": {
+          "ambiguous_fields": 6,
+          "clicks": 36,
+          "correct": 30,
+          "explicit_override_on_ambiguous": 0,
+          "missing_rejected": 6,
+          "supported": 30,
+          "wrong": 0
+        }
+      },
+      "targeted": {
+        "raw": {
+          "ambiguous_fields": 6,
+          "clicks": 36,
+          "correct": 30,
+          "explicit_override_on_ambiguous": 0,
+          "missing_rejected": 0,
+          "supported": 30,
+          "wrong": 6
+        },
+        "scoped": {
+          "ambiguous_fields": 6,
+          "clicks": 36,
+          "correct": 30,
+          "explicit_override_on_ambiguous": 0,
+          "missing_rejected": 6,
+          "supported": 30,
+          "wrong": 0
+        }
+      }
+    },
+    "regression_direct": {
+      "continuation": {
+        "raw": {
+          "clicks": 108,
+          "correct": 89,
+          "field_mrr": 0.8888888888888888,
+          "field_rows": 18,
+          "field_top1": 14,
+          "field_top2": 18,
+          "missing_rejected": 0,
+          "supported": 90,
+          "wrong": 19
+        },
+        "scoped": {
+          "clicks": 108,
+          "correct": 90,
+          "field_mrr": 1.0,
+          "field_rows": 18,
+          "field_top1": 18,
+          "field_top2": 18,
+          "missing_rejected": 18,
+          "supported": 90,
+          "wrong": 0
+        }
+      },
+      "targeted": {
+        "raw": {
+          "clicks": 108,
+          "correct": 90,
+          "field_mrr": 0.9074074074074076,
+          "field_rows": 18,
+          "field_top1": 15,
+          "field_top2": 17,
+          "missing_rejected": 0,
+          "supported": 90,
+          "wrong": 18
+        },
+        "scoped": {
+          "clicks": 108,
+          "correct": 90,
+          "field_mrr": 1.0,
+          "field_rows": 18,
+          "field_top1": 18,
+          "field_top2": 18,
+          "missing_rejected": 18,
+          "supported": 90,
+          "wrong": 0
+        }
+      }
+    },
+    "regression_followup": {
+      "continuation": {
+        "raw": {
+          "clicks": 108,
+          "correct": 90,
+          "field_mrr": 0.8796296296296295,
+          "field_rows": 18,
+          "field_top1": 14,
+          "field_top2": 17,
+          "missing_rejected": 0,
+          "supported": 90,
+          "wrong": 18
+        },
+        "scoped": {
+          "clicks": 108,
+          "correct": 90,
+          "field_mrr": 0.9722222222222222,
+          "field_rows": 18,
+          "field_top1": 17,
+          "field_top2": 18,
+          "missing_rejected": 18,
+          "supported": 90,
+          "wrong": 0
+        }
+      },
+      "targeted": {
+        "raw": {
+          "clicks": 108,
+          "correct": 90,
+          "field_mrr": 0.9074074074074073,
+          "field_rows": 18,
+          "field_top1": 15,
+          "field_top2": 17,
+          "missing_rejected": 0,
+          "supported": 90,
+          "wrong": 18
+        },
+        "scoped": {
+          "clicks": 108,
+          "correct": 90,
+          "field_mrr": 1.0,
+          "field_rows": 18,
+          "field_top1": 18,
+          "field_top2": 18,
+          "missing_rejected": 18,
+          "supported": 90,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "selected_weight": "continuation",
+  "training": {
+    "steps": 280,
+    "train_groups": 2226,
+    "validation_groups": 432,
+    "warm_start": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662"
+  },
+  "validation": {
+    "independent_followup_top1_gain": false,
+    "raw_nonregression": false,
+    "scoped_nonregression": true
+  }
+}

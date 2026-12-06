@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>商城管理员 · ShopFAQ</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/operator-desk.css"><link rel="stylesheet" href="/shop-brand.css">
+  <link rel="stylesheet" href="/operator-catalog.css">
+  <script defer src="/operator.js"></script>
+  <script type="module" src="/operator-catalog.js"></script>
+</head>
+<body class="operator-page">
+  <a class="skip" href="#main">跳至主要内容</a>
+  <header class="desk-header"><div class="desk-header-inner">
+    <a class="desk-wordmark shop-wordmark" href="/">绮物集</a><span class="desk-edition">商家工作台</span>
+    <div class="desk-links"><a href="/" target="_blank" rel="noopener">逛商城 <span aria-hidden="true">↗</span></a><button id="operator-lock" type="button" class="quiet-button" hidden>退出管理员</button></div>
+  </div></header>
+  <main id="main" tabindex="-1">
+    <div class="desk-mast">
+      <h1>商城管理员</h1>
+      <p id="operator-role" hidden>当前身份 · 商城管理员</p>
+      <button class="desk-motion" id="desk-motion" type="button" aria-pressed="false" hidden>暂停花饰</button>
+    </div>
+    <div id="operator-tabs" role="tablist" aria-label="管理工作区" hidden>
+      <button type="button" role="tab" id="tab-claims" aria-controls="operator-claims" aria-selected="false" tabindex="-1" aria-label="退换申请"><span class="tab-full">退换申请</span><span class="tab-compact" aria-hidden="true">退换货</span></button>
+      <button type="button" role="tab" id="tab-issues" aria-controls="operator-issues" aria-selected="false" tabindex="-1" aria-label="收货问题"><span class="tab-full">收货问题</span><span class="tab-compact" aria-hidden="true">收货</span></button>
+      <button type="button" role="tab" id="tab-queue" aria-controls="operator-queue" aria-selected="false" tabindex="-1" aria-label="客服工单"><span class="tab-full">客服工单</span><span class="tab-compact" aria-hidden="true">工单</span></button>
+      <button type="button" role="tab" id="tab-catalog" aria-controls="operator-catalog" aria-selected="false" tabindex="-1" aria-label="商品目录"><span class="tab-full">商品目录</span><span class="tab-compact" aria-hidden="true">商品库</span></button>
+      <button type="button" role="tab" id="tab-sessions" aria-controls="operator-sessions" aria-selected="false" tabindex="-1" aria-label="顾客账号"><span class="tab-full">顾客账号</span><span class="tab-compact" aria-hidden="true">账号</span></button>
+      <button type="button" role="tab" id="tab-logistics" aria-controls="operator-logistics" aria-selected="false" tabindex="-1" aria-label="物流管理"><span class="tab-full">物流管理</span><span class="tab-compact" aria-hidden="true">物流</span></button>
+      <button type="button" role="tab" id="tab-workbench" aria-controls="operator-workbench" aria-selected="false" tabindex="-1" aria-label="待办与通知"><span class="tab-full">待办与通知</span><span class="tab-compact" aria-hidden="true">待办</span></button>
+    </div>
+    <section id="operator-login" class="card">
+      <div class="card-head"><h2>管理员登录</h2></div>
+      <form id="operator-access" class="side-content support-body" autocomplete="off">
+        <label class="field">管理员密钥<input id="operator-key" aria-describedby="operator-key-help" type="password" required autocomplete="off" spellcheck="false"></label>
+        <p class="caption" id="operator-key-help">打开启动终端提示的本机密钥文件，复制密钥后登录。</p>
+        <button id="operator-unlock" class="send" type="submit">登录管理员</button>
+      </form>
+    </section>
+    <p id="operator-status" class="operator-status" role="status" tabindex="-1"></p>
+    <section role="tabpanel" aria-labelledby="tab-queue" id="operator-queue" class="card" hidden>
+      <div class="card-head"><h2>工单队列</h2><button id="operator-refresh" type="button" class="quiet-button">刷新队列</button></div>
+      <div class="side-content">
+        <label class="field">工单状态<select id="operator-filter"><option value="queued">待处理</option><option value="resolved">已处理</option><option value="cancelled">已撤销</option></select></label>
+        <p id="queue-status" class="caption" role="status" tabindex="-1"></p><div id="operator-list"></div>
+      </div>
+    </section>
+    <section role="tabpanel" aria-labelledby="tab-claims" id="operator-claims" class="card" hidden>
+      <div class="card-head"><h2>退换货申请</h2><button id="claims-refresh" class="quiet-button" type="button">刷新退换申请</button></div>
+      <div class="side-content">
+        <label class="field">订单来源<select id="claims-source"><option value="cases">历史订单</option><option value="store">新下订单</option></select></label>
+        <label class="field">退换申请状态<select id="claims-filter">
+          <option value="submitted">待审批</option><option value="approved">已批准</option>
+          <option value="received">仓库已收货</option><option value="inspection_hold">质检待复核</option>
+          <option value="replacement_shipped">换发在途</option>
+          <option value="completed">已完成</option><option value="rejected">已拒绝</option>
+          <option value="custody_pending">质检拒绝后待核对原商品</option>
+          <option value="cancelled">已撤销</option><option value="">全部</option>
+        </select></label>
+        <p id="claims-status" class="caption" role="status"></p>
+        <div id="claims-list"></div>
+      </div>
+    </section>
+    <section role="tabpanel" aria-labelledby="tab-issues" id="operator-issues" class="card" hidden>
+      <div class="card-head"><h2 id="issues-title">收货问题</h2><button id="issues-refresh" class="quiet-button" type="button">刷新收货问题</button></div>
+      <div class="side-content support-body">
+        <label class="field">搜索工单或商品<input id="issues-query" type="search" autocomplete="off" placeholder="工单号、订单号、商品名称或 SKU"></label>
+        <label class="field">收货问题状态<select id="issues-filter"><option value="">全部</option><option value="submitted">待核实</option><option value="reviewing">核实中</option><option value="resolved">已处理</option><option value="withdrawn">顾客已撤回</option></select></label>
+        <p id="issues-status" class="caption" role="status"></p><div id="issues-list"></div>
+      </div>
+    </section>
+    <section role="tabpanel" aria-labelledby="tab-catalog" id="operator-catalog" class="card" hidden><div class="card-head"><h2>商品目录</h2></div><div id="operator-catalog-content" class="side-content"></div></section>
+    <section role="tabpanel" aria-labelledby="tab-sessions" id="operator-sessions" class="card" hidden>
+      <div class="card-head"><h2>顾客账号</h2></div>
+      <details id="sessions-panel">
+        <summary hidden>顾客令牌与会话</summary>
+        <div class="side-content">
+          <form id="session-issue-form" autocomplete="off">
+            <label class="field">选择顾客<select id="session-customer" required></select></label>
+            <label class="field">顾客登录有效期（分钟）<input id="session-ttl" type="number" min="1" max="10080" step="1" value="60" required></label>
+            <button id="session-invite" type="submit" class="send">生成一次性领取码</button>
+            <button id="session-issue" type="submit" class="quiet-button">直接签发顾客令牌</button>
+          </form>
+          <p id="session-admin-status" class="caption" role="status"></p>
+          <div id="session-secret" hidden>
+            <label class="field"><span id="session-secret-label">新令牌</span><input id="session-new-token" readonly autocomplete="off" spellcheck="false"></label>
+            <p id="session-secret-help" class="caption"></p>
+            <button id="session-forget-token" type="button" class="quiet-button">清除显示</button>
+          </div>
+          <button id="session-refresh" type="button" class="quiet-button">刷新有效会话</button>
+          <div id="session-list"></div>
+        </div>
+      </details>
+    </section>
+    <section role="tabpanel" aria-labelledby="tab-logistics" id="operator-logistics" class="card" hidden>
+      <div class="card-head">
+        <div><h2>物流管理</h2><p class="desk-subtitle">查询订单、核对运单与配送进度</p></div>
+        <button id="logistics-refresh" class="quiet-button" type="button">刷新订单</button>
+      </div>
+      <div class="side-content">
+        <div class="shipment-filters">
+          <label class="field">搜索订单<input id="logistics-query" type="search" autocomplete="off" maxlength="120" placeholder="订单号、顾客、商品或运单号"></label>
+          <label class="field">物流状态<select id="logistics-filter"><option value="">全部状态</option></select></label>
+        </div>
+        <p id="logistics-status" class="caption" role="status"></p>
+        <nav id="logistics-pages" class="desk-pages" aria-label="物流订单分页" hidden>
+          <button type="button" class="quiet-button" data-page="previous">上一页</button>
+          <span data-page="position" class="caption" role="status"></span>
+          <button type="button" class="quiet-button" data-page="next">下一页</button>
+        </nav>
+        <div id="logistics-list" class="shipment-list"></div>
+      </div>
+    </section>
+    <section role="tabpanel" aria-labelledby="tab-workbench" id="operator-workbench" class="card" hidden>
+      <div class="card-head"><h2>待办与通知</h2><button id="workbench-refresh" class="quiet-button" type="button">刷新工作台</button></div>
+      <div class="side-content">
+        <p id="workbench-status" class="caption" role="status"></p>
+        <div class="workbench-columns">
+          <section class="workbench-tasks" aria-labelledby="workbench-todos-heading">
+            <h3 id="workbench-todos-heading">待办事项<span id="workbench-todo-count"></span></h3>
+            <p class="workbench-guide">需要处理的发货、退换和客服事项</p>
+            <nav id="workbench-pages" class="desk-pages" aria-label="待办事项分页" hidden>
+              <button type="button" class="quiet-button" data-page="previous">上一页</button>
+              <span data-page="position" class="caption" role="status"></span>
+              <button type="button" class="quiet-button" data-page="next">下一页</button>
+            </nav>
+            <ul id="workbench-todos" class="workbench-feed"></ul>
+          </section>
+          <section class="workbench-news" aria-labelledby="workbench-notifications-heading">
+            <h3 id="workbench-notifications-heading">最新通知</h3>
+            <p class="workbench-guide">近期订单和售后状态更新</p>
+            <ul id="workbench-notifications" class="workbench-feed"></ul>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="operator-editor" aria-labelledby="operator-editor-title">
+    <div class="reader-head"><div><span class="reader-kicker">待处理工单</span><h2 id="operator-editor-title">填写处理说明</h2></div><button id="operator-close" class="close" type="button" aria-label="关闭处理窗口">×</button></div>
+    <form id="operator-form" class="reader-content support-body">
+      <p id="operator-subject" class="copy"></p>
+      <p id="operator-id" class="caption"></p>
+      <section id="operator-product-detail" hidden></section>
+      <label class="field">给顾客的处理说明<textarea id="operator-message" required rows="6" maxlength="1000" aria-describedby="operator-outcome"></textarea></label>
+      <fieldset id="operator-review" hidden>
+        <legend>食品订单人工决定</legend>
+        <p id="operator-review-scope" class="caption"></p>
+        <label class="field">处理结果<select id="operator-review-outcome">
+          <option value="reply">提交处理说明</option>
+          <option value="refund">无需退回，记录模拟退款</option>
+          <option value="decline">本次不退款，结案</option>
+        </select></label>
+        <label class="field" id="operator-review-count" hidden><span id="operator-review-unit">退款数量</span>
+          <input id="operator-review-quantity" type="number" min="1" step="1"><span id="operator-review-amount"></span>
+        </label>
+        <label id="operator-review-fact" hidden><input id="operator-review-confirmed" type="checkbox">
+          已核实异常商品、数量和既有处理记录
+        </label>
+      </fieldset>
+      <button type="submit" id="operator-resolve" class="send">确认处理完成</button>
+      <p role="status" id="operator-outcome" tabindex="-1"></p>
+    </form>
+  </dialog>
+  <dialog id="claim-editor" aria-labelledby="claim-editor-title">
+    <div class="reader-head"><h2 id="claim-editor-title">处理退换货申请</h2><button id="claim-close" type="button" class="quiet-button">关闭</button></div>
+    <div class="reader-content support-body">
+      <div id="claim-detail"></div>
+      <form id="claim-action-form" hidden>
+        <label class="field">处理动作<select id="claim-action" required></select></label>
+        <label id="claim-quality-label" hidden><input id="claim-quality" type="checkbox">已核实质量问题</label>
+        <label id="claim-unshipped-label" hidden><input id="claim-unshipped" type="checkbox">已核实商品未交寄、未交回，且仓库未收货</label>
+        <label id="claim-receipt-label" class="field" hidden><span id="claim-receipt-caption">本次实际收货数量</span><input id="claim-receipt" type="number" min="1" step="1"></label>
+        <label id="claim-remaining-label" hidden><input id="claim-remaining" type="checkbox">已与顾客核实其余商品不会在本申请中退回，按已收数量办理</label>
+        <label id="claim-custody-label" class="field" hidden>核实结果<select id="claim-custody"><option value="">请选择</option><option value="returned_to_customer">已核实顾客收到退还的原商品</option><option value="not_ordered_item">已核实收到的实物并非该商品行原件</option></select></label>
+        <label id="claim-reconciled-label" class="field" hidden><span id="claim-reconciled-caption">本次核实数量</span><input id="claim-reconciled" type="number" min="1" step="1"></label>
+        <fieldset id="claim-dispatch" hidden>
+          <legend id="claim-dispatch-title">登记模拟换发</legend>
+          <p id="claim-dispatch-quantity"></p>
+          <label class="field">承运商<input id="claim-carrier" maxlength="32"></label>
+          <label class="field">换发运单参考号<input id="claim-tracking" maxlength="32"></label>
+        </fieldset>
+        <label id="claim-same-parcel-label" hidden><input id="claim-same-parcel" type="checkbox">已核实为同一件已发出的换发包裹</label>
+        <label id="claim-not-dispatched-label" hidden><input id="claim-not-dispatched" type="checkbox">已核实原运单作废，商品始终未交寄</label>
+        <label id="claim-delivery-label" hidden><input id="claim-delivery" type="checkbox">已核实换发包裹的签收凭据</label>
+        <label class="field">给顾客的处理说明<textarea id="claim-note" maxlength="1000" rows="3" required></textarea></label>
+        <button id="claim-submit" type="submit" class="send">确认更新申请</button>
+      </form>
+      <p id="claim-outcome" role="status"></p>
+    </div>
+  </dialog>
+  <dialog id="issue-editor" aria-labelledby="issue-title">
+    <div class="reader-head"><div><h2 id="issue-title">收货问题详情</h2><p id="issue-id" class="caption"></p></div>
+      <button id="issue-close" class="quiet-button" type="button">关闭</button></div>
+    <div class="reader-content">
+      <div id="issue-detail"></div>
+      <form id="issue-form" class="support-body" hidden>
+        <label id="issue-note-row" class="field" hidden>给顾客的处理结果<textarea id="issue-note" rows="3" maxlength="200"></textarea></label>
+        <button id="issue-action" class="send" type="submit"></button>
+      </form>
+      <p id="issue-outcome" role="status"></p>
+    </div>
+  </dialog>
+  <dialog id="logistics-editor" aria-labelledby="logistics-order-heading">
+    <div class="reader-head"><h2 id="logistics-order-heading">物流详情</h2><button id="logistics-close" class="close" type="button" aria-label="关闭物流详情">×</button></div>
+    <div class="reader-content">
+      <div id="logistics-detail"></div>
+      <form id="logistics-form" class="shipment-editor" autocomplete="off" hidden>
+        <label class="field">物流操作<select id="logistics-action" required></select></label>
+        <div id="logistics-reference" class="shipment-filters" hidden>
+          <label class="field">承运商<input id="logistics-carrier" type="text" maxlength="32" placeholder="填写快递公司名称"></label>
+          <label class="field">运单号<input id="logistics-tracking" type="text" minlength="4" maxlength="32" placeholder="填写快递运单号" autocapitalize="characters" spellcheck="false"></label>
+        </div>
+        <button id="logistics-save" class="send" type="submit">保存物流</button>
+      </form>
+      <p id="logistics-editor-status" class="caption" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,361 @@
+{
+  "adopted": false,
+  "training": {
+    "seed": 72164,
+    "train_rows": 2392,
+    "dev_rows": 306,
+    "train_patterns": 52,
+    "dev_patterns": 17,
+    "train_families": 46,
+    "dev_families": 18,
+    "steps": 304,
+    "selected_step": 247,
+    "warm_start_sha256": "2c4763d4a917129107c96c497c25f3a33fc673d9d4e979cdb03eec241390934f"
+  },
+  "threshold": 0.5,
+  "count": 55,
+  "rules": {
+    "right": 4,
+    "wrong": 2,
+    "abstain": 49
+  },
+  "trained": {
+    "right": 9,
+    "wrong": 2,
+    "abstain": 44
+  },
+  "model_sha256": "b7f9370cb1f35ae101b5b2517a6fa7cc072dcdab2e102b58ee94fb0bdefe0a6b",
+  "panel_sha256": "9b7bce6072207093c666e4e5935757d0d72c1c4e487ad51531099f3f87c53bec",
+  "cases": [
+    {
+      "text": "两罐茶到货拆箱一看只有一罐，客服看看？",
+      "label": "shortage",
+      "rule": null,
+      "hint": "shortage"
+    },
+    {
+      "text": "包裹拿到手是湿的，打开里面的米吸水已经起团。",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "收到了但我下的是三层，你寄来个双层置物架。",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "不要了，给我办个退货。",
+      "label": "return_request",
+      "rule": "return_request",
+      "hint": "return_request"
+    },
+    {
+      "text": "代收点说没有，系统说我本人签的，我连包裹长什么样都不知道。",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "已经到了，麻烦退了吧。",
+      "label": "return_request",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "从仓库出库了没？想知道现在进度。",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "行李架已经收到了，配套的钥匙一把都没给。",
+      "label": "shortage",
+      "rule": null,
+      "hint": "shortage"
+    },
+    {
+      "text": "送来的草莓底下那层长毛了，还没到保质期。",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "面单没错，打开看是羊毛款，我买的是棉麻。",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "不是问什么时候派送，东西已经派了，烤盘中间磕塌了一块。",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "这个写着儿童号，订单选的成人号，我才取回来。",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "这单我要退钱，怎么申请？",
+      "label": "return_request",
+      "rule": null,
+      "hint": "return_request"
+    },
+    {
+      "text": "售后那单多久能更新？页面三天没变了。",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "我点的五人餐拿到了，里面就四份饭，菜单上明明写五份。",
+      "label": "shortage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "这个还有现货么，拍下今晚能出库？",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "两袋种球都签到了，里面承诺附的标牌没放。",
+      "label": "shortage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "架子第一次用就晃得厉害，拆出来下座那道焊缝本来就是裂的。",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "收到的那套芯片是旧接口，确认页买的是新版那个口。",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "裙子试了颜色不适合我，我想退掉。",
+      "label": "return_request",
+      "rule": null,
+      "hint": "return_request"
+    },
+    {
+      "text": "包裹里的海报全是另一部电影，我订的那张编号不同。",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "刚收，包装还完整，帮我开下退货入口。",
+      "label": "return_request",
+      "rule": "return_request",
+      "hint": "return_request"
+    },
+    {
+      "text": "收货地址选错了，还没揽件，能拦掉这单吗？",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "床架今天搬进屋才发现随箱的横梁短了一根，不是尺寸短，是少一根。",
+      "label": "shortage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "刚签收，音箱开机不停重启，配件都齐，怎么换？",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "拆箱了，书和保护套有，送的书签压根没看见。",
+      "label": "shortage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "显示代签，我后来从门口拿到实物，开盒时两枚鸡蛋已经破了。",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "我拿到的是硬皮笔记本，卖家聊天也确认过要软皮那款。",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "收到后家里不同意留，整单退回。",
+      "label": "return_request",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "包裹拆了没看到备用扣，但购买页面没说含不含，是本来就没有吗？",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "实物没啥问题，我对象重复买了，退一份可以吗？",
+      "label": "return_request",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "冷藏点心还在运输，我看物流停两天了，到了会坏吗？",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "这盒双支装开出来只剩一支，另一边是空托。",
+      "label": "shortage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "那瓶酱拿到手盖子就鼓起来漏液了，整瓶能退吗？",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "到手的是适配圆孔的，我拍的是方孔版，能补发对的吗？",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "收到挂历时边角泡软了，挂上去纸就掉。",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "我买配料选了微辣，收到全是特辣包装，能退么？",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "这个我不留了，退货标签在哪里打？",
+      "label": "return_request",
+      "rule": "return_request",
+      "hint": "return_request"
+    },
+    {
+      "text": "箱子里红色那瓶漏了，另外订单上的蓝瓶也少了一瓶，两个怎么报？",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "明明说这票齐了，封好的礼箱拆开只有三瓶，买的是六瓶装。",
+      "label": "shortage",
+      "rule": null,
+      "hint": "shortage"
+    },
+    {
+      "text": "充电头收到是美规的，外壳还裂了，两件事怎么填？",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "套装上的泵头已经装上了，单买加购的备用泵头没随箱到。",
+      "label": "shortage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "快递员说外箱好好的，可到手这件大衣针脚豁了个口子。",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "收到的产品批次没问题，品名不一样，买的是燕麦片寄来的是麦片饼干。",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "收到了，和我柜子颜色搭不上，申请原路退款。",
+      "label": "return_request",
+      "rule": "return_request",
+      "hint": "return_request"
+    },
+    {
+      "text": "尺码没差，是按运动版买的，拿到手却是常规版标识。",
+      "label": "wrong_item",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "尺码跟我选的一样，是我量错了，帮我走退货。",
+      "label": "return_request",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "快递发到隔壁楼了我没拿到，听邻居说箱子是破的。",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "快递拿到了，物品没坏，里面少了下单时选的那本说明册。",
+      "label": "shortage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "周末收的电子秤，放空盘读数就一直乱跳，按归零也没用。",
+      "label": "damage",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "想了解下你们退货要扣运费吗？我还在对比。",
+      "label": "other",
+      "rule": "return_request",
+      "hint": "return_request"
+    },
+    {
+      "text": "昨天商家说同意退货，退货单号我已经填了，钱到哪一步？",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "我想换另一个型号，原来这个还没下单。",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "盒盖看起来颜色不太一样，可能是灯光，也可能厂家换包装，你能帮忙认一下吗？",
+      "label": "other",
+      "rule": null,
+      "hint": null
+    },
+    {
+      "text": "我点的单显示退款中，根本没送到，是系统自动取消了吗？",
+      "label": "other",
+      "rule": "return_request",
+      "hint": "return_request"
+    }
+  ]
+}

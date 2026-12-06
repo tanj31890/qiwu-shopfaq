@@ -1,0 +1,39 @@
+{
+  "best_step": 30,
+  "train": {
+    "groups": 72,
+    "rank_exact": 42,
+    "rank_tied": 0,
+    "frozen_bge_rank_exact": 42,
+    "supported_candidates": 116,
+    "explicit_negative_candidates": 108,
+    "support_at_point8": 110,
+    "false_support_at_point8": 100,
+    "calibration_nll": 1.408056378364563,
+    "max_absolute_correction": 0.16484692692756653
+  },
+  "dev": {
+    "groups": 22,
+    "rank_exact": 16,
+    "rank_tied": 0,
+    "frozen_bge_rank_exact": 16,
+    "supported_candidates": 39,
+    "explicit_negative_candidates": 26,
+    "support_at_point8": 39,
+    "false_support_at_point8": 26,
+    "calibration_nll": 1.2452784776687622,
+    "max_absolute_correction": 0.08662541955709457
+  },
+  "heldout": {
+    "groups": 0,
+    "rank_exact": 0,
+    "rank_tied": 0,
+    "frozen_bge_rank_exact": 0,
+    "supported_candidates": 11,
+    "explicit_negative_candidates": 3,
+    "support_at_point8": 8,
+    "false_support_at_point8": 2,
+    "calibration_nll": 0.5497686266899109,
+    "max_absolute_correction": 0.07249173521995544
+  }
+}

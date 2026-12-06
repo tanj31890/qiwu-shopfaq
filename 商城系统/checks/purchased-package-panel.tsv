@@ -1,0 +1,32 @@
+# group	order	line	question	expected field or intent	expected fact tokens or requested object aliases
+screenshot	CO-1101	L2	每套有几个衣架？	-	衣架
+packaged_contents	CO-1101	L1	这脆饼拆一只外盒，能拿出多少只各自封好的小袋？	每盒独立袋数	6袋
+packaged_contents	CO-1101	L1	包装里面是不是另外分了小包，分装能数出多少包？	每盒独立袋数	6袋
+packaged_contents	CO-1102	L1	只问纸盒里面分开的袋子，每盒装着几包脆饼？	每盒独立袋数	6袋
+packaged_contents	CO-1102	L1	脆饼是已分好小袋的么？我想把一盒分给同事。	每盒独立袋数	6袋
+packaged_contents	CO-1103	L1	游隼这套筛沙工具，我掀开一个外盒会看到多少样工具？	每盒筛具数	5件
+packaged_contents	CO-1103	L1	一盒里的筛具到底凑齐了几件？	每盒筛具数	5件
+packaged_contents	CO-1103	L1	这个盒子本身有配筛具吗，还是要自己找？	每盒筛具数	5件
+packaged_contents	CO-1105	L1	装一套轮座配的固定螺栓有几根，先跟我说配件数。	每套螺栓数	4件
+packaged_contents	CO-1105	L1	这个零件盒里给了多少颗用来固定的螺栓？	每套螺栓数	4件
+packaged_contents	CO-1105	L1	这套修理件已经附上螺栓了吧，还是得我另外去找？	每套螺栓数	4件
+unspecified_contents	CO-1101	L1	盒里除了饼干，还有几张单独的小贴纸？	-	贴纸
+unspecified_contents	CO-1101	L2	晾衣架拆箱后会随附防滑脚垫吗？	-	防滑|脚垫
+unspecified_contents	CO-1101	L3	雨衣盒里给了几只装湿雨衣的袋子？	-	袋子|收纳袋|装湿
+unspecified_contents	CO-1102	L3	这种瓶装豆饮会一起配吸管吗？	-	吸管
+unspecified_contents	CO-1103	L1	筛沙用的这一盒有几把小铲子？我只问小铲。	-	小铲|铲子
+unspecified_contents	CO-1103	L2	模型的零件包会给一把小螺丝刀一起装进去吗？	-	螺丝刀|起子
+unspecified_contents	CO-1103	L2	灯要用的电池会放几节在外盒里一起给我？	-	电池
+unspecified_contents	CO-1104	L1	细链那一包还配了一块擦银用的布么？	-	擦银|擦拭布|擦布
+unspecified_contents	CO-1104	L2	夹子放在桌上能直接用吗，出厂包装里给了几张内页？	-	内页|纸张|活页纸|纸
+unspecified_contents	CO-1105	L1	除了标准固定件，组装时那种薄垫圈每包给了几枚？	-	垫圈|垫片
+unspecified_contents	CO-1105	L2	猫砂踏板里面有没有多配一块备用的筛网？	-	筛网|网格|网片
+unspecified_contents	CO-1106	L2	这双鞋是连同备用的鞋带一起装盒的吗？	-	鞋带
+control	CO-1101	L1	我这订单究竟下单了几盒脆饼？	已购数量	2盒
+control	CO-1102	L1	我买了多少盒？只问这单下单的数量。	已购数量	1盒
+control	CO-1103	L1	我一共订了多少盒游隼的筛具呀？	已购数量	2盒
+control	CO-1105	L1	轮座我这次拍了多少套？	已购数量	1套
+control	CO-1101	L2	折起来贴墙放，这架子厚度是多少？	折叠外厚	78毫米
+control	CO-1102	L3	我只想核对瓶身写的单瓶净含量。	单瓶净含量	240mL
+control	CO-1105	L2	接砂托盘的下盘容量	下盘容量	3L
+control	CO-1103	L1	查这件商品的退款到账记录。	@settlement

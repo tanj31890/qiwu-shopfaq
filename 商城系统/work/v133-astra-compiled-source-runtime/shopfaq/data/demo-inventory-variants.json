@@ -1,0 +1,28 @@
+{
+  "scope": "课程演示的期末库存快照，款式编号和导购资料共用。全部数值为模拟。",
+  "as_of": "2026-11-21",
+  "version": "inventory-2026-11-21",
+  "listings": {
+    "GD-JACKET": [
+      {"variant":"S", "on_sale":true, "on_hand":5, "committed":1, "reserved":0, "unavailable":0},
+      {"variant":"M", "on_sale":true, "on_hand":7, "committed":5, "reserved":2, "unavailable":0},
+      {"variant":"L", "on_sale":true, "on_hand":8, "committed":2, "reserved":1, "unavailable":1}
+    ],
+    "GD-SHOES": [
+      {"variant":"39", "on_sale":true, "on_hand":5, "committed":1, "reserved":2, "unavailable":0},
+      {"variant":"40", "on_sale":true, "on_hand":4, "committed":3, "reserved":1, "unavailable":0},
+      {"variant":"41", "on_sale":true, "on_hand":6, "committed":1, "reserved":1, "unavailable":0}
+    ],
+    "GD-CHAIR":[{"variant":"标准", "on_sale":true, "on_hand":12, "committed":2, "reserved":1, "unavailable":1}],
+    "GD-KETTLE":[{"variant":"标准", "on_sale":true, "on_hand":8, "committed":2, "reserved":0, "unavailable":0}],
+    "GD-LINEN":[{"variant":"标准", "on_sale":true, "on_hand":13, "committed":1, "reserved":3, "unavailable":0}],
+    "GD-POLE":[{"variant":"标准", "on_sale":true, "on_hand":6, "committed":2, "reserved":1, "unavailable":1}],
+    "GD-BRUSH":[{"variant":"标准", "on_sale":true, "on_hand":6, "committed":2, "reserved":4, "unavailable":0}],
+    "GD-PENCIL":[{"variant":"标准", "on_sale":true, "on_hand":14, "committed":3, "reserved":1, "unavailable":0}],
+    "GD-TOY":[{"variant":"标准", "on_sale":true, "on_hand":5, "committed":2, "reserved":0, "unavailable":1}],
+    "GD-BOX":[{"variant":"标准", "on_sale":true, "on_hand":4, "committed":2, "reserved":1, "unavailable":1}],
+    "GD-RING":[{"variant":"标准", "on_sale":false, "on_hand":8, "committed":0, "reserved":0, "unavailable":0}],
+    "GD-POT":[{"variant":"标准", "on_sale":true, "on_hand":18, "committed":3, "reserved":2, "unavailable":1}],
+    "GD-HARNESS":[{"variant":"标准", "on_sale":true, "on_hand":10, "committed":1, "reserved":2, "unavailable":0}]
+  }
+}

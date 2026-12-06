@@ -1,0 +1,46 @@
+{
+  "authored_sha256": "78ecc08beb12d83c4289c2fff3a38e682bf5a014c6bad8e0af301662ad0cb976",
+  "cases_sha256": "8d08907deeb60b0ae1682ffcf853c5e6ef894d53c9676f3c2cd9c70662044ea3",
+  "complete_dialogue_duplicates_with_verified_local_panels": 0,
+  "dialogues": 40,
+  "exact_normalized_final_duplicates_with_verified_local_panels": 0,
+  "gold_answer": 20,
+  "gold_clarify": 20,
+  "groups": 20,
+  "groups_by_publisher": {
+    "delonghi": 7,
+    "haworth": 7,
+    "osprey": 6
+  },
+  "historical_signed_check_sha256": "86f49b9b72abe4222d9536cb6352476154986a1320fb9de03e39f335b3c3d173",
+  "independent_human_review_completed": false,
+  "original_hash_overlap_with_v141_train_dev_test": 0,
+  "originals": {
+    "delonghi-ecam29043sb": {
+      "archive": "work/v123-authority-tests/release-copy/shopfaq/catalogue-installed/v120-product-reviewed/raw/delonghi-ecam29043sb.html",
+      "historically_used": true,
+      "sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070"
+    },
+    "delonghi-ecam29084sb": {
+      "archive": "work/v123-authority-tests/release-copy/shopfaq/catalogue-installed/v120-product-reviewed/raw/delonghi-ecam29084sb.html",
+      "historically_used": true,
+      "sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1",
+      "url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine--automatic-milk-frother/ECAM29084SB.html"
+    },
+    "haworth-fern-product-sheet": {
+      "archive": "work/v123-authority-tests/release-copy/shopfaq/catalogue-installed/v119-independent-verified/raw/haworth-fern-product-sheet.pdf",
+      "historically_used": true,
+      "sha256": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f",
+      "url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf"
+    },
+    "osprey-s24-workbook": {
+      "archive": "work/v123-authority-tests/release-copy/shopfaq/catalogue-installed/v120-product-reviewed/raw/osprey-workbook.pdf",
+      "historically_used": true,
+      "sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6",
+      "url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf"
+    }
+  },
+  "real_customer_dialogues": 0,
+  "same_final_clause_within_pair": true
+}

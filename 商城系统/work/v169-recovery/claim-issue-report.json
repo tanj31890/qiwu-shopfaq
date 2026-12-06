@@ -1,0 +1,480 @@
+{
+  "adopted": false,
+  "training": {
+    "seed": 42628,
+    "steps": 714,
+    "selected_step": 153,
+    "train_rows": 6528,
+    "dev_rows": 592,
+    "train_patterns": 136,
+    "dev_patterns": 37,
+    "diagnostic_rows": 103,
+    "parent_sha256": "b7f9370cb1f35ae101b5b2517a6fa7cc072dcdab2e102b58ee94fb0bdefe0a6b"
+  },
+  "threshold": 0.88,
+  "count": 64,
+  "baseline": {
+    "positive": 48,
+    "right": 8,
+    "wrong": 2,
+    "abstain": 54
+  },
+  "candidate": {
+    "positive": 48,
+    "right": 8,
+    "wrong": 0,
+    "abstain": 56
+  },
+  "model_sha256": "ed1cce7f00f48a38b84fec2a598ac8a1644bc1ed8acfcbab0b3e294f7432d9c8",
+  "holdout_sha256": "3ff15a5d1a80175ec6899d946eb760af334a6a6e9b52e924c42cafa20be42a0d",
+  "cases": [
+    {
+      "text": "这套实物不合我眼缘，想把货退了",
+      "label": "return_request",
+      "baseline": null,
+      "prediction": "return_request",
+      "hint": "return_request"
+    },
+    {
+      "text": "我买的两件订单分开走，另一箱能查到哪了吗",
+      "label": "other",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "页面已经写退货关闭了，能帮我看看为啥关闭的吗",
+      "label": "other",
+      "baseline": "return_request",
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "退回去都签收了，钱啥时候能看见",
+      "label": "other",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "多买的那盒已经收了，给我办退货就行",
+      "label": "return_request",
+      "baseline": "return_request",
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "物流写放门边了，我回来门口什么也没有",
+      "label": "other",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "螺丝没装进包里，板角也给压坏了",
+      "label": "other",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "盖上有磕痕，而且盒里没放那包滤芯",
+      "label": "other",
+      "baseline": "shortage",
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "先问问，退的话快递费一般怎么算",
+      "label": "other",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "之前说再考虑，今天还是决定把灯退了",
+      "label": "return_request",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "还没发货，别发了，能把订单取消吗",
+      "label": "other",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "那个锅我改主意了，麻烦安排上门收退件",
+      "label": "return_request",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "我还在选，拆封以后还能七天退吗",
+      "label": "other",
+      "baseline": null,
+      "prediction": "return_request",
+      "hint": null
+    },
+    {
+      "text": "同款明天做活动的话，今天拍能补差价吗",
+      "label": "other",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "退款页面写完成，原来那张卡上没看到",
+      "label": "other",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "说我当面签的，那个点店里根本没人",
+      "label": "other",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "我地址填反了，发出前先帮我把单撤掉",
+      "label": "other",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "拍的绿色来了蓝色，边框还裂了一道",
+      "label": "other",
+      "baseline": null,
+      "prediction": "damage",
+      "hint": null
+    },
+    {
+      "text": "上门给我换了货，旧的那件怎么还显示没取走",
+      "label": "other",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "准备买来送人，收礼人能自己换尺码吗",
+      "label": "other",
+      "baseline": null,
+      "prediction": "return_request",
+      "hint": null
+    },
+    {
+      "text": "家里用不上了，能帮我开个退货单么",
+      "label": "return_request",
+      "baseline": "return_request",
+      "prediction": "return_request",
+      "hint": null
+    },
+    {
+      "text": "我不准备留了，寄回要用你们给的地址吗",
+      "label": "return_request",
+      "baseline": "return_request",
+      "prediction": "return_request",
+      "hint": "return_request"
+    },
+    {
+      "text": "刚试了下，码数下小了，想退这双鞋",
+      "label": "return_request",
+      "baseline": null,
+      "prediction": "return_request",
+      "hint": null
+    },
+    {
+      "text": "壁架拆完了，固定片那格空的",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "五卷一起下的，这箱点出来四卷",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "包里主机在，充电的线没跟着来",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "两把勺只给了一把，另一边卡槽是空的",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "内箱都翻了，组装要用的短横梁不在",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "买的六袋同款，全拆完确定少一袋",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "按清单应该有一包脚垫，我这没翻到",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "木板齐的，背后那组防倾倒扣没有",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "一套三只杯子，泡沫里只有左右两只",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": "shortage"
+    },
+    {
+      "text": "买的是双瓶装，封条完好的盒里只有一瓶",
+      "label": "shortage",
+      "baseline": "shortage",
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "收的两件里只有一件带肩带，另一件的没配",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": "shortage"
+    },
+    {
+      "text": "拆包了，秤和说明书都有，就是电池仓旁那个配件袋空了",
+      "label": "shortage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "插上电亮一下就灭，换插座也一样",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "other",
+      "hint": null
+    },
+    {
+      "text": "盆沿有口子，擦的时候才摸到",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "拉链拉到中间会崩开，刚拆就这样",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "damage",
+      "hint": null
+    },
+    {
+      "text": "我放在平桌上试过，壶底慢慢往外渗",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "return_request",
+      "hint": null
+    },
+    {
+      "text": "框角整个往里瘪了，背板都卡不进去",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "damage",
+      "hint": null
+    },
+    {
+      "text": "钟走一阵就停，换过新电池",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "damage",
+      "hint": null
+    },
+    {
+      "text": "伞撑起来那根骨头是折着的",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "盖子旋到头也吸不住，水一倒就漏",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "damage",
+      "hint": null
+    },
+    {
+      "text": "椅背一靠就往后松，卡扣已经按到底",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "damage",
+      "hint": null
+    },
+    {
+      "text": "玻璃隔板拿起来才看到有条贯穿的纹",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "damage",
+      "hint": null
+    },
+    {
+      "text": "右边耳机一点声都没有，左右都连上了",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "布袋一提底边就张开了，线从头掉到尾",
+      "label": "damage",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "订单选的扁口，到手是圆口那款",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": "wrong_item"
+    },
+    {
+      "text": "明明拍的深灰，拆出来那块偏米白，吊牌也写着米白",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "我选的猫砂盆有门版，到的是敞口款",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": "wrong_item"
+    },
+    {
+      "text": "下单页记着左开，盒上的货号查出来是右开",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "选的是公制那套，拿到的是英制刻度",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": "wrong_item"
+    },
+    {
+      "text": "说的是哑光，发来亮面，盒签就是亮面",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "这一包是柚子味，买的时候点的是原味",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "shortage",
+      "hint": null
+    },
+    {
+      "text": "我买六厘孔距的，收到的标签写八厘",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "点的短柄款，拆出来是加长柄",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "拍的两层那款，送来的是三层同系列",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": "wrong_item"
+    },
+    {
+      "text": "按扣款来成磁吸的了，订单我刚对过",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "我是给二代底座买的，收到的包装写一代专用",
+      "label": "wrong_item",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "东西到家比预想大，我想寄回去，咋弄",
+      "label": "return_request",
+      "baseline": "return_request",
+      "prediction": "return_request",
+      "hint": null
+    },
+    {
+      "text": "这单收到了，家里已经买过同款，我要退掉",
+      "label": "return_request",
+      "baseline": "return_request",
+      "prediction": "return_request",
+      "hint": null
+    },
+    {
+      "text": "拆了外面的快递袋，里面原封，我现在想办退货",
+      "label": "return_request",
+      "baseline": "return_request",
+      "prediction": "return_request",
+      "hint": null
+    },
+    {
+      "text": "尺码是我点错的，这件帮我退了吧",
+      "label": "return_request",
+      "baseline": null,
+      "prediction": "wrong_item",
+      "hint": null
+    },
+    {
+      "text": "上周那只我决定退回去，入口在哪里",
+      "label": "return_request",
+      "baseline": "return_request",
+      "prediction": "return_request",
+      "hint": null
+    }
+  ]
+}

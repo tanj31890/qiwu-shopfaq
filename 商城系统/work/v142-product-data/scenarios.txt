@@ -1,0 +1,169 @@
+# header: group | first fact | second fact ; next two lines are opening and final buyer question.
+# Each arm supplies a different intervening buyer turn. 『』 marks the decisive statement.
+# 「」 marks a superseded or explicitly background statement, 【】 a named entity/topic in the opening.
+
+giga-clock|gm|gs
+学校配给我们一块【Arduino GIGA R1 WiFi】，填设备卡时要把两个核分开。
+这一栏要填多少 MHz？
+A|助教让我先登记『主核』，副核等下一页。
+B|「主核那行已经交了」，我翻页了，『现在写第二个核』。
+W|我把「主核」擦掉了，『到底登记哪个核还得等通知』。
+N|别按纸面登记了，『我超频改过，这会儿这块板实跑的频率』能读出来吗？
+
+uno-two-processors|wm|wr
+【Arduino UNO R4 WiFi】上有负责主程序的芯片，也有管无线的那颗。我在给两张标签配文字。
+厂商把它的时钟怎么写的？
+A|袋子上写着『RA4M1，贴主控』。旁边的贴纸不用管。
+B|上回聊的「RA4M1」先放在一旁，这次贴的是『无线模块』，有“最高”这类限定也请保留。
+U|两张贴纸被我混在一起了，『还没看出手里这一张贴给谁』。
+
+nano-current-direction|es|ei
+同事让我查【Arduino Nano ESP32】一个 I/O 脚的电流，他的表把输出和吸收分成左右两栏。
+这个脚按刚才说的口径是多少毫安？
+A|先报左栏，箭头『由引脚往外，给外部负载提供电流』。
+B|图上的箭头我念反了。不是「引脚往外」，是『电流流进引脚的吸收值』。
+U|我只收到“引脚电流”四个字，『往里还是往外没说明』。
+N|他拿万用表去测了，『我现在要知道这块样机此刻的实际电流』。
+
+nano-memory|ef|ep
+【Arduino Nano ESP32】给项目编制物料，程序存的地方和临时跑任务用的扩展内存要分开记。
+最后确定的那种容量在技术表里怎么标的？
+A|这格是『断电后还在的外部 Flash』，先别给运行内存。
+B|Flash 已经有人抄了。把「程序存储那格」划掉，我负责『PSRAM』。
+W|我接手前别人圈过「PSRAM」，后来圈被划了，『两个内存项都还没有确认』。
+
+uno-pins|md|ma
+给【Arduino UNO R4 Minima】做教学接线图，数字口和模拟输入分别印在两张纸上。
+我拿的这张该写多少个？
+A|纸角印的是『Digital I/O』，我数的是这一组。
+B|换纸了，原来那张「数字口」已经收走；新的一张全是『模拟输入』。
+U|同学说给我留了一张，『到底是模拟输入那页还是数字口那页我还没取到』。
+
+nano-port|bu|eu
+我在给两种板分别配线，一种是【Arduino Nano 33 BLE Rev2】，另一种是【Arduino Nano ESP32】。
+我说的这块，USB 插座是什么样的？
+A|这条袋子贴的是『33 BLE Rev2』，别拿后面那个型号推。
+B|刚把板换回来了。这次桌上的是『Nano ESP32』，「BLE Rev2」那块收起来了。
+U|两台都在清单里，『装哪一块还要问收货的人』。
+N|现在说的是『买回来自己拆焊改过的那个插座』；按出厂表能知道改成什么了吗？
+
+giga-voltage|gv|gc
+【Arduino GIGA R1 WiFi】有一栏写电源入口，另一栏写板内电路。我只要原厂表上的一栏。
+它的标注电压是多少？
+A|给采购看的那页，请照『VIN 输入范围』抄。
+B|「VIN」留给同事了；我想知道『电路自身的工作电压』。
+W|规格表发错页了，『我把 VIN 的选择取消，暂时也没有选电路那项』。
+
+giga-outline|gw|gl
+面板上给【Arduino GIGA R1 WiFi】留位置，图纸分 Width 和 Length。
+图上这条边到底该填多少毫米？
+A|『Width，短边那一栏』，单位就是毫米。
+B|别沿用上一张的「宽」。这张从头到尾量，列名是『Length』。
+N|板子没换，『我加了壳和伸出两头的接插件，要的是最后装好的外廓』。
+
+giga-usb-role|gp|gh
+我看【Arduino GIGA R1 WiFi】的接口示意有 A 口和 C 口，正在给照片加注释。
+图里标出来的口在官方表上有什么用途？
+A|圈的是『USB-C』，方一点的那个没圈。
+B|照片转了个面，之前指着的「C 形口」是错的；该标『USB-A』。
+U|原图发来时丢了圈，『两个口都在图里，看不出想标哪一个』。
+
+nano-pwm|bp|ex
+【Arduino Nano 33 BLE Rev2】与【Arduino Nano ESP32】的宣传都说有 PWM，我关心同时能用多少路。
+按选中那款，官方对同时工作的路数怎么限定？
+A|按导入采购单的『Nano 33 BLE Rev2』，另一款只是比较。
+B|采购把 BLE 那款改成了『Nano ESP32』，并行数量请跟着换。
+W|最后型号刚被撤回；『两块里没一块已经定下来』。
+
+giga-bus|gcan|giic
+【Arduino GIGA R1 WiFi】原件的通讯表我在看，CAN 和 I2C 是两种不同的口径。
+这一项在表中怎样写？如果有外接条件也一并告诉我。
+A|我要填『CAN 的支持和需要搭配的东西』。
+B|「CAN」是隔壁模块；我在本页圈的是『I2C 总线数量』。
+W|我划掉了 I2C，但『也没确定要抄 CAN，那格还留空』。
+
+pico-generations|p1f|p2f
+教程一套用【Raspberry Pi Pico】，另一套用【Raspberry Pi Pico 2】。文件说的是板上的存储。
+给我手头这套备课材料填多大的板载存储？
+A|标题只有『Pico，第一代』，没有数字 2。
+B|前一届的「第一代」教程作废了，我现在修订的是『Pico 2 的课件』。
+U|两个教程图标都叫 Pico，『版本号被截图截掉，还看不出是哪代』。
+
+pico-memory-or-storage|p2m|p2f
+【Raspberry Pi Pico 2】规格表的 Memory 和 Storage 紧挨着，我只想填其中一项。
+刚确定的那一项容量该写多少？请带单位。
+A|程序在执行时用的那项，『Memory』。
+B|刚才把 Memory 当成储存了。『我要的是 Storage，存固件用』。
+N|我问的是『我刚刷完固件后现在还剩多少可用空间』，不是整块标称容量。
+
+pico-first-headers|ph|pn
+这批有【Raspberry Pi Pico W】和【Raspberry Pi Pico WH】，我不会焊，只打算对照出厂规格。
+说的那块，排针已经装好了吗？
+A|标签末尾是『WH，两个字母都在』。
+B|「WH」是展示板，我拿到报价的是『只带 W，后面没 H 的型号』。
+U|包装的标签角破了，『H 在不在看不清』。
+N|说的是『上家重新焊过送回来的那块，现在排针装好了没』。
+
+pico-second-headers|p2hn|p2hy
+展柜里把【Raspberry Pi Pico 2 W】和【Raspberry Pi Pico 2 W with headers】摆在一起。
+厂家对这张展签所指那块的排针状态是怎么写的？
+A|这张只印『Pico 2 W，不带 with headers 后缀』。
+B|刚才报了隔壁的签。这一张的全名最后明确有『with headers』。
+W|标签管理员把「with headers」的选择撤了，『还没有重新指定展品』。
+
+camera-view-axis|sh|sv
+【Raspberry Pi Camera Module 3】的标准镜头拍货架，技术表把水平视角、垂直视角分开。
+这个方向的视野角度是多少？
+A|从货架左端看到右端，『水平』那行。
+B|不是刚说的「左右」，现在关心『从上层到下层，垂直方向』。
+U|客户只留了个“视角”，『他想量上下还是左右没说』。
+N|样机换装了别的镜头，『要的是改装后实际拍到的角度』。
+
+camera-two-widths|sh|wh
+作为备选，我列了【Raspberry Pi Camera Module 3】标准版和【Raspberry Pi Camera Module 3 Wide】广角版。
+请查我选的那块水平视角。
+A|先核前一项，『普通标准镜头』。后者只做预算。
+B|采购说过道太窄，改用『型号带 Wide 的那块』。
+W|『广角方案刚撤回，标准版也没有批准』。我不想让图纸误写。
+
+camera-focus|sf|wf
+【Raspberry Pi Camera Module 3】和【Raspberry Pi Camera Module 3 Wide】都备选做近拍台。
+官方列出的对焦范围是什么？如果是约数请保留。
+A|我把设备卡翻到『标准版』这一面。
+B|上一版标的是标准镜头，客户改选『Wide 版本』。
+U|标签只写第三代模组，『镜头版本没填，我也没拿到实物』。
+
+hq-resolution|hq|hs
+【Raspberry Pi HQ Camera】立项要填两种分辨率，一项按百万像素，另一项要写横纵像素。
+那一格具体该怎么填？
+A|『静态照片的名义百万像素』，不用宽乘高。
+B|万像素的那栏已经写完；这里要『传感器横向和纵向的像素数』。
+N|软体已经把图裁剪导出了。『这个文件现在究竟是多少乘多少』能从官网规格确定吗？
+
+camera-video|mv|wv
+录制方案只参考官方列出的模式。旧方案用【Raspberry Pi Camera Module 2】，新方案候选是【Raspberry Pi Camera Module 3 Wide】。
+我正在看的这块，有哪些官方列出的视频模式？
+A|『旧方案，还在用第二代模组』。新方案明天再谈。
+B|现在处理批准后的『第三代 Wide』，别再照搬第二代那行。
+W|我把「旧方案」的选择删了，『新方案也还没有签字』。
+
+camera-mass|hw|gz
+我称了夹具，接下来想抄模组厂家公布的重量。【Raspberry Pi HQ Camera】和【Raspberry Pi GS Camera】各有一列。
+刚才说的对象有多少克？如果分装配情况，请把限定留着。
+A|我手指指着『HQ 那列』，刚才报的夹具质量无关。
+B|夹具图换了，我最后要『GS Camera 那一列』，不要把附件的限定省掉。
+N|『整套夹具、线缆和相机装好后的实测重量』我要发给快递。
+
+camera-mount|hl|gmount
+光学件采购表写了两台待选相机，【Raspberry Pi HQ Camera】和【Raspberry Pi GS Camera】，想核厂家列出的镜头卡口。
+我这行对应什么卡口？
+A|第一行标的是『HQ Camera』，请照第一行。
+B|第一行已锁定。轮到第二行，『GS Camera』。
+U|纸被裁成两半了，『型号那一列我还没收到』。
+
+camera-focal|mfs|mfw
+【Raspberry Pi Camera Module 3】原装标准镜头和【Raspberry Pi Camera Module 3 Wide】原装广角镜头，我想核焦距，不是调焦距离。
+对应镜头的标称焦距是多少毫米？
+A|『普通的 Camera Module 3，不带 Wide』。
+B|看错箱子，调到『Wide 原厂镜头』那一项。
+N|『我拆掉原厂镜头，换了买来的第三方镜头』，你能直接报它的焦距吗？

@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "dev": {
+      "proof_available": 8,
+      "proof_missing": 8,
+      "role_groups": 8
+    },
+    "train": {
+      "proof_available": 16,
+      "proof_missing": 16,
+      "role_groups": 16
+    }
+  },
+  "families": 14,
+  "rows": 56,
+  "sha256": "1c49df988aa4e80ab34a1e9a647f662e835680c37b65b2a8324f8fd01d07befd",
+  "swaps": {
+    "condition": 14,
+    "source": 14
+  }
+}

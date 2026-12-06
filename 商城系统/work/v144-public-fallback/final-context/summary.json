@@ -1,0 +1,178 @@
+[
+  {
+    "route": "/api/chat",
+    "case": "tracking",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "carry_order",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "seller_fulfillment",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "package",
+    "action": "uncovered",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "measured",
+    "action": "uncovered",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "assumed_measure",
+    "action": "uncovered",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "other",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "neutral_after_order",
+    "action": "uncovered",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "order_withdrawn",
+    "action": "uncovered",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "manufacturer",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 1,
+    "parts": 1
+  },
+  {
+    "route": "/api/chat",
+    "case": "private_then_public",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 2
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "tracking",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "carry_order",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "seller_fulfillment",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "package",
+    "action": "uncovered",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "measured",
+    "action": "uncovered",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "assumed_measure",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "other",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "neutral_after_order",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "order_withdrawn",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "manufacturer",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 1,
+    "parts": 1
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "private_then_public",
+    "action": "clarify",
+    "public_refs": [],
+    "state_calls": 0,
+    "parts": 2
+  }
+]

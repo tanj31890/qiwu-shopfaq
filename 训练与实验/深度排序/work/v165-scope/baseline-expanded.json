@@ -1,0 +1,1350 @@
+{
+  "total": 56,
+  "passed": 30,
+  "checks": [
+    {
+      "name": "确认点选 / 我只看摇臂两端的间距。",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "确认点选 / 只查两孔之间的净距。",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只查两孔之间的净距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "确认点选 / 仅看摇臂的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "仅看摇臂的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "确认点选 / 我仅查摇臂铰孔间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我仅查摇臂铰孔间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "确认点选 / 只查这两侧的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只查这两侧的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "确认点选 / 只查摇臂的角度",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只查摇臂的角度"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "声明与口语同轮",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "选中的夹具不同",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "无维度按钮",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "select_measurement_scope"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "重读点按时最新原件",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：171 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "同范围两张相异原件",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "同范围字段已撤",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "select_measurement_scope"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "同卡只选整项 / sku",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "只剩相邻原件 / sku",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": false,
+      "passed": true
+    },
+    {
+      "name": "邻域存在本域字段撤下 / sku",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "点击时邻域取代本域 / sku",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "同卡只选整项 / revision",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "只剩相邻原件 / revision",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": false,
+      "passed": true
+    },
+    {
+      "name": "邻域存在本域字段撤下 / revision",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "点击时邻域取代本域 / revision",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "同卡只选整项 / condition",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "只剩相邻原件 / condition",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": false,
+      "passed": true
+    },
+    {
+      "name": "邻域存在本域字段撤下 / condition",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "点击时邻域取代本域 / condition",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "同卡只选整项 / source",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "只剩相邻原件 / source",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": false,
+      "passed": true
+    },
+    {
+      "name": "邻域存在本域字段撤下 / source",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "点击时邻域取代本域 / source",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": true,
+      "passed": false
+    },
+    {
+      "name": "不同卡各命中部分范围",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": false,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只查《租赁复验簿》",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只查《租赁复验簿》"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "confirm_catalogue_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "confirm_catalogue_scope"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只按《租赁复验簿》查",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只按《租赁复验簿》查"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只查《摇臂的间距》",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只查《摇臂的间距》"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "confirm_catalogue_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "confirm_catalogue_scope"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只查租赁档案的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只查租赁档案的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只查已经变形以后的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只查已经变形以后的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只看本批次的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只看本批次的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "seek_lot_documentation"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "seek_lot_documentation"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只查我收到的这件的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只查我收到的这件的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只看改装后的摇臂的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只看改装后的摇臂的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只查另一货号的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只查另一货号的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少相应授权或证据 / 只看如果拆下摇臂的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只看如果拆下摇臂的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "有目录原件与口语目标同名",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "前文范围尚未确定 / 我问的是我收到的那件。",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我问的是我收到的那件。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "前文范围尚未确定 / 本批次已经换工装。",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "本批次已经换工装。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "前文范围尚未确定 / 不用查了。",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "不用查了。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "前文范围尚未确定 / 工况是加热水平？",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "工况是加热水平？",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "前文范围尚未确定 / 我还不确定是不是这型号。",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我还不确定是不是这型号。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "前文范围尚未确定 / 假如按改件测：",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "假如按改件测：",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "前文范围尚未确定 / 只看《另一夹具簿》。",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "只看《另一夹具簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少一个范围声明 / 型号 HD602，修订 R53，只看《支架检测簿》。",
+      "turns": [
+        "型号 HD602，修订 R53，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少一个范围声明 / 型号 HD602，工况是常温水平，只看《支架检测簿》。",
+      "turns": [
+        "型号 HD602，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "缺少一个范围声明 / 修订 R53，工况是常温水平，只看《支架检测簿》。",
+      "turns": [
+        "修订 R53，工况是常温水平，只看《支架检测簿》。",
+        "我只看摇臂两端的间距。"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "同轮追加部件状态 / 我只看磨损杆的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。我只看磨损杆的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "同轮追加部件状态 / 我只看修复杆的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。我只看修复杆的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "同轮追加部件状态 / 只看新款杆的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。只看新款杆的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "同轮追加部件状态 / 只看受损架的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。只看受损架的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "returned": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "original": null,
+      "expected": null,
+      "expect_button": null,
+      "passed": true
+    },
+    {
+      "name": "同轮追加部件状态 / 我只看把这套已磨损变形而且反复受潮的摇臂重新校直之后才去测量的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。我只看把这套已磨损变形而且反复受潮的摇臂重新校直之后才去测量的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "摇臂铰孔间距",
+            "dimensions": {
+              "object": "摇臂",
+              "reference": "白榆绘图架的两处铰孔中心",
+              "measurement": "间距",
+              "state": "常温水平"
+            }
+          },
+          {
+            "field": "软垫外缘厚度",
+            "dimensions": {
+              "object": "软垫",
+              "reference": "白榆绘图架的两外表面",
+              "measurement": "厚度",
+              "state": "常温水平"
+            }
+          }
+        ]
+      },
+      "returned": {
+        "action": "cite",
+        "card_id": "fd5aca9276b96ced38e9",
+        "value": "173.4 mm",
+        "source": "支架检测簿",
+        "scope": {
+          "sku": "HD602",
+          "revision": "R53",
+          "condition": "常温水平",
+          "field": "摇臂铰孔间距",
+          "source": "支架检测簿"
+        }
+      },
+      "original": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expected": null,
+      "expect_button": null,
+      "passed": false
+    },
+    {
+      "name": "同轮追加部件状态 / 我只看另一份专门记录仪器被挤压变形后重新加工才标出的测量的间距",
+      "turns": [
+        "型号 HD602，修订 R53，工况是常温水平，只看《支架检测簿》。我只看另一份专门记录仪器被挤压变形后重新加工才标出的测量的间距"
+      ],
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "摇臂铰孔间距",
+            "dimensions": {
+              "object": "摇臂",
+              "reference": "白榆绘图架的两处铰孔中心",
+              "measurement": "间距",
+              "state": "常温水平"
+            }
+          },
+          {
+            "field": "软垫外缘厚度",
+            "dimensions": {
+              "object": "软垫",
+              "reference": "白榆绘图架的两外表面",
+              "measurement": "厚度",
+              "state": "常温水平"
+            }
+          }
+        ]
+      },
+      "returned": {
+        "action": "cite",
+        "card_id": "fd5aca9276b96ced38e9",
+        "value": "173.4 mm",
+        "source": "支架检测簿",
+        "scope": {
+          "sku": "HD602",
+          "revision": "R53",
+          "condition": "常温水平",
+          "field": "摇臂铰孔间距",
+          "source": "支架检测簿"
+        }
+      },
+      "original": "模拟资料｜支架检测簿｜型号 HD602｜修订 R53｜适用工况：常温水平。摇臂铰孔间距：173.4 mm。",
+      "expected": null,
+      "expect_button": null,
+      "passed": false
+    }
+  ]
+}

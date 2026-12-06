@@ -1,0 +1,25 @@
+# group	order	line	question	field	required text tokens
+paraphrase	CO-1102	L3	瓶身有说入口前要留意哪一种可能引发过敏的原料吗？	标签过敏原	含大豆
+paraphrase	CO-1102	L3	还没开封的豆饮，是放冰箱保鲜格还是放柜子里？	标签保存条件	冷藏保存
+paraphrase	CO-1102	L3	装在塑料瓶里的饮料本身有多少毫升？	单瓶净含量	240mL
+paraphrase	CO-1104	L1	这条链的本体用的是哪类金属？	标示主体材质	银合金
+paraphrase	CO-1104	L1	链子外面做过什么样的工艺处理？	标示表面处理	表面抛光
+paraphrase	CO-1104	L1	调节扣放到最后一格，链条最长能到多少厘米？	链体可调上限	43厘米
+paraphrase	CO-1104	L2	要买内页补充包，应该对哪一种纸型和孔制？	适配纸张规格	A5二孔
+paraphrase	CO-1104	L2	夹里并排两根柱子，从中点到中点隔多远？	夹柱中心距	80毫米
+paraphrase	CO-1104	L2	书脊那一侧整体有多厚？我想安排柜子位置。	夹脊总厚	28毫米
+paraphrase	CO-1106	L1	这饺子化冻就能吃，还是得先弄热？	标示食用方式	加热后食用
+paraphrase	CO-1106	L1	我囤一盒还没吃，要把它搁冰箱哪一层？	标签保存条件	冷冻保存
+paraphrase	CO-1106	L1	不算外面的纸盒，这一包饺子是多少克？	单盒净重	480g
+paraphrase	CO-1106	L2	脚在里面从后跟伸到最前面，可用的内里长度是多少？	鞋垫可用长	253毫米
+paraphrase	CO-1106	L2	只量接触地面的那块底，从最前边到最后边有多长？	外底总长	271毫米
+paraphrase	CO-1106	L2	脚趾这一侧较宽，鞋前部的横向最大值是多少？	前掌最宽	95毫米
+paraphrase	CO-1104	L1	想知道能调到的周长顶点，尺寸具体写的是多少？	链体可调上限	43厘米
+paraphrase	CO-1104	L2	手里的纸打了孔，怎样看是什么纸和几个洞才能对得上？	适配纸张规格	A5二孔
+paraphrase	CO-1106	L2	取出里头脚踩的垫子看，实际留出来放脚的纵向距离是多大？	鞋垫可用长	253毫米
+unsupported	CO-1102	L2	我买的这件 L 码，从领口到下摆的背部长度是多少？	-
+unsupported	CO-1102	L3	这款豆饮发酵用了哪一株菌？	-
+unsupported	CO-1104	L1	这条链的银合金里银的百分比是多少？	-
+unsupported	CO-1104	L2	如果装满了纸，夹子最多容得下多少页？	-
+unsupported	CO-1106	L1	用蒸锅的话，品牌建议上汽后蒸几分钟？	-
+unsupported	CO-1106	L2	这双鞋的外底是哪种橡胶配方？	-

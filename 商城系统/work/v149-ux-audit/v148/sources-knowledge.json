@@ -1,0 +1,22 @@
+[
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/makita-xph14z-voltage",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "Makita XPH14Z 的Battery platform voltage为 18 V。",
+    "section": "Specifications / Battery",
+    "url": "https://makitatools.com/products/details/XPH14Z",
+    "sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+  },
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/makita-xph14z-length",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "Makita XPH14Z 的Overall length为 7 in.。",
+    "section": "Specifications / Overall Length",
+    "url": "https://makitatools.com/products/details/XPH14Z",
+    "sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+  }
+]

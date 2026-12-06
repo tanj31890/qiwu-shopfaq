@@ -1,0 +1,31 @@
+{
+  "suite": "smoke",
+  "mode": "nominate",
+  "routes": {
+    "/api/chat": {
+      "requests": 7,
+      "http_200": 7,
+      "aligned": 7,
+      "wrong_public_citations": 0,
+      "supportable": 2,
+      "direct_exact_readback": 2
+    },
+    "/api/commerce/knowledge": {
+      "requests": 7,
+      "http_200": 7,
+      "aligned": 7,
+      "wrong_public_citations": 0,
+      "supportable": 2,
+      "direct_exact_readback": 2
+    }
+  },
+  "model_status": {
+    "ok": 10
+  },
+  "model_records": {
+    "rank": 10,
+    "released": 10,
+    "nomination": 6
+  },
+  "new_proven": 0
+}

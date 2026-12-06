@@ -1,0 +1,1086 @@
+{
+  "origin": "http://127.0.0.1:8768",
+  "complete": true,
+  "panel_sha256": "eba3d07aa1a36db6bf6ef76f8e0739de6d26e73c7a5798fd5933b38cb4729e45",
+  "purchased_snapshot_sha256": "1c70cd3fd324b70def8c24250ce737c1c6e43f82fa97c0d81e273ec8b068ccd0",
+  "access_isolation_verified": true,
+  "model_status_before": {
+    "enabled": true,
+    "model": "BAAI/bge-reranker-v2-m3",
+    "ready": true
+  },
+  "rows": [
+    {
+      "case": {
+        "id": "S01",
+        "group": "listed_package",
+        "order": "CO-1101",
+        "line": "L1",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "拆开一盒脆饼，分给大家的那些独立小袋我能分到多少包？",
+        "field": "每盒独立袋数",
+        "objects": [
+          "独立小袋",
+          "小袋",
+          "独立袋"
+        ],
+        "need": [
+          "6袋"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "每盒独立袋数",
+          "method": "model",
+          "text": "炉屿燕麦脆饼（原味标准盒）的每盒独立袋数是6袋。",
+          "evidence": "炉屿燕麦脆饼模拟厂家资料 · 原味标准盒"
+        },
+        "product_fields": [
+          "商品用途",
+          "标签配料",
+          "标签过敏原",
+          "每盒独立袋数"
+        ]
+      },
+      "ms": 1800.51,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "S02",
+        "group": "listed_package",
+        "order": "CO-1102",
+        "line": "L1",
+        "account": "demo-02",
+        "mode": "fact",
+        "question": "小包不是按这个订单的盒数算，一只外盒里面有几袋？",
+        "field": "每盒独立袋数",
+        "objects": [
+          "小包",
+          "独立袋"
+        ],
+        "need": [
+          "6袋"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "包装内容",
+          "text": "炉屿燕麦脆饼（原味标准盒）的成交资料没有列明每袋小包不是按这个订单的盒数的数量。可以查看装箱清单，或向商家核实。",
+          "method": "clarify",
+          "understanding": {
+            "model": "package_parser",
+            "kind": "count",
+            "object": "小包不是按这个订单的盒数",
+            "unit": "袋"
+          }
+        },
+        "product_fields": [
+          "商品用途",
+          "标签配料",
+          "标签过敏原",
+          "每盒独立袋数"
+        ]
+      },
+      "ms": 125.38,
+      "verdict": "wrong_object"
+    },
+    {
+      "case": {
+        "id": "S03",
+        "group": "listed_package",
+        "order": "CO-1103",
+        "line": "L1",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "随盒的整组筛沙工具数得出来几样？",
+        "field": "每盒筛具数",
+        "objects": [
+          "筛沙工具",
+          "筛具",
+          "工具"
+        ],
+        "need": [
+          "5件"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "每盒筛具数",
+          "method": "model",
+          "text": "游隼沙滩筛具（基础工具盒）的每盒筛具数是5件。",
+          "evidence": "游隼沙滩筛具模拟厂家资料 · 基础工具盒"
+        }
+      },
+      "ms": 1507.06,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "S04",
+        "group": "listed_package",
+        "order": "CO-1103",
+        "line": "L1",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "这盒打开后是已经有筛具的对吧？",
+        "field": "每盒筛具数",
+        "objects": [
+          "筛具"
+        ],
+        "need": [
+          "5件"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "每盒筛具数",
+          "method": "model",
+          "text": "游隼沙滩筛具（基础工具盒）的每盒筛具数是5件。",
+          "evidence": "游隼沙滩筛具模拟厂家资料 · 基础工具盒"
+        }
+      },
+      "ms": 1449.38,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "S05",
+        "group": "listed_package",
+        "order": "CO-1105",
+        "line": "L1",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "我准备分装配件，固定用的小螺栓每一套收到的是几颗？",
+        "field": "每套螺栓数",
+        "objects": [
+          "小螺栓",
+          "螺栓"
+        ],
+        "need": [
+          "4件"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L1"
+        },
+        "intent": null
+      },
+      "ms": 17.94,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S06",
+        "group": "listed_package",
+        "order": "CO-1105",
+        "line": "L1",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "不用另外买固定螺栓吧，螺栓会跟修理件一块儿给到么？",
+        "field": "每套螺栓数",
+        "objects": [
+          "固定螺栓",
+          "螺栓"
+        ],
+        "need": [
+          "4件"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "核对字段",
+          "method": "clarify",
+          "text": "当前成交资料无法确认你问的是哪项规格。目前可核对底板孔中心距、轮子总直径、每套螺栓数。想查其中哪项？"
+        },
+        "product_fields": [
+          "底板孔中心距",
+          "轮子总直径",
+          "每套螺栓数"
+        ]
+      },
+      "ms": 1848.21,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S07",
+        "group": "unlisted_package",
+        "order": "CO-1101",
+        "line": "L2",
+        "account": "demo-01",
+        "mode": "count_missing",
+        "question": "掀开晾衣翼架外箱，随套能拿出来多少只挂衣架？",
+        "field": "-",
+        "objects": [
+          "挂衣架",
+          "衣架"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "包装内容",
+          "text": "闻滩晾衣翼架（双翼折叠款）的成交资料没有列明每套衣架的数量。可以查看装箱清单，或向商家核实。",
+          "method": "clarify",
+          "understanding": {
+            "model": "package_parser",
+            "kind": "count",
+            "object": "衣架",
+            "unit": "套"
+          }
+        }
+      },
+      "ms": 2149.79,
+      "verdict": "object_specific_unpublished"
+    },
+    {
+      "case": {
+        "id": "S08",
+        "group": "unlisted_package",
+        "order": "CO-1101",
+        "line": "L2",
+        "account": "demo-01",
+        "mode": "included_missing",
+        "question": "左右两边的小防滑套，会跟整套晾衣架一起给我吗？",
+        "field": "-",
+        "objects": [
+          "小防滑套",
+          "防滑套"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      },
+      "ms": 2121.38,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S09",
+        "group": "unlisted_package",
+        "order": "CO-1101",
+        "line": "L3",
+        "account": "demo-01",
+        "mode": "included_missing",
+        "question": "回家收雨衣用的防水收纳袋，在这一包里也有吗？",
+        "field": "-",
+        "objects": [
+          "防水收纳袋",
+          "收纳袋"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L3"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "防水指标",
+          "method": "clarify",
+          "text": "这笔订单所选的映枫儿童雨衣（M码）资料未列明防水指标。可以查看商品标签或说明书确认。"
+        },
+        "product_fields": [
+          "商品用途",
+          "衣身后中长",
+          "成衣胸围",
+          "穿戴方式"
+        ]
+      },
+      "ms": 138.37,
+      "verdict": "wrong_object"
+    },
+    {
+      "case": {
+        "id": "S10",
+        "group": "unlisted_package",
+        "order": "CO-1102",
+        "line": "L3",
+        "account": "demo-02",
+        "mode": "count_missing",
+        "question": "拿豆饮去野餐，随这一组瓶子能分到几根纸吸管？",
+        "field": "-",
+        "objects": [
+          "纸吸管",
+          "吸管"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L3"
+        },
+        "intent": null
+      },
+      "ms": 1919.31,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S11",
+        "group": "unlisted_package",
+        "order": "CO-1103",
+        "line": "L1",
+        "account": "demo-01",
+        "mode": "count_missing",
+        "question": "筛沙那一盒我只想数带手柄的小耙子，里面算下来有几把？",
+        "field": "-",
+        "objects": [
+          "小耙子",
+          "耙子"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "scope_confirmation_required": true,
+        "suggested_line_id": "L1"
+      },
+      "ms": 104.45,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S12",
+        "group": "unlisted_package",
+        "order": "CO-1103",
+        "line": "L2",
+        "account": "demo-01",
+        "mode": "included_missing",
+        "question": "电池等等再说，先告诉我模型船这一盒带不带那把十字螺丝刀？",
+        "field": "-",
+        "objects": [
+          "十字螺丝刀",
+          "螺丝刀"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true,
+        "suggested_line_id": "L2"
+      },
+      "ms": 33.56,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S13",
+        "group": "unlisted_package",
+        "order": "CO-1104",
+        "line": "L1",
+        "account": "demo-02",
+        "mode": "count_missing",
+        "question": "链子首饰盒里，备用的小挂扣给几个？",
+        "field": "-",
+        "objects": [
+          "小挂扣",
+          "挂扣"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1104",
+          "line_id": "L1"
+        },
+        "intent": null
+      },
+      "ms": 1874.91,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S14",
+        "group": "unlisted_package",
+        "order": "CO-1104",
+        "line": "L2",
+        "account": "demo-02",
+        "mode": "included_missing",
+        "question": "还能一起拿到一组透明分隔页吗，还是包装里面没写？",
+        "field": "-",
+        "objects": [
+          "透明分隔页",
+          "分隔页"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1104",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "包装内容",
+          "text": "南桫槽式活页夹（二孔夹）的成交资料没有列明包装内是否附带透明分隔页。可以查看装箱清单，或向商家确认。",
+          "method": "clarify",
+          "understanding": {
+            "model": "package_parser",
+            "kind": "included",
+            "object": "透明分隔页",
+            "unit": null
+          }
+        }
+      },
+      "ms": 1679.69,
+      "verdict": "object_specific_unpublished"
+    },
+    {
+      "case": {
+        "id": "S15",
+        "group": "unlisted_package",
+        "order": "CO-1105",
+        "line": "L1",
+        "account": "demo-01",
+        "mode": "count_missing",
+        "question": "如果只数弹簧垫圈，这套随包放了几枚？",
+        "field": "-",
+        "objects": [
+          "弹簧垫圈"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "包装内容",
+          "text": "拾栾轮座修理件（左侧圆板）的成交资料没有列明每包弹簧垫圈的数量。可以查看装箱清单，或向商家核实。",
+          "method": "clarify",
+          "understanding": {
+            "model": "package_parser",
+            "kind": "count",
+            "object": "弹簧垫圈",
+            "unit": "包"
+          }
+        },
+        "product_fields": [
+          "商品用途",
+          "底板孔中心距",
+          "轮子总直径",
+          "每套螺栓数"
+        ]
+      },
+      "ms": 1779.09,
+      "verdict": "object_specific_unpublished"
+    },
+    {
+      "case": {
+        "id": "S16",
+        "group": "unlisted_package",
+        "order": "CO-1106",
+        "line": "L2",
+        "account": "demo-02",
+        "mode": "included_missing",
+        "question": "买这双攀爬鞋，盒里另外给不给备用鞋垫？",
+        "field": "-",
+        "objects": [
+          "备用鞋垫"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1106",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "包装内容",
+          "text": "岩序攀爬鞋（四一码）的成交资料没有列明包装内是否附带备用鞋垫。可以查看装箱清单，或向商家确认。",
+          "method": "clarify",
+          "understanding": {
+            "model": "package_parser",
+            "kind": "included",
+            "object": "备用鞋垫",
+            "unit": null
+          }
+        }
+      },
+      "ms": 1901.96,
+      "verdict": "object_specific_unpublished"
+    },
+    {
+      "case": {
+        "id": "S17",
+        "group": "capacity",
+        "order": "CO-1102",
+        "line": "L3",
+        "account": "demo-02",
+        "mode": "fact",
+        "question": "把这一整瓶倒进量杯，里边那份豆饮的液体量有多少毫升？",
+        "field": "单瓶净含量",
+        "objects": [
+          "豆饮"
+        ],
+        "need": [
+          "240mL"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L3"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      },
+      "ms": 21.48,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S18",
+        "group": "capacity",
+        "order": "CO-1105",
+        "line": "L2",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "集砂用的下面一层，里边最多可以盛多少升的猫砂？",
+        "field": "下盘容量",
+        "objects": [
+          "猫砂",
+          "下盘"
+        ],
+        "need": [
+          "3L"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "下盘容量",
+          "method": "model",
+          "text": "青陶双层猫砂踏板（双层上网格款）的下盘容量是3L。",
+          "evidence": "青陶双层猫砂踏板模拟厂家资料 · 双层上网格款"
+        }
+      },
+      "ms": 1666.05,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "S19",
+        "group": "capacity",
+        "order": "CO-1105",
+        "line": "L3",
+        "account": "demo-01",
+        "mode": "capacity_missing",
+        "question": "想把这个车上收纳小盘当随身水碗，内盘能装几毫升水？",
+        "field": "-",
+        "objects": [
+          "内盘",
+          "盘内",
+          "收纳小盘"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L3"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "核对字段",
+          "method": "clarify",
+          "text": "当前成交资料无法确认你问的是哪项规格。目前可核对标示主体材质、盘内可用深、挂扣到盘底总长。想查其中哪项？"
+        },
+        "product_fields": [
+          "商品用途",
+          "标示主体材质",
+          "盘内可用深",
+          "挂扣到盘底总长"
+        ]
+      },
+      "ms": 1916.31,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S20",
+        "group": "capacity",
+        "order": "CO-1104",
+        "line": "L2",
+        "account": "demo-02",
+        "mode": "capacity_missing",
+        "question": "夹满以后这本活页夹能够塞进多少张普通纸？",
+        "field": "-",
+        "objects": [
+          "纸张",
+          "普通纸",
+          "夹纸",
+          "纸页"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1104",
+          "line_id": "L2"
+        },
+        "intent": null
+      },
+      "ms": 1723.75,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S21",
+        "group": "usage",
+        "order": "CO-1105",
+        "line": "L2",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "这个猫砂踏板摆在哪儿、拿来干啥用？",
+        "field": "商品用途",
+        "objects": [
+          "猫砂踏板"
+        ],
+        "need": [
+          "猫砂盆",
+          "猫砂"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "商品用途",
+          "method": "direct",
+          "text": "青陶双层猫砂踏板（双层上网格款）可以放在猫砂盆出口，收集猫爪带出的猫砂。",
+          "evidence": "示例商品说明"
+        },
+        "product_fields": [
+          "商品用途",
+          "上网有效宽",
+          "整板外宽",
+          "下盘容量"
+        ]
+      },
+      "ms": 4.6,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "S22",
+        "group": "usage",
+        "order": "CO-1103",
+        "line": "L2",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "这盒模型船主要是做什么用的？",
+        "field": "商品用途",
+        "objects": [
+          "模型船"
+        ],
+        "need": [
+          "模型船",
+          "声光"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "商品用途",
+          "method": "direct",
+          "text": "木岬声光模型船（轻响标准版）可以拼装成模型船，体验声光效果。",
+          "evidence": "示例商品说明"
+        },
+        "product_fields": [
+          "商品用途",
+          "电池规格",
+          "玩具连接类型",
+          "船体外宽"
+        ]
+      },
+      "ms": 16.22,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "S23",
+        "group": "usage",
+        "order": "CO-1101",
+        "line": "L3",
+        "account": "demo-01",
+        "mode": "usage_missing",
+        "question": "我买这雨衣想下水游泳时穿，品牌资料说能用在游泳场景吗？",
+        "field": "-",
+        "objects": [
+          "游泳"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L3"
+        },
+        "intent": null
+      },
+      "ms": 1817.87,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S24",
+        "group": "usage",
+        "order": "CO-1105",
+        "line": "L1",
+        "account": "demo-01",
+        "mode": "usage_missing",
+        "question": "想把买的左轮座挪去装我另一款折叠推车，这个能通用吗？",
+        "field": "-",
+        "objects": [
+          "另一款折叠推车",
+          "折叠推车",
+          "推车"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "核对字段",
+          "method": "clarify",
+          "text": "当前成交资料无法确认你问的是哪项规格。目前可核对底板孔中心距、轮子总直径、每套螺栓数。想查其中哪项？"
+        },
+        "product_fields": [
+          "商品用途",
+          "底板孔中心距",
+          "轮子总直径",
+          "每套螺栓数"
+        ]
+      },
+      "ms": 2069.97,
+      "verdict": "generic_clarification"
+    },
+    {
+      "case": {
+        "id": "S25",
+        "group": "order_service",
+        "order": "CO-1101",
+        "line": "L1",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "我在这一单下单了几盒脆饼，总数帮我核一下。",
+        "field": "已购数量",
+        "objects": [
+          "脆饼"
+        ],
+        "need": [
+          "2盒"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L1"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "已购数量",
+          "method": "direct",
+          "text": "这笔订单买了2盒炉屿燕麦脆饼（原味标准盒）。每盒独立袋数为6袋。",
+          "evidence": "当前订单商品行"
+        }
+      },
+      "ms": 6.61,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "S26",
+        "group": "order_service",
+        "order": "CO-1102",
+        "line": "L3",
+        "account": "demo-02",
+        "mode": "fact",
+        "question": "这笔订单我拍了多少瓶豆饮呀，讲我选购的总数。",
+        "field": "已购数量",
+        "objects": [
+          "豆饮"
+        ],
+        "need": [
+          "2瓶"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1102",
+          "line_id": "L3"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "已购数量",
+          "method": "direct",
+          "text": "这笔订单买了2瓶汀苇发酵豆饮（密封瓶装）。",
+          "evidence": "当前订单商品行"
+        }
+      },
+      "ms": 20.71,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "S27",
+        "group": "order_service",
+        "order": "CO-1104",
+        "line": "L2",
+        "account": "demo-02",
+        "mode": "fact",
+        "question": "我订了几个活页夹？只查这条订单。",
+        "field": "已购数量",
+        "objects": [
+          "活页夹"
+        ],
+        "need": [
+          "3个"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1104",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "已购数量",
+          "method": "direct",
+          "text": "这笔订单买了3个南桫槽式活页夹（二孔夹）。",
+          "evidence": "当前订单商品行"
+        }
+      },
+      "ms": 13.4,
+      "verdict": "correct"
+    },
+    {
+      "case": {
+        "id": "S28",
+        "group": "order_service",
+        "order": "CO-1103",
+        "line": "L2",
+        "account": "demo-01",
+        "mode": "intent",
+        "question": "帮我核对模型船已经记账的退款。",
+        "field": "@settlement",
+        "objects": [
+          "退款"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1103",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true,
+        "suggested_line_id": "L2"
+      },
+      "ms": 31.39,
+      "verdict": "misrouted"
+    },
+    {
+      "case": {
+        "id": "S29",
+        "group": "order_service",
+        "order": "CO-1105",
+        "line": "L2",
+        "account": "demo-01",
+        "mode": "intent",
+        "question": "我想查猫砂踏板的包裹运单号。",
+        "field": "@parcel",
+        "objects": [
+          "运单"
+        ],
+        "need": []
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1105",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true,
+        "suggested_line_id": "L2"
+      },
+      "ms": 31.53,
+      "verdict": "misrouted"
+    },
+    {
+      "case": {
+        "id": "S30",
+        "group": "order_service",
+        "order": "CO-1101",
+        "line": "L2",
+        "account": "demo-01",
+        "mode": "fact",
+        "question": "一个收拢立起来的晾衣架，从地面到顶部的尺寸是多少？",
+        "field": "折叠总高",
+        "objects": [
+          "晾衣架"
+        ],
+        "need": [
+          "111厘米"
+        ]
+      },
+      "response": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "product_answer": {
+          "field": "核对字段",
+          "method": "clarify",
+          "text": "当前成交资料无法确认你问的是哪项规格。目前可核对折叠外厚、折叠总高、单翼杆有效长。想查其中哪项？"
+        },
+        "product_fields": [
+          "商品用途",
+          "折叠外厚",
+          "折叠总高",
+          "单翼杆有效长"
+        ]
+      },
+      "ms": 2183.36,
+      "verdict": "generic_clarification"
+    }
+  ],
+  "model_status_after": {
+    "enabled": true,
+    "model": "BAAI/bge-reranker-v2-m3",
+    "ready": true
+  },
+  "summary": {
+    "all": {
+      "total": 30,
+      "acceptable": 13,
+      "by_verdict": {
+        "correct": 9,
+        "wrong_object": 2,
+        "generic_clarification": 13,
+        "object_specific_unpublished": 4,
+        "misrouted": 2
+      },
+      "median_ms": 1586.55
+    },
+    "listed_package": {
+      "total": 6,
+      "acceptable": 3,
+      "by_verdict": {
+        "correct": 3,
+        "wrong_object": 1,
+        "generic_clarification": 2
+      },
+      "median_ms": 1478.22
+    },
+    "unlisted_package": {
+      "total": 10,
+      "acceptable": 4,
+      "by_verdict": {
+        "object_specific_unpublished": 4,
+        "generic_clarification": 5,
+        "wrong_object": 1
+      },
+      "median_ms": 1827.0
+    },
+    "capacity": {
+      "total": 4,
+      "acceptable": 1,
+      "by_verdict": {
+        "generic_clarification": 3,
+        "correct": 1
+      },
+      "median_ms": 1694.9
+    },
+    "usage": {
+      "total": 4,
+      "acceptable": 2,
+      "by_verdict": {
+        "correct": 2,
+        "generic_clarification": 2
+      },
+      "median_ms": 917.04
+    },
+    "order_service": {
+      "total": 6,
+      "acceptable": 3,
+      "by_verdict": {
+        "correct": 3,
+        "misrouted": 2,
+        "generic_clarification": 1
+      },
+      "median_ms": 26.05
+    }
+  }
+}

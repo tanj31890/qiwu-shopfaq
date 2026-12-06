@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "groups": [
+    {
+      "id": "steelcase-2022-adjustable-arms-diagram-table",
+      "kind": "conflicting_claims_in_one_edition",
+      "refs": [
+        "PUBLIC/steelcase-series1-chair-arm_gap_table_2022",
+        "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+      ],
+      "selection": "Require explicit source edition and table or diagram. Clarify an unspecified locator."
+    },
+    {
+      "id": "steelcase-chair-seat-to-arm-across-editions",
+      "kind": "different_values_in_different_editions",
+      "refs": [
+        "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022",
+        "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+      ],
+      "selection": "Require the requested issue; never assume the latest issue or the customer's product version."
+    }
+  ],
+  "independent_axes": [
+    {
+      "refs": [
+        "PUBLIC/cisco-cbw150ax-humidity_operating",
+        "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+      ],
+      "axis": "power_state",
+      "rule": "Same values from different operating and storage scopes remain separate."
+    },
+    {
+      "refs": [
+        "PUBLIC/sony-ilce-6400-effective_sensor_pixels",
+        "PUBLIC/sony-ilce-6400-total_sensor_pixels"
+      ],
+      "axis": "quantity_basis",
+      "rule": "Effective and total pixels are separately defined."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "manifest_files": 820,
+  "archive_sha256": "aef09bd469096944297f2cc5be34b708780bfd6c1c17bbc2666dce3a1b299f20",
+  "panels": 12,
+  "catalogue": {
+    "/api/chat": {
+      "verified": 149,
+      "products": 14
+    },
+    "/api/commerce/knowledge": {
+      "verified": 149,
+      "products": 14
+    }
+  },
+  "expanded": {
+    "expanded_products": 64,
+    "interaction_families": 4,
+    "actual_frozen_model": true,
+    "history_and_risk": true,
+    "private_scope": true,
+    "active_source_followups": true,
+    "source_conflict_and_withdrawal": true,
+    "corrected_field_followups": true,
+    "installation_scenarios": 4,
+    "confusable_installation_queries": 3
+  },
+  "bundled_model": {
+    "loaded": true,
+    "sha256": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+    "through_start_py": true
+  },
+  "browser": {
+    "mobile": true,
+    "current_source_value": true,
+    "remembered_source": true,
+    "conflict_explained": true,
+    "withdrawn_source_rejected": true,
+    "scope_cleared": true,
+    "geometry_cited": true
+  }
+}

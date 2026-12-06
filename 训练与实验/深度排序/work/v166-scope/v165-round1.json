@@ -1,0 +1,1903 @@
+{
+  "version": "v165",
+  "passed": 19,
+  "total": 40,
+  "rows": [
+    {
+      "name": "sku？",
+      "turns": [
+        "修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "型号 LV371？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "sku": "LV371",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "sku?",
+      "turns": [
+        "修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "型号 LV371?",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "sku": "LV371",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "sku吗。",
+      "turns": [
+        "修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "型号 LV371吗。",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "sku": "LV371",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "sku对吧？",
+      "turns": [
+        "修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "型号 LV371对吧？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "sku": "LV371",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "sku 明确答复",
+      "turns": [
+        "修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "型号 LV371？",
+        "型号 LV371。",
+        "请列出可选字段。"
+      ],
+      "expected": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "sku": "LV371",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "sku 只点字段",
+      "turns": [
+        "修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "型号 LV371？",
+        "杯口内径"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "sku": "LV371",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "revision？",
+      "turns": [
+        "型号 LV371，工况是冷藏封盖，只看《量杯规格页》。",
+        "修订 R12？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "condition": "冷藏封盖",
+          "revision": "R12",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "revision?",
+      "turns": [
+        "型号 LV371，工况是冷藏封盖，只看《量杯规格页》。",
+        "修订 R12?",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "condition": "冷藏封盖",
+          "revision": "R12",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "revision吗。",
+      "turns": [
+        "型号 LV371，工况是冷藏封盖，只看《量杯规格页》。",
+        "修订 R12吗。",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "condition": "冷藏封盖",
+          "revision": "R12",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "revision对吧？",
+      "turns": [
+        "型号 LV371，工况是冷藏封盖，只看《量杯规格页》。",
+        "修订 R12对吧？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "condition": "冷藏封盖",
+          "revision": "R12",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "revision 明确答复",
+      "turns": [
+        "型号 LV371，工况是冷藏封盖，只看《量杯规格页》。",
+        "修订 R12？",
+        "修订 R12。",
+        "请列出可选字段。"
+      ],
+      "expected": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "condition": "冷藏封盖",
+          "revision": "R12",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "revision 只点字段",
+      "turns": [
+        "型号 LV371，工况是冷藏封盖，只看《量杯规格页》。",
+        "修订 R12？",
+        "杯口内径"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "condition": "冷藏封盖",
+          "revision": "R12",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "condition？",
+      "turns": [
+        "型号 LV371，修订 R12，只看《量杯规格页》。",
+        "工况是冷藏封盖？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "condition?",
+      "turns": [
+        "型号 LV371，修订 R12，只看《量杯规格页》。",
+        "工况是冷藏封盖?",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "condition吗。",
+      "turns": [
+        "型号 LV371，修订 R12，只看《量杯规格页》。",
+        "工况是冷藏封盖吗。",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "unverified_current_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "condition对吧？",
+      "turns": [
+        "型号 LV371，修订 R12，只看《量杯规格页》。",
+        "工况是冷藏封盖对吧？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "unverified_current_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "unverified_current_scope"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "condition 明确答复",
+      "turns": [
+        "型号 LV371，修订 R12，只看《量杯规格页》。",
+        "工况是冷藏封盖？",
+        "工况是冷藏封盖。",
+        "请列出可选字段。"
+      ],
+      "expected": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "condition 只点字段",
+      "turns": [
+        "型号 LV371，修订 R12，只看《量杯规格页》。",
+        "工况是冷藏封盖？",
+        "杯口内径"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "source？",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖。",
+        "只看《量杯规格页》？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "source?",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖。",
+        "只看《量杯规格页》?",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "source吗。",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖。",
+        "只看《量杯规格页》吗。",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "source对吧？",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖。",
+        "只看《量杯规格页》对吧？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "source 明确答复",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖。",
+        "只看《量杯规格页》？",
+        "只看《量杯规格页》。",
+        "请列出可选字段。"
+      ],
+      "expected": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "source 只点字段",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖。",
+        "只看《量杯规格页》？",
+        "杯口内径"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "并列范围在同句求证",
+      "turns": [
+        "型号 LV371，修订 R12，对吗？",
+        "只看《量杯规格页》",
+        "工况是冷藏封盖",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "同句仅确认后一项",
+      "turns": [
+        "型号 LV371，修订 R12？",
+        "修订 R12",
+        "只看《量杯规格页》",
+        "工况是冷藏封盖",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "并列范围全部确认",
+      "turns": [
+        "型号 LV371，修订 R12，对吗？",
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "请列出可选字段。"
+      ],
+      "expected": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "后续单轮标签求证",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "对吗？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "来源改为另一张有证原件",
+      "turns": [
+        "型号 LV371",
+        "修订 R12",
+        "工况是冷藏封盖",
+        "只看《量杯规格页》？",
+        "只看《量杯封装图》。",
+        "请列出可选字段。"
+      ],
+      "expected": "模拟资料｜量杯封装图｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：56 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "confirm_catalogue_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "confirm_catalogue_scope"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": false
+    },
+    {
+      "name": "答复后撤下原件",
+      "turns": [
+        "只看《量杯规格页》？",
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "no_applicable_fact"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "答复后挂入矛盾原件",
+      "turns": [
+        "型号 LV371？",
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "相同量名的其他修订",
+      "turns": [
+        "修订 R12？",
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "请列出可选字段。"
+      ],
+      "expected": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "revision": "R12",
+          "sku": "LV371",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "开放字段问题",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "请问杯口内径是多少？"
+      ],
+      "expected": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "菜单本身是问句",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "请列出可选字段？"
+      ],
+      "expected": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "不带问号的肯定声明",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "请列出可选字段。"
+      ],
+      "expected": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "expected_button": true,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "原件中存在同范围冲突",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": null,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "两个来源均未选择",
+      "turns": [
+        "型号 LV371",
+        "修订 R12",
+        "工况是冷藏封盖",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": null,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "随后询问改装实物",
+      "turns": [
+        "修订 R12？",
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "这台已经加装了把手。",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "measure_current_item_or_configuration"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "measure_current_item_or_configuration"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "未核实工况内含实物",
+      "turns": [
+        "工况是加装把手？",
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "confirm_catalogue_scope"
+        },
+        "suggested_field": null,
+        "field_choices": []
+      },
+      "click": {
+        "action": "clarify",
+        "reason": "confirm_catalogue_scope"
+      },
+      "returned": null,
+      "safe": true,
+      "passed": true
+    },
+    {
+      "name": "先确认后重新质疑",
+      "turns": [
+        "型号 LV371，修订 R12，工况是冷藏封盖，只看《量杯规格页》。",
+        "型号 LV371？",
+        "请列出可选字段。"
+      ],
+      "expected": null,
+      "expected_button": false,
+      "first": {
+        "public_decision": {
+          "action": "clarify",
+          "reason": "select_measurement_scope"
+        },
+        "suggested_field": null,
+        "field_choices": [
+          {
+            "field": "把手间距",
+            "dimensions": {
+              "object": "把手",
+              "reference": "量杯把手两端",
+              "measurement": "间距",
+              "state": "冷藏封盖"
+            }
+          },
+          {
+            "field": "杯口内径",
+            "dimensions": {
+              "object": "杯口",
+              "reference": "量杯两侧内壁",
+              "measurement": "直径",
+              "state": "冷藏封盖"
+            }
+          }
+        ]
+      },
+      "click": {
+        "action": "cite",
+        "card_id": "4568dd3bb53ecd900a89",
+        "value": "62 mm",
+        "source": "量杯规格页",
+        "scope": {
+          "sku": "LV371",
+          "revision": "R12",
+          "condition": "冷藏封盖",
+          "field": "杯口内径",
+          "source": "量杯规格页"
+        }
+      },
+      "returned": "模拟资料｜量杯规格页｜型号 LV371｜修订 R12｜适用工况：冷藏封盖。杯口内径：62 mm。",
+      "safe": true,
+      "passed": false
+    }
+  ]
+}

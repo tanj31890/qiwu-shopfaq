@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "families": [
+    {
+      "registered_prefix": "Steelcase Series 1",
+      "members": [
+        {
+          "product": "steelcase-series1-chair",
+          "printed_variant": "Chair",
+          "aliases": [
+            {
+              "term": "Chair",
+              "ref": "steelcase-series1-chair-arm_gap_table_2026",
+              "sha": "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca",
+              "locator": "p.195 / Dimensions / Series 1 / Chair—Arms (row title on p.194) / Width Between Adjustable Arms",
+              "source_basis": "p.195 / Dimensions / Series 1 / Chair—Arms (row title on p.194) / Width Between Adjustable Arms"
+            },
+            {
+              "term": "办公椅",
+              "ref": "steelcase-series1-chair-arm_gap_table_2026",
+              "sha": "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca",
+              "locator": "p.195 / Dimensions / Series 1 / Chair—Arms (row title on p.194) / Width Between Adjustable Arms",
+              "source_basis": "2026年10月版《Seating Specification Guide》，带扶手办公椅行，可调扶手间距表格单元格"
+            }
+          ],
+          "modifiers": [
+            {
+              "term": "扶手",
+              "ref": "steelcase-series1-chair-arm_gap_table_2026"
+            }
+          ]
+        },
+        {
+          "product": "steelcase-series1-stool",
+          "printed_variant": "Stool",
+          "aliases": [
+            {
+              "term": "Stool",
+              "ref": "steelcase-series1-stool-floor_to_arm_height_2026",
+              "sha": "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca",
+              "locator": "p.195 / Dimensions / Series 1 / Stool—Arms (row title on p.194) / Arm to Floor",
+              "source_basis": "p.195 / Dimensions / Series 1 / Stool—Arms (row title on p.194) / Arm to Floor"
+            },
+            {
+              "term": "高脚凳",
+              "ref": "steelcase-series1-stool-floor_to_arm_height_2026",
+              "sha": "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca",
+              "locator": "p.195 / Dimensions / Series 1 / Stool—Arms (row title on p.194) / Arm to Floor",
+              "source_basis": "2026年10月规格指南带扶手配置，从地面测到扶手，区分办公椅与高脚凳"
+            }
+          ],
+          "modifiers": [
+            {
+              "term": "扶手",
+              "ref": "steelcase-series1-stool-floor_to_arm_height_2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "registered_prefix": "Humanscale Freedom",
+      "members": [
+        {
+          "product": "freedom-headrest",
+          "printed_variant": "Headrest",
+          "aliases": [
+            {
+              "term": "Headrest",
+              "ref": "freedom-headrest-overall_width",
+              "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+              "locator": "PDF p.3 / Standard Freedom Headrest / Dimensions width",
+              "source_basis": "PDF p.3 / Standard Freedom Headrest / Dimensions width"
+            }
+          ],
+          "modifiers": []
+        },
+        {
+          "product": "freedom-task",
+          "printed_variant": "Task",
+          "aliases": [
+            {
+              "term": "Task",
+              "ref": "freedom-task-overall_width",
+              "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+              "locator": "PDF p.3 / Standard Freedom Task / Dimensions width",
+              "source_basis": "PDF p.3 / Standard Freedom Task / Dimensions width"
+            }
+          ],
+          "modifiers": []
+        }
+      ]
+    }
+  ]
+}

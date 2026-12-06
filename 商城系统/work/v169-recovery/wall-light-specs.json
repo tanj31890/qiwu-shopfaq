@@ -1,0 +1,45 @@
+{
+  "https://pablodesigns.com/products/ciro-wall": {
+    "mount": "corded",
+    "cord_cm": 244,
+    "dimming": "fixture",
+    "colour_temperature": 3000,
+    "evidence": "https://pablodesigns.com/cdn/shop/files/Ciro_Wall-Spec_Sheet.pdf?v=5471509159129656640"
+  },
+  "https://pablodesigns.com/products/pixo_wall": {
+    "mount": "model",
+    "cord_cm": 182,
+    "dimming": "fixture",
+    "colour_temperature": 3000,
+    "evidence": "https://www.pablodesigns.com/uploads/pixo-spec-sheet-r4.pdf#page=2"
+  },
+  "https://pablodesigns.com/products/pantaya-sconce": {
+    "mount": "hardwired",
+    "dimming": "external",
+    "colour_temperature": 2700,
+    "evidence": "https://pablodesigns.com/products/pantaya-sconce"
+  },
+  "https://pablodesigns.com/products/totem-sconce-glass": {
+    "mount": "kit",
+    "dimming": "external",
+    "colour_temperatures": [2700, 3000, 3500],
+    "ip": "IP44",
+    "evidence": "https://pablodesigns.com/cdn/shop/files/Totem_Sconce_Glass-Spec_Sheet.pdf?v=4847688561445420354"
+  },
+  "https://pablodesigns.com/products/totem-sconce-metal": {
+    "mount": "hardwired",
+    "separate_kit": true,
+    "dimming": "external",
+    "colour_temperatures": [2700, 3000, 3500],
+    "ip": "IP44",
+    "diameter_cm": {"12": 32, "15": 38, "22": 56},
+    "evidence": "https://pablodesigns.com/cdn/shop/files/Totem_Sconce_Metal-Spec_Sheet.pdf?v=14998696767254496850"
+  },
+  "https://pablodesigns.com/products/totem-puck": {
+    "mount": "kit",
+    "dimming": "external",
+    "colour_temperatures": [2700, 3000, 3500],
+    "ip": "IP44",
+    "evidence": "https://pablodesigns.com/products/totem-puck?variant=52384656392472"
+  }
+}

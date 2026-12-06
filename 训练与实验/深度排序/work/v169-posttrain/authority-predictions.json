@@ -1,0 +1,406 @@
+{
+  "public_sha256": "0d3b9576252ae49e2d177b8daf0643ba820ddc156f64b6554678910d08dc51a5",
+  "rows": {
+    "unseen-01-0-full": {
+      "authority_only": {
+        "evidence": {
+          "可能含有提示": "unseen-01-0-full/r3",
+          "标签过敏原": "unseen-01-0-full/r2",
+          "标签配料": "unseen-01-0-full/r1"
+        },
+        "order": []
+      }
+    },
+    "unseen-01-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "可能含有提示": null,
+          "标签过敏原": "unseen-01-0-missing/r2",
+          "标签配料": "unseen-01-0-missing/r1"
+        },
+        "order": []
+      }
+    },
+    "unseen-01-1-full": {
+      "authority_only": {
+        "evidence": {
+          "可能含有提示": "unseen-01-1-full/r3",
+          "标签过敏原": "unseen-01-1-full/r2",
+          "标签配料": "unseen-01-1-full/r1"
+        },
+        "order": []
+      }
+    },
+    "unseen-01-1-missing": {
+      "authority_only": {
+        "evidence": {
+          "可能含有提示": "unseen-01-1-missing/r3",
+          "标签过敏原": "unseen-01-1-missing/r2",
+          "标签配料": null
+        },
+        "order": []
+      }
+    },
+    "unseen-02-0-full": {
+      "authority_only": {
+        "evidence": {
+          "单瓶净含量": "unseen-02-0-full/r1",
+          "标签保存条件": "unseen-02-0-full/r2",
+          "标签过敏原": "unseen-02-0-full/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-02-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "单瓶净含量": "unseen-02-0-missing/r1",
+          "标签保存条件": null,
+          "标签过敏原": "unseen-02-0-missing/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-03-0-full": {
+      "authority_only": {
+        "evidence": {
+          "小零件警示": "unseen-03-0-full/r2",
+          "标签适用年龄": "unseen-03-0-full/r1",
+          "每包接驳件数": "unseen-03-0-full/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-03-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "小零件警示": null,
+          "标签适用年龄": "unseen-03-0-missing/r1",
+          "每包接驳件数": "unseen-03-0-missing/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-04-0-full": {
+      "authority_only": {
+        "evidence": {
+          "标签适用年龄": "unseen-04-0-full/r1",
+          "玩具连接类型": "unseen-04-0-full/r3",
+          "电池规格": "unseen-04-0-full/r2"
+        },
+        "order": []
+      }
+    },
+    "unseen-04-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "标签适用年龄": "unseen-04-0-missing/r1",
+          "玩具连接类型": "unseen-04-0-missing/r3",
+          "电池规格": null
+        },
+        "order": []
+      }
+    },
+    "unseen-04-1-full": {
+      "authority_only": {
+        "evidence": {
+          "标签适用年龄": "unseen-04-1-full/r1",
+          "玩具连接类型": "unseen-04-1-full/r3",
+          "电池规格": "unseen-04-1-full/r2"
+        },
+        "order": []
+      }
+    },
+    "unseen-04-1-missing": {
+      "authority_only": {
+        "evidence": {
+          "标签适用年龄": "unseen-04-1-missing/r1",
+          "玩具连接类型": null,
+          "电池规格": "unseen-04-1-missing/r2"
+        },
+        "order": []
+      }
+    },
+    "unseen-05-0-full": {
+      "authority_only": {
+        "evidence": {
+          "标示主体材质": "unseen-05-0-full/r1",
+          "标示表面处理": "unseen-05-0-full/r2",
+          "腕带可调上限": "unseen-05-0-full/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-05-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "标示主体材质": "unseen-05-0-missing/r1",
+          "标示表面处理": "unseen-05-0-missing/r2",
+          "腕带可调上限": null
+        },
+        "order": []
+      }
+    },
+    "unseen-06-0-full": {
+      "authority_only": {
+        "evidence": {
+          "标示主体材质": "unseen-06-0-full/r1",
+          "标示镶嵌材质": "unseen-06-0-full/r2",
+          "证书核验方式": "unseen-06-0-full/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-06-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "标示主体材质": "unseen-06-0-missing/r1",
+          "标示镶嵌材质": null,
+          "证书核验方式": "unseen-06-0-missing/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-07-0-full": {
+      "authority_only": {
+        "evidence": {
+          "扣柱中心距": "unseen-07-0-full/r2",
+          "档案套外宽": "unseen-07-0-full/r3",
+          "适配纸张规格": "unseen-07-0-full/r1"
+        },
+        "order": []
+      }
+    },
+    "unseen-07-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "扣柱中心距": "unseen-07-0-missing/r2",
+          "档案套外宽": "unseen-07-0-missing/r3",
+          "适配纸张规格": null
+        },
+        "order": []
+      }
+    },
+    "unseen-07-1-full": {
+      "authority_only": {
+        "evidence": {
+          "扣柱中心距": null,
+          "档案套外宽": null,
+          "适配纸张规格": null
+        },
+        "order": []
+      }
+    },
+    "unseen-07-1-missing": {
+      "authority_only": {
+        "evidence": {
+          "扣柱中心距": null,
+          "档案套外宽": null,
+          "适配纸张规格": null
+        },
+        "order": []
+      }
+    },
+    "unseen-08-0-full": {
+      "authority_only": {
+        "evidence": {
+          "墨水类型": "unseen-08-0-full/r1",
+          "粗头笔尖宽": "unseen-08-0-full/r3",
+          "细头笔尖宽": "unseen-08-0-full/r2"
+        },
+        "order": []
+      }
+    },
+    "unseen-08-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "墨水类型": "unseen-08-0-missing/r1",
+          "粗头笔尖宽": "unseen-08-0-missing/r3",
+          "细头笔尖宽": null
+        },
+        "order": []
+      }
+    },
+    "unseen-09-0-full": {
+      "authority_only": {
+        "evidence": {
+          "展开有效层宽": "unseen-09-0-full/r2",
+          "折起总厚": "unseen-09-0-full/r1",
+          "转轴厚度": "unseen-09-0-full/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-09-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "展开有效层宽": "unseen-09-0-missing/r2",
+          "折起总厚": null,
+          "转轴厚度": "unseen-09-0-missing/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-10-0-full": {
+      "authority_only": {
+        "evidence": {
+          "托架前后外深": "unseen-10-0-full/r1",
+          "托槽可用厚度": "unseen-10-0-full/r3",
+          "支脚横向长度": "unseen-10-0-full/r2"
+        },
+        "order": []
+      }
+    },
+    "unseen-10-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "托架前后外深": null,
+          "托槽可用厚度": "unseen-10-0-missing/r3",
+          "支脚横向长度": "unseen-10-0-missing/r2"
+        },
+        "order": []
+      }
+    },
+    "unseen-11-0-full": {
+      "authority_only": {
+        "evidence": {
+          "挂杆外伸量": "unseen-11-0-full/r3",
+          "接头规格": "unseen-11-0-full/r1",
+          "篮内净深": "unseen-11-0-full/r2"
+        },
+        "order": []
+      }
+    },
+    "unseen-11-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "挂杆外伸量": "unseen-11-0-missing/r3",
+          "接头规格": null,
+          "篮内净深": "unseen-11-0-missing/r2"
+        },
+        "order": []
+      }
+    },
+    "unseen-12-0-full": {
+      "authority_only": {
+        "evidence": {
+          "挂带上限长": "unseen-12-0-full/r2",
+          "标示主体材质": "unseen-12-0-full/r1",
+          "袋口有效宽": "unseen-12-0-full/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-12-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "挂带上限长": "unseen-12-0-missing/r2",
+          "标示主体材质": "unseen-12-0-missing/r1",
+          "袋口有效宽": null
+        },
+        "order": []
+      }
+    },
+    "unseen-12-1-full": {
+      "authority_only": {
+        "evidence": {
+          "挂带上限长": "unseen-12-1-full/r2",
+          "标示主体材质": "unseen-12-1-full/r1",
+          "袋口有效宽": "unseen-12-1-full/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-12-1-missing": {
+      "authority_only": {
+        "evidence": {
+          "挂带上限长": "unseen-12-1-missing/r2",
+          "标示主体材质": null,
+          "袋口有效宽": "unseen-12-1-missing/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-13-0-full": {
+      "authority_only": {
+        "evidence": {
+          "标签保存条件": "unseen-13-0-full/r3",
+          "每盒分隔袋数": "unseen-13-0-full/r1",
+          "每袋净重": "unseen-13-0-full/r2"
+        },
+        "order": []
+      }
+    },
+    "unseen-13-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "标签保存条件": "unseen-13-0-missing/r3",
+          "每盒分隔袋数": "unseen-13-0-missing/r1",
+          "每袋净重": null
+        },
+        "order": []
+      }
+    },
+    "unseen-14-0-full": {
+      "authority_only": {
+        "evidence": {
+          "外罩突出量": "unseen-14-0-full/r2",
+          "夹扣孔距": "unseen-14-0-full/r1",
+          "插口预留净宽": "unseen-14-0-full/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-14-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "外罩突出量": null,
+          "夹扣孔距": "unseen-14-0-missing/r1",
+          "插口预留净宽": "unseen-14-0-missing/r3"
+        },
+        "order": []
+      }
+    },
+    "unseen-15-0-full": {
+      "authority_only": {
+        "evidence": {
+          "单条可调上限": "unseen-15-0-full/r3",
+          "标示主体材质": "unseen-15-0-full/r2",
+          "标示固定方式": "unseen-15-0-full/r1"
+        },
+        "order": []
+      }
+    },
+    "unseen-15-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "单条可调上限": "unseen-15-0-missing/r3",
+          "标示主体材质": "unseen-15-0-missing/r2",
+          "标示固定方式": null
+        },
+        "order": []
+      }
+    },
+    "unseen-16-0-full": {
+      "authority_only": {
+        "evidence": {
+          "内部有效长": "unseen-16-0-full/r3",
+          "外袋全长": "unseen-16-0-full/r2",
+          "标签介质": "unseen-16-0-full/r1"
+        },
+        "order": []
+      }
+    },
+    "unseen-16-0-missing": {
+      "authority_only": {
+        "evidence": {
+          "内部有效长": null,
+          "外袋全长": "unseen-16-0-missing/r2",
+          "标签介质": "unseen-16-0-missing/r1"
+        },
+        "order": []
+      }
+    }
+  },
+  "thresholds": {}
+}

@@ -1,0 +1,73 @@
+{
+  "device": "cpu",
+  "model": "frozen BGE",
+  "request_seconds": [
+    16.268,
+    1.09,
+    2.421
+  ],
+  "examples": [
+    {
+      "first": {
+        "mode": "model",
+        "fields": [
+          "外高",
+          "外宽",
+          "外深"
+        ]
+      },
+      "buyer_clicked": "外高",
+      "confirmed": {
+        "key": "clicked",
+        "status": "answered",
+        "value": 345,
+        "citations": [
+          "SIM-TOTE-1",
+          "SIM-TOTE-2"
+        ]
+      }
+    },
+    {
+      "first": {
+        "mode": "model",
+        "fields": [
+          "最大厚度",
+          "接口"
+        ]
+      },
+      "buyer_clicked": "最大厚度",
+      "confirmed": {
+        "key": "clicked",
+        "status": "conflict",
+        "value": null,
+        "citations": [
+          "SIM-LAMP-1",
+          "SIM-LAMP-2"
+        ]
+      }
+    },
+    {
+      "first": {
+        "mode": "model",
+        "fields": [
+          "座面前宽",
+          "整椅外宽",
+          "整椅外高",
+          "整椅外深",
+          "每套垫圈"
+        ]
+      },
+      "buyer_clicked": "整椅外深",
+      "confirmed": {
+        "key": "clicked",
+        "status": "answered",
+        "value": 675,
+        "citations": [
+          "SIM-CHAIR-1"
+        ]
+      }
+    }
+  ],
+  "runtime_sha256": "3c6cc3e7e5c95ea28984193b5993c61aa10f8de443dd3a540d87ebb5a29002bf",
+  "host_sha256": "78c2842ad11e71ac06bc121909c93e59032a43b6ff64298be66fb77f5e19ceb0"
+}

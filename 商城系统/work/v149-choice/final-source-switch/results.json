@@ -1,0 +1,32 @@
+[
+  {
+    "route": "/api/chat",
+    "initial": [],
+    "alternate": [],
+    "first": [
+      "PUBLIC/canon-r50-effective-pixels"
+    ],
+    "stale": [],
+    "both": [
+      "PUBLIC/canon-r50-effective-pixels",
+      "PUBLIC/canon-r50-mount"
+    ],
+    "cross_route": [],
+    "changed_transcript": []
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "initial": [],
+    "alternate": [],
+    "first": [
+      "PUBLIC/canon-r50-effective-pixels"
+    ],
+    "stale": [],
+    "both": [
+      "PUBLIC/canon-r50-effective-pixels",
+      "PUBLIC/canon-r50-mount"
+    ],
+    "cross_route": [],
+    "changed_transcript": []
+  }
+]

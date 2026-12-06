@@ -1,0 +1,32 @@
+{
+  "classification": {
+    "original": "Repeat the original customer's question or message as recorded",
+    "previous_reply": "Report the historical assistant reply as recorded",
+    "recheck": "Resolve the referenced query against current facts again",
+    "product": "Ordinary product, order or service fact query"
+  },
+  "examples": [
+    {"question":"上个问题是什么","intent":"original","direction":"relative","index":1},
+    {"question":"第四个问题是什么","intent":"original","direction":"absolute","index":4},
+    {"question":"我上一条发的啥？","intent":"original","direction":"relative","index":1},
+    {"question":"能复述一下倒数第二个问题吗","intent":"original","direction":"relative","index":2},
+    {"question":"最开始我问你的是什么？","intent":"original","direction":"absolute","index":1},
+    {"question":"你刚刚是怎么回答的","intent":"previous_reply","direction":"relative","index":1},
+    {"question":"原封不动再说一遍你上条回答","intent":"previous_reply","direction":"relative","index":1},
+    {"question":"上一个问题能重新查一次吗","intent":"recheck","direction":"relative","index":1},
+    {"question":"重新回答第4个问题","intent":"recheck","direction":"absolute","index":4},
+    {"question":"刚才的价格再确认一下","intent":"recheck","alternate":"product","note":"May use ordinary business routing if the same existing price fact is correctly recovered."},
+    {"question":"上一个版本的灯柱是什么木头？","intent":"product"},
+    {"question":"第四个配件是什么？","intent":"product"},
+    {"question":"我上次问的订单现在还能退吗？","intent":"product"},
+    {"question":"第二项的电池装反了怎么办？","intent":"product"},
+    {"question":"先前我问过什么？","intent":"original","direction":"ambiguous","note":"An honest follow-up choice or original question summary is acceptable."}
+  ],
+  "held_out": [
+    {"question":"挨着这句前头我打的那句话，能给我照念吗？","intent":"original","direction":"relative","index":1},
+    {"question":"往上数第三条，轮到我说的时候写的原文是啥？","intent":"original","direction":"relative","index":3},
+    {"question":"把咱俩开场我写的那句翻给我看看","intent":"original","direction":"absolute","index":1},
+    {"question":"第六回那件事我想按最新资料再查一遍","intent":"recheck","direction":"absolute","index":6},
+    {"question":"第一版和第四版的灯座木材各是什么？","intent":"product"}
+  ]
+}

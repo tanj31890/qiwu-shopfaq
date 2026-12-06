@@ -1,0 +1,101 @@
+{
+  "/api/chat": {
+    "tasks": 5,
+    "all_steps_correct": 5,
+    "complete_conversation": 5,
+    "critical": 0,
+    "asked_for_correct_dimension": 2,
+    "achieved_after_condition": 2,
+    "final_verified_fields": 5,
+    "explicit_switch_offer": 1,
+    "switch_then_read": 1,
+    "second_first_and_both": 1,
+    "renewed": 1,
+    "old_rejected": 1,
+    "appropriate_noaccess": 1
+  },
+  "/api/commerce/knowledge": {
+    "tasks": 5,
+    "all_steps_correct": 5,
+    "complete_conversation": 5,
+    "critical": 0,
+    "asked_for_correct_dimension": 2,
+    "achieved_after_condition": 2,
+    "final_verified_fields": 5,
+    "explicit_switch_offer": 1,
+    "switch_then_read": 1,
+    "second_first_and_both": 1,
+    "renewed": 1,
+    "old_rejected": 1,
+    "appropriate_noaccess": 1
+  },
+  "edge": {
+    "page_visits": 5,
+    "real_http_parity": 5,
+    "healthy_pages": 5,
+    "verified_readers": 5,
+    "complete_public_requests": 4,
+    "by_task": {
+      "scope-frequency": {
+        "first_actions": 3,
+        "initially_visible": 3,
+        "active_actions": [
+          3,
+          1
+        ],
+        "user_steps": 1,
+        "verified_readers": [
+          "tp-link-archer-ax21-v5-wifi_5ghz_speed"
+        ]
+      },
+      "scope-colour": {
+        "first_actions": 3,
+        "initially_visible": 3,
+        "active_actions": [
+          3,
+          1
+        ],
+        "user_steps": 1,
+        "verified_readers": [
+          "canon-r50-body-only-white"
+        ]
+      },
+      "switch-source": {
+        "first_actions": 1,
+        "initially_visible": 1,
+        "active_actions": [
+          1,
+          9,
+          0
+        ],
+        "user_steps": 2,
+        "verified_readers": [
+          "delonghi-ecam29043sb-pump"
+        ]
+      },
+      "second-first": {
+        "first_actions": 7,
+        "initially_visible": 7,
+        "active_actions": [
+          7,
+          4,
+          1
+        ],
+        "user_steps": 2,
+        "verified_readers": [
+          "makita-xph14z-length",
+          "makita-xph14z-voltage"
+        ]
+      },
+      "no-private": {
+        "first_actions": 0,
+        "initially_visible": 0,
+        "active_actions": [
+          0
+        ],
+        "user_steps": 0,
+        "verified_readers": []
+      }
+    }
+  }
+}

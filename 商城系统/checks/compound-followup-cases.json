@@ -1,0 +1,41 @@
+[
+  {"id":"tea-choice","sku":"RETAIL-rishi-47738462535930","turns":[
+    ["四盒总共有多少个茶包？买两盒应付多少钱？",{"price":2,"has_parts":true}],
+    ["那三盒呢？",{"choices":["买三盒一共多少钱？","三盒一共有多少个茶包？"]}],
+    ["买三盒一共多少钱？",{"price":3}],
+    ["改成四盒呢？",{"price":4}]
+  ]},
+  {"id":"label-is-unchanged","sku":"RETAIL-wilderdog-42400829669549","turns":[
+    ["贴身内层是什么布料？我只买两件，要多少钱？",{"price":2,"has_parts":true}],
+    ["那三件呢？",{"price":3}],
+    ["改成四件呢？",{"price":4}]
+  ]},
+  {"id":"stock-or-price","sku":"RETAIL-wilderdog-42400829669549","turns":[
+    ["贴身内层是什么布料？三件有没有现货？买两件多少钱？",{"price":2,"stock":3,"has_parts":true}],
+    ["那五件呢？",{"choices":["买五件一共多少钱？","买五件还有库存吗？"]}],
+    ["买五件还有库存吗？",{"stock":5}],
+    ["改成六件呢？",{"stock":6}]
+  ]},
+  {"id":"package-or-price","sku":"RETAIL-eaglecreek-48360523399305","turns":[
+    ["四份共几个整理包？我只买两份得付多少钱？",{"price":2,"has_parts":true}],
+    ["三份呢？",{"choices":["买三份一共多少钱？","三份一共包含多少物品？"]}],
+    ["三份一共包含多少物品？",{"text":["合计 6 个"],"no_purchase":true}]
+  ]},
+  {"id":"uncertain-count","sku":"RETAIL-rishi-47738462535930","turns":[
+    ["四盒总共有多少个茶包？买两盒应付多少钱？",{"price":2,"has_parts":true}],
+    ["那三四盒呢？",{"no_purchase":true,"text":["确定的购买数量"]}]
+  ]},
+  {"id":"incompatible-unit","sku":"RETAIL-rishi-47738462535930","turns":[
+    ["四盒总共有多少个茶包？买两盒应付多少钱？",{"price":2,"has_parts":true}],
+    ["那三瓶呢？",{"no_purchase":true,"text":["当前规格的整份数量"]}]
+  ]},
+  {"id":"topic-change","sku":"RETAIL-wilderdog-42400829669549","turns":[
+    ["贴身内层是什么布料？我只买两件，要多少钱？",{"price":2,"has_parts":true}],
+    ["现在查外层的防水标示。",{"no_purchase":true}],
+    ["那三件呢？",{"no_purchase":true,"no_choices":true}]
+  ]},
+  {"id":"sku-change","sku":"RETAIL-wilderdog-42400829669549","turns":[
+    ["贴身内层是什么布料？我只买两件，要多少钱？",{"price":2,"has_parts":true}],
+    ["那三件呢？",{"sku":"RETAIL-wilderdog-42400829702317","no_purchase":true,"no_choices":true}]
+  ]}
+]

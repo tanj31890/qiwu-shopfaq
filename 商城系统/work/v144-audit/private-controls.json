@@ -1,0 +1,8 @@
+{
+  "fixture": "temporary local Commerce SQLite seed plus issued test customer sessions; all reads",
+  "own_id": "CO-1007", "own_customer": "CUST001", "other_customer": "CUST002", "absent_id": "CO-9999",
+  "order": {"paid":true,"paid_cents":9300,"first_line_quantity":2,"first_line_unit_cents":4650},
+  "chat_question":"麻烦对一下 CO-1007 的订单状态和实付金额。",
+  "expected_chat":{"status":"已签收","paid_cents":9300},
+  "unauthenticated":401,"other_customer_status":404,"no_public_citations_for_private":true
+}

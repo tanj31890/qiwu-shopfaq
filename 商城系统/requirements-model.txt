@@ -1,0 +1,4 @@
+-r work/v167-runtime/requirements.txt
+torch==2.15.0
+transformers==4.57.6
+peft==0.17.1

@@ -1,0 +1,311 @@
+{
+  "api": [
+    {
+      "case": "cold_missing_test",
+      "sku": "RETAIL-eeboo-45853849223366",
+      "answer": {
+        "fields": [
+          "品牌",
+          "品牌货号",
+          "图案数量",
+          "插画作者",
+          "纸面设计"
+        ],
+        "catalogue_context": {
+          "scope": [
+            [
+              "product",
+              "Sea Life Square Coloring Book"
+            ],
+            [
+              "condition",
+              "标准款"
+            ]
+          ],
+          "source": null,
+          "source_pending": false,
+          "scope_pending": false,
+          "restated_turn": {
+            "sku": "RETAIL-eeboo-45853849223366",
+            "question": "用粗头水彩笔会透到另一面吗，品牌方有试过吗？",
+            "part": 0
+          }
+        },
+        "mode": "clarify",
+        "message": "现有资料无法确认所问的整本重量、纸厚或防渗效果。"
+      }
+    },
+    {
+      "case": "missing_same_topic",
+      "sku": "RETAIL-eeboo-45853849223366",
+      "answer": {
+        "fields": [
+          "品牌",
+          "品牌货号",
+          "图案数量",
+          "插画作者",
+          "纸面设计"
+        ],
+        "catalogue_context": {
+          "scope": [
+            [
+              "product",
+              "Sea Life Square Coloring Book"
+            ],
+            [
+              "condition",
+              "标准款"
+            ]
+          ],
+          "source": null,
+          "source_pending": false,
+          "scope_pending": false,
+          "restated_turn": {
+            "sku": "RETAIL-eeboo-45853849223366",
+            "question": "用粗头水彩笔会透到另一面吗，品牌方有试过吗？",
+            "part": 0
+          }
+        },
+        "mode": "clarify",
+        "message": "现有资料无法确认所问的整本重量、纸厚或防渗效果。",
+        "referenced_question": "用粗头水彩笔会透到另一面吗"
+      }
+    },
+    {
+      "case": "same_topic_second_wording",
+      "sku": "RETAIL-blackwing-55288401953140",
+      "answer": {
+        "mode": "model",
+        "fields": [
+          "内页页数",
+          "内页版式",
+          "品牌",
+          "品牌货号",
+          "纸张定量"
+        ],
+        "catalogue_context": {
+          "scope": [
+            [
+              "product",
+              "Blackwing A5 Spiral Notebook - White"
+            ],
+            [
+              "condition",
+              "空白"
+            ]
+          ],
+          "source": null,
+          "source_pending": false,
+          "scope_pending": false,
+          "restated_turn": {
+            "sku": "RETAIL-blackwing-55288401953140",
+            "question": "里面总共有多少可写的页，官网标的页数又是多少？",
+            "part": 0
+          },
+          "field_turn": {
+            "sku": "RETAIL-blackwing-55288401953140",
+            "question": "刚才第二项呢？",
+            "source": null,
+            "field": "内页页数"
+          }
+        },
+        "recommendation": {
+          "basis": "model",
+          "fields": [
+            "内页页数"
+          ]
+        },
+        "referenced_question": "里面总共有多少可写的页"
+      }
+    },
+    {
+      "case": "same_topic_again_after_filler",
+      "sku": "RETAIL-blackwing-55288401953140",
+      "answer": {
+        "mode": "model",
+        "fields": [
+          "内页页数",
+          "内页版式",
+          "品牌",
+          "品牌货号",
+          "纸张定量"
+        ],
+        "catalogue_context": {
+          "scope": [
+            [
+              "product",
+              "Blackwing A5 Spiral Notebook - White"
+            ],
+            [
+              "condition",
+              "空白"
+            ]
+          ],
+          "source": null,
+          "source_pending": false,
+          "scope_pending": false,
+          "restated_turn": {
+            "sku": "RETAIL-blackwing-55288401953140",
+            "question": "里面总共有多少可写的页，官网标的页数又是多少？",
+            "part": 0
+          },
+          "field_turn": {
+            "sku": "RETAIL-blackwing-55288401953140",
+            "question": "刚才那个再确认一下？",
+            "source": null,
+            "field": "内页页数"
+          }
+        },
+        "recommendation": {
+          "basis": "model",
+          "fields": [
+            "内页页数"
+          ]
+        },
+        "referenced_question": "里面总共有多少可写的页"
+      }
+    },
+    {
+      "case": "same_topic_outside_range",
+      "sku": "RETAIL-blackwing-55288401953140",
+      "answer": {
+        "mode": "reference_options",
+        "fields": [
+          "内页版式",
+          "内页页数",
+          "品牌",
+          "品牌货号",
+          "纸张定量"
+        ],
+        "history_options": [
+          "里面总共有多少可写的页"
+        ],
+        "message": "刚才合并核对了一项资料。可继续核对这项，或直接提出新问题。",
+        "catalogue_context": {
+          "scope": [
+            [
+              "product",
+              "Blackwing A5 Spiral Notebook - White"
+            ],
+            [
+              "condition",
+              "空白"
+            ]
+          ],
+          "source": null,
+          "source_pending": false,
+          "scope_pending": false,
+          "restated_turn": {
+            "sku": "RETAIL-blackwing-55288401953140",
+            "question": "里面总共有多少可写的页，官网标的页数又是多少？",
+            "part": 0
+          }
+        }
+      }
+    },
+    {
+      "case": "ignore_stale_topic_after_new_question",
+      "sku": "RETAIL-blackwing-55288401953140",
+      "answer": {
+        "mode": "directory",
+        "fields": [
+          "内页版式",
+          "内页页数",
+          "品牌",
+          "品牌货号",
+          "纸张定量"
+        ],
+        "catalogue_context": {
+          "scope": [
+            [
+              "product",
+              "Blackwing A5 Spiral Notebook - White"
+            ],
+            [
+              "condition",
+              "空白"
+            ]
+          ],
+          "source": null,
+          "source_pending": false,
+          "scope_pending": false
+        },
+        "message": "暂未定位到资料，可从下方目录核对。"
+      }
+    },
+    {
+      "case": "genuine_second_topic",
+      "sku": "RETAIL-blackwing-55288401953140",
+      "answer": {
+        "mode": "model",
+        "fields": [
+          "纸张定量",
+          "品牌",
+          "内页页数",
+          "品牌货号",
+          "内页版式"
+        ],
+        "catalogue_context": {
+          "scope": [
+            [
+              "product",
+              "Blackwing A5 Spiral Notebook - White"
+            ],
+            [
+              "condition",
+              "空白"
+            ]
+          ],
+          "source": null,
+          "source_pending": false,
+          "scope_pending": false,
+          "field_turn": {
+            "sku": "RETAIL-blackwing-55288401953140",
+            "question": "刚才第二项呢？",
+            "source": null,
+            "field": "纸张定量"
+          }
+        },
+        "recommendation": {
+          "basis": "model",
+          "fields": [
+            "纸张定量"
+          ]
+        },
+        "referenced_question": "另外纸张克重是多少"
+      }
+    }
+  ],
+  "browser": [
+    {
+      "engine": "webkit",
+      "width": 320,
+      "submitted": "后领怎么打开？"
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "submitted": "后领怎么打开？"
+    }
+  ],
+  "resume": [
+    {
+      "engine": "webkit",
+      "width": 320,
+      "height": 420,
+      "followup": "纸张定量"
+    },
+    {
+      "engine": "chromium",
+      "width": 390,
+      "height": 844,
+      "followup": "纸张定量"
+    },
+    {
+      "engine": "firefox",
+      "width": 1440,
+      "height": 900,
+      "followup": "纸张定量"
+    }
+  ]
+}

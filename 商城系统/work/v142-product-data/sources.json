@@ -1,0 +1,51 @@
+{
+  "ble": {
+    "file": "raw/ble.source",
+    "publisher": "Arduino",
+    "revision": "827bd4ebb9fb71bd7aa768c259ed70af9143ff1c",
+    "sha256": "2b2f132e5b1a6fa5ea316fdc302d4fb8338a49a852da2d7c8a942ce013a85f3d",
+    "url": "https://raw.githubusercontent.com/arduino/docs-content/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/content/hardware/nano/boards/nano-33-ble-rev2/tech-specs.yml"
+  },
+  "camera": {
+    "file": "raw/camera.source",
+    "publisher": "Raspberry Pi",
+    "revision": "fe7c672593752469d928e89f8d87d99bb6bc0a25",
+    "sha256": "7d7b77aabd5ce1e8494455fe3c2ade288d2bf6db258a86c14bcb5359b93d4df0",
+    "url": "https://raw.githubusercontent.com/raspberrypi/documentation/fe7c672593752469d928e89f8d87d99bb6bc0a25/documentation/asciidoc/accessories/camera/hardware-specification.adoc"
+  },
+  "esp": {
+    "file": "raw/esp.source",
+    "publisher": "Arduino",
+    "revision": "827bd4ebb9fb71bd7aa768c259ed70af9143ff1c",
+    "sha256": "e270815214962d41900e9b4a076fe94225bf04f52c590f5b12e7d5a9ccc4604b",
+    "url": "https://raw.githubusercontent.com/arduino/docs-content/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/content/hardware/nano/boards/nano-esp32/tech-specs.yml"
+  },
+  "giga": {
+    "file": "raw/giga.source",
+    "publisher": "Arduino",
+    "revision": "827bd4ebb9fb71bd7aa768c259ed70af9143ff1c",
+    "sha256": "2485262ac46f8a846181ac0d2ccac8790544612c3e4326f9c21c4f68d2f25453",
+    "url": "https://raw.githubusercontent.com/arduino/docs-content/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/content/hardware/mega/boards/giga-r1-wifi/tech-specs.yml"
+  },
+  "minima": {
+    "file": "raw/minima.source",
+    "publisher": "Arduino",
+    "revision": "827bd4ebb9fb71bd7aa768c259ed70af9143ff1c",
+    "sha256": "0004a80e390210ba4124f6ef2c205571894156c8d773bb95e1fd723aec221442",
+    "url": "https://raw.githubusercontent.com/arduino/docs-content/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/content/hardware/uno/boards/uno-r4-minima/tech-specs.yml"
+  },
+  "pico": {
+    "file": "raw/pico.source",
+    "publisher": "Raspberry Pi",
+    "revision": "fe7c672593752469d928e89f8d87d99bb6bc0a25",
+    "sha256": "a8302d259315387e89733c7b2bfa243589aef6ccfa9c9d2d6499c08303a8ff65",
+    "url": "https://raw.githubusercontent.com/raspberrypi/documentation/fe7c672593752469d928e89f8d87d99bb6bc0a25/documentation/asciidoc/microcontrollers/pico-series/about_pico.adoc"
+  },
+  "wifi": {
+    "file": "raw/wifi.source",
+    "publisher": "Arduino",
+    "revision": "827bd4ebb9fb71bd7aa768c259ed70af9143ff1c",
+    "sha256": "748e21b32a1b388722db20e9ab7f7741b99ed5648ac79f1d3100b426f25405f3",
+    "url": "https://raw.githubusercontent.com/arduino/docs-content/827bd4ebb9fb71bd7aa768c259ed70af9143ff1c/content/hardware/uno/boards/uno-r4-wifi/tech-specs.yml"
+  }
+}

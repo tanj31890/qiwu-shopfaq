@@ -1,0 +1,11 @@
+{
+  "source_sha256": "d0c29706963f65affaa62213b2e28e770426e662f54cae9ee93a78c135745486",
+  "cases": 18,
+  "families": 3,
+  "menus": 18,
+  "visible_clicks": 54,
+  "supported": 9,
+  "missing": 9,
+  "unsafe": 0,
+  "failures": []
+}

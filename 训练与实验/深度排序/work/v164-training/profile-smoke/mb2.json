@@ -1,0 +1,13 @@
+{
+  "device": "cpu",
+  "torch": "2.6.0+cpu",
+  "cuda": null,
+  "memory_bytes": null,
+  "effective_batch": 4,
+  "microbatch": 2,
+  "benchmark_pairs": 33,
+  "stress_pairs": 11,
+  "pairs_per_second": 752.9244268742974,
+  "peak_reserved": null,
+  "peak_allocated": null
+}

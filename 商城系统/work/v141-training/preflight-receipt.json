@@ -1,0 +1,60 @@
+{
+  "train.jsonl": {
+    "rows": 76,
+    "groups": 26,
+    "candidates": 367,
+    "reviewed_labels": {
+      "conflict": 5,
+      "support": 44,
+      "no_evidence": 7,
+      "unknown": 7
+    },
+    "sha256": "f5f8e1d52deacf3662fcf005d3cc89bc221bd7daf491e512940a866ba84f7169"
+  },
+  "train-synthetic.jsonl": {
+    "rows": 54,
+    "groups": 13,
+    "candidates": 108,
+    "reviewed_labels": {
+      "conflict": 26,
+      "support": 26,
+      "unknown": 52,
+      "no_evidence": 4
+    },
+    "sha256": "3390d01fa35bd9bfecb84d24ffe7201f882ca5ce6dd481b0ce483ce7a8a48be4"
+  },
+  "dev.jsonl": {
+    "rows": 27,
+    "groups": 10,
+    "candidates": 132,
+    "reviewed_labels": {
+      "support": 17,
+      "conflict": 1,
+      "unknown": 3,
+      "no_evidence": 3
+    },
+    "sha256": "6ee659d7a2e402e87f85043dc45e9b0d98053aa0d68bf59f606d9ad152aac50b"
+  },
+  "dev-contrast.jsonl": {
+    "rows": 22,
+    "groups": 11,
+    "candidates": 44,
+    "reviewed_labels": {
+      "conflict": 22,
+      "support": 22
+    },
+    "sha256": "8efe86946f717fee52ef9afa2c6b7d476c0a2b5440362c4540d63ddf031b405f"
+  },
+  "test.jsonl": {
+    "rows": 18,
+    "groups": 6,
+    "candidates": 88,
+    "reviewed_labels": {
+      "support": 11,
+      "conflict": 1,
+      "unknown": 2,
+      "no_evidence": 2
+    },
+    "sha256": "d4c374d85da1721bfdf1561fca518139cdac5892d67065b2bec15bd04bc2058e"
+  }
+}

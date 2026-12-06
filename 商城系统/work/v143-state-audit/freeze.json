@@ -1,0 +1,201 @@
+{
+  "cases_sha256": "87d624b7514399dfb20b757130fd72e1299b488b00716a5386a7d7e5e8e43816",
+  "groups": 10,
+  "dialogues": 20,
+  "subasks": 22,
+  "supported": 15,
+  "boundaries": {
+    "model": 1,
+    "measure": 1,
+    "physical": 2,
+    "order": 3
+  },
+  "issuer_documents": 1,
+  "families": 1,
+  "skus": [
+    "45-241-026",
+    "45-241-224",
+    "45-295-026",
+    "45-490-216",
+    "45-537-216"
+  ],
+  "source_id": "ergotron-lx-contract-2020-12-15",
+  "source": {
+    "date_basis": "12.15.2020 printed in single-arm specification footer; no regional inference from address.",
+    "file_size": 3822813,
+    "issuer": "Ergotron",
+    "kind": "datasheet",
+    "market": null,
+    "pdf_sha256": "af28388406c55e72ba90d9142f04b183426e43559e403a924a36812310416658",
+    "published": "2020-12-15",
+    "review_rechecked_pages": [
+      2
+    ],
+    "revision": null,
+    "source_group": "ergotron-contract",
+    "title": "LX Desk Monitor Arm • Ergotron Contract",
+    "url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf",
+    "visually_verified_pages": [
+      2
+    ]
+  },
+  "facts": {
+    "v58-ergotron-45-241-026-grommet_mount_in_box": {
+      "product_id": "v58-ergotron-45-241-026",
+      "field": "grommet_mount_in_box",
+      "value": "随箱附穿孔固定件",
+      "unit": "",
+      "qualifier": "厂商资料 2020-12-15。限 45-241-026 的原厂标配清单。",
+      "source_section": "p. 2 • LX Desk Monitor Arm • Includes",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    },
+    "v58-ergotron-45-490-216-grommet_mount_in_box": {
+      "product_id": "v58-ergotron-45-490-216",
+      "field": "grommet_mount_in_box",
+      "value": "原箱清单未含穿孔固定件",
+      "unit": "",
+      "qualifier": "厂商资料 2020-12-15。限 45-490-216 的原厂标配清单。",
+      "source_section": "p. 2 • LX Desk Monitor Arm • Includes",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    },
+    "v58-ergotron-45-241-026-support_pole_nominal_height": {
+      "product_id": "v58-ergotron-45-241-026",
+      "field": "support_pole_nominal_height",
+      "value": "7",
+      "unit": "英寸",
+      "qualifier": "厂商资料 2020-12-15。该版资料中随箱立杆的标称尺寸。",
+      "source_section": "p. 2 • LX Desk Monitor Arm • Includes",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    },
+    "v58-ergotron-45-295-026-support_pole_nominal_height": {
+      "product_id": "v58-ergotron-45-295-026",
+      "field": "support_pole_nominal_height",
+      "value": "12",
+      "unit": "英寸",
+      "qualifier": "厂商资料 2020-12-15。该版资料中随箱高杆的标称尺寸。",
+      "source_section": "p. 2 • LX Desk Monitor Arm, Tall Pole • Includes",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    },
+    "v58-ergotron-45-241-026-arm_vertical_travel": {
+      "product_id": "v58-ergotron-45-241-026",
+      "field": "arm_vertical_travel",
+      "value": "13",
+      "unit": "英寸",
+      "qualifier": "厂商资料 2020-12-15。资料额定升降行程，属活动臂。",
+      "source_section": "p. 2 • LX Desk Monitor Arm • Lift",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    },
+    "v61-ergotron-45-295-026-vesa_plate_hole_patterns": {
+      "product_id": "v58-ergotron-45-295-026",
+      "field": "vesa_plate_hole_patterns",
+      "value": "75 × 75 或 100 × 100",
+      "unit": "毫米",
+      "qualifier": "厂商资料 2020-12-15。适用 45-295-026 原厂显示器挂板。",
+      "source_section": "p. 2 • LX Desk Monitor Arm, Tall Pole • VESA",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    },
+    "v61-ergotron-45-241-224-grommet_mount_in_box": {
+      "product_id": "v61-ergotron-45-241-224",
+      "field": "grommet_mount_in_box",
+      "value": "随箱附穿孔固定件",
+      "unit": "",
+      "qualifier": "厂商资料 2020-12-15。限 45-241-224 的原厂包装清单。",
+      "source_section": "p. 2 • LX Desk Monitor Arm • Includes",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    },
+    "v58-ergotron-45-490-216-nominal_display_weight_range": {
+      "product_id": "v58-ergotron-45-490-216",
+      "field": "nominal_display_weight_range",
+      "value": "7–25",
+      "unit": "磅",
+      "qualifier": "厂商资料 2020-12-15。仅为该期资料标示值，实装还需核对显示器、安装方式和桌面。",
+      "source_section": "p. 2 • LX Desk Monitor Arm • Weight Capacity",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    },
+    "v61-ergotron-45-537-216-grommet_mount_in_box": {
+      "product_id": "v61-ergotron-45-537-216",
+      "field": "grommet_mount_in_box",
+      "value": "原箱清单未列穿孔固定件",
+      "unit": "",
+      "qualifier": "厂商资料 2020-12-15。限 45-537-216 的原厂包装清单。",
+      "source_section": "p. 2 • LX Desk Monitor Arm, Tall Pole • Includes",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    },
+    "v58-ergotron-45-241-026-vesa_plate_hole_patterns": {
+      "product_id": "v58-ergotron-45-241-026",
+      "field": "vesa_plate_hole_patterns",
+      "value": "75 × 75 或 100 × 100",
+      "unit": "毫米",
+      "qualifier": "厂商资料 2020-12-15。原装单臂显示器挂板背部孔型。",
+      "source_section": "p. 2 • LX Desk Monitor Arm • VESA",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf"
+    }
+  },
+  "scanned_inputs": {
+    "v141-data/train.jsonl": {
+      "sha256": "f5f8e1d52deacf3662fcf005d3cc89bc221bd7daf491e512940a866ba84f7169",
+      "rows": 76,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v141-data/train-synthetic.jsonl": {
+      "sha256": "3390d01fa35bd9bfecb84d24ffe7201f882ca5ce6dd481b0ce483ce7a8a48be4",
+      "rows": 54,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v141-data/dev.jsonl": {
+      "sha256": "6ee659d7a2e402e87f85043dc45e9b0d98053aa0d68bf59f606d9ad152aac50b",
+      "rows": 27,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v141-data/dev-contrast.jsonl": {
+      "sha256": "8efe86946f717fee52ef9afa2c6b7d476c0a2b5440362c4540d63ddf031b405f",
+      "rows": 22,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v141-data/test.jsonl": {
+      "sha256": "d4c374d85da1721bfdf1561fca518139cdac5892d67065b2bec15bd04bc2058e",
+      "rows": 18,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v141-data/new-independent/cases.json": {
+      "sha256": "8d08907deeb60b0ae1682ffcf853c5e6ef894d53c9676f3c2cd9c70662044ea3",
+      "rows": 20,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v141-model-http/evaluation-only/independent/cases.json": {
+      "sha256": "89c8c6c7166e86b14d86faa09933b32ba8c8e871cf48c293c574e10e2fbe71cf",
+      "rows": 12,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v142-state-training/product-augmentation.jsonl": {
+      "sha256": "366c797ea3b4e1104d2b7bffd15deaa363edf7f6d1a40196defaafbc426770c9",
+      "rows": 128,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v142-state-training/product-dev.jsonl": {
+      "sha256": "ca84b85454508558d5be8f3a9949499450d790bcfd59583e094382afa4453943",
+      "rows": 49,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v142-product-data/train-synthetic.jsonl": {
+      "sha256": "30c39e002f5ded28d08eeeb8ec331294b9c942e9801f468582a2133ae3a01218",
+      "rows": 74,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v143-train-data/train.jsonl": {
+      "sha256": "42a3b9788839f9f1f1ce2292f45529d4bde2eeb10fd898112703c85572b06a0b",
+      "rows": 204,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v143-train-data/dev.jsonl": {
+      "sha256": "077a95f30285c909c3266e2a2f96ac11f4ee6084b098db8ed0fdecb8ff3f8eea",
+      "rows": 49,
+      "matching_source_family_sku_and_terminal_text": 0
+    },
+    "v143-train-data/test.jsonl": {
+      "sha256": "1166a420c9b528707c333393194f40e2e17e2c247276aa5e39588f765d3197de",
+      "rows": 18,
+      "matching_source_family_sku_and_terminal_text": 0
+    }
+  }
+}

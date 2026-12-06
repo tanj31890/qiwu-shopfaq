@@ -1,0 +1,39 @@
+{
+  "catalog_sha256": "6aba72aefa976c77d08519a2375488d555f73363011e64973ae57ef46ad25b88",
+  "documents": {
+    "ergotron-lx-contract-2020-12-15": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_host": "media.ergotron.com",
+      "publisher_id": "ergotron",
+      "quarter": "4",
+      "source_sha256": "af28388406c55e72ba90d9142f04b183426e43559e403a924a36812310416658",
+      "source_url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf",
+      "year": "2020"
+    },
+    "steelcase-seating-2026-10": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_host": "www.steelcase.com",
+      "publisher_id": "steelcase",
+      "quarter": "4",
+      "region": "na",
+      "source_sha256": "5f8016c2e6e4271cbfd129ebf8f7ddafa8a2b7a5396665e5931e13e0b221bbca",
+      "source_url": "https://www.steelcase.com/content/uploads/2026/11/seating-spec-guide.pdf",
+      "year": "2026"
+    },
+    "steelcase-series1-apac-2017-05-rev-b": {
+      "issuer": "manufacturer",
+      "publication": "manual",
+      "publisher_host": "www.steelcase.com",
+      "publisher_id": "steelcase",
+      "quarter": "2",
+      "region": "apac",
+      "revision": "rev-b",
+      "source_sha256": "e52d2e311a2012ac6661e581768d2126c0674745fe0b700be45e3b303d4b20a6",
+      "source_url": "https://www.steelcase.com/content/uploads/sites/15/2020/02/steelcase-series-1-user-guide-r11-ap.pdf",
+      "year": "2017"
+    }
+  },
+  "schema_version": 1
+}

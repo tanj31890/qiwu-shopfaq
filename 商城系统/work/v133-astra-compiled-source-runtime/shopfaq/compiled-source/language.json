@@ -1,0 +1,1055 @@
+{
+  "schema": 1,
+  "archive_ledger_sha256": "6a7441b5e2ec396cd7b6264540348f1be49a66ba3e893df56545ac9c0a409505",
+  "catalog_version": "public-spec-cedde73ed9199c41",
+  "rows": [
+    {
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "section": "Specifications / Feature-Value physical table",
+      "product": "Brother HL-L2405W",
+      "term_roles": {
+        "subject": [],
+        "attribute": [
+          "尺寸",
+          "外形尺寸",
+          "大小",
+          "三围"
+        ],
+        "required_groups": [
+          [
+            "尺寸",
+            "外形尺寸",
+            "大小",
+            "三围"
+          ]
+        ]
+      },
+      "qualifiers": [],
+      "supported_ops": [
+        "measure"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "product_page",
+      "printed_value": "14.0\" x 14.2\" x 7.2\"",
+      "raw_unit": "in",
+      "source_witness": "Unit Dimensions",
+      "limits": {
+        "source_id": "b9a4e9cf305f",
+        "source_record": "brother-hl-l2405w",
+        "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+        "document_class": "product_page",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "whole_product",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "仅整台打印机的三项标称尺寸。原字段未标三项的轴序，只能按原顺序报告整组数值。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": "",
+        "axis_order": null
+      },
+      "ref": "brother-hl-l2405w-unit_dimensions",
+      "sku": "brother-hl-l2405w",
+      "field": "unit_dimensions"
+    },
+    {
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "section": "Specifications / Feature-Value physical table",
+      "product": "Brother HL-L2405W",
+      "term_roles": {
+        "subject": [
+          "外箱",
+          "纸箱",
+          "包装箱",
+          "外包装"
+        ],
+        "attribute": [
+          "尺寸",
+          "外形尺寸",
+          "大小",
+          "三围"
+        ],
+        "required_groups": [
+          [
+            "外箱",
+            "纸箱",
+            "包装箱",
+            "外包装"
+          ],
+          [
+            "尺寸",
+            "外形尺寸",
+            "大小",
+            "三围"
+          ]
+        ]
+      },
+      "qualifiers": [],
+      "supported_ops": [
+        "measure"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "product_page",
+      "printed_value": "12\" x 18\" x 21\"",
+      "raw_unit": "in",
+      "source_witness": "Carton Dimensions",
+      "limits": {
+        "source_id": "1477e35da1c6",
+        "source_record": "brother-hl-l2405w",
+        "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+        "document_class": "product_page",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "named_subject_or_relation",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "只指包装纸箱，未标三项的轴序，只能按原顺序报告整组数值。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": "",
+        "axis_order": null
+      },
+      "ref": "brother-hl-l2405w-carton_dimensions",
+      "sku": "brother-hl-l2405w",
+      "field": "carton_dimensions"
+    },
+    {
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "section": "Specifications / Feature-Value physical table",
+      "product": "Brother HL-L2405W",
+      "term_roles": {
+        "subject": [],
+        "attribute": [
+          "重量",
+          "多重",
+          "重多少",
+          "自重"
+        ],
+        "required_groups": [
+          [
+            "重量",
+            "多重",
+            "重多少",
+            "自重"
+          ]
+        ]
+      },
+      "qualifiers": [],
+      "supported_ops": [
+        "measure",
+        "quote"
+      ],
+      "unit_policy": "verbatim_only",
+      "document_actual": "product_page",
+      "printed_value": "15.1",
+      "raw_unit": "",
+      "source_witness": "Unit Weight",
+      "limits": {
+        "source_id": "3f994a6bd3e1",
+        "source_record": "brother-hl-l2405w",
+        "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+        "document_class": "product_page",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "whole_product",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "原表的整机重量栏只印有 15.1。可逐字引用并明示没有单位，不能补单位、换算或把它作为有量纲的实测重量。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": "",
+        "verbatim_required": true
+      },
+      "ref": "brother-hl-l2405w-unit_weight",
+      "sku": "brother-hl-l2405w",
+      "field": "unit_weight"
+    },
+    {
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "section": "Specifications PDF p.1 / Image Sensor / Total Pixels",
+      "product": "Canon EOS R50",
+      "term_roles": {
+        "subject": [
+          "像素",
+          "像素点"
+        ],
+        "attribute": [
+          "总像素",
+          "总数",
+          "总量",
+          "总共"
+        ],
+        "required_groups": [
+          [
+            "像素",
+            "像素点"
+          ],
+          [
+            "总像素",
+            "总数",
+            "总量",
+            "总共"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "count_scope",
+          "required": true,
+          "terms": [
+            "总像素",
+            "总数",
+            "总量",
+            "总共"
+          ],
+          "printed": "Total pixels"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "约",
+            "近似"
+          ],
+          "printed": "Approx. 25.5"
+        }
+      ],
+      "supported_ops": [
+        "count"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "specification_sheet",
+      "printed_value": "Approx. 25.5",
+      "raw_unit": "megapixels",
+      "source_witness": "Total pixels",
+      "limits": {
+        "source_id": "2da948fea7b3",
+        "source_record": "canon-eos-r50",
+        "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+        "document_class": "specification",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "named_subject_or_relation",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "仅传感器总像素的近似数，数值保留 Approx. 的近似性。有效像素或成片像素数需要各自的原厂字段。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": ""
+      },
+      "ref": "canon-r50-total-pixels",
+      "sku": "v117-canon-eos-r50",
+      "field": "resolution"
+    },
+    {
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "section": "Specifications PDF p.15 / Dimensions and Weight / Dimensions",
+      "product": "Canon EOS R50",
+      "term_roles": {
+        "subject": [],
+        "attribute": [
+          "尺寸",
+          "三围",
+          "外形尺寸",
+          "宽高深"
+        ],
+        "required_groups": [
+          [
+            "尺寸",
+            "三围",
+            "外形尺寸",
+            "宽高深"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "CIPA",
+            "CIPA标准"
+          ],
+          "printed": "Based on CIPA standards."
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "约",
+            "近似"
+          ],
+          "printed": "Approx."
+        }
+      ],
+      "supported_ops": [
+        "measure"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "specification_sheet",
+      "printed_value": "Approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8 mm",
+      "raw_unit": "",
+      "source_witness": "Dimensions (W x H x D)",
+      "limits": {
+        "source_id": "72af167b5acb",
+        "source_record": "canon-eos-r50",
+        "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+        "document_class": "specification",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "whole_product",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "机身尺寸按 CIPA 标准测量。原印英寸、毫米两组三项都依宽、高、深排序；报告单轴时必须绑定对应列。",
+        "archive_conditions": {},
+        "source_qualifier": "Based on CIPA standards.",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": "",
+        "axis_order": [
+          "width",
+          "height",
+          "depth"
+        ],
+        "axis_terms": {
+          "width": [
+            "宽度",
+            "机身宽"
+          ],
+          "height": [
+            "高度",
+            "机身高"
+          ],
+          "depth": [
+            "深度",
+            "机身深"
+          ]
+        }
+      },
+      "ref": "canon-r50-body-dimensions",
+      "sku": "v117-canon-eos-r50",
+      "field": "physical_dimensions"
+    },
+    {
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "section": "Specifications PDF p.15 / Operating Environment",
+      "product": "Canon EOS R50",
+      "term_roles": {
+        "subject": [],
+        "attribute": [
+          "湿度",
+          "空气湿度",
+          "环境湿度"
+        ],
+        "required_groups": [
+          [
+            "湿度",
+            "空气湿度",
+            "环境湿度"
+          ],
+          [
+            "工作",
+            "运行",
+            "操作环境",
+            "使用环境"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "operating_context",
+          "required": true,
+          "terms": [
+            "工作",
+            "运行",
+            "操作环境",
+            "使用环境"
+          ],
+          "printed": "Working humidity range"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "不超过",
+            "上限",
+            "以下"
+          ],
+          "printed": "85% or less"
+        }
+      ],
+      "supported_ops": [
+        "range"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "specification_sheet",
+      "printed_value": "85% or less",
+      "raw_unit": "",
+      "source_witness": "Working humidity range",
+      "limits": {
+        "source_id": "93f3f314ff0b",
+        "source_record": "canon-eos-r50",
+        "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+        "document_class": "specification",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "whole_product",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "只给工作环境湿度上限 85%，含等号。没有印下限、存储湿度、耐水等级或对特定现场的适用保证。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": "",
+        "bound": "inclusive_upper"
+      },
+      "ref": "canon-r50-operating-humidity",
+      "sku": "v117-canon-eos-r50",
+      "field": "operating_humidity"
+    },
+    {
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "section": "Specifications / Shipping Weight",
+      "product": "Makita XPH14Z",
+      "term_roles": {
+        "subject": [
+          "运输",
+          "发运",
+          "装运",
+          "发货"
+        ],
+        "attribute": [
+          "重量",
+          "多重",
+          "重多少",
+          "毛重"
+        ],
+        "required_groups": [
+          [
+            "运输",
+            "发运",
+            "装运",
+            "发货"
+          ],
+          [
+            "重量",
+            "多重",
+            "重多少",
+            "毛重"
+          ]
+        ]
+      },
+      "qualifiers": [],
+      "supported_ops": [
+        "measure"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "product_page",
+      "printed_value": "5.73",
+      "raw_unit": "lbs.",
+      "source_witness": "Shipping weight",
+      "limits": {
+        "source_id": "98a94dbc63be",
+        "source_record": "makita-xph14z",
+        "source_url": "https://makitatools.com/products/details/XPH14Z",
+        "document_class": "product_page",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "named_subject_or_relation",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "对应厂方 Shipping Weight，不能据此确定工具净重、包材重量或某次实际物流称重。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": ""
+      },
+      "ref": "makita-xph14z-shipping-weight",
+      "sku": "v117-makita-xph14z",
+      "field": "shipping_weight"
+    },
+    {
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "section": "Specifications / Net Weight (with battery)",
+      "product": "Makita XPH14Z",
+      "term_roles": {
+        "subject": [],
+        "attribute": [
+          "净重",
+          "重量",
+          "多重",
+          "重多少"
+        ],
+        "required_groups": [
+          [
+            "净重",
+            "重量",
+            "多重",
+            "重多少"
+          ],
+          [
+            "含电池",
+            "带电池",
+            "装上电池",
+            "装着电池"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "configuration",
+          "required": true,
+          "terms": [
+            "含电池",
+            "带电池",
+            "装上电池",
+            "装着电池"
+          ],
+          "printed": "with battery"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "电池另售",
+            "不含电池"
+          ],
+          "printed": "With battery; battery not included with XPH14Z."
+        }
+      ],
+      "supported_ops": [
+        "measure"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "product_page",
+      "printed_value": "6",
+      "raw_unit": "lbs.",
+      "source_witness": "Net weight (with battery)",
+      "limits": {
+        "source_id": "599ca44c1710",
+        "source_record": "makita-xph14z",
+        "source_url": "https://makitatools.com/products/details/XPH14Z",
+        "document_class": "product_page",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "whole_product",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "所称为已装电池的工具。该测量前提不能证明随箱配有电池，也没有指定电池型号或给出裸工具的重量。",
+        "archive_conditions": {
+          "configuration": "with_battery"
+        },
+        "source_qualifier": "With battery; battery not included with XPH14Z.",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": ""
+      },
+      "ref": "makita-xph14z-weight",
+      "sku": "v117-makita-xph14z",
+      "field": "weight"
+    },
+    {
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "section": "Specifications / Overall Length",
+      "product": "Makita XPH14Z",
+      "term_roles": {
+        "subject": [],
+        "attribute": [
+          "总长",
+          "全长",
+          "长度",
+          "多长"
+        ],
+        "required_groups": [
+          [
+            "总长",
+            "全长",
+            "长度",
+            "多长"
+          ]
+        ]
+      },
+      "qualifiers": [],
+      "supported_ops": [
+        "measure"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "product_page",
+      "printed_value": "7",
+      "raw_unit": "in.",
+      "source_witness": "Overall length",
+      "limits": {
+        "source_id": "2454c83048ee",
+        "source_record": "makita-xph14z",
+        "source_url": "https://makitatools.com/products/details/XPH14Z",
+        "document_class": "product_page",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "whole_product",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "对象是整件工具的总体长度。不能将它作为夹头、钻头、手柄或外箱的长度。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": ""
+      },
+      "ref": "makita-xph14z-length",
+      "sku": "v117-makita-xph14z",
+      "field": "overall_length"
+    },
+    {
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "section": "PDF p.3 / Standard Freedom Task / arm length",
+      "product": "Humanscale Freedom Task",
+      "term_roles": {
+        "subject": [
+          "扶手",
+          "椅扶手"
+        ],
+        "attribute": [
+          "长度",
+          "多长",
+          "有多长"
+        ],
+        "required_groups": [
+          [
+            "扶手",
+            "椅扶手"
+          ],
+          [
+            "长度",
+            "多长",
+            "有多长"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "标准配置",
+            "标准版"
+          ],
+          "printed": "Standard Freedom Task"
+        }
+      ],
+      "supported_ops": [
+        "measure"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "brochure",
+      "printed_value": "330mm (13”)",
+      "raw_unit": "mm / in",
+      "source_witness": "Arm length",
+      "limits": {
+        "source_id": "b1db70b77d0d",
+        "source_record": "humanscale-freedom-brochure",
+        "source_url": "https://www.humanscale.com/userfiles/file/Hs_freedom-task-and-headrest_brochure_international-english.pdf",
+        "document_class": "specification",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "named_subject_or_relation",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "标准 Freedom Task 的扶手长度。不能当作扶手间距、扶手的上下调节量，或特定座椅的实测长度。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": ""
+      },
+      "ref": "freedom-task-arm_length",
+      "sku": "freedom-task",
+      "field": "arm_length"
+    },
+    {
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "section": "PDF p.3 / Standard Freedom Task / arm spacing",
+      "product": "Humanscale Freedom Task",
+      "term_roles": {
+        "subject": [
+          "扶手",
+          "椅扶手"
+        ],
+        "attribute": [
+          "间距",
+          "相距",
+          "之间的距离",
+          "相隔"
+        ],
+        "required_groups": [
+          [
+            "扶手",
+            "椅扶手"
+          ],
+          [
+            "间距",
+            "相距",
+            "之间的距离",
+            "相隔"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "同步扶手",
+            "联动扶手"
+          ],
+          "printed": "synchronous arms"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "标准配置",
+            "标准版"
+          ],
+          "printed": "Standard Freedom Task"
+        }
+      ],
+      "supported_ops": [
+        "measure"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "brochure",
+      "printed_value": "510mm (20”)",
+      "raw_unit": "mm / in",
+      "source_witness": "Distance between synchronous arms",
+      "limits": {
+        "source_id": "6a5d585f705b",
+        "source_record": "humanscale-freedom-brochure",
+        "source_url": "https://www.humanscale.com/userfiles/file/Hs_freedom-task-and-headrest_brochure_international-english.pdf",
+        "document_class": "specification",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "named_subject_or_relation",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "是标准款两只同步扶手之间的距离。未标测量端点或可调区间。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": ""
+      },
+      "ref": "freedom-task-arm_spacing",
+      "sku": "freedom-task",
+      "field": "arm_spacing"
+    },
+    {
+      "source_sha256": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "section": "PDF p.3 / Standard Freedom Task / Dimensions depth",
+      "product": "Humanscale Freedom Task",
+      "term_roles": {
+        "subject": [],
+        "attribute": [
+          "深度",
+          "进深",
+          "前后深度",
+          "多深"
+        ],
+        "required_groups": [
+          [
+            "深度",
+            "进深",
+            "前后深度",
+            "多深"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "标准配置",
+            "标准版"
+          ],
+          "printed": "Standard Freedom Task"
+        }
+      ],
+      "supported_ops": [
+        "range",
+        "measure"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "brochure",
+      "printed_value": "415 - 470 mm (16.25“- 18.5”)",
+      "raw_unit": "mm / in",
+      "source_witness": "Dimensions depth",
+      "limits": {
+        "source_id": "0965f6fc4310",
+        "source_record": "humanscale-freedom-brochure",
+        "source_url": "https://www.humanscale.com/userfiles/file/Hs_freedom-task-and-headrest_brochure_international-english.pdf",
+        "document_class": "specification",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "whole_product",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "标准 Freedom Task 的整椅深度范围。不推断椅座、坐垫的深度，也不推断任何调节机构或行程。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": "",
+        "range_type": "printed_endpoints"
+      },
+      "ref": "freedom-task-overall_depth",
+      "sku": "freedom-task",
+      "field": "overall_depth"
+    },
+    {
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "section": "Specifications / WIRELESS",
+      "product": "TP-Link Archer AX21 V5",
+      "term_roles": {
+        "subject": [
+          "无线",
+          "Wi-Fi",
+          "WiFi",
+          "WLAN"
+        ],
+        "attribute": [
+          "标准",
+          "协议",
+          "制式",
+          "规范"
+        ],
+        "required_groups": [
+          [
+            "无线",
+            "Wi-Fi",
+            "WiFi",
+            "WLAN"
+          ],
+          [
+            "标准",
+            "协议",
+            "制式",
+            "规范"
+          ],
+          [
+            "5 GHz",
+            "5GHz",
+            "5吉赫兹",
+            "5吉赫"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "frequency_band",
+          "required": true,
+          "terms": [
+            "5 GHz",
+            "5GHz",
+            "5吉赫兹",
+            "5吉赫"
+          ],
+          "printed": "5 GHz"
+        }
+      ],
+      "supported_ops": [
+        "technology",
+        "list"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "product_page",
+      "printed_value": "IEEE 802.11ax/ac/n/a 5 GHz",
+      "raw_unit": "",
+      "source_witness": "Standards and Protocols",
+      "limits": {
+        "source_id": "471781e0d65c",
+        "source_record": "tp-link-archer-ax21",
+        "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax21/",
+        "document_class": "product_page",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "named_subject_or_relation",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "只给该 SKU 的 5 GHz IEEE 无线协议列表。不能推出另一个频段、特定终端兼容性、协商结果或实际吞吐率。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": "5 GHz"
+      },
+      "ref": "tp-link-archer-ax21-v5-wireless_standard_5ghz",
+      "sku": "tp-link-archer-ax21-v5",
+      "field": "wireless_standard_5ghz"
+    },
+    {
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "section": "Specifications / WIRELESS",
+      "product": "TP-Link Archer AX21 V5",
+      "term_roles": {
+        "subject": [
+          "无线",
+          "Wi-Fi",
+          "WiFi",
+          "WLAN"
+        ],
+        "attribute": [
+          "标准",
+          "协议",
+          "制式",
+          "规范"
+        ],
+        "required_groups": [
+          [
+            "无线",
+            "Wi-Fi",
+            "WiFi",
+            "WLAN"
+          ],
+          [
+            "标准",
+            "协议",
+            "制式",
+            "规范"
+          ],
+          [
+            "2.4 GHz",
+            "2.4GHz",
+            "2.4吉赫兹",
+            "2.4吉赫"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "frequency_band",
+          "required": true,
+          "terms": [
+            "2.4 GHz",
+            "2.4GHz",
+            "2.4吉赫兹",
+            "2.4吉赫"
+          ],
+          "printed": "2.4 GHz"
+        }
+      ],
+      "supported_ops": [
+        "technology",
+        "list"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "product_page",
+      "printed_value": "IEEE 802.11ax/n/b/g 2.4 GHz",
+      "raw_unit": "",
+      "source_witness": "Standards and Protocols",
+      "limits": {
+        "source_id": "bc2ea31a7f15",
+        "source_record": "tp-link-archer-ax21",
+        "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax21/",
+        "document_class": "product_page",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "named_subject_or_relation",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "只给该 SKU 的 2.4 GHz IEEE 无线协议列表。不能推出另一个频段、特定终端兼容性、协商结果或实际吞吐率。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": "2.4 GHz"
+      },
+      "ref": "tp-link-archer-ax21-v5-wireless_standard_24ghz",
+      "sku": "tp-link-archer-ax21-v5",
+      "field": "wireless_standard_24ghz"
+    },
+    {
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "section": "Specifications / HARDWARE",
+      "product": "TP-Link Archer AX21 V5",
+      "term_roles": {
+        "subject": [
+          "端口",
+          "网口",
+          "接口",
+          "口"
+        ],
+        "attribute": [
+          "数量",
+          "几个",
+          "多少个",
+          "个数"
+        ],
+        "required_groups": [
+          [
+            "端口",
+            "网口",
+            "接口",
+            "口"
+          ],
+          [
+            "数量",
+            "几个",
+            "多少个",
+            "个数"
+          ],
+          [
+            "LAN",
+            "局域网",
+            "内网"
+          ]
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "port_role",
+          "required": true,
+          "terms": [
+            "LAN",
+            "局域网",
+            "内网"
+          ],
+          "printed": "LAN"
+        },
+        {
+          "kind": "published_basis",
+          "required": false,
+          "terms": [
+            "千兆",
+            "吉比特"
+          ],
+          "printed": "Gigabit"
+        }
+      ],
+      "supported_ops": [
+        "count",
+        "membership"
+      ],
+      "unit_policy": "printed",
+      "document_actual": "product_page",
+      "printed_value": "4× Gigabit LAN Ports",
+      "raw_unit": "ports",
+      "source_witness": "Ethernet Ports",
+      "limits": {
+        "source_id": "1d1f19ae18ab",
+        "source_record": "tp-link-archer-ax21",
+        "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax21/",
+        "document_class": "product_page",
+        "source_region": null,
+        "source_edition": null,
+        "scope": "named_subject_or_relation",
+        "group_logic": "组内任取同义词，组间合取；可由同一短语表达多个角色。只计当前肯定所指、对应同一属性的词。主体为空时仅可指本型号整品。",
+        "restriction": "数值只指 LAN 口，正数支持该类接口存在。不能作为 WAN 口、全部网口或当前空闲网口的数量。",
+        "archive_conditions": {},
+        "source_qualifier": "",
+        "printed_source_condition": [],
+        "published_notices": [],
+        "source_selector": "LAN"
+      },
+      "ref": "tp-link-archer-ax21-v5-lan_port_count",
+      "sku": "tp-link-archer-ax21-v5",
+      "field": "lan_port_count"
+    }
+  ]
+}

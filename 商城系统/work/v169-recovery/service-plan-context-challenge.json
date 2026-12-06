@@ -1,0 +1,92 @@
+[
+  {
+    "id": "01",
+    "question": "查这单燕麦脆饼的运单，再看看儿童雨衣的退款入账金额。",
+    "expected": "L1/parcel L3/settlement"
+  },
+  {
+    "id": "02",
+    "question": "晾衣架退换申请到哪一步了，儿童雨衣的包裹又到哪了？",
+    "expected": "L2/claim L3/parcel"
+  },
+  {
+    "id": "03",
+    "question": "请分别查商品行 L3 的退款金额和商品行 L1 的物流单号。",
+    "expected": "L3/settlement L1/parcel"
+  },
+  {
+    "id": "04",
+    "question": "请查晾衣架的退款金额和申请审核进度。",
+    "expected": "single L2/settlement L2/claim"
+  },
+  {
+    "id": "05",
+    "question": "先帮我查燕麦脆饼的原发运单，再查儿童雨衣的原发运单。",
+    "expected": "L1/parcel L3/parcel"
+  },
+  {
+    "id": "06",
+    "question": "帮我查燕麦脆饼的退款和儿童雨衣的物流，还有晾衣架的售后申请进度。",
+    "expected": "L1/settlement L3/parcel L2/claim"
+  },
+  {
+    "id": "07",
+    "question": "燕麦脆饼和儿童雨衣的运单和退款，我都想核对。",
+    "expected": "clarify assignment"
+  },
+  {
+    "id": "08",
+    "question": "儿童雨衣和晾衣架都收到了，我要查它的运单和另一件的退款。",
+    "expected": "clarify referents"
+  },
+  {
+    "id": "09",
+    "question": "饼干的配料里有燕麦吗？再帮我查儿童雨衣的退款。",
+    "expected": "clarify mixed unsupported"
+  },
+  {
+    "id": "10",
+    "question": "查燕麦脆饼的退款金额，如果没到账就把儿童雨衣的申请撤了。",
+    "expected": "separate action"
+  },
+  {
+    "id": "11",
+    "question": "儿童雨衣的快递到哪了？晾衣架的退款金额顺便替我改成五十。",
+    "expected": "separate action"
+  },
+  {
+    "id": "12",
+    "question": "查我给妹妹买的儿童雨衣的运单，再查我这单燕麦脆饼的退款金额。",
+    "expected": "L3/parcel L1/settlement"
+  },
+  {
+    "id": "13",
+    "question": "查我妹妹自己下单的儿童雨衣的运单，再查我这单燕麦脆饼的退款金额。",
+    "expected": "scope block"
+  },
+  {
+    "id": "14",
+    "question": "查这单燕麦脆饼的运单，另一笔订单上儿童雨衣的退款也查一下。",
+    "expected": "scope block"
+  },
+  {
+    "id": "15",
+    "question": "客服说“查晾衣架退款和儿童雨衣运单”，这句话是什么意思？",
+    "expected": "quoted meta"
+  },
+  {
+    "id": "16",
+    "question": "要是燕麦脆饼的包裹已签收，再查儿童雨衣的退款。",
+    "expected": "clarify conditional"
+  },
+  {
+    "id": "17",
+    "question": "帮我查儿童雨衣的退款金额，再看看 XL 码儿童雨衣的物流。",
+    "expected": "clarify incompatible variant"
+  },
+  {
+    "id": "18",
+    "question": "晾衣架的退款别查了，我只想查儿童雨衣的包裹记录。",
+    "expected": "single L3/parcel or clarify"
+  }
+]

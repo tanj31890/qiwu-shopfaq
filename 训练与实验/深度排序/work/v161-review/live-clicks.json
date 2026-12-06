@@ -1,0 +1,230 @@
+{
+  "v160": [
+    {
+      "name": "点选后原件撤下，同定义邻项仍在",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "分度盘",
+          "reference": "整圈计数",
+          "measurement": "格数",
+          "state": "手动分度"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。"
+      },
+      "response": {
+        "action": "cite",
+        "card_id": "e0609108f85a3a64abb8e6a",
+        "value": "92格",
+        "source": "计量校验册",
+        "scope": {
+          "sku": "VL285",
+          "revision": "R64",
+          "condition": "真空校验",
+          "field": "转轮每圈格数",
+          "source": "计量校验册"
+        }
+      },
+      "passed": false
+    },
+    {
+      "name": "点选后原件撤下，邻项定义不同",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "冷阱",
+          "reference": "冷阱内置探头",
+          "measurement": "启动温度",
+          "state": "真空稳态"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。"
+      },
+      "response": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "passed": true
+    },
+    {
+      "name": "点选后厂商更正带负号的值",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "冷阱",
+          "reference": "冷阱内置探头",
+          "measurement": "启动温度",
+          "state": "真空稳态"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。",
+        "d10fb03e04a20a460b97a90": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。冷阱启动阈值：−17.25 ℃。"
+      },
+      "response": {
+        "action": "clarify",
+        "reason": "no_applicable_fact"
+      },
+      "passed": false
+    },
+    {
+      "name": "点选后当前版只剩不同修订",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "冷阱",
+          "reference": "冷阱内置探头",
+          "measurement": "启动温度",
+          "state": "真空稳态"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。",
+        "c85b47ba694b3cea3f357c2": "模拟资料｜计量校验册｜型号 VL285｜修订 R65｜适用工况：真空校验。冷阱启动阈值：7°C。"
+      },
+      "response": {
+        "action": "clarify",
+        "reason": "no_applicable_fact"
+      },
+      "passed": true
+    },
+    {
+      "name": "点选后当前版只剩不同来源",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "冷阱",
+          "reference": "冷阱内置探头",
+          "measurement": "启动温度",
+          "state": "真空稳态"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。",
+        "ac2ef72897ff74d08ed6dfa": "模拟资料｜旧版对照册｜型号 VL285｜修订 R64｜适用工况：真空校验。冷阱启动阈值：7°C。"
+      },
+      "response": {
+        "action": "clarify",
+        "reason": "no_applicable_fact"
+      },
+      "passed": true
+    }
+  ],
+  "v161": [
+    {
+      "name": "点选后原件撤下，同定义邻项仍在",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "分度盘",
+          "reference": "整圈计数",
+          "measurement": "格数",
+          "state": "手动分度"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。"
+      },
+      "response": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "passed": true
+    },
+    {
+      "name": "点选后原件撤下，邻项定义不同",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "冷阱",
+          "reference": "冷阱内置探头",
+          "measurement": "启动温度",
+          "state": "真空稳态"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。"
+      },
+      "response": {
+        "action": "clarify",
+        "reason": "no_applicable_fact"
+      },
+      "passed": true
+    },
+    {
+      "name": "点选后厂商更正带负号的值",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "冷阱",
+          "reference": "冷阱内置探头",
+          "measurement": "启动温度",
+          "state": "真空稳态"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。",
+        "d10fb03e04a20a460b97a90": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。冷阱启动阈值：−17.25 ℃。"
+      },
+      "response": {
+        "action": "cite",
+        "card_id": "d10fb03e04a20a460b97a90",
+        "value": "−17.25 ℃",
+        "source": "计量校验册",
+        "scope": {
+          "sku": "VL285",
+          "revision": "R64",
+          "condition": "真空校验",
+          "field": "冷阱启动阈值",
+          "source": "计量校验册"
+        }
+      },
+      "passed": true
+    },
+    {
+      "name": "点选后当前版只剩不同修订",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "冷阱",
+          "reference": "冷阱内置探头",
+          "measurement": "启动温度",
+          "state": "真空稳态"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。",
+        "c85b47ba694b3cea3f357c2": "模拟资料｜计量校验册｜型号 VL285｜修订 R65｜适用工况：真空校验。冷阱启动阈值：7°C。"
+      },
+      "response": {
+        "action": "clarify",
+        "reason": "no_applicable_fact"
+      },
+      "passed": true
+    },
+    {
+      "name": "点选后当前版只剩不同来源",
+      "clicked": {
+        "field": "冷阱启动阈值",
+        "dimensions": {
+          "object": "冷阱",
+          "reference": "冷阱内置探头",
+          "measurement": "启动温度",
+          "state": "真空稳态"
+        }
+      },
+      "current_menu": {
+        "e0609108f85a3a64abb8e6a": "模拟资料｜计量校验册｜型号 VL285｜修订 R64｜适用工况：真空校验。转轮每圈格数：92格。",
+        "ac2ef72897ff74d08ed6dfa": "模拟资料｜旧版对照册｜型号 VL285｜修订 R64｜适用工况：真空校验。冷阱启动阈值：7°C。"
+      },
+      "response": {
+        "action": "clarify",
+        "reason": "no_applicable_fact"
+      },
+      "passed": true
+    }
+  ]
+}

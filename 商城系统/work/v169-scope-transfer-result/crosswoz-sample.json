@@ -1,0 +1,2738 @@
+{
+  "train": [
+    {
+      "dialogue": "7514",
+      "id": "crosswoz/7514/16",
+      "text": "太好了,我想在这些景点里找一个评分是5分的地方继续玩,哪个景点符合条件?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11717",
+      "id": "crosswoz/11717/14",
+      "text": "价格还可以啊,吃完饭我要找个价格是500-600元,评分是4.5分以上的酒店住宿,给我一点建议好吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8084",
+      "id": "crosswoz/8084/16",
+      "text": "勉强还可以,就去这里好了,麻烦你告诉我一下这里的营业时间。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10984",
+      "id": "crosswoz/10984/6",
+      "text": "还可以,你知道它家电话吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "6155",
+      "id": "crosswoz/6155/6",
+      "text": "我想在酒店附近找一个评分是5分的有干炸丸子这道菜的餐馆,这家餐厅符合我的要求吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10801",
+      "id": "crosswoz/10801/4",
+      "text": "我还打算找个评分在4.5分以上的经济型酒店住宿,您看看哪家符合我的要求,最好把酒店的价格也告诉我一下。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "6834",
+      "id": "crosswoz/6834/14",
+      "text": "哦,还可以,谢谢你啊!",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "5118",
+      "id": "crosswoz/5118/10",
+      "text": "好吧,还可以。那么北京贵都大酒店周边有什么餐馆吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8509",
+      "id": "crosswoz/8509/0",
+      "text": "您好,我想要找一家高档型酒店住宿,最好有室内游泳池与行李寄存这些设施,您看有什么符合的推荐一下,最好酒店的评分也告诉我一下。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8944",
+      "id": "crosswoz/8944/2",
+      "text": "他觉得还可以,世界公园美洲区的电话是多少?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9261",
+      "id": "crosswoz/9261/16",
+      "text": "太好了,我想在餐馆附近找一个票价20元以下,游玩时长是3天的景点游玩,知道哪个景点符合条件吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11307",
+      "id": "crosswoz/11307/6",
+      "text": "那太好了,本来我还打算在景点周边找个票价是150-200元,游玩时长是12小时 - 3天的地方接着玩呢,知道哪个地方比较符合我要求吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "4575",
+      "id": "crosswoz/4575/10",
+      "text": "嗯嗯。有符合条件的带周边餐馆的酒店吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "4128",
+      "id": "crosswoz/4128/2",
+      "text": "好的,还可以。那这家餐馆附近有什么酒店和景点吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11663",
+      "id": "crosswoz/11663/0",
+      "text": "您好,明天和朋友约好去玩玩,可是不知道去哪,能不能推荐一个票价是免费的、评分是4.5分以上、游玩的时长是2小时 - 3小时的景点呀。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "48",
+      "id": "crosswoz/48/20",
+      "text": "我希望游玩时长是2小时 - 3小时,这里符合吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8487",
+      "id": "crosswoz/8487/4",
+      "text": "还可以,酒店周边都有什么景点呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11200",
+      "id": "crosswoz/11200/24",
+      "text": "好的,太符合我的心意了,谢谢你。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11165",
+      "id": "crosswoz/11165/12",
+      "text": "能不能帮我找个景点,可以游玩1小时左右,门票150-200元的?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10906",
+      "id": "crosswoz/10906/4",
+      "text": "收到,玩饿了我想去吃红豆奶酪,哪家餐馆的人均消费是50-100元还可以做这个的啊?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10564",
+      "id": "crosswoz/10564/10",
+      "text": "多谢亲。对了,我女儿馋三文鱼了,能不能推荐我个合适的餐馆呀?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7815",
+      "id": "crosswoz/7815/8",
+      "text": "还可以吧,麻烦你帮我查一下这个酒店的电话和价格。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11728",
+      "id": "crosswoz/11728/16",
+      "text": "我记下了,溜达完以后我打算在景点周边找一个提供行李寄存和西式餐厅,价格是800-900元的酒店住宿,知道哪个酒店符合我的要求吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10786",
+      "id": "crosswoz/10786/8",
+      "text": "那还可以哈!鲜鱼口老字号美食街周边还有餐馆吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11993",
+      "id": "crosswoz/11993/0",
+      "text": "你好亲,我想和家人出去玩,能不能帮我们找一个评分在4分以上,人均消费是50-100元的景点呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11726",
+      "id": "crosswoz/11726/12",
+      "text": "没事的,把北京亚丁湾商务酒店地址告诉我一下,找不着时我还可以百度地图。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10879",
+      "id": "crosswoz/10879/14",
+      "text": "恩恩,还可以,具体地址在哪?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11571",
+      "id": "crosswoz/11571/4",
+      "text": "太好了,我们吃过饭得找个景点溜达呀,我想去可以玩3个小时票价为200元以上,评分能达到4.5分的景点,你看看有没有符合要求的景点呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "2981",
+      "id": "crosswoz/2981/2",
+      "text": "价格还可以,不算太贵,这个酒店周边有啥好玩的景点吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "2545",
+      "id": "crosswoz/2545/10",
+      "text": "能不能推荐一个餐馆,评分5分,能吃到香河肉饼的?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7622",
+      "id": "crosswoz/7622/6",
+      "text": "时间还可以,没差太多,那请您把它的电话与门票价格是多少告诉我一下。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "6735",
+      "id": "crosswoz/6735/28",
+      "text": "太好了,我打算在酒店附近再找一个评分4.5分以上,游玩时长3小时 - 6小时,票价150-200元的景点游玩,知道哪个符合条件吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10374",
+      "id": "crosswoz/10374/2",
+      "text": "我希望酒店提供接待外宾服务,这两家酒店哪个符合条件?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7715",
+      "id": "crosswoz/7715/6",
+      "text": "哦,那你能不能帮我推荐一个人均消费在150到500元之间,评分5分,能吃到葱花饼的餐馆呀?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7531",
+      "id": "crosswoz/7531/18",
+      "text": "价位还可以,你有它家电话吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11884",
+      "id": "crosswoz/11884/14",
+      "text": "北京北大博雅国际酒店的附近还有别的景点吗,如果有空闲还可以去逛逛。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10779",
+      "id": "crosswoz/10779/10",
+      "text": "这个价位还可以,不知道酒店是什么类型的呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11893",
+      "id": "crosswoz/11893/6",
+      "text": "这个分值还可以啊,定好酒店以后我想在酒店周边找个评分是4.5分以上,人均消费是150-500元的餐馆吃饭,给点建议好不?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10467",
+      "id": "crosswoz/10467/6",
+      "text": "太好了,我正准备在餐馆周边找一个价格是100-200元的酒店住宿呢,哪个酒店比较符合呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11551",
+      "id": "crosswoz/11551/16",
+      "text": "天坛周边还有什么好玩的景点吗,如果时间够的话,我还可以一同游玩。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7605",
+      "id": "crosswoz/7605/8",
+      "text": "这些景点都已经去过了,能不能帮我找一个门票100-150元的景点呢,有什么推荐的没?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10782",
+      "id": "crosswoz/10782/20",
+      "text": "OK,这个几位还可以,麻烦你再帮我查一下这个餐馆周边都有什么酒店好吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11358",
+      "id": "crosswoz/11358/10",
+      "text": "火锅也还可以,我想在亚泰饭店周边找一家人均消费是100-150元,评分是4分以上并可以吃到手切鲜羊上脑的餐馆,看样子是找不到了吧?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9748",
+      "id": "crosswoz/9748/4",
+      "text": "还可以,这个景点在什么地方啊?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9300",
+      "id": "crosswoz/9300/6",
+      "text": "收到,定好酒店,我打算在酒店周边找一个评分是4.5分以上,票价是100-150元的景点游玩,知道哪个景点比较符合吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7310",
+      "id": "crosswoz/7310/24",
+      "text": "好吧,这个评分还可以,周边有景点吗,价格贵不贵?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8837",
+      "id": "crosswoz/8837/6",
+      "text": "好,我记下了,我想在景点周边找一个评分是4.5分以上,价格是100-200元的经济型酒店住宿,知道哪个酒店符合条件吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "5267",
+      "id": "crosswoz/5267/12",
+      "text": "好的,我想在北京亚奥国际酒店附近找一个人均消费100-150元,评分4.5分以上,最好能吃海底捞面和内蒙羔羊肉的餐馆,你看看你推荐的这里有没有符合的?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11390",
+      "id": "crosswoz/11390/4",
+      "text": "不会吧,我还打算在酒店周边找个能吃到香辣土豆丝的餐馆吃饭呢,这下怎么办好呢?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "10536",
+      "id": "crosswoz/10536/6",
+      "text": "那怎么办呀,我还打算在酒店附近找个游玩时间1小时,评分4.5分以上的景点游玩呢,现在怎么办啊?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "12399",
+      "id": "crosswoz/12399/10",
+      "text": "太好了,那里有电话吗,我想打个电话确认一些事情。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "8900",
+      "id": "crosswoz/8900/4",
+      "text": "这么多家餐馆呢,吃饭问题是能解决了,不过玩的地方怎么办啊,本想在附近找地方玩的,现在你看别处有没有可以玩2小时 - 6小时,评分是4.5分以上,门票价格为50-100元的景点呢?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "10197",
+      "id": "crosswoz/10197/12",
+      "text": "这也太惨了点吧,我还打算在景点周边找个评分4.5分以上能吃到水爆肚的餐馆吃饭呢,这下该怎么办呢,你有什么建议吗?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "9173",
+      "id": "crosswoz/9173/26",
+      "text": "好吧,那也太惨了,我还想到北京银泉大厦附近的餐馆吃超级至尊披萨呢,人均消费在50-100元的,这可怎么办啊?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "7677",
+      "id": "crosswoz/7677/18",
+      "text": "真实太可惜了,我还打算在灵水村附近找一个票价200元以上,游玩时长1小时的景点呢,现在怎么办呀?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "3433",
+      "id": "crosswoz/3433/10",
+      "text": "我再确认一下是可以玩1小时对吗?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "11985",
+      "id": "crosswoz/11985/6",
+      "text": "好吧,下次请确认好信息后再告诉我哦。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "9587",
+      "id": "crosswoz/9587/2",
+      "text": "哦,是这样呀,这个价格还可以,没贵的那么离谱, 那请把此店的电话告诉我一下,然后您在帮确认酒店设施是否包含接待外宾。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "9925",
+      "id": "crosswoz/9925/10",
+      "text": "好的,那我们还是想在张坊古战道附近的用餐,想吃深夜营业、焦糖布丁,评分在4.5分以上的,怎么办啊?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "12373",
+      "id": "crosswoz/12373/8",
+      "text": "评分还挺高呢,最后我想确认一下路线,就是从北京5L饭店到眉州东坡(顺义店)去,坐地铁的话要从哪里上,哪里下地铁呢?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "8167",
+      "id": "crosswoz/8167/8",
+      "text": "那好吧,我还想在景点周边找个提供中式餐厅和接机服务,价格是200-300元的酒店休息呢,现在该怎么办呢?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "8562",
+      "id": "crosswoz/8562/2",
+      "text": "那我想在北京大方饭店的周边找个推荐菜有局气文房烤鸭和乾隆白菜、并且4分以上、然后人均消费100-150元之间的餐馆要怎么办呢。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "9583",
+      "id": "crosswoz/9583/12",
+      "text": "这么惨啊,我还打算在酒店周边找个票价是50-100元,评分是5分的景点呢,这下怎么办呀?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "12421",
+      "id": "crosswoz/12421/6",
+      "text": "那怎么办呀,我还打算在酒店附近找一个票价150-200元,游玩时长是3天的景点呢游玩呢,你有什么好办法吗?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "11015",
+      "id": "crosswoz/11015/16",
+      "text": "我的天啊,怎么会这样呢,我还打算在酒店周边找一个评分4.5分以上,票价150-200元的地方游玩呢,这下该怎么办呀?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "8135",
+      "id": "crosswoz/8135/22",
+      "text": "太可惜了,我打算游玩结束后在景点附近找个最低价格200-300元,提供无烟房和接机服务的高档型酒店呢,这下怎么办呢?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "12438",
+      "id": "crosswoz/12438/12",
+      "text": "好的,吃过饭了,我打算到眉州小吃(亦庄店)附近的景点玩呢,门票是免费的就行,那怎么办呀?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "8734",
+      "id": "crosswoz/8734/16",
+      "text": "好的,大观园的周边有没有餐馆呢,玩饭了怎么办呢?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "10866",
+      "id": "crosswoz/10866/12",
+      "text": "好吧,我打算在景点附近找一个最低价格200-300元,提供无烟房的酒店呢,现在怎么办呀?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "11484",
+      "id": "crosswoz/11484/10",
+      "text": "哦,好的,多亏了你了,不然我都不知道该怎么办了呢。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "8745",
+      "id": "crosswoz/8745/10",
+      "text": "报歉,再确认一下乐多港奇幻乐园的门票是220元吗?有优惠吗?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "1521",
+      "id": "crosswoz/1521/0",
+      "text": "你好,我想要找一家酒店,希望是公共区域和部分房间提供wifi并且提供宽带上网的,我还有很多事情想要处理,需要上网来做。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "3624",
+      "id": "crosswoz/3624/8",
+      "text": "那可怎么办啊,我还打算去酒店周边找个评分是4.5分以上,人均消费100-150元的餐馆吃饭呢,你能帮我推荐一个吗?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "8859",
+      "id": "crosswoz/8859/0",
+      "text": "你好,你能帮我找一个评分是4.5分以上,票价免费的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9632",
+      "id": "crosswoz/9632/18",
+      "text": "那好吧,那你把它家的价格和电话告诉我一下吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9735",
+      "id": "crosswoz/9735/2",
+      "text": "有门票价格20-50元,而且评分在4.5分以上的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9627",
+      "id": "crosswoz/9627/2",
+      "text": "那这家酒店的最低价格是400-500元吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8649",
+      "id": "crosswoz/8649/4",
+      "text": "我要去格林豪泰酒店北京市首都机场第二店附近的景点玩,请问这个景点的票价是多少?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8201",
+      "id": "crosswoz/8201/4",
+      "text": "我要去一个景点游玩,有评分是5分且票价是免费的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "4918",
+      "id": "crosswoz/4918/0",
+      "text": "您好,请帮我推荐一个游玩的时长是1小时 - 2小时、景点的票价是20元以下的的景点,谢谢!",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8735",
+      "id": "crosswoz/8735/6",
+      "text": "我打算在定都阁周边找个酒店住宿,哪家酒店最低价格是200-300元,而且是经济型的?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11781",
+      "id": "crosswoz/11781/20",
+      "text": "军都山餐厅人均消费是多少钱?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11626",
+      "id": "crosswoz/11626/6",
+      "text": "北京紫玉饭店在哪啊?价格贵不贵?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "115",
+      "id": "crosswoz/115/18",
+      "text": "哦,不好意思,我刚才一打岔就过去了,忘记跟您说了,是我的问题。能再帮我找个酒店住宿吗?价格400-500元,评分4.5以上的。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "247",
+      "id": "crosswoz/247/0",
+      "text": "帮我找一个评分5分的景点,游玩的时长是12小时 - 3天,最好票价是免费的。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9100",
+      "id": "crosswoz/9100/0",
+      "text": "你好,你能帮我找一个票价是150-200元的景点吗?我想和我对象一起去玩。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "476",
+      "id": "crosswoz/476/6",
+      "text": "我想去圣泉山观音寺看看,能帮我查一下这里的门票是多少钱吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7320",
+      "id": "crosswoz/7320/6",
+      "text": "我想找一家评分4.5分以上最低价格在400-500元的经济型酒店住宿,给我推荐一家吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9782",
+      "id": "crosswoz/9782/2",
+      "text": "好,它的门票价格是多少。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8268",
+      "id": "crosswoz/8268/14",
+      "text": "价格是多少?周边有什么景点?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "5080",
+      "id": "crosswoz/5080/2",
+      "text": "我决定去首都博物馆,这里门票多少钱?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10441",
+      "id": "crosswoz/10441/18",
+      "text": "这家酒店的价格是多少钱啊?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8893",
+      "id": "crosswoz/8893/22",
+      "text": "太好了,溜达完以后我要去名叫99旅馆连锁(北京王府井灯市口地铁站店)的酒店住宿,你可以帮我查一下这个酒店的评分和价格吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8085",
+      "id": "crosswoz/8085/2",
+      "text": "记下了。回来也累了,找一家评分是4.5分以上的、经济型的、价格是1000元以上的酒店休息吧,有什么好地方?把酒店电话提供给我,我订个房间,哦,再看看周边还有玩的吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10958",
+      "id": "crosswoz/10958/0",
+      "text": "你好,我想去一个票价免费的评分为4.5分以上的景点玩玩,你看看我去哪里比较好?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7957",
+      "id": "crosswoz/7957/4",
+      "text": "好的,这些酒店中有价格在500-600元之间的经济型酒店吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11877",
+      "id": "crosswoz/11877/6",
+      "text": "好的,你还是帮我找个景点吧,票价是50-100元的。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10931",
+      "id": "crosswoz/10931/10",
+      "text": "那么在如家商旅酒店(北京牡丹园地铁站店)这样没有周边景点的话,能帮我找一个评分是4分以上,门票价格50-100元,可以游玩2小时 - 3小时的景点。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "1828",
+      "id": "crosswoz/1828/8",
+      "text": "这下我可有口福了,这家酒店的价格是多少?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "6033",
+      "id": "crosswoz/6033/0",
+      "text": "你好,给我介绍个票价150-200元的景点好吗?评分是4.5分以上的。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7493",
+      "id": "crosswoz/7493/2",
+      "text": "我想知道它的地址和价格。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7942",
+      "id": "crosswoz/7942/6",
+      "text": "哦了,溜达完以后,我想找个评分是4.5分以上,价格是200-300元的经济型酒店住宿,你能帮我安排一个吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11531",
+      "id": "crosswoz/11531/0",
+      "text": "你好,我想带女朋友去一个门票价格在100-150元的,可以游玩时间3小时 - 4小时的景点游玩,给推荐一个吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9948",
+      "id": "crosswoz/9948/18",
+      "text": "好的,吃完饭我想找一个门票价格20-50元的游玩时间1小时 - 2小时的景点游玩,给我推荐一个吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11822",
+      "id": "crosswoz/11822/10",
+      "text": "吃完饭,我想找一个评分4.5分以上门票价格20-50元的,可以游玩时间1小时的景点游玩,给我推荐一个吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "3278",
+      "id": "crosswoz/3278/2",
+      "text": "好的。锦江之星(北京西四店)这家酒店的最低价格是600-700元的吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "4060",
+      "id": "crosswoz/4060/6",
+      "text": "还想打听个景点,票价在150-200元,评分在4.5以上,游玩时长控制在1小时到2小时的,有没有?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10791",
+      "id": "crosswoz/10791/6",
+      "text": "那你帮我找个游玩的时长是1小时 - 2小时的景点,我希望景点的票价是50-100元,我和同学想出去玩个痛快。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "2124",
+      "id": "crosswoz/2124/12",
+      "text": "好吧,那这家酒店提供接机服务和叫醒服务吗,价格是多少?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "12157",
+      "id": "crosswoz/12157/16",
+      "text": "就选北京贵都大酒店吧,这家酒店的价格是多少呢?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11503",
+      "id": "crosswoz/11503/0",
+      "text": "有没有门票价格100-150元,可以游玩1小时 - 2小时的景点呢,帮我找一找。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10068",
+      "id": "crosswoz/10068/0",
+      "text": "你好,能帮我推荐一个票价150-200元,评分是5分,游玩时长是3小时 - 5小时的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "208",
+      "id": "crosswoz/208/10",
+      "text": "好的,帮我找一家最低价格是800-900元的舒适型酒店住宿吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9466",
+      "id": "crosswoz/9466/2",
+      "text": "景点的门票价格是多少啊?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "12459",
+      "id": "crosswoz/12459/0",
+      "text": "你好,可以帮我找一个票价免费的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11451",
+      "id": "crosswoz/11451/0",
+      "text": "你好,请帮我找一家最低价格200-300元的经济型酒店。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "1937",
+      "id": "crosswoz/1937/4",
+      "text": "太好了,我吃完饭就打算去满恒记火锅附近的景点游玩,哪里的游玩时长是6小时,票价还免费呢?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9892",
+      "id": "crosswoz/9892/0",
+      "text": "您好,明天公司总部老总要来,帮我找一家最低价格是1000元以上的、提供吹风机、提供无烟房的酒店,告诉我酒店什么类型?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10299",
+      "id": "crosswoz/10299/0",
+      "text": "你好,可以帮我找一个价格是200-300元,提供国际长途电话和会议室的酒店吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7871",
+      "id": "crosswoz/7871/8",
+      "text": "最后帮我找一家评分5分的酒店,价格在400-500元就可以。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9792",
+      "id": "crosswoz/9792/6",
+      "text": "吃完饭我想找一家最低价格在700-800元的经济型酒店住宿,给我推荐一家吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10163",
+      "id": "crosswoz/10163/2",
+      "text": "就去故宫吧,景点电话是多少?能玩多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "6961",
+      "id": "crosswoz/6961/4",
+      "text": "全聚德烤鸭店(清华园店)什么时候营业,周边有哪些景点?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "139",
+      "id": "crosswoz/139/6",
+      "text": "祈年八号中餐厅的地址在哪,什么时候营业?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "12317",
+      "id": "crosswoz/12317/22",
+      "text": "这家餐馆的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "5527",
+      "id": "crosswoz/5527/0",
+      "text": "你好,想去鑫巴蜀菜馆去吃饭,营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11757",
+      "id": "crosswoz/11757/6",
+      "text": "乐食派麻辣香锅·甜品(大兴华堂店)营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9452",
+      "id": "crosswoz/9452/6",
+      "text": "还真没去过,颐和园能玩多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9988",
+      "id": "crosswoz/9988/2",
+      "text": "还没呢,世界公园游玩多长时间比较好呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "12261",
+      "id": "crosswoz/12261/14",
+      "text": "小吊梨汤(畅春园店)的营业时间是什么时候,地址在哪?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "8996",
+      "id": "crosswoz/8996/6",
+      "text": "行啊,那这个餐馆的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "7919",
+      "id": "crosswoz/7919/20",
+      "text": "可以,钓鱼台国宾馆的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9025",
+      "id": "crosswoz/9025/12",
+      "text": "这家餐馆的营业时间是何时?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10476",
+      "id": "crosswoz/10476/10",
+      "text": "我要是坐地铁从红砖美术馆到聚宝源(牛街总店),出发站和到达站的地铁站是什么呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9662",
+      "id": "crosswoz/9662/20",
+      "text": "知道了,这个餐馆的营业时间是咋样的,我们看看什么时候过去比较好。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "7635",
+      "id": "crosswoz/7635/2",
+      "text": "好吧,餐馆营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "472",
+      "id": "crosswoz/472/10",
+      "text": "好的,这家餐馆的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10042",
+      "id": "crosswoz/10042/10",
+      "text": "那里能玩多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "3280",
+      "id": "crosswoz/3280/14",
+      "text": "好的,知道它家的营业时间是什么时候吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "273",
+      "id": "crosswoz/273/4",
+      "text": "收到,它家的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10393",
+      "id": "crosswoz/10393/2",
+      "text": "好,世界花卉大观园适合游玩多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "7418",
+      "id": "crosswoz/7418/16",
+      "text": "这个景点适合游玩多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10024",
+      "id": "crosswoz/10024/2",
+      "text": "好的,松子日本料理(亮马桥店)的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "391",
+      "id": "crosswoz/391/6",
+      "text": "好的,那游玩时间大概是多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9072",
+      "id": "crosswoz/9072/16",
+      "text": "餐馆的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9303",
+      "id": "crosswoz/9303/2",
+      "text": "可在这个地方玩多长时间呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10147",
+      "id": "crosswoz/10147/10",
+      "text": "行吧,这家什么时候营业?周边有什么景点吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "449",
+      "id": "crosswoz/449/16",
+      "text": "好吧,谁让瑞海姆田园度假村中餐厅周边就这一家餐馆呢,老诚一锅(密云店)的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "5713",
+      "id": "crosswoz/5713/6",
+      "text": "烤肉宛饭庄的营业时间是什么时候,周边有景点吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11480",
+      "id": "crosswoz/11480/12",
+      "text": "青龙山旅游区觉得不错,它的附近有可以吃饭的地方吗,我是一个吃货,走到哪都先问问有啥好吃的吗。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "441",
+      "id": "crosswoz/441/12",
+      "text": "好吧,那密云云山美食城的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "2302",
+      "id": "crosswoz/2302/0",
+      "text": "你好,我想要去首都图书馆看看,这里大概参观多长时间合适呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "2312",
+      "id": "crosswoz/2312/2",
+      "text": "奥林匹克森林公园适合游玩多长时间呢,周边的景点都有啥呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "420",
+      "id": "crosswoz/420/16",
+      "text": "好的,满福楼大酒楼的营业时间是什么时候呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "4477",
+      "id": "crosswoz/4477/14",
+      "text": "我从泉谷酒店(北京天坛店)坐地铁去护国寺小吃店(广外店),从哪站坐到哪?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "8551",
+      "id": "crosswoz/8551/16",
+      "text": "太好了,那这个餐馆的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11073",
+      "id": "crosswoz/11073/14",
+      "text": "好的,可以游玩多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9859",
+      "id": "crosswoz/9859/18",
+      "text": "好的,它的评分具体有多少呢?周边有什么餐馆?什么时候营业?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "12107",
+      "id": "crosswoz/12107/6",
+      "text": "永和大王(黄村店)的营业时间是什么时候,周边有什么景点吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "2571",
+      "id": "crosswoz/2571/12",
+      "text": "好的,我想从蜀记火锅(小红楼店)坐地铁到十七孔桥,请帮我查询下我应该从哪个地铁口上车,到哪个地铁口下车。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11584",
+      "id": "crosswoz/11584/14",
+      "text": "还不错哦,那这个餐馆的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "965",
+      "id": "crosswoz/965/4",
+      "text": "我记下了,这家餐馆的营业时间是什么时候呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "8377",
+      "id": "crosswoz/8377/12",
+      "text": "好的,那么从圆明园到王胖子驴肉火烧(鼓楼店),坐地铁的话,出发和到达的站点是什么呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "4233",
+      "id": "crosswoz/4233/10",
+      "text": "我打算坐地铁从北京大学到子日本料理(亮马桥店),出发站和到达站附近的地铁站都是什么?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9618",
+      "id": "crosswoz/9618/16",
+      "text": "嗯,我想呼叫一辆出租车从北京自然博物馆出发到达汉庭酒店(北京温都水城店),你能把这辆出租车的车型和车牌号发给我吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "4220",
+      "id": "crosswoz/4220/12",
+      "text": "我想乘地铁从北京香江戴斯酒店到798艺术区,从哪站上车,到哪站下车?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11381",
+      "id": "crosswoz/11381/2",
+      "text": "好呀,大概能玩多长时间?顺便把景点电话发给我吧。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "2924",
+      "id": "crosswoz/2924/6",
+      "text": "京味斋烤鸭店(劲松店)的营业时间是什么时候,这家店周边还有餐馆吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10409",
+      "id": "crosswoz/10409/2",
+      "text": "哦。然后我想找一家评分是4.5分以上、人均消费是50-100元的餐馆吃饭,请问哪家比较好呢,有什么推荐菜呀,大约什么时候营业?",
+      "label": "other",
+      "similarity_group": "parcel"
+    }
+  ],
+  "dev": [
+    {
+      "dialogue": "12331",
+      "id": "crosswoz/12331/10",
+      "text": "太棒了,我喜欢,游玩结束以后我打算找个人均消费是100-150元,能做麻酱烧饼的餐馆吃饭,你知道哪个餐馆符合条件吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8714",
+      "id": "crosswoz/8714/0",
+      "text": "你好,你知道哪家酒店是4.5以上的评分,还可以提供无烟房服务吗?我想找这样的酒店住。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7804",
+      "id": "crosswoz/7804/10",
+      "text": "收到,这个长城的附近有没有餐馆啊,到饿的时候能不能吃到饭啊?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9000",
+      "id": "crosswoz/9000/16",
+      "text": "哦,那我想在北京远通维景国际大酒店附近找个能游玩3天的地方,你看看有哪个景点符合我呀。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "3520",
+      "id": "crosswoz/3520/8",
+      "text": "我希望评分是4.5分以上的,这两家酒店哪个符合这个要求?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9041",
+      "id": "crosswoz/9041/8",
+      "text": "好啊,那周边还有景点吗?时间充许我们还可以顺便去看看。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "211",
+      "id": "crosswoz/211/14",
+      "text": "好,那我下午应该还可以去附近再看看,附近有什么景点么?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9307",
+      "id": "crosswoz/9307/4",
+      "text": "这个分值还可以,酒店周边有景点么?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10607",
+      "id": "crosswoz/10607/0",
+      "text": "你好,最近要外出住店,能不能帮我找个经济型的,并且提供洗衣服务和行李寄存的酒店呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7672",
+      "id": "crosswoz/7672/2",
+      "text": "那也还可以,附近有什么景点和酒店啊?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "2470",
+      "id": "crosswoz/2470/20",
+      "text": "好,我还要接待一位很重要的客人,您能不能帮我推荐一家人均消费是1000元以上的并且评分是4.5分以上的饭店呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11382",
+      "id": "crosswoz/11382/18",
+      "text": "还行,但是我希望景点的评分最好在4.5分以上,不知道个景点是否符合要求?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9531",
+      "id": "crosswoz/9531/8",
+      "text": "还可以,就去这里吧,这个景点周边有餐馆吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11281",
+      "id": "crosswoz/11281/10",
+      "text": "太棒了,我正打算在景点周边找一个评分是4分以上的酒店住宿呢,知道哪个酒店符合条件吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7518",
+      "id": "crosswoz/7518/20",
+      "text": "清楚了,还可以接受,谢谢你的答复。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7500",
+      "id": "crosswoz/7500/0",
+      "text": "我要去一个评分在5分,人均消费在50-100元,然后游玩时间是0.5小时 - 1小时的景点,您看有哪个景点符合我这些要求。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "4620",
+      "id": "crosswoz/4620/2",
+      "text": "我希望游玩时长是2小时 - 3小时,这里符合吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7941",
+      "id": "crosswoz/7941/8",
+      "text": "还可以接受,好久没出来这么开心了,我俩想去一个游玩的时长是2小时 - 3小时的景点,我们希望景点的评分是4分以上。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8658",
+      "id": "crosswoz/8658/12",
+      "text": "收到,我打算找个票价100-150元,评分4分以上的景点游玩,你知道什么地方符合这些条件吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "2784",
+      "id": "crosswoz/2784/0",
+      "text": "你好,我想找一个提供会议室,评分是4.5分以上的酒店住宿,哪家比较符合条件?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8780",
+      "id": "crosswoz/8780/0",
+      "text": "能不能介绍一个票价免费、评分4.5以上的景点?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10712",
+      "id": "crosswoz/10712/4",
+      "text": "价位还可以,定好酒店以后我想找个游玩时长是3天,票价是免费的景点游玩,知道哪个景点比较符合吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "12019",
+      "id": "crosswoz/12019/2",
+      "text": "嗯嗯,还可以的,麻烦你帮我找个游玩的时长是1小时的景点,我希望景点的评分是4分以上,我要和朋友出去溜溜。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "6016",
+      "id": "crosswoz/6016/12",
+      "text": "能不能给我介绍一家香山公园附近的酒店?酒店最好能提供行李寄存、24小时热水,而且是豪华型的。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7101",
+      "id": "crosswoz/7101/16",
+      "text": "好的,我想在蓝钻国际美食自助百汇(西直门店)附近找一家价格在300-400元之间的并且评分是5分的酒店,有符合这些条件的酒店吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "2059",
+      "id": "crosswoz/2059/6",
+      "text": "好的,还是个 繁华地段呢,我打算去景点周边找一个人均消费50-100元,能吃到五香鸡爪的餐馆用餐,你知道谁家符合条件吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10006",
+      "id": "crosswoz/10006/8",
+      "text": "这个价位还可以哦,餐馆的营业时间你知道吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10797",
+      "id": "crosswoz/10797/24",
+      "text": "换。其实我想在天安门城楼附近吃饭。我想吃麻辣牛肚,请帮我推荐一家人均消费是150-500元的餐馆,如果没有符合条件的就给我推荐别家吧。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9367",
+      "id": "crosswoz/9367/0",
+      "text": "你好,能不能帮我找个评分在4.5分以上的,票价是100-150元的地方呢,我想外出玩一玩。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9688",
+      "id": "crosswoz/9688/4",
+      "text": "这个分数还可以,能告诉我一下他家在哪儿吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8811",
+      "id": "crosswoz/8811/16",
+      "text": "好我记下了,安顿好住的地方,我想在眉州东坡小吃(国奥村店)周边找个评分4.5分以上,能做香酥鸡米花的餐馆吃饭,知道哪个餐馆符合我的要求吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10494",
+      "id": "crosswoz/10494/0",
+      "text": "你好,帮我确认一下北京金泰四合院煦园宾馆(原煦园四合院主题酒店)能接待外宾吗,酒店的地址在哪?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "1589",
+      "id": "crosswoz/1589/6",
+      "text": "之后想找个酒店住一夜,最好有商务中心方便我处理工作、还能提供行李寄存的。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "7673",
+      "id": "crosswoz/7673/2",
+      "text": "北京贵都大酒店的电话给我一下,我确认一下是否还有房间?酒店周边吃饭方便吗?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "8047",
+      "id": "crosswoz/8047/8",
+      "text": "好啊,那你告诉我一下它家电话吧,我确认一些事情。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "7861",
+      "id": "crosswoz/7861/14",
+      "text": "价格是多少?周边有什么餐馆吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7523",
+      "id": "crosswoz/7523/12",
+      "text": "我很满意,谢谢。另外吃完饭我想找个豪华型酒店入住,最好最低价格是300-400元之间的,你看哪里合适呢?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9707",
+      "id": "crosswoz/9707/8",
+      "text": "必须的啊,相当满意了,休息一晚明天我想找一个票价20元一下,游玩时长是3天的景点游玩,你有什么好的推荐吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8614",
+      "id": "crosswoz/8614/0",
+      "text": "周末我想和女朋友去玩,想找一个评分是5分、票价是150-200元的景点,求推荐。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10407",
+      "id": "crosswoz/10407/12",
+      "text": "好的。北京丰大国际大酒店的价格是多少啊?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10095",
+      "id": "crosswoz/10095/12",
+      "text": "在周边的景点中有票价在100-150元之间的并且评分是5分的吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "6955",
+      "id": "crosswoz/6955/2",
+      "text": "这个餐馆的人均消费是多少钱?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9311",
+      "id": "crosswoz/9311/10",
+      "text": "好吧,那恭王府的门票是多少钱?游玩结束有没有附近的酒店可以住宿?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10650",
+      "id": "crosswoz/10650/0",
+      "text": "你好,请给我推荐一个最低价格1000元以上的经济型酒店住宿。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10947",
+      "id": "crosswoz/10947/0",
+      "text": "你好,请给我推荐一个人均消费价格50-100元的餐馆吃杏鲍菇这道菜。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10228",
+      "id": "crosswoz/10228/12",
+      "text": "好的,游玩结束后我想找一家评分4.5分以上,最低价格在100-200元的有酒店各处提供wifi服务的酒店住宿,给推荐一家吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11277",
+      "id": "crosswoz/11277/2",
+      "text": "世界花卉大观园的门票费是多少钱啊?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9358",
+      "id": "crosswoz/9358/0",
+      "text": "您好,我想找一家提供宽带上网、评分是5分、最低价格是700-800元的酒店住下,再看看周边有什么餐馆,谢谢。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11370",
+      "id": "crosswoz/11370/4",
+      "text": "好的,我都记下来了,吃过饭,接下来我想和朋友出去走走,你知道中山公园的门票价格和景点的评分吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10195",
+      "id": "crosswoz/10195/0",
+      "text": "你好,我想带女朋友找一个价格在300-400元的舒适型酒店住宿,给推荐一家吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11497",
+      "id": "crosswoz/11497/2",
+      "text": "周末要带孩子去放松一下,想找一个票价是150-200元的景点,求推荐。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8078",
+      "id": "crosswoz/8078/4",
+      "text": "好的。明天周末想去放松一下,想找一个游玩的时长是0.5小时 - 1小时、景点的票价是20-50元的地方走走,有好地方吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9765",
+      "id": "crosswoz/9765/4",
+      "text": "那真是太好了,价格还便宜,那请问周围有什么其他的餐馆呢?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "3378",
+      "id": "crosswoz/3378/2",
+      "text": "请问酒店的价格是多少钱?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8148",
+      "id": "crosswoz/8148/4",
+      "text": "是不错哦,定好酒店我要先找个票价是50-100元,游玩时长是2小时 - 3小时的景点游玩,有啥好地方可去的吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11922",
+      "id": "crosswoz/11922/8",
+      "text": "嗯,最后在帮找个酒店住宿吧,我对酒店的要求是价格在200-300元之间的经济型酒店。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7682",
+      "id": "crosswoz/7682/0",
+      "text": "你还,来出差,需要找个酒店,高档型的,价格在100-200元就可以。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9641",
+      "id": "crosswoz/9641/0",
+      "text": "您好,请帮我找个评分4.5分以上、然后价格在200-300元之间的酒店呗。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11256",
+      "id": "crosswoz/11256/6",
+      "text": "请给我推荐一个评分4.5分以上的,门票价格200元以上的景点游玩。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8086",
+      "id": "crosswoz/8086/10",
+      "text": "好,那它的门票价格与电话是多少呢。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "356",
+      "id": "crosswoz/356/4",
+      "text": "吃完饭,晚上我要去南京大饭店的酒店入住,您知道这个酒店是哪个类型的吗?价格是多少呢?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10359",
+      "id": "crosswoz/10359/16",
+      "text": "好的,吃完饭我想找一家最低价格在600-700元有接机服务和洗衣服务的酒店住宿,给我推荐一家吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8159",
+      "id": "crosswoz/8159/20",
+      "text": "嗯嗯,那你再帮我们找个评分是4.5分以上的景点,我希望票价是200元以上的,你刚才说的那几个我们好像都去过了。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10943",
+      "id": "crosswoz/10943/10",
+      "text": "这个地方评分怎么样?票价多钱了?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9796",
+      "id": "crosswoz/9796/0",
+      "text": "你好,可以帮我找一个价格是600-700元的酒店吗,我想住下来",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "275",
+      "id": "crosswoz/275/8",
+      "text": "该景点门票多少钱?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "3689",
+      "id": "crosswoz/3689/18",
+      "text": "我还打算让你帮我推荐一个景点附近的酒店呢,我希望是最低价格200-300元的高档型酒店,你有什么办法吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10856",
+      "id": "crosswoz/10856/0",
+      "text": "你好,请给我推荐一个评分4.5分以上门票价格100-150元的,可以游玩时间2小时 - 4小时的景点游玩。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11356",
+      "id": "crosswoz/11356/10",
+      "text": "好的,在帮我推荐一个价格在400-500元之间的高档型酒店。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8334",
+      "id": "crosswoz/8334/0",
+      "text": "您好哈,我从外地出差过来,闲暇时间想游玩一下,请帮我找个景点,游玩的时长是0.3小时 - 0.3小时,票价是100-150元的。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "2487",
+      "id": "crosswoz/2487/0",
+      "text": "你好,可以帮我推荐一个票价免费的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8284",
+      "id": "crosswoz/8284/6",
+      "text": "这家餐馆的地址是在哪,人均消费多少钱啊?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "12159",
+      "id": "crosswoz/12159/4",
+      "text": "吃完饭我想找一家最低价格1000元以上,有接机服务和接待外宾服务的高档型酒店住宿,给我推荐一家吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11020",
+      "id": "crosswoz/11020/6",
+      "text": "那太好了,一功安排妥当,我们得去景点玩玩,我想带他去个评分为5分的,游玩的时长是2小时 - 4小时票价为200元的景点去。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11463",
+      "id": "crosswoz/11463/6",
+      "text": "游玩结束后我想找一家评分4.5分以上的最低价格600-700元的酒店住宿,给推荐一家吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8224",
+      "id": "crosswoz/8224/10",
+      "text": "好吧,麻烦你告诉我一下这家酒店的最低价格是多钱啊?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7166",
+      "id": "crosswoz/7166/8",
+      "text": "再帮我找一个经济型的酒店,要求4分以上,价格在700-800元的。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10998",
+      "id": "crosswoz/10998/6",
+      "text": "这还差不多,溜达完我想在景点周边直接找个评分是4.5分以上,价格是200-300元的酒店住下,能帮我推荐一个吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11929",
+      "id": "crosswoz/11929/0",
+      "text": "你好,可以帮我找一个价格1000元以上,提供早餐服务免费的高档型酒店吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8713",
+      "id": "crosswoz/8713/14",
+      "text": "恭王府的地址在哪?门票是多少钱?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11952",
+      "id": "crosswoz/11952/0",
+      "text": "您好,我要找个价格在500-600元的舒适型酒店住宿,最好酒店能提供免费市内电话。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "1624",
+      "id": "crosswoz/1624/16",
+      "text": "好的。大董(金宝汇店)的周边景点里,哪个的游玩的时长是1小时,票价是20-50元的?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "2560",
+      "id": "crosswoz/2560/2",
+      "text": "请问这家酒店有棋牌室和酒吧吗?酒店的价格是多少?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8065",
+      "id": "crosswoz/8065/20",
+      "text": "请问那的推荐菜有哪些,营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "12074",
+      "id": "crosswoz/12074/2",
+      "text": "就去故宫餐馆吧,地址在哪?什么时候营业呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10150",
+      "id": "crosswoz/10150/2",
+      "text": "还是去吃火锅比较实在,海底捞火锅(西单店)的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "6115",
+      "id": "crosswoz/6115/8",
+      "text": "我吃完饭想要坐地铁从蝎王府羊蝎子(兴华大街店)到秋果酒店(北京五棵松店),应该从哪一站坐到哪一站呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9398",
+      "id": "crosswoz/9398/10",
+      "text": "餐馆的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "5862",
+      "id": "crosswoz/5862/8",
+      "text": "好,那我从莲泽舫素食餐厅到宋庄艺术区,坐地铁能去吗?应该从哪坐到哪呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10585",
+      "id": "crosswoz/10585/2",
+      "text": "这家餐馆的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "8288",
+      "id": "crosswoz/8288/2",
+      "text": "好的,这个餐馆的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9996",
+      "id": "crosswoz/9996/4",
+      "text": "景点的游玩时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9330",
+      "id": "crosswoz/9330/14",
+      "text": "是嘛,听起来不错,这个景点大概玩多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "7633",
+      "id": "crosswoz/7633/8",
+      "text": "太好啦,你看我从北京自然博物馆到天安门广场,坐地铁应该从哪站坐到哪站呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "127",
+      "id": "crosswoz/127/10",
+      "text": "好的,我想坐地铁从全聚德烤鸭店(清华园店)到八达岭长城,能帮我查一下出发和到达的地铁站吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "2144",
+      "id": "crosswoz/2144/12",
+      "text": "我想坐地铁从烤肉宛饭庄到景山公园,告诉我一下出发和到达的地铁站吧!",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "7352",
+      "id": "crosswoz/7352/8",
+      "text": "行啊,就去?这,它家营业时间是什么时候",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "3794",
+      "id": "crosswoz/3794/2",
+      "text": "好的,可以游玩多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "8162",
+      "id": "crosswoz/8162/2",
+      "text": "金百万烤鸭店(顺义店)什么时候营业,电话告诉我一下。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "4909",
+      "id": "crosswoz/4909/14",
+      "text": "能游玩多长时间啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10200",
+      "id": "crosswoz/10200/12",
+      "text": "嗯,我想从北京贵都大酒店出发乘坐地铁到达庆丰包子铺(月坛店)去吃饭,但是我不知道它们附近的地铁站,你能把它们附近的地铁站名发给我吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "8010",
+      "id": "crosswoz/8010/26",
+      "text": "那到哪个地铁站下最合适呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9570",
+      "id": "crosswoz/9570/14",
+      "text": "金钱豹国际美食百汇(中关村店)营业时间是什么时候,周边还有其他的餐馆吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "388",
+      "id": "crosswoz/388/10",
+      "text": "好的,就去口福居吧,这里的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9009",
+      "id": "crosswoz/9009/6",
+      "text": "确实挺划算啊,这个真可以试试。明天想去柳荫公园逛逛,你知道在里面能消磨多长时间么?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "300",
+      "id": "crosswoz/300/2",
+      "text": "好,可以,可以玩多长时间呀?有没有电话?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10889",
+      "id": "crosswoz/10889/14",
+      "text": "中国古动物馆能玩多长时间,电话是多少?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "23",
+      "id": "crosswoz/23/18",
+      "text": "我带小孩,就选择VitaLand亲子餐厅吧,这家餐馆营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "12450",
+      "id": "crosswoz/12450/2",
+      "text": "好的,它家营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "8187",
+      "id": "crosswoz/8187/20",
+      "text": "我想从全聚德烤鸭店(清华园店)乘坐地铁到白家大院餐馆,出发站是哪站,到哪站地铁站下车呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10103",
+      "id": "crosswoz/10103/6",
+      "text": "那麻烦您在北京天伦王朝酒店周边,帮我找个评分4.5分以上、游玩时间12小时 - 3天不收取门票的景点。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11543",
+      "id": "crosswoz/11543/24",
+      "text": "太棒了,它家的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11573",
+      "id": "crosswoz/11573/10",
+      "text": "我们俩想来想去,还是想在北京多玩几天,下次来不知道是什么时候了,请你帮我们找个游玩的时长是3小时 - 4小时,票价是200元以上的景点。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "6871",
+      "id": "crosswoz/6871/22",
+      "text": "收到,它家营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "6640",
+      "id": "crosswoz/6640/2",
+      "text": "同和居饭店什么时候营业,周边有酒店可以住吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    }
+  ],
+  "test": [
+    {
+      "dialogue": "11293",
+      "id": "crosswoz/11293/8",
+      "text": "感觉还可以,酒店周边都有啥景点呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "12244",
+      "id": "crosswoz/12244/6",
+      "text": "这个价位还可以,吃过饭我要去名叫鳞龙山的景点游玩,能帮我查一下这个景点的地址吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10939",
+      "id": "crosswoz/10939/6",
+      "text": "嗯,还可以,接下来我想去一家可以提供行李寄存的4分以上的酒店住,你可以在帮我推荐一下吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8007",
+      "id": "crosswoz/8007/4",
+      "text": "那么景点周边没有酒店了,能不能帮我找一个价格是400-500元酒店吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7242",
+      "id": "crosswoz/7242/8",
+      "text": "也还可以,我再问下北京全聚德(王府井店)的地址是啥?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "221",
+      "id": "crosswoz/221/6",
+      "text": "哦。请帮我找一家符合条件的有周边餐馆的酒店。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11488",
+      "id": "crosswoz/11488/2",
+      "text": "我希望餐馆人均消费是100-150元,它家符合条件吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7675",
+      "id": "crosswoz/7675/4",
+      "text": "收到,接下来就得出去吃饭了,我想吃孜然寸骨,想去一家评分是4.5分以上的餐馆用餐,你在帮我查一下哪家餐馆符合我的要求啊?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9746",
+      "id": "crosswoz/9746/6",
+      "text": "太好了,那我晚上就在餐馆周边找个评分是4.5分以上,人均消费是500-1000元的餐馆请朋友吃饭吧,知道哪个餐馆符合我的要求吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "12101",
+      "id": "crosswoz/12101/10",
+      "text": "分数还可以啊,应该会不错吧,定好酒店以后我想去一个评分是5分的景点游玩,知道哪块儿好吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10034",
+      "id": "crosswoz/10034/18",
+      "text": "在北京丽晶酒店周边的餐馆,能不能吃到好吃的生北极贝啊?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10757",
+      "id": "crosswoz/10757/12",
+      "text": "还可以啊,总比没有强,那景点周边有酒店吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10426",
+      "id": "crosswoz/10426/4",
+      "text": "还可以,它的周边有什么好的餐馆?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11282",
+      "id": "crosswoz/11282/8",
+      "text": "抱歉,我发错了,我想找一个人均消费是100-150元,评分是5分的餐馆吃饭,这个餐馆符合要求吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "7893",
+      "id": "crosswoz/7893/10",
+      "text": "嗯,还可以,这个餐馆的附近有啥可以玩玩的景点吗,正好吃好了也没事做,出去溜达一下也挺好的。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8256",
+      "id": "crosswoz/8256/10",
+      "text": "短就短点,别的符合就行,请告诉一下它的电话与周边都有什么酒店。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9298",
+      "id": "crosswoz/9298/10",
+      "text": "好的,这一个地方没喝好,朋友还要来个第二悠,我打算在餐馆周边另找一个人均消费500-1000元的餐馆接着喝,知道哪个餐馆符合我的标准吗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11729",
+      "id": "crosswoz/11729/10",
+      "text": "这个地方真好,有吃有住的,我正打算溜达完在景点附近找个评分4.5分以上的高档型酒店住宿呢,知道哪个酒店符合条件不?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11752",
+      "id": "crosswoz/11752/10",
+      "text": "奥,那还可以接受。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "12000",
+      "id": "crosswoz/12000/6",
+      "text": "太好了,我正打算在餐馆周边找个票价50-100元,游玩时长3小时 - 5小时的景点游玩,这些景点哪个比较符合我的要求。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11372",
+      "id": "crosswoz/11372/2",
+      "text": "好的,时间也符合我们行程,你把地址告诉我呗?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11033",
+      "id": "crosswoz/11033/8",
+      "text": "太好了,吃完饭后我想在餐馆周边找一个游玩时长是2小时的景点散步,哪个景点符合要求呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "11513",
+      "id": "crosswoz/11513/0",
+      "text": "亲您好!想让你帮个忙,我妻子想吃叉烧肉和肉松海苔切片面包,能不能给我介绍个人均50-100元的5分餐馆呢?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8128",
+      "id": "crosswoz/8128/4",
+      "text": "哦,下午到半夜呢,太好了,这个餐馆的周边还有什么景点吗?时间来得及,我们还可以四处转转。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "10092",
+      "id": "crosswoz/10092/14",
+      "text": "收到,这个价格还可以,谢谢你啊。",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "8929",
+      "id": "crosswoz/8929/2",
+      "text": "听起来不错,我从外地过来,酒店最好能提供行李寄存和国际长途电话,这两家店哪家符合呀?",
+      "label": "other",
+      "similarity_group": "eligibility"
+    },
+    {
+      "dialogue": "9075",
+      "id": "crosswoz/9075/14",
+      "text": "不好意思,我想再确认一下周边酒店信息,刚才忘记下了,麻烦了。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "10202",
+      "id": "crosswoz/10202/4",
+      "text": "北京丽晶酒店电话给我一下,我先确认一下是不是还有房间。",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "9301",
+      "id": "crosswoz/9301/8",
+      "text": "那太好了,我们如果饿了,想吃饭怎么办啊,景点附近有餐厅吗?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "8418",
+      "id": "crosswoz/8418/12",
+      "text": "太遗憾了,我还打算在酒店附近找个游玩时长3小时 - 4小时的景点游玩呢,这下怎么办呢?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "12230",
+      "id": "crosswoz/12230/10",
+      "text": "好的。我想确认一下聚德华天烤肉季(什刹海总店)的评分是4.5分吗?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "11402",
+      "id": "crosswoz/11402/20",
+      "text": "好吧,那它的周边总得有餐馆吧,不然饿了我们怎么办呀?",
+      "label": "other",
+      "similarity_group": "claim"
+    },
+    {
+      "dialogue": "9547",
+      "id": "crosswoz/9547/0",
+      "text": "你好,帮我推荐一个价格在100-200元之间的酒店,最好评分在4分以上的,谢谢。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10781",
+      "id": "crosswoz/10781/0",
+      "text": "你好,请帮我找个评分是4分以上的酒店,我希望酒店提供无烟房并且酒店的最低价格是300-400元,我要和我同事住宿。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9823",
+      "id": "crosswoz/9823/10",
+      "text": "真好,门票价格这么便宜,那您把它周边有什么酒店告诉我一下。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "12278",
+      "id": "crosswoz/12278/10",
+      "text": "锦江之星(北京奥体中心店)评分高吗?价格高吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9565",
+      "id": "crosswoz/9565/10",
+      "text": "北京中康国际酒店价格是多少,电话是多少?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8408",
+      "id": "crosswoz/8408/4",
+      "text": "景点的门票价格是多少钱啊?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9502",
+      "id": "crosswoz/9502/10",
+      "text": "我看这两个景点我俩不是很喜欢,这样你帮我们找个票价是50-100元,评分是4分以上的景点吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10722",
+      "id": "crosswoz/10722/0",
+      "text": "你好,我想找一个有会议室,价格在300到400元之间的酒店,帮忙推荐一下。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8328",
+      "id": "crosswoz/8328/4",
+      "text": "好的,吃完饭,我想找个票价是20-50元,评分是4分以上,游玩时长是1小时的景点游玩,有啥好地方给我推荐吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "5673",
+      "id": "crosswoz/5673/0",
+      "text": "您好,我想找一家舒适型的、最低价格是700-800元的、提供吹风机、提供接站服务的酒店,求推荐。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7870",
+      "id": "crosswoz/7870/4",
+      "text": "那它的门票是多少钱,周边还有其它什么景点呢。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "2427",
+      "id": "crosswoz/2427/6",
+      "text": "时光漫步怀旧主题酒店(北京国贸劲松店)的价格是多少?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10847",
+      "id": "crosswoz/10847/0",
+      "text": "您好,明天想带领社区老年团队游玩,想找一个票价是20元以下的、评分是4分以上的景点,求推荐,告诉我景点电话和地址,我来安排一下。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10853",
+      "id": "crosswoz/10853/4",
+      "text": "那么周边没有酒店的话,我得预定个酒店啊先,能帮我找一个经济型的酒店,价格在1000元以上的吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9549",
+      "id": "crosswoz/9549/0",
+      "text": "你好,我想带女朋友找一个评分4.5分以上门票价格50-100元的景点游玩,给推荐一个吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "1547",
+      "id": "crosswoz/1547/0",
+      "text": "您好,麻烦给我查询一家豪华型酒店,最低价格是600-700元。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11249",
+      "id": "crosswoz/11249/12",
+      "text": "嗯呢。吃完饭就在酒店住下了。请帮我推荐一家最低价格是400-500元的酒店,酒店能宽带上网和有中式餐厅就更好了。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "4354",
+      "id": "crosswoz/4354/8",
+      "text": "好的。再帮我找一家提供桑拿、最低价格是500-600元的酒店吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7524",
+      "id": "crosswoz/7524/4",
+      "text": "然后我要找个评分在4.5分的酒店住宿,最好价格在600-700元之间,这个您也看看有什么好推荐。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10416",
+      "id": "crosswoz/10416/6",
+      "text": "这家酒店的价格多少,地址在哪啊?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8924",
+      "id": "crosswoz/8924/14",
+      "text": "收到了,我觉得这个地方稍微有点远,你再帮我找个票价是免费的景点。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8490",
+      "id": "crosswoz/8490/0",
+      "text": "你好,我想带女朋友找一个评分5分门票价格50-100元的景点游玩,给推荐一个吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10490",
+      "id": "crosswoz/10490/2",
+      "text": "好。然后我要找一家经济型的酒店住,请为我推荐一家,并告诉我价格是多少?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9309",
+      "id": "crosswoz/9309/0",
+      "text": "你好,我想找个评分是4分以上,游玩时长是3天,票价是150-200元的景点游玩,给点建议呗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10384",
+      "id": "crosswoz/10384/0",
+      "text": "您好,麻烦按我的要求给找个景点,票价是50-100元,然后评分是4.5分以上。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11459",
+      "id": "crosswoz/11459/10",
+      "text": "好的,我想找一个门票价格100-150元的,可以游玩时间4小时 - 6小时的景点游玩,给推荐一个吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11595",
+      "id": "crosswoz/11595/6",
+      "text": "我想要在附近的景点里面找一个评分是4.5分以上并且票价是100-150元的,哪个合适一些?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10387",
+      "id": "crosswoz/10387/8",
+      "text": "那价格应该是较适中的,那接下来我朋友要去午门看看,你知道这个景点的评分吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7198",
+      "id": "crosswoz/7198/6",
+      "text": "有最低价格是300-400元且是舒适型的酒店吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11647",
+      "id": "crosswoz/11647/0",
+      "text": "你好,可以帮我找一个评分是4.5分以上,票价是免费,游玩时长是2小时 - 4小时的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9202",
+      "id": "crosswoz/9202/18",
+      "text": "这回我可是准备好好吃她一顿了,哈哈,麻烦你再帮我们找个评分是4.5分以上的景点,我希望景点的票价是20-50元,我俩说好的要出去旅游走走,我给她当翻译。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "6400",
+      "id": "crosswoz/6400/0",
+      "text": "你好,我要去一个景点游玩,你能帮我选择一个票价是50-100元,评分是4分以上的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7528",
+      "id": "crosswoz/7528/6",
+      "text": "还不错哦,这么多好吃的地方,游玩结束以后我打算找一个最低价格100-200元,提供健身房和收费停车位的酒店,你有什么好的推荐吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "8948",
+      "id": "crosswoz/8948/0",
+      "text": "您好, 我想找一个景点的评分是4分以上、票价是免费的景点散散心,求推荐。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "12480",
+      "id": "crosswoz/12480/16",
+      "text": "这家餐馆的人均消费价格是?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "12141",
+      "id": "crosswoz/12141/12",
+      "text": "好的。在鑫亮亮海鲜酒楼的周边景点里,哪个的评分是5分,票价是免费的?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "307",
+      "id": "crosswoz/307/2",
+      "text": "酒店价格多少,有无烟房吗,酒店各处提供wifi",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10929",
+      "id": "crosswoz/10929/4",
+      "text": "东兴顺爆肚张周边的景点里,有没有门票价格20元以下的,我们打算一起去玩。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "11831",
+      "id": "crosswoz/11831/0",
+      "text": "你好,你可以帮我找一家票价在150-200元的,评分在4.5分以上的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "321",
+      "id": "crosswoz/321/8",
+      "text": "好的。我想去丫髻山这个景点游玩。这个景点的门票价格是多少?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9288",
+      "id": "crosswoz/9288/0",
+      "text": "你好,我想找一个票价免费,评分4分以上的景点,你有什么好的建议吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10091",
+      "id": "crosswoz/10091/0",
+      "text": "你好,可以帮我找一个票价是100-150元,游玩时长是1天的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "10430",
+      "id": "crosswoz/10430/4",
+      "text": "这我就放心了,不过你还得为我找一家最低价格是200-300元的经济型酒店住,最好是有无烟房和供免费市内电话服务的酒店。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "5338",
+      "id": "crosswoz/5338/0",
+      "text": "帮我找一个评分4.5分以上的酒店好吗,最好酒店的最低价格是300-400元的。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9186",
+      "id": "crosswoz/9186/8",
+      "text": "可以帮我推荐一个票价是100-150元,游玩时长是1天,评分4.5分以上的景点吗?",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "9696",
+      "id": "crosswoz/9696/0",
+      "text": "你好,我后天要出差去你们那边,你可以帮我找一个酒店住吗?最低价格是800-900元的经济型酒店。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "12247",
+      "id": "crosswoz/12247/4",
+      "text": "然后您帮我找个评分在4.5分以上的酒店住宿,最好酒店各处提供wifi\t、然后价格在300-400元之间。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "7448",
+      "id": "crosswoz/7448/12",
+      "text": "好的,我想找一家评分4分以上最低价格在300-400元的酒店住宿,给我推荐一家吧。",
+      "label": "other",
+      "similarity_group": "settlement"
+    },
+    {
+      "dialogue": "36",
+      "id": "crosswoz/36/2",
+      "text": "营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11339",
+      "id": "crosswoz/11339/10",
+      "text": "哦,那它的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9488",
+      "id": "crosswoz/9488/10",
+      "text": "电话是?什么时候营业?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "5931",
+      "id": "crosswoz/5931/2",
+      "text": "北京全聚德(王府井店)营业时间是什么时候,周边酒店有哪些?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10635",
+      "id": "crosswoz/10635/18",
+      "text": "餐馆的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "8404",
+      "id": "crosswoz/8404/16",
+      "text": "那的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9012",
+      "id": "crosswoz/9012/2",
+      "text": "这景点的评分怎么样?能游玩多长时间呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "8412",
+      "id": "crosswoz/8412/16",
+      "text": "好的,全聚德(顺义店)的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "1814",
+      "id": "crosswoz/1814/2",
+      "text": "可以游玩多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "6058",
+      "id": "crosswoz/6058/10",
+      "text": "桐记小灶儿牛板筋火锅(鼓楼店)的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9822",
+      "id": "crosswoz/9822/4",
+      "text": "风味烤羊腿的营业时间是什么时候呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "7383",
+      "id": "crosswoz/7383/4",
+      "text": "喜欢呀,它家营业时间是什么时候啊,我都迫不及待了。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9945",
+      "id": "crosswoz/9945/16",
+      "text": "鸟巢(国家体育场)地址在哪?玩多长时间比较好呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "7951",
+      "id": "crosswoz/7951/6",
+      "text": "北京野生动物园适合游玩多长时间?附近有啥好吃的餐馆?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11812",
+      "id": "crosswoz/11812/6",
+      "text": "这家餐馆的营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "12094",
+      "id": "crosswoz/12094/20",
+      "text": "还行不贵,它家营业时间是什么时候啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11716",
+      "id": "crosswoz/11716/18",
+      "text": "好,那它的游玩是多长时间呀。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "7501",
+      "id": "crosswoz/7501/20",
+      "text": "请问餐馆的营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "4738",
+      "id": "crosswoz/4738/2",
+      "text": "水立方嬉水乐园适合游玩多长时间呢?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "5923",
+      "id": "crosswoz/5923/18",
+      "text": "我想从庆云楼(什刹海店)到北京丽晶酒店,坐地铁去,告诉我地铁的出发站和到达站吧!",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "11558",
+      "id": "crosswoz/11558/2",
+      "text": "好呀,那它家营业时间是什么时候呀?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9893",
+      "id": "crosswoz/9893/12",
+      "text": "好的,这家餐馆的人均消费是多少,营业时间是什么时候?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "4327",
+      "id": "crosswoz/4327/6",
+      "text": "好的,我想从中安之家北京东单宾馆坐地铁到玉林烤鸭,帮我查询下我应该从哪个地铁口上车,到哪个地铁口下车。",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "9837",
+      "id": "crosswoz/9837/2",
+      "text": "德缘烤鸭店(大栅栏店)营业时间是什么时候,周边有什么景点吗?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10023",
+      "id": "crosswoz/10023/2",
+      "text": "这个景点的游玩时间是多长时间啊?",
+      "label": "other",
+      "similarity_group": "parcel"
+    },
+    {
+      "dialogue": "10",
+      "id": "crosswoz/10/6",
+      "text": "游玩时长大概是多长时间?",
+      "label": "other",
+      "similarity_group": "parcel"
+    }
+  ]
+}

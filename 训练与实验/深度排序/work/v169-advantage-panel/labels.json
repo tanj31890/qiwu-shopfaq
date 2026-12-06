@@ -1,0 +1,938 @@
+{
+ "fa-0117c082": {
+  "target_field": "每筒可用线长",
+  "evidence_by_field": {
+   "每匣线筒数": [
+    "pf-58cb5389"
+   ],
+   "每筒可用线长": [
+    "pf-e965b485"
+   ],
+   "线体直径": [
+    "pf-07f5270a"
+   ]
+  }
+ },
+ "fa-0c160b2d": {
+  "target_field": "每簿活叶数",
+  "evidence_by_field": {
+   "单叶字穴数": [
+    "pf-d582412a"
+   ],
+   "每簿活叶数": [
+    "pf-621764a5"
+   ],
+   "单穴净深": [
+    "pf-049cab99"
+   ]
+  }
+ },
+ "fa-0d039abf": {
+  "target_field": "成帘需管数",
+  "evidence_by_field": {
+   "每管珠数": [
+    "pf-fdab5ba7"
+   ],
+   "每匣管数": [
+    "pf-bb6603a5"
+   ],
+   "成帘需管数": []
+  }
+ },
+ "fa-14e76119": {
+  "target_field": "箱装纸封数",
+  "evidence_by_field": {
+   "箱装纸封数": [
+    "pf-538b9943"
+   ],
+   "纸封内舟数": [
+    "pf-b15bf825"
+   ],
+   "单舟折后容积": [
+    "pf-dfe1ab5d"
+   ]
+  }
+ },
+ "fa-16636166": {
+  "target_field": "每函卷轴数",
+  "evidence_by_field": {
+   "每函卷轴数": [
+    "pf-b522c7a0"
+   ],
+   "每轴瓷钮数": [
+    "pf-c13f5695"
+   ],
+   "展箱函数": [
+    "pf-ff50d08f"
+   ]
+  }
+ },
+ "fa-250faae2": {
+  "target_field": null,
+  "evidence_by_field": {
+   "悬臂最远前探": [
+    "pf-901e683b"
+   ],
+   "单根挂杆净跨": [
+    "pf-68a66359"
+   ],
+   "架体脚座宽": []
+  }
+ },
+ "fa-27aca628": {
+  "target_field": "纸封内舟数",
+  "evidence_by_field": {
+   "箱装纸封数": [
+    "pf-538b9943"
+   ],
+   "纸封内舟数": [
+    "pf-b15bf825"
+   ],
+   "单舟折后容积": [
+    "pf-dfe1ab5d"
+   ]
+  }
+ },
+ "fa-2a404ba0": {
+  "target_field": null,
+  "evidence_by_field": {
+   "每匣线筒数": [
+    "pf-58cb5389"
+   ],
+   "每筒可用线长": [],
+   "线体直径": [
+    "pf-07f5270a"
+   ]
+  }
+ },
+ "fa-2ca59429": {
+  "target_field": "刷排有效横幅",
+  "evidence_by_field": {
+   "整槽纵向占地": [
+    "pf-50e4fe24"
+   ],
+   "刷排有效横幅": [
+    "pf-23eb4cbd"
+   ],
+   "整槽通门宽": [
+    "pf-e627343a"
+   ]
+  }
+ },
+ "fa-2ee2ace8": {
+  "target_field": "台面净置样横宽",
+  "evidence_by_field": {
+   "台面净置样横宽": [],
+   "观察台整机纵深": [
+    "pf-b8e87887"
+   ],
+   "罩内竖向净空": [
+    "pf-e4d7a200"
+   ]
+  }
+ },
+ "fa-2f78f685": {
+  "target_field": "辊面印痕幅",
+  "evidence_by_field": {
+   "机架通道占宽": [
+    "pf-c121faba"
+   ],
+   "辊面印痕幅": [],
+   "辊筒直径": [
+    "pf-122b7f5b"
+   ]
+  }
+ },
+ "fa-3542e4c8": {
+  "target_field": "每盘标样数",
+  "evidence_by_field": {
+   "箱内托盘层数": [
+    "pf-236067ca"
+   ],
+   "每盘标样数": [],
+   "样块棱长": [
+    "pf-8eaae450"
+   ]
+  }
+ },
+ "fa-39d68966": {
+  "target_field": "每匣线筒数",
+  "evidence_by_field": {
+   "每匣线筒数": [],
+   "每筒可用线长": [
+    "pf-e965b485"
+   ],
+   "线体直径": [
+    "pf-07f5270a"
+   ]
+  }
+ },
+ "fa-47554b35": {
+  "target_field": "每盘标样数",
+  "evidence_by_field": {
+   "箱内托盘层数": [
+    "pf-236067ca"
+   ],
+   "每盘标样数": [
+    "pf-500e51ac"
+   ],
+   "样块棱长": [
+    "pf-8eaae450"
+   ]
+  }
+ },
+ "fa-4aab3966": {
+  "target_field": "每函卷轴数",
+  "evidence_by_field": {
+   "每函卷轴数": [
+    "pf-b522c7a0"
+   ],
+   "每轴瓷钮数": [
+    "pf-c13f5695"
+   ],
+   "展箱函数": [
+    "pf-ff50d08f"
+   ]
+  }
+ },
+ "fa-4d6005c2": {
+  "target_field": "背扣凸出量",
+  "evidence_by_field": {
+   "成框正面通幅": [
+    "pf-d547e82a"
+   ],
+   "窗口透光横幅": [
+    "pf-adba44c8"
+   ],
+   "背扣凸出量": []
+  }
+ },
+ "fa-4e683bdb": {
+  "target_field": null,
+  "evidence_by_field": {
+   "整槽纵向占地": [
+    "pf-50e4fe24"
+   ],
+   "刷排有效横幅": [
+    "pf-23eb4cbd"
+   ],
+   "整槽通门宽": []
+  }
+ },
+ "fa-4f3424d3": {
+  "target_field": "纸封内舟数",
+  "evidence_by_field": {
+   "箱装纸封数": [
+    "pf-538b9943"
+   ],
+   "纸封内舟数": [
+    "pf-b15bf825"
+   ],
+   "单舟折后容积": [
+    "pf-dfe1ab5d"
+   ]
+  }
+ },
+ "fa-529aec57": {
+  "target_field": "辊筒直径",
+  "evidence_by_field": {
+   "机架通道占宽": [
+    "pf-c121faba"
+   ],
+   "辊面印痕幅": [
+    "pf-55f73bc4"
+   ],
+   "辊筒直径": []
+  }
+ },
+ "fa-53c86199": {
+  "target_field": "罩内竖向净空",
+  "evidence_by_field": {
+   "台面净置样横宽": [
+    "pf-f9ce5aac"
+   ],
+   "观察台整机纵深": [
+    "pf-b8e87887"
+   ],
+   "罩内竖向净空": []
+  }
+ },
+ "fa-58a0c282": {
+  "target_field": "机架通道占宽",
+  "evidence_by_field": {
+   "机架通道占宽": [],
+   "辊面印痕幅": [
+    "pf-55f73bc4"
+   ],
+   "辊筒直径": [
+    "pf-122b7f5b"
+   ]
+  }
+ },
+ "fa-5c1980ad": {
+  "target_field": "每轴瓷钮数",
+  "evidence_by_field": {
+   "每函卷轴数": [
+    "pf-b522c7a0"
+   ],
+   "每轴瓷钮数": [],
+   "展箱函数": [
+    "pf-ff50d08f"
+   ]
+  }
+ },
+ "fa-5d82f83f": {
+  "target_field": null,
+  "evidence_by_field": {
+   "悬臂最远前探": [
+    "pf-901e683b"
+   ],
+   "单根挂杆净跨": [
+    "pf-68a66359"
+   ],
+   "架体脚座宽": [
+    "pf-80cdccee"
+   ]
+  }
+ },
+ "fa-5f8989a1": {
+  "target_field": "晾格净承纸宽",
+  "evidence_by_field": {
+   "柜体外沿横跨": [
+    "pf-bd33c509"
+   ],
+   "晾格净承纸宽": [],
+   "抽格有效纵程": [
+    "pf-b2b01bf9"
+   ]
+  }
+ },
+ "fa-60b0bc5a": {
+  "target_field": "每轴瓷钮数",
+  "evidence_by_field": {
+   "每函卷轴数": [
+    "pf-b522c7a0"
+   ],
+   "每轴瓷钮数": [
+    "pf-c13f5695"
+   ],
+   "展箱函数": [
+    "pf-ff50d08f"
+   ]
+  }
+ },
+ "fa-6247592f": {
+  "target_field": "柜体外沿横跨",
+  "evidence_by_field": {
+   "柜体外沿横跨": [],
+   "晾格净承纸宽": [
+    "pf-b7d8dfe4"
+   ],
+   "抽格有效纵程": [
+    "pf-b2b01bf9"
+   ]
+  }
+ },
+ "fa-63c8bac2": {
+  "target_field": "箱内托盘层数",
+  "evidence_by_field": {
+   "箱内托盘层数": [
+    "pf-236067ca"
+   ],
+   "每盘标样数": [
+    "pf-500e51ac"
+   ],
+   "样块棱长": [
+    "pf-8eaae450"
+   ]
+  }
+ },
+ "fa-64c39afb": {
+  "target_field": "每匣线筒数",
+  "evidence_by_field": {
+   "每匣线筒数": [
+    "pf-58cb5389"
+   ],
+   "每筒可用线长": [
+    "pf-e965b485"
+   ],
+   "线体直径": [
+    "pf-07f5270a"
+   ]
+  }
+ },
+ "fa-669fc641": {
+  "target_field": "每函卷轴数",
+  "evidence_by_field": {
+   "每函卷轴数": [],
+   "每轴瓷钮数": [
+    "pf-c13f5695"
+   ],
+   "展箱函数": [
+    "pf-ff50d08f"
+   ]
+  }
+ },
+ "fa-6eb109f6": {
+  "target_field": null,
+  "evidence_by_field": {
+   "箱内托盘层数": [
+    "pf-236067ca"
+   ],
+   "每盘标样数": [
+    "pf-500e51ac"
+   ],
+   "样块棱长": []
+  }
+ },
+ "fa-6fbe8245": {
+  "target_field": "单叶字穴数",
+  "evidence_by_field": {
+   "单叶字穴数": [],
+   "每簿活叶数": [
+    "pf-621764a5"
+   ],
+   "单穴净深": [
+    "pf-049cab99"
+   ]
+  }
+ },
+ "fa-7237f1d5": {
+  "target_field": "台面净置样横宽",
+  "evidence_by_field": {
+   "台面净置样横宽": [
+    "pf-f9ce5aac"
+   ],
+   "观察台整机纵深": [
+    "pf-b8e87887"
+   ],
+   "罩内竖向净空": [
+    "pf-e4d7a200"
+   ]
+  }
+ },
+ "fa-748e8ca1": {
+  "target_field": "单根挂杆净跨",
+  "evidence_by_field": {
+   "悬臂最远前探": [
+    "pf-901e683b"
+   ],
+   "单根挂杆净跨": [],
+   "架体脚座宽": [
+    "pf-80cdccee"
+   ]
+  }
+ },
+ "fa-758fc943": {
+  "target_field": "每匣管数",
+  "evidence_by_field": {
+   "每管珠数": [
+    "pf-fdab5ba7"
+   ],
+   "每匣管数": [
+    "pf-bb6603a5"
+   ],
+   "成帘需管数": [
+    "pf-2200a6b9"
+   ]
+  }
+ },
+ "fa-77098c5e": {
+  "target_field": null,
+  "evidence_by_field": {
+   "柜体外沿横跨": [
+    "pf-bd33c509"
+   ],
+   "晾格净承纸宽": [],
+   "抽格有效纵程": [
+    "pf-b2b01bf9"
+   ]
+  }
+ },
+ "fa-82b3f0ee": {
+  "target_field": "每匣管数",
+  "evidence_by_field": {
+   "每管珠数": [
+    "pf-fdab5ba7"
+   ],
+   "每匣管数": [],
+   "成帘需管数": [
+    "pf-2200a6b9"
+   ]
+  }
+ },
+ "fa-85727d92": {
+  "target_field": "辊面印痕幅",
+  "evidence_by_field": {
+   "机架通道占宽": [
+    "pf-c121faba"
+   ],
+   "辊面印痕幅": [
+    "pf-55f73bc4"
+   ],
+   "辊筒直径": [
+    "pf-122b7f5b"
+   ]
+  }
+ },
+ "fa-8c8a9a64": {
+  "target_field": null,
+  "evidence_by_field": {
+   "单叶字穴数": [
+    "pf-d582412a"
+   ],
+   "每簿活叶数": [
+    "pf-621764a5"
+   ],
+   "单穴净深": [
+    "pf-049cab99"
+   ]
+  }
+ },
+ "fa-8ec1e51a": {
+  "target_field": "整槽纵向占地",
+  "evidence_by_field": {
+   "整槽纵向占地": [
+    "pf-50e4fe24"
+   ],
+   "刷排有效横幅": [
+    "pf-23eb4cbd"
+   ],
+   "整槽通门宽": [
+    "pf-e627343a"
+   ]
+  }
+ },
+ "fa-926ae9eb": {
+  "target_field": null,
+  "evidence_by_field": {
+   "箱内托盘层数": [
+    "pf-236067ca"
+   ],
+   "每盘标样数": [
+    "pf-500e51ac"
+   ],
+   "样块棱长": [
+    "pf-8eaae450"
+   ]
+  }
+ },
+ "fa-9b8c1e02": {
+  "target_field": "窗口透光横幅",
+  "evidence_by_field": {
+   "成框正面通幅": [
+    "pf-d547e82a"
+   ],
+   "窗口透光横幅": [],
+   "背扣凸出量": [
+    "pf-d7bb4867"
+   ]
+  }
+ },
+ "fa-9e275d77": {
+  "target_field": null,
+  "evidence_by_field": {
+   "单叶字穴数": [],
+   "每簿活叶数": [
+    "pf-621764a5"
+   ],
+   "单穴净深": [
+    "pf-049cab99"
+   ]
+  }
+ },
+ "fa-a0a0b8e0": {
+  "target_field": "每簿活叶数",
+  "evidence_by_field": {
+   "单叶字穴数": [
+    "pf-d582412a"
+   ],
+   "每簿活叶数": [],
+   "单穴净深": [
+    "pf-049cab99"
+   ]
+  }
+ },
+ "fa-a622c65f": {
+  "target_field": "机架通道占宽",
+  "evidence_by_field": {
+   "机架通道占宽": [
+    "pf-c121faba"
+   ],
+   "辊面印痕幅": [
+    "pf-55f73bc4"
+   ],
+   "辊筒直径": [
+    "pf-122b7f5b"
+   ]
+  }
+ },
+ "fa-a9596a84": {
+  "target_field": "刷排有效横幅",
+  "evidence_by_field": {
+   "整槽纵向占地": [
+    "pf-50e4fe24"
+   ],
+   "刷排有效横幅": [],
+   "整槽通门宽": [
+    "pf-e627343a"
+   ]
+  }
+ },
+ "fa-ab422d1a": {
+  "target_field": "每管珠数",
+  "evidence_by_field": {
+   "每管珠数": [
+    "pf-fdab5ba7"
+   ],
+   "每匣管数": [
+    "pf-bb6603a5"
+   ],
+   "成帘需管数": [
+    "pf-2200a6b9"
+   ]
+  }
+ },
+ "fa-af85a580": {
+  "target_field": null,
+  "evidence_by_field": {
+   "整槽纵向占地": [
+    "pf-50e4fe24"
+   ],
+   "刷排有效横幅": [
+    "pf-23eb4cbd"
+   ],
+   "整槽通门宽": [
+    "pf-e627343a"
+   ]
+  }
+ },
+ "fa-b3b8ce41": {
+  "target_field": "每函卷轴数",
+  "evidence_by_field": {
+   "每函卷轴数": [],
+   "每轴瓷钮数": [
+    "pf-c13f5695"
+   ],
+   "展箱函数": [
+    "pf-ff50d08f"
+   ]
+  }
+ },
+ "fa-b526fd46": {
+  "target_field": "单根挂杆净跨",
+  "evidence_by_field": {
+   "悬臂最远前探": [
+    "pf-901e683b"
+   ],
+   "单根挂杆净跨": [
+    "pf-68a66359"
+   ],
+   "架体脚座宽": [
+    "pf-80cdccee"
+   ]
+  }
+ },
+ "fa-c434879e": {
+  "target_field": "纸封内舟数",
+  "evidence_by_field": {
+   "箱装纸封数": [
+    "pf-538b9943"
+   ],
+   "纸封内舟数": [],
+   "单舟折后容积": [
+    "pf-dfe1ab5d"
+   ]
+  }
+ },
+ "fa-c7569715": {
+  "target_field": "每筒可用线长",
+  "evidence_by_field": {
+   "每匣线筒数": [
+    "pf-58cb5389"
+   ],
+   "每筒可用线长": [],
+   "线体直径": [
+    "pf-07f5270a"
+   ]
+  }
+ },
+ "fa-c872e923": {
+  "target_field": "纸封内舟数",
+  "evidence_by_field": {
+   "箱装纸封数": [
+    "pf-538b9943"
+   ],
+   "纸封内舟数": [],
+   "单舟折后容积": [
+    "pf-dfe1ab5d"
+   ]
+  }
+ },
+ "fa-c962493f": {
+  "target_field": "成框正面通幅",
+  "evidence_by_field": {
+   "成框正面通幅": [
+    "pf-d547e82a"
+   ],
+   "窗口透光横幅": [
+    "pf-adba44c8"
+   ],
+   "背扣凸出量": [
+    "pf-d7bb4867"
+   ]
+  }
+ },
+ "fa-cdf69b93": {
+  "target_field": null,
+  "evidence_by_field": {
+   "柜体外沿横跨": [
+    "pf-bd33c509"
+   ],
+   "晾格净承纸宽": [
+    "pf-b7d8dfe4"
+   ],
+   "抽格有效纵程": [
+    "pf-b2b01bf9"
+   ]
+  }
+ },
+ "fa-cebe0ecc": {
+  "target_field": "成帘需管数",
+  "evidence_by_field": {
+   "每管珠数": [
+    "pf-fdab5ba7"
+   ],
+   "每匣管数": [
+    "pf-bb6603a5"
+   ],
+   "成帘需管数": [
+    "pf-2200a6b9"
+   ]
+  }
+ },
+ "fa-d2522c46": {
+  "target_field": "晾格净承纸宽",
+  "evidence_by_field": {
+   "柜体外沿横跨": [
+    "pf-bd33c509"
+   ],
+   "晾格净承纸宽": [
+    "pf-b7d8dfe4"
+   ],
+   "抽格有效纵程": [
+    "pf-b2b01bf9"
+   ]
+  }
+ },
+ "fa-d29fadd4": {
+  "target_field": "观察台整机纵深",
+  "evidence_by_field": {
+   "台面净置样横宽": [
+    "pf-f9ce5aac"
+   ],
+   "观察台整机纵深": [
+    "pf-b8e87887"
+   ],
+   "罩内竖向净空": [
+    "pf-e4d7a200"
+   ]
+  }
+ },
+ "fa-d2cfb76d": {
+  "target_field": "每管珠数",
+  "evidence_by_field": {
+   "每管珠数": [],
+   "每匣管数": [
+    "pf-bb6603a5"
+   ],
+   "成帘需管数": [
+    "pf-2200a6b9"
+   ]
+  }
+ },
+ "fa-db5cde94": {
+  "target_field": "箱装纸封数",
+  "evidence_by_field": {
+   "箱装纸封数": [],
+   "纸封内舟数": [
+    "pf-b15bf825"
+   ],
+   "单舟折后容积": [
+    "pf-dfe1ab5d"
+   ]
+  }
+ },
+ "fa-ddb9607e": {
+  "target_field": "罩内竖向净空",
+  "evidence_by_field": {
+   "台面净置样横宽": [
+    "pf-f9ce5aac"
+   ],
+   "观察台整机纵深": [
+    "pf-b8e87887"
+   ],
+   "罩内竖向净空": [
+    "pf-e4d7a200"
+   ]
+  }
+ },
+ "fa-e149799f": {
+  "target_field": "背扣凸出量",
+  "evidence_by_field": {
+   "成框正面通幅": [
+    "pf-d547e82a"
+   ],
+   "窗口透光横幅": [
+    "pf-adba44c8"
+   ],
+   "背扣凸出量": [
+    "pf-d7bb4867"
+   ]
+  }
+ },
+ "fa-e3f15355": {
+  "target_field": "箱内托盘层数",
+  "evidence_by_field": {
+   "箱内托盘层数": [],
+   "每盘标样数": [
+    "pf-500e51ac"
+   ],
+   "样块棱长": [
+    "pf-8eaae450"
+   ]
+  }
+ },
+ "fa-e58c0f58": {
+  "target_field": "悬臂最远前探",
+  "evidence_by_field": {
+   "悬臂最远前探": [],
+   "单根挂杆净跨": [
+    "pf-68a66359"
+   ],
+   "架体脚座宽": [
+    "pf-80cdccee"
+   ]
+  }
+ },
+ "fa-e75f7147": {
+  "target_field": "观察台整机纵深",
+  "evidence_by_field": {
+   "台面净置样横宽": [
+    "pf-f9ce5aac"
+   ],
+   "观察台整机纵深": [],
+   "罩内竖向净空": [
+    "pf-e4d7a200"
+   ]
+  }
+ },
+ "fa-e9664d1c": {
+  "target_field": "柜体外沿横跨",
+  "evidence_by_field": {
+   "柜体外沿横跨": [
+    "pf-bd33c509"
+   ],
+   "晾格净承纸宽": [
+    "pf-b7d8dfe4"
+   ],
+   "抽格有效纵程": [
+    "pf-b2b01bf9"
+   ]
+  }
+ },
+ "fa-eaf9cf52": {
+  "target_field": "单叶字穴数",
+  "evidence_by_field": {
+   "单叶字穴数": [
+    "pf-d582412a"
+   ],
+   "每簿活叶数": [
+    "pf-621764a5"
+   ],
+   "单穴净深": [
+    "pf-049cab99"
+   ]
+  }
+ },
+ "fa-efb077ed": {
+  "target_field": null,
+  "evidence_by_field": {
+   "每匣线筒数": [
+    "pf-58cb5389"
+   ],
+   "每筒可用线长": [
+    "pf-e965b485"
+   ],
+   "线体直径": [
+    "pf-07f5270a"
+   ]
+  }
+ },
+ "fa-f0f12cdf": {
+  "target_field": "窗口透光横幅",
+  "evidence_by_field": {
+   "成框正面通幅": [
+    "pf-d547e82a"
+   ],
+   "窗口透光横幅": [
+    "pf-adba44c8"
+   ],
+   "背扣凸出量": [
+    "pf-d7bb4867"
+   ]
+  }
+ },
+ "fa-f0f72ec4": {
+  "target_field": "辊筒直径",
+  "evidence_by_field": {
+   "机架通道占宽": [
+    "pf-c121faba"
+   ],
+   "辊面印痕幅": [
+    "pf-55f73bc4"
+   ],
+   "辊筒直径": [
+    "pf-122b7f5b"
+   ]
+  }
+ },
+ "fa-f4de5f6d": {
+  "target_field": "整槽纵向占地",
+  "evidence_by_field": {
+   "整槽纵向占地": [],
+   "刷排有效横幅": [
+    "pf-23eb4cbd"
+   ],
+   "整槽通门宽": [
+    "pf-e627343a"
+   ]
+  }
+ },
+ "fa-f59c2de2": {
+  "target_field": "成框正面通幅",
+  "evidence_by_field": {
+   "成框正面通幅": [],
+   "窗口透光横幅": [
+    "pf-adba44c8"
+   ],
+   "背扣凸出量": [
+    "pf-d7bb4867"
+   ]
+  }
+ },
+ "fa-f7d883e5": {
+  "target_field": "悬臂最远前探",
+  "evidence_by_field": {
+   "悬臂最远前探": [
+    "pf-901e683b"
+   ],
+   "单根挂杆净跨": [
+    "pf-68a66359"
+   ],
+   "架体脚座宽": [
+    "pf-80cdccee"
+   ]
+  }
+ }
+}

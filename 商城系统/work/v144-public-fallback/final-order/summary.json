@@ -1,0 +1,98 @@
+[
+  {
+    "route": "/api/chat",
+    "case": "no_model",
+    "status": 200,
+    "required_scoped_order": true
+  },
+  {
+    "route": "/api/chat",
+    "case": "read_record",
+    "status": 200,
+    "required_scoped_order": true
+  },
+  {
+    "route": "/api/chat",
+    "case": "different_brand",
+    "status": 200,
+    "required_scoped_order": true
+  },
+  {
+    "route": "/api/chat",
+    "case": "own_measurement",
+    "status": 200,
+    "required_scoped_order": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "foreign_order",
+    "status": 200,
+    "required_scoped_order": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "policy",
+    "status": 200,
+    "required_scoped_order": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "hypothesis",
+    "status": 200,
+    "required_scoped_order": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "change",
+    "status": 200,
+    "required_scoped_order": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "no_model",
+    "status": 200,
+    "required_scoped_order": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "read_record",
+    "status": 200,
+    "required_scoped_order": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "different_brand",
+    "status": 200,
+    "required_scoped_order": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "own_measurement",
+    "status": 200,
+    "required_scoped_order": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "foreign_order",
+    "status": 200,
+    "required_scoped_order": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "policy",
+    "status": 200,
+    "required_scoped_order": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "hypothesis",
+    "status": 200,
+    "required_scoped_order": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "change",
+    "status": 200,
+    "required_scoped_order": false
+  }
+]

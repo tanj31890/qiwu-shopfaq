@@ -1,0 +1,11 @@
+{
+  "train_groups": 53340,
+  "natural_groups": 174,
+  "natural_candidate_pairs": 1740,
+  "calibration_options": 216,
+  "calibration_null_targets": 36,
+  "blind_cases": 256,
+  "blind_click_options": 536,
+  "blind_labels_read": false,
+  "actual_model_run": false
+}

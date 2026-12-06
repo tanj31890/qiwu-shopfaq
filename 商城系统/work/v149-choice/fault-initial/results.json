@@ -1,0 +1,226 @@
+[
+  {
+    "case": "colour_retracted",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "该型号的公开资料没有覆盖这项规格。"
+      ],
+      "menus": [
+        "另开厂商资料，选择商品"
+      ]
+    },
+    "follow": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。"
+      ],
+      "menus": []
+    },
+    "ok": false
+  },
+  {
+    "case": "configuration_pending",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "source_version"
+      ],
+      "messages": [
+        "公开资料对这一规格的记录不一致，请核对对应地区或版本。"
+      ],
+      "menus": [
+        "另查 Canon EOS R50 的厂商资料"
+      ]
+    },
+    "follow": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。"
+      ],
+      "menus": []
+    },
+    "ok": false
+  },
+  {
+    "case": "both_absent",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "exterior_color",
+        "configuration"
+      ],
+      "messages": [
+        "请确认机身颜色和称重时是否包括电池和存储卡。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "查看更多同来源字段（共4项）",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "资料不足以确认所问属性。"
+      ],
+      "menus": [
+        "另开厂商资料，选择商品"
+      ]
+    },
+    "ok": true
+  },
+  {
+    "case": "physical",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "仅凭型号无法确认这件实物的实际测量值。请提供对应实物的现场测量记录；如需核对重量，请称重后记录单位。"
+      ],
+      "menus": []
+    },
+    "follow": {},
+    "ok": true
+  },
+  {
+    "case": "parcel",
+    "route": "/api/chat",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "order_id"
+      ],
+      "messages": [
+        "请在店铺用已授权的顾客会话选择本人订单，核对此项记录。"
+      ],
+      "menus": []
+    },
+    "follow": {},
+    "ok": true
+  },
+  {
+    "case": "colour_retracted",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "该型号的公开资料没有覆盖这项规格。"
+      ],
+      "menus": [
+        "另开厂商资料，选择商品"
+      ]
+    },
+    "follow": {
+      "refs": [],
+      "missing": [
+        "product_id"
+      ],
+      "messages": [
+        "请先确认具体商品。"
+      ],
+      "menus": []
+    },
+    "ok": false
+  },
+  {
+    "case": "configuration_pending",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "source_version"
+      ],
+      "messages": [
+        "公开资料对这一规格的记录不一致，请核对对应地区或版本。"
+      ],
+      "menus": [
+        "另查 Canon EOS R50 的厂商资料"
+      ]
+    },
+    "follow": {
+      "refs": [],
+      "missing": [
+        "product_id"
+      ],
+      "messages": [
+        "请先确认具体商品。"
+      ],
+      "menus": []
+    },
+    "ok": false
+  },
+  {
+    "case": "both_absent",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "exterior_color",
+        "configuration"
+      ],
+      "messages": [
+        "请确认机身颜色和称重时是否包括电池和存储卡。可以直接回复，也可以选择下面对应的原厂条目。"
+      ],
+      "menus": [
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+        "此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+        "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+        "查看更多同来源字段（共4项）",
+        "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+      ]
+    },
+    "follow": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "资料不足以确认所问属性。"
+      ],
+      "menus": [
+        "另开厂商资料，选择商品"
+      ]
+    },
+    "ok": true
+  },
+  {
+    "case": "physical",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [],
+      "messages": [
+        "仅凭型号无法确认这件实物的实际测量值。请提供对应实物的现场测量记录；如需核对重量，请称重后记录单位。"
+      ],
+      "menus": []
+    },
+    "follow": {},
+    "ok": true
+  },
+  {
+    "case": "parcel",
+    "route": "/api/commerce/knowledge",
+    "initial": {
+      "refs": [],
+      "missing": [
+        "order_id"
+      ],
+      "messages": [
+        "请在店铺用已授权的顾客会话选择本人订单，核对此项记录。"
+      ],
+      "menus": []
+    },
+    "follow": {},
+    "ok": true
+  }
+]

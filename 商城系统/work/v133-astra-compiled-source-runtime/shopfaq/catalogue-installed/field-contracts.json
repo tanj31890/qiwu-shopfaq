@@ -1,0 +1,1140 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "9b4c1c773b561dc7bfee811cffea5214b1396018f889e2facbead321e02e6d15",
+  "contracts": [
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-carton_dimensions",
+      "product_id": "brother-hl-l2405w",
+      "field": "carton_dimensions",
+      "subject": "shipping carton",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value physical table",
+      "source_table": {
+        "section": "Dimensions",
+        "key": "Carton Dimensions",
+        "cell": "12\" x 18\" x 21\"",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-carton_weight",
+      "product_id": "brother-hl-l2405w",
+      "field": "carton_weight",
+      "subject": "shipping carton",
+      "relation": "mass",
+      "conditions": {},
+      "unit": "",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value physical table",
+      "source_table": {
+        "section": "Dimensions",
+        "key": "Carton Weight",
+        "cell": "17.5",
+        "projection": "whole",
+        "selector": "",
+        "quote_only": true
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-duplex_printing",
+      "product_id": "brother-hl-l2405w",
+      "field": "duplex_printing",
+      "subject": "printer",
+      "relation": "duplex",
+      "conditions": {},
+      "unit": "boolean",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_table": {
+        "section": "Print",
+        "key": "Automatic Duplex Printing",
+        "cell": "No",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-first_page_out",
+      "product_id": "brother-hl-l2405w",
+      "field": "first_page_out",
+      "subject": "printer",
+      "relation": "duration",
+      "conditions": {},
+      "unit": "seconds",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_table": {
+        "section": "Print",
+        "key": "First Page Out Time‡ (max. sec.)",
+        "cell": "8.5",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "First Page Out Time‡ (max. sec.)",
+            "cell": "From Ready Mode and standard tray."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-max_monthly_duty",
+      "product_id": "brother-hl-l2405w",
+      "field": "max_monthly_duty",
+      "subject": "printer",
+      "relation": "duty_cycle",
+      "conditions": {},
+      "unit": "pages/month",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value duty table",
+      "source_table": {
+        "section": "General",
+        "key": "Maximum Monthly Duty Cycle‡",
+        "cell": "Up to 35,000 pages",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Maximum Monthly Duty Cycle‡",
+            "cell": "Maximum number of printed pages per month and can be used to compare designed durability between like Brother products. For maximum printer life, it is best to choose a printer with a duty cycle that far exceeds your print requirements."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-output_capacity",
+      "product_id": "brother-hl-l2405w",
+      "field": "output_capacity",
+      "subject": "output tray",
+      "relation": "capacity",
+      "conditions": {},
+      "unit": "sheets",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value paper table",
+      "source_table": {
+        "section": "Paper Handling",
+        "key": "Output Paper Capacity (Sheets)‡",
+        "cell": "100",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Output Paper Capacity (sheets) / Standard Input Paper Capacity (sheets)‡",
+            "cell": "Maximum capacity based on using 20 lb. paper."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-paper_input_capacity",
+      "product_id": "brother-hl-l2405w",
+      "field": "paper_input_capacity",
+      "subject": "paper tray",
+      "relation": "capacity",
+      "conditions": {},
+      "unit": "sheets",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value paper table",
+      "source_table": {
+        "section": "Paper Handling",
+        "key": "Standard Paper Input Capacity (sheets)‡",
+        "cell": "250",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Output Paper Capacity (sheets) / Standard Input Paper Capacity (sheets)‡",
+            "cell": "Maximum capacity based on using 20 lb. paper."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-power_source",
+      "product_id": "brother-hl-l2405w",
+      "field": "power_source",
+      "subject": "printer",
+      "relation": "electrical_input",
+      "conditions": {},
+      "unit": "V AC; Hz",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value power table",
+      "source_table": {
+        "section": "Power",
+        "key": "Power Source",
+        "cell": "110-120 V AC 50 / 60 Hz",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-print_resolution",
+      "product_id": "brother-hl-l2405w",
+      "field": "print_resolution",
+      "subject": "print engine",
+      "relation": "resolution",
+      "conditions": {},
+      "unit": "dpi",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_table": {
+        "section": "Print",
+        "key": "Print Resolution",
+        "cell": "1200 x 1200 dpi",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-print_speed",
+      "product_id": "brother-hl-l2405w",
+      "field": "print_speed",
+      "subject": "printer",
+      "relation": "print_speed",
+      "conditions": {},
+      "unit": "ppm",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_table": {
+        "section": "Print",
+        "key": "Black Print Speed‡ (max. ppm)",
+        "cell": "30",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Black Print Speed ‡ (max. ppm)",
+            "cell": "Based on single‐sided printing."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-recommended_monthly_volume",
+      "product_id": "brother-hl-l2405w",
+      "field": "recommended_monthly_volume",
+      "subject": "printer",
+      "relation": "volume",
+      "conditions": {},
+      "unit": "pages/month",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value duty table",
+      "source_table": {
+        "section": "General",
+        "key": "Recommended Monthly Print Volume‡",
+        "cell": "Up to 2,500 pages",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Recommended Monthly Print Volume‡",
+            "cell": "The recommended range of monthly printed pages to achieve the best possible performance and printer life. Printers are intended to handle occasional usage beyond this range with little or no effect. Consistently printing above the recommended print volume, however, may adversely affect the print quality or life of the machine. It is always best to choose a printer with an appropriate recommended print volume to allow for any anticipated increase in printing needs."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-standard_interface",
+      "product_id": "brother-hl-l2405w",
+      "field": "standard_interface",
+      "subject": "printer",
+      "relation": "interfaces",
+      "conditions": {},
+      "unit": "",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value connectivity table",
+      "source_table": {
+        "section": "Connectivity",
+        "key": "Standard Interface",
+        "cell": "Wi Fi Direct , Dual Band Wireless: 802.11 b/g/n (2.4GHz), 802.11 a/n (5GHz) , Hi-Speed USB 2.0",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-standard_memory",
+      "product_id": "brother-hl-l2405w",
+      "field": "standard_memory",
+      "subject": "printer",
+      "relation": "memory",
+      "conditions": {},
+      "unit": "",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value memory table",
+      "source_table": {
+        "section": "General",
+        "key": "Standard Memory",
+        "cell": "64",
+        "projection": "whole",
+        "selector": "",
+        "quote_only": true
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-unit_dimensions",
+      "product_id": "brother-hl-l2405w",
+      "field": "unit_dimensions",
+      "subject": "printer",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value physical table",
+      "source_table": {
+        "section": "Dimensions",
+        "key": "Unit Dimensions",
+        "cell": "14.0\" x 14.2\" x 7.2\"",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-unit_weight",
+      "product_id": "brother-hl-l2405w",
+      "field": "unit_weight",
+      "subject": "printer",
+      "relation": "mass",
+      "conditions": {},
+      "unit": "",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value physical table",
+      "source_table": {
+        "section": "Dimensions",
+        "key": "Unit Weight",
+        "cell": "15.1",
+        "projection": "whole",
+        "selector": "",
+        "quote_only": true
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2405w-wifi_certified",
+      "product_id": "brother-hl-l2405w",
+      "field": "wifi_certified",
+      "subject": "printer",
+      "relation": "certification",
+      "conditions": {},
+      "unit": "boolean",
+      "source_record": "brother-hl-l2405w",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "source_section": "Specifications / Feature-Value connectivity table",
+      "source_table": {
+        "section": "Connectivity",
+        "key": "WiFi Certified",
+        "cell": "Yes",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-carton_dimensions",
+      "product_id": "brother-hl-l2460dw",
+      "field": "carton_dimensions",
+      "subject": "shipping carton",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value physical table",
+      "source_table": {
+        "section": "Dimensions",
+        "key": "Carton Dimensions",
+        "cell": "11\" x 17\" x 21\"",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-carton_weight",
+      "product_id": "brother-hl-l2460dw",
+      "field": "carton_weight",
+      "subject": "shipping carton",
+      "relation": "mass",
+      "conditions": {},
+      "unit": "",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value physical table",
+      "source_table": {
+        "section": "Dimensions",
+        "key": "Carton Weight",
+        "cell": "18",
+        "projection": "whole",
+        "selector": "",
+        "quote_only": true
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-duplex_paper_size",
+      "product_id": "brother-hl-l2460dw",
+      "field": "duplex_paper_size",
+      "subject": "paper path",
+      "relation": "supported_media",
+      "conditions": {},
+      "unit": "",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value paper table",
+      "source_table": {
+        "section": "Paper Handling",
+        "key": "Paper Handling Size for Duplex Printing",
+        "cell": "Letter, Legal",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-duplex_printing",
+      "product_id": "brother-hl-l2460dw",
+      "field": "duplex_printing",
+      "subject": "printer",
+      "relation": "duplex",
+      "conditions": {},
+      "unit": "boolean",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_table": {
+        "section": "Print",
+        "key": "Automatic Duplex Printing",
+        "cell": "Yes (default)",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-first_page_out",
+      "product_id": "brother-hl-l2460dw",
+      "field": "first_page_out",
+      "subject": "printer",
+      "relation": "duration",
+      "conditions": {},
+      "unit": "seconds",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_table": {
+        "section": "Print",
+        "key": "First Page Out Time‡ (max. sec.)",
+        "cell": "8.5",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "First Page Out Time‡ (max. sec.)",
+            "cell": "From Ready Mode and standard tray."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-max_monthly_duty",
+      "product_id": "brother-hl-l2460dw",
+      "field": "max_monthly_duty",
+      "subject": "printer",
+      "relation": "duty_cycle",
+      "conditions": {},
+      "unit": "pages/month",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value duty table",
+      "source_table": {
+        "section": "General",
+        "key": "Maximum Monthly Duty Cycle‡",
+        "cell": "Up to 35,000 pages",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Maximum Monthly Duty Cycle‡",
+            "cell": "Maximum number of printed pages per month and can be used to compare designed durability between like Brother products. For maximum printer life, it is best to choose a printer with a duty cycle that far exceeds your print requirements."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-output_capacity",
+      "product_id": "brother-hl-l2460dw",
+      "field": "output_capacity",
+      "subject": "output tray",
+      "relation": "capacity",
+      "conditions": {},
+      "unit": "sheets",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value paper table",
+      "source_table": {
+        "section": "Paper Handling",
+        "key": "Output Paper Capacity (Sheets)‡",
+        "cell": "100",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Output Paper Capacity (sheets) / Standard Input Paper Capacity (sheets)‡",
+            "cell": "Maximum capacity based on using 20 lb. paper."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-paper_input_capacity",
+      "product_id": "brother-hl-l2460dw",
+      "field": "paper_input_capacity",
+      "subject": "paper tray",
+      "relation": "capacity",
+      "conditions": {},
+      "unit": "sheets",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value paper table",
+      "source_table": {
+        "section": "Paper Handling",
+        "key": "Standard Paper Input Capacity (sheets)‡",
+        "cell": "250",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Output Paper Capacity (sheets) / Standard Input Paper Capacity (sheets)‡",
+            "cell": "Maximum capacity based on using 20 lb. paper."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-power_source",
+      "product_id": "brother-hl-l2460dw",
+      "field": "power_source",
+      "subject": "printer",
+      "relation": "electrical_input",
+      "conditions": {},
+      "unit": "V AC; Hz",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value power table",
+      "source_table": {
+        "section": "Power",
+        "key": "Power Source",
+        "cell": "110-120 V AC 50 / 60 Hz",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-print_resolution",
+      "product_id": "brother-hl-l2460dw",
+      "field": "print_resolution",
+      "subject": "print engine",
+      "relation": "resolution",
+      "conditions": {},
+      "unit": "dpi",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_table": {
+        "section": "Print",
+        "key": "Print Resolution",
+        "cell": "1200 x 1200 dpi",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-print_speed",
+      "product_id": "brother-hl-l2460dw",
+      "field": "print_speed",
+      "subject": "printer",
+      "relation": "print_speed",
+      "conditions": {},
+      "unit": "ppm",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_table": {
+        "section": "Print",
+        "key": "Black Print Speed‡ (max. ppm)",
+        "cell": "36",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Black Print Speed ‡ (max. ppm)",
+            "cell": "Based on single‐sided printing. Change from default setting required."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-recommended_monthly_volume",
+      "product_id": "brother-hl-l2460dw",
+      "field": "recommended_monthly_volume",
+      "subject": "printer",
+      "relation": "volume",
+      "conditions": {},
+      "unit": "pages/month",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value duty table",
+      "source_table": {
+        "section": "General",
+        "key": "Recommended Monthly Print Volume‡",
+        "cell": "Up to 2,500 pages",
+        "projection": "whole",
+        "selector": "",
+        "footnotes": [
+          {
+            "section": "Disclaimers Disclaimers",
+            "key": "Recommended Monthly Print Volume‡",
+            "cell": "The recommended range of monthly printed pages to achieve the best possible performance and printer life. Printers are intended to handle occasional usage beyond this range with little or no effect. Consistently printing above the recommended print volume, however, may adversely affect the print quality or life of the machine. It is always best to choose a printer with an appropriate recommended print volume to allow for any anticipated increase in printing needs."
+          }
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-standard_interface",
+      "product_id": "brother-hl-l2460dw",
+      "field": "standard_interface",
+      "subject": "printer",
+      "relation": "interfaces",
+      "conditions": {},
+      "unit": "",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value connectivity table",
+      "source_table": {
+        "section": "Connectivity",
+        "key": "Standard Interface",
+        "cell": "Ethernet , Dual Band Wireless: 802.11 b/g/n (2.4GHz), 802.11 a/n (5GHz) , Hi-Speed USB 2.0",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-standard_memory",
+      "product_id": "brother-hl-l2460dw",
+      "field": "standard_memory",
+      "subject": "printer",
+      "relation": "memory",
+      "conditions": {},
+      "unit": "",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value memory table",
+      "source_table": {
+        "section": "General",
+        "key": "Standard Memory",
+        "cell": "128",
+        "projection": "whole",
+        "selector": "",
+        "quote_only": true
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-unit_dimensions",
+      "product_id": "brother-hl-l2460dw",
+      "field": "unit_dimensions",
+      "subject": "printer",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value physical table",
+      "source_table": {
+        "section": "Dimensions",
+        "key": "Unit Dimensions",
+        "cell": "14.0\" x 14.2\" x 7.2\"",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/brother-hl-l2460dw-unit_weight",
+      "product_id": "brother-hl-l2460dw",
+      "field": "unit_weight",
+      "subject": "printer",
+      "relation": "mass",
+      "conditions": {},
+      "unit": "",
+      "source_record": "brother-hl-l2460dw",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "source_section": "Specifications / Feature-Value physical table",
+      "source_table": {
+        "section": "Dimensions",
+        "key": "Unit Weight",
+        "cell": "15.6",
+        "projection": "whole",
+        "selector": "",
+        "quote_only": true
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-antenna_count",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "antenna_count",
+      "subject": "router",
+      "relation": "count",
+      "conditions": {},
+      "unit": "antennas",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "WiFi Range",
+        "cell": "3 Bedroom Houses 4× Fixed High-Performance Antennas Multiple antennas form a signal-boosting array to cover more directions and large areas Beamforming Concentrates wireless signal strength towards clients to expand WiFi range High-Power FEM Improves transmission power to strengthen signal coverage",
+        "projection": "line",
+        "selector": "Fixed High-Performance Antennas"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-dimensions",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "dimensions",
+      "subject": "router",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in; mm (as printed)",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / PHYSICAL",
+      "source_table": {
+        "section": "PHYSICAL",
+        "key": "Dimensions (W×D×H)",
+        "cell": "10.3 × 5.3 × 1.6 in (261.1 × 134.5 × 41 mm)",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-lan_port_count",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "lan_port_count",
+      "subject": "router",
+      "relation": "count",
+      "conditions": {},
+      "unit": "ports",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / HARDWARE",
+      "source_table": {
+        "section": "HARDWARE",
+        "key": "Ethernet Ports",
+        "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+        "projection": "line",
+        "selector": "LAN"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-package_contents",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "package_contents",
+      "subject": "retail package",
+      "relation": "included_items",
+      "conditions": {},
+      "unit": "",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / PHYSICAL",
+      "source_table": {
+        "section": "PHYSICAL",
+        "key": "Package Content",
+        "cell": "Wi-Fi Router Archer AX21 Power Adapter RJ45 Ethernet Cable Quick Installation Guide",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-power_input",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "power_input",
+      "subject": "router",
+      "relation": "electrical_input",
+      "conditions": {},
+      "unit": "V; A",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / HARDWARE",
+      "source_table": {
+        "section": "HARDWARE",
+        "key": "Power",
+        "cell": "12 V ⎓ 1.5 A",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-wan_port_count",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "wan_port_count",
+      "subject": "router",
+      "relation": "count",
+      "conditions": {},
+      "unit": "ports",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / HARDWARE",
+      "source_table": {
+        "section": "HARDWARE",
+        "key": "Ethernet Ports",
+        "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+        "projection": "line",
+        "selector": "WAN"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-wifi_24ghz_speed",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "wifi_24ghz_speed",
+      "subject": "wireless radio",
+      "relation": "frequency",
+      "conditions": {},
+      "unit": "Mbps",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "WiFi Speeds",
+        "cell": "AX1800 5 GHz: 1201 Mbps (802.11ax) 2.4 GHz: 574 Mbps (802.11ax)",
+        "projection": "line",
+        "selector": "2.4 GHz:",
+        "notices": [
+          "Maximum wireless transmission rates are the physical rates derived from IEEE Standard 802.11 specifications. Range and coverage specifications are based upon test results under normal usage conditions. Actual wireless transmission rate and wireless coverage are not guaranteed and will vary as a result of 1) environmental factors, including building materials, physical objects and obstacles, 2) network conditions, including local interference, volume and density of traffic, product location, network complexity, and network overhead and 3) client limitations, including rated performance, location, connection quality, and client condition.",
+          "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions."
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "wifi_5ghz_speed",
+      "subject": "wireless radio",
+      "relation": "frequency",
+      "conditions": {},
+      "unit": "Mbps",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "WiFi Speeds",
+        "cell": "AX1800 5 GHz: 1201 Mbps (802.11ax) 2.4 GHz: 574 Mbps (802.11ax)",
+        "projection": "line",
+        "selector": "5 GHz:",
+        "notices": [
+          "Maximum wireless transmission rates are the physical rates derived from IEEE Standard 802.11 specifications. Range and coverage specifications are based upon test results under normal usage conditions. Actual wireless transmission rate and wireless coverage are not guaranteed and will vary as a result of 1) environmental factors, including building materials, physical objects and obstacles, 2) network conditions, including local interference, volume and density of traffic, product location, network complexity, and network overhead and 3) client limitations, including rated performance, location, connection quality, and client condition.",
+          "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions."
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_24ghz",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "wireless_standard_24ghz",
+      "subject": "wireless radio",
+      "relation": "protocol",
+      "conditions": {},
+      "unit": "",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "Standards and Protocols",
+        "cell": "Wi-Fi 6 IEEE 802.11ax/ac/n/a 5 GHz IEEE 802.11ax/n/b/g 2.4 GHz",
+        "projection": "line",
+        "selector": "2.4 GHz"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_5ghz",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "wireless_standard_5ghz",
+      "subject": "wireless radio",
+      "relation": "protocol",
+      "conditions": {},
+      "unit": "",
+      "source_record": "tp-link-archer-ax21",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "Standards and Protocols",
+        "cell": "Wi-Fi 6 IEEE 802.11ax/ac/n/a 5 GHz IEEE 802.11ax/n/b/g 2.4 GHz",
+        "projection": "line",
+        "selector": "5 GHz"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-antenna_count",
+      "product_id": "tp-link-archer-ax55",
+      "field": "antenna_count",
+      "subject": "router",
+      "relation": "count",
+      "conditions": {},
+      "unit": "antennas",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "WiFi Range",
+        "cell": "3 Bedroom Houses 4× Fixed High-Performance Antennas Multiple antennas form a signal-boosting array to cover more directions and large areas Beamforming Concentrates wireless signal strength towards clients to expand WiFi range High-Power FEM Improves transmission power to strengthen signal coverage",
+        "projection": "line",
+        "selector": "Fixed High-Performance Antennas"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-dimensions",
+      "product_id": "tp-link-archer-ax55",
+      "field": "dimensions",
+      "subject": "router",
+      "relation": "dimensions",
+      "conditions": {},
+      "unit": "in; mm (as printed)",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / PHYSICAL",
+      "source_table": {
+        "section": "PHYSICAL",
+        "key": "Dimensions (W×D×H)",
+        "cell": "10.2 × 5.3 × 1.5 in (261.1 × 134.5 × 41.0 mm)",
+        "projection": "whole",
+        "selector": "",
+        "quote_only": true
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+      "product_id": "tp-link-archer-ax55",
+      "field": "lan_port_count",
+      "subject": "router",
+      "relation": "count",
+      "conditions": {},
+      "unit": "ports",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / HARDWARE",
+      "source_table": {
+        "section": "HARDWARE",
+        "key": "Ethernet Ports",
+        "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+        "projection": "line",
+        "selector": "LAN"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-package_contents",
+      "product_id": "tp-link-archer-ax55",
+      "field": "package_contents",
+      "subject": "retail package",
+      "relation": "included_items",
+      "conditions": {},
+      "unit": "",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / PHYSICAL",
+      "source_table": {
+        "section": "PHYSICAL",
+        "key": "Package Content",
+        "cell": "Wi-Fi Router Archer AX55 Power Adapter RJ45 Ethernet Cable Quick Installation Guide",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-power_input",
+      "product_id": "tp-link-archer-ax55",
+      "field": "power_input",
+      "subject": "router",
+      "relation": "electrical_input",
+      "conditions": {},
+      "unit": "V; A",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / HARDWARE",
+      "source_table": {
+        "section": "HARDWARE",
+        "key": "Power",
+        "cell": "12 V ⎓ 2 A",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-processor",
+      "product_id": "tp-link-archer-ax55",
+      "field": "processor",
+      "subject": "router",
+      "relation": "processor",
+      "conditions": {},
+      "unit": "",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / HARDWARE",
+      "source_table": {
+        "section": "HARDWARE",
+        "key": "Processor",
+        "cell": "Dual-Core CPU",
+        "projection": "whole",
+        "selector": ""
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-usb_port",
+      "product_id": "tp-link-archer-ax55",
+      "field": "usb_port",
+      "subject": "router",
+      "relation": "connector",
+      "conditions": {},
+      "unit": "",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / HARDWARE",
+      "source_table": {
+        "section": "HARDWARE",
+        "key": "USB Support",
+        "cell": "1× USB 3.0 Port Supported Partition Formats: NTFS, exFAT, HFS+, FAT32 Supported Functions: Apple Time Machine FTP Server Media Server Samba Server",
+        "projection": "line",
+        "selector": "USB 3.0 Port"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+      "product_id": "tp-link-archer-ax55",
+      "field": "wan_port_count",
+      "subject": "router",
+      "relation": "count",
+      "conditions": {},
+      "unit": "ports",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / HARDWARE",
+      "source_table": {
+        "section": "HARDWARE",
+        "key": "Ethernet Ports",
+        "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+        "projection": "line",
+        "selector": "WAN"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+      "product_id": "tp-link-archer-ax55",
+      "field": "wifi_24ghz_speed",
+      "subject": "wireless radio",
+      "relation": "frequency",
+      "conditions": {},
+      "unit": "Mbps",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "WiFi Speeds",
+        "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+        "projection": "line",
+        "selector": "2.4 GHz:",
+        "notices": [
+          "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+          "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions."
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+      "product_id": "tp-link-archer-ax55",
+      "field": "wifi_5ghz_speed",
+      "subject": "wireless radio",
+      "relation": "frequency",
+      "conditions": {},
+      "unit": "Mbps",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "WiFi Speeds",
+        "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+        "projection": "line",
+        "selector": "5 GHz:",
+        "notices": [
+          "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+          "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+          "Use of 802.11ax (Wi-Fi 6) and its features including OFDMA, HE160, and TWT requires clients to also support corresponding features. The 160 MHz bandwidth may be unavailable in the 5 GHz band in some regions/countries due to regulatory restrictions. Actual power reduction by Target Wake Time may vary as a result of network conditions, client limitations, and environmental factors."
+        ]
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-wireless_standard_24ghz",
+      "product_id": "tp-link-archer-ax55",
+      "field": "wireless_standard_24ghz",
+      "subject": "wireless radio",
+      "relation": "protocol",
+      "conditions": {},
+      "unit": "",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "Standards and Protocols",
+        "cell": "Wi-Fi 6 IEEE 802.11ax/ac/n/a 5 GHz IEEE 802.11ax/n/b/g 2.4 GHz",
+        "projection": "line",
+        "selector": "2.4 GHz"
+      }
+    },
+    {
+      "fact_id": "PUBLIC/tp-link-archer-ax55-wireless_standard_5ghz",
+      "product_id": "tp-link-archer-ax55",
+      "field": "wireless_standard_5ghz",
+      "subject": "wireless radio",
+      "relation": "protocol",
+      "conditions": {},
+      "unit": "",
+      "source_record": "tp-link-archer-ax55",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "source_section": "Specifications / WIRELESS",
+      "source_table": {
+        "section": "WIRELESS",
+        "key": "Standards and Protocols",
+        "cell": "Wi-Fi 6 IEEE 802.11ax/ac/n/a 5 GHz IEEE 802.11ax/n/b/g 2.4 GHz",
+        "projection": "line",
+        "selector": "5 GHz"
+      }
+    }
+  ]
+}

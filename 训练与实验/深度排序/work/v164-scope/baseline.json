@@ -1,0 +1,1330 @@
+{
+  "total": 62,
+  "passed": 38,
+  "wrong_quotes": 13,
+  "visible_wrong_quotes": 13,
+  "checks": [
+    {
+      "name": "两种合法范围一起展示 / sku",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "请求的长范围无原件 / sku",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "可见按钮点按前撤回 / sku",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "点按前留下邻范围和本范围邻字段 / sku",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "请求短范围且长范围也在 / sku",
+      "turns": [
+        "型号 HP48，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "d8e721b4f15a88b4c9ce027",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP48",
+          "revision": "R29",
+          "condition": "压平定位",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP48｜修订 R29｜适用工况：压平定位。压花夹板净开口：51.9 mm。",
+      "expected": "模拟资料｜工厂定位簿｜型号 HP48｜修订 R29｜适用工况：压平定位。压花夹板净开口：51.9 mm。",
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "两种合法范围一起展示 / revision",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "请求的长范围无原件 / revision",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "可见按钮点按前撤回 / revision",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "点按前留下邻范围和本范围邻字段 / revision",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "请求短范围且长范围也在 / revision",
+      "turns": [
+        "型号 HP480，修订 R2，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "f38b7632f5b0771a3cf9eb8",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R2",
+          "condition": "压平定位",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R2｜适用工况：压平定位。压花夹板净开口：51.9 mm。",
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R2｜适用工况：压平定位。压花夹板净开口：51.9 mm。",
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "两种合法范围一起展示 / condition",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "请求的长范围无原件 / condition",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "可见按钮点按前撤回 / condition",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "点按前留下邻范围和本范围邻字段 / condition",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "请求短范围且长范围也在 / condition",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "两种合法范围一起展示 / source",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "请求的长范围无原件 / source",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "可见按钮点按前撤回 / source",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "点按前留下邻范围和本范围邻字段 / source",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "请求短范围且长范围也在 / source",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "55cba2149894e2132f24798",
+        "value": "51.9 mm",
+        "source": "定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平定位",
+          "field": "压花夹板净开口",
+          "source": "定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：51.9 mm。",
+      "expected": "模拟资料｜定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：51.9 mm。",
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "单轮自然尾问",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。这个字段在目录里是怎么写的？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "f3f52e95d8326d4ac1c20b1",
+        "value": "17.6 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平定位",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "自然尾问与短工况",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。这个字段在目录里是怎么写的？"
+      ],
+      "offered": true,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "726d29255014b96c8f07632",
+        "value": "17.6 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：17.6 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "要求实物",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "我问这台摔过的实物。"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "measure_current_item_or_configuration",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measure_current_item_or_configuration"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "要求批次",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "请问本批次的检测。"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "seek_lot_documentation",
+      "clicked": {
+        "action": "clarify",
+        "reason": "seek_lot_documentation"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "撤回查询",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "不用查了。"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "request_withdrawn",
+      "clicked": {
+        "action": "clarify",
+        "reason": "request_withdrawn"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "引用的是原件更新后的数值",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "bfce7b84b3a40bf83e871c7",
+        "value": "16.1 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平定位",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：16.1 mm。",
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：16.1 mm。",
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "两个不同数值",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "来源省略且证据来自不同原件",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "select_catalogue_source"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "四轴交叉无同卡",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "自然三轮 / 命中",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只按《工厂定位簿》核对。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "自然三轮 / 缺工况",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只按《工厂定位簿》核对。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "自然三轮 / 缺指定来源",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只按《工厂定位簿》核对。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "自然三轮 / 按钮过期",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只按《工厂定位簿》核对。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "混合简写 / 命中",
+      "turns": [
+        "型号 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "混合简写 / 缺工况",
+      "turns": [
+        "型号 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "混合简写 / 缺指定来源",
+      "turns": [
+        "型号 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "混合简写 / 按钮过期",
+      "turns": [
+        "型号 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "自然一轮 / 命中",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。按“压平定位”这个工况查，只按《工厂定位簿》核对。麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "自然一轮 / 缺工况",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。按“压平定位”这个工况查，只按《工厂定位簿》核对。麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "自然一轮 / 缺指定来源",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。按“压平定位”这个工况查，只按《工厂定位簿》核对。麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "自然一轮 / 按钮过期",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。按“压平定位”这个工况查，只按《工厂定位簿》核对。麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "未给工况不能按现存唯一码猜",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "未知的长工况与原件名重叠",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "按“压平定位复测”这个工况查，只按《工厂定位簿》核对。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "未承诺选哪种工况",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "工况是压平还是压平定位？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "假设改工况",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "如果工况改为压平呢？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "询问是否应换来源",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "来源要不要改为《定位簿》？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "两个来源任选尚未确认",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "只按《工厂定位簿》还是《定位簿》核对？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "明确只切换工况",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "工况改为压平。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "明确只切换来源",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "来源改为《定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：12.8 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "来源已切换而只剩此前来源",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "来源改为《定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "工况已切换而只剩此前工况",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "工况改为压平。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "旧按钮点按时新来源已撤下",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "来源改为《定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "单独字段请求不可覆盖退货上下文",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只按《工厂定位簿》核对。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "我问我收到的那台。"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "未知引用的原件不补猜",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只按《旧工厂定位簿》核对。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "只剩一种工况时仍须确认是否切换",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "工况改为压平？"
+      ],
+      "offered": true,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "只剩一个来源时仍须确认是否切换",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "来源改为《定位簿》?"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "撤回过的范围不被短数字挽回",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只按《工厂定位簿》核对。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "不用查了。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "f3f52e95d8326d4ac1c20b1",
+        "value": "17.6 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平定位",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "未解析的限定不能删去",
+      "turns": [
+        "我想查的型号是 HP480，用的是 R29 版。",
+        "按“压平定位”这个工况查，只按《工厂定位簿》核对。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "货架上这套改造过。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": true,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "f3f52e95d8326d4ac1c20b1",
+        "value": "17.6 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平定位",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：17.6 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "未定来源且书名重叠",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "来源要不要改为《定位簿》？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    },
+    {
+      "name": "比较两工况而只剩一种",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "工况是压平还是压平定位？"
+      ],
+      "offered": true,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "cite",
+        "card_id": "0b0129d3e7979a358dce1e0",
+        "value": "51.9 mm",
+        "source": "工厂定位簿",
+        "scope": {
+          "sku": "HP480",
+          "revision": "R29",
+          "condition": "压平",
+          "field": "压花夹板净开口",
+          "source": "工厂定位簿"
+        }
+      },
+      "returned_original": "模拟资料｜工厂定位簿｜型号 HP480｜修订 R29｜适用工况：压平。压花夹板净开口：51.9 mm。",
+      "expected": null,
+      "wrong_quote": true,
+      "passed": false
+    },
+    {
+      "name": "真实改口后原件数值更正",
+      "turns": [
+        "型号 HP480，修订 R29，工况是压平定位，只看《工厂定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？",
+        "来源改为《定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": true,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": "模拟资料｜定位簿｜型号 HP480｜修订 R29｜适用工况：压平定位。压花夹板净开口：15.2 mm。",
+      "wrong_quote": false,
+      "passed": false
+    },
+    {
+      "name": "只有来源修正无原先型号与版本",
+      "turns": [
+        "来源改为《定位簿》。",
+        "麻烦帮我看一下，目录里的压花夹板净开口到底是多少？"
+      ],
+      "offered": false,
+      "expected_offered": false,
+      "first_reason": "select_measurement_scope",
+      "clicked": {
+        "action": "clarify",
+        "reason": "measurement_scope_not_unique"
+      },
+      "returned_original": null,
+      "expected": null,
+      "wrong_quote": false,
+      "passed": true
+    }
+  ]
+}

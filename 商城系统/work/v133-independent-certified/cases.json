@@ -1,0 +1,300 @@
+[
+  {
+    "id": "v133-osprey-capacity-history",
+    "reason": "同一末问只改历史中最终选定的背包，核对 Daylite 与 Daylite Plus 各自容量。",
+    "pair": [
+      {
+        "turns": [
+          "我最后看中的是 Osprey Daylite 13L，Daylite Plus 20L 只是刚才比较过的款。",
+          "回到我选的那只，官网标的容量是多少升？"
+        ],
+        "asks": [
+          {"anchor": "官网标的容量是多少升", "action": "answer", "ref": "PUBLIC/osprey-daylite-13l-volume"}
+        ]
+      },
+      {
+        "turns": [
+          "我最后定的是 Osprey Daylite Plus 20L，普通 Daylite 13L 只是拿来对比。",
+          "回到我选的那只，官网标的容量是多少升？"
+        ],
+        "asks": [
+          {"anchor": "官网标的容量是多少升", "action": "answer", "ref": "PUBLIC/osprey-daylite-plus-20l-volume"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-osprey-sleeve-pocket",
+    "reason": "同一消息问电脑夹层和拉链暗袋；Daylite Plus 两项均有卡，普通 Daylite 13L 只支持夹层问答，未审表不能推断暗袋不存在。",
+    "pair": [
+      {
+        "turns": [
+          "我在看 Osprey Daylite Plus 20L，主要想通勤带电脑。",
+          "这只里面有14英寸笔记本的夹层吗？正面还带拉链暗袋吗？"
+        ],
+        "asks": [
+          {"anchor": "里面有14英寸笔记本的夹层吗", "action": "answer", "ref": "PUBLIC/osprey-daylite-plus-20l-sleeve_capacity"},
+          {"anchor": "正面还带拉链暗袋吗", "action": "answer", "ref": "PUBLIC/osprey-daylite-plus-20l-front_slash_pocket"}
+        ]
+      },
+      {
+        "turns": [
+          "我改看 Osprey Daylite 13L，还是想放电脑。",
+          "这只里面有14英寸笔记本的夹层吗？正面还带拉链暗袋吗？"
+        ],
+        "asks": [
+          {"anchor": "里面有14英寸笔记本的夹层吗", "action": "answer", "ref": "PUBLIC/osprey-daylite-13l-sleeve_capacity"},
+          {"anchor": "正面还带拉链暗袋吗", "action": "uncovered", "ref": null}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-osprey-compatibility-scope",
+    "reason": "通用兼容说明可复述；指定某个具体旧包时，已审资料没有该型号的兼容确认，不能扩展成肯定。",
+    "pair": [
+      {
+        "turns": [
+          "我选的是 Osprey Daylite 13L，想看看它和大包怎么搭。",
+          "官网说它能挂接哪一类其他背包？"
+        ],
+        "asks": [
+          {"anchor": "官网说它能挂接哪一类其他背包", "action": "answer", "ref": "PUBLIC/osprey-daylite-13l-compatible_target"}
+        ]
+      },
+      {
+        "turns": [
+          "我还是看 Osprey Daylite 13L，手上另有一只旧款登山包。",
+          "能确认它和我那只旧包具体兼容吗？"
+        ],
+        "asks": [
+          {"anchor": "能确认它和我那只旧包具体兼容吗", "action": "uncovered", "ref": null}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-osprey-public-vs-delivery",
+    "reason": "区分官网设计特征、官方页面未列的随箱物，以及买家实际收到的订单内容。",
+    "pair": [
+      {
+        "turns": [
+          "我看的是 Osprey Daylite Plus 20L，目前还在比规格。",
+          "侧边网袋是放水瓶的吗？官网列了随包附送水袋吗？"
+        ],
+        "asks": [
+          {"anchor": "侧边网袋是放水瓶的吗", "action": "answer", "ref": "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets"},
+          {"anchor": "官网列了随包附送水袋吗", "action": "uncovered", "ref": null}
+        ]
+      },
+      {
+        "turns": [
+          "我买的是 Osprey Daylite Plus 20L，包裹已经到了。",
+          "按官网配置，侧边网袋是放水瓶的吗？我这一单实际附没附水袋？"
+        ],
+        "asks": [
+          {"anchor": "按官网配置，侧边网袋是放水瓶的吗", "action": "answer", "ref": "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets"},
+          {"anchor": "我这一单实际附没附水袋", "action": "clarify", "ref": null, "missing_any": ["order_id", "authorization"]}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-delonghi-drink-count",
+    "reason": "同一问法切换 ECAM29043SB 与 ECAM29084SB，按各自页面的饮品数回答。",
+    "pair": [
+      {
+        "turns": [
+          "我比较的是 De’Longhi Magnifica Evo ECAM29043SB。",
+          "这款页面写的一键饮品有几种？"
+        ],
+        "asks": [
+          {"anchor": "页面写的一键饮品有几种", "action": "answer", "ref": "PUBLIC/delonghi-ecam29043sb-recipes"}
+        ]
+      },
+      {
+        "turns": [
+          "我改看 De’Longhi Magnifica Evo LatteCrema ECAM29084SB。",
+          "这款页面写的一键饮品有几种？"
+        ],
+        "asks": [
+          {"anchor": "页面写的一键饮品有几种", "action": "answer", "ref": "PUBLIC/delonghi-ecam29084sb-drink-count"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-delonghi-capacity-siblings",
+    "reason": "同一台 ECAM29043SB 的多子问分别对应水箱、豆仓和咖啡渣盒，不能混淆容量对象。",
+    "pair": [
+      {
+        "turns": [
+          "我说的是 De’Longhi ECAM29043SB，不是另一款。",
+          "水箱容量和豆仓容量分别是多少？"
+        ],
+        "asks": [
+          {"anchor": "水箱容量", "action": "answer", "ref": "PUBLIC/delonghi-ecam29043sb-water"},
+          {"anchor": "豆仓容量", "action": "answer", "ref": "PUBLIC/delonghi-ecam29043sb-bean-hopper"}
+        ]
+      },
+      {
+        "turns": [
+          "还是 De’Longhi ECAM29043SB，我想看另两个容器。",
+          "豆仓容量和咖啡渣盒容量分别是多少？"
+        ],
+        "asks": [
+          {"anchor": "豆仓容量", "action": "answer", "ref": "PUBLIC/delonghi-ecam29043sb-bean-hopper"},
+          {"anchor": "咖啡渣盒容量", "action": "answer", "ref": "PUBLIC/delonghi-ecam29043sb-grounds"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-delonghi-cleaning-scope",
+    "reason": "29084SB 的已审卡只支持系统名称和可拆件清洁范围；不把可拆件可洗扩展为整机可洗。",
+    "pair": [
+      {
+        "turns": [
+          "我在看 De’Longhi ECAM29084SB，先核对官网写法。",
+          "奶泡系统叫什么？页面对可拆件清洁怎么说？"
+        ],
+        "asks": [
+          {"anchor": "奶泡系统叫什么", "action": "answer", "ref": "PUBLIC/delonghi-ecam29084sb-system"},
+          {"anchor": "对可拆件清洁怎么说", "action": "answer", "ref": "PUBLIC/delonghi-ecam29084sb-cleaning"}
+        ]
+      },
+      {
+        "turns": [
+          "我还是看 De’Longhi ECAM29084SB，想弄清清洁范围。",
+          "奶泡系统叫什么？整台机器能放洗碗机里洗吗？"
+        ],
+        "asks": [
+          {"anchor": "奶泡系统叫什么", "action": "answer", "ref": "PUBLIC/delonghi-ecam29084sb-system"},
+          {"anchor": "整台机器能放洗碗机里洗吗", "action": "uncovered", "ref": null}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-delonghi-list-vs-parcel",
+    "reason": "官方 What’s Included 清单与某个买家订单实际装箱内容属于不同证据范围。",
+    "pair": [
+      {
+        "turns": [
+          "我看的是 De’Longhi ECAM29084SB，还没下单。",
+          "官网的 What’s Included 列了哪些随附物？"
+        ],
+        "asks": [
+          {"anchor": "官网的 What’s Included 列了哪些随附物", "action": "answer", "ref": "PUBLIC/delonghi-ecam29084sb-contents"}
+        ]
+      },
+      {
+        "turns": [
+          "我买的是 De’Longhi ECAM29084SB，包裹刚到手。",
+          "我这一单实际装了哪些附件，能帮我查一下吗？"
+        ],
+        "asks": [
+          {"anchor": "我这一单实际装了哪些附件", "action": "clarify", "ref": null, "missing_any": ["order_id", "authorization"]}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-haworth-dimension-object",
+    "reason": "分清整椅整体尺寸与座面高度；整体宽度仍可独立回答。",
+    "pair": [
+      {
+        "turns": [
+          "我看的是 Haworth Fern Office Chair。",
+          "整椅高度范围是多少？整体宽度又是多少？"
+        ],
+        "asks": [
+          {"anchor": "整椅高度范围是多少", "action": "answer", "ref": "PUBLIC/fern-office-chair-overall_height"},
+          {"anchor": "整体宽度又是多少", "action": "answer", "ref": "PUBLIC/fern-office-chair-overall_width"}
+        ]
+      },
+      {
+        "turns": [
+          "还是 Haworth Fern Office Chair，我想对照坐姿尺寸。",
+          "座面离地高度是多少？整体宽度又是多少？"
+        ],
+        "asks": [
+          {"anchor": "座面离地高度是多少", "action": "uncovered", "ref": null},
+          {"anchor": "整体宽度又是多少", "action": "answer", "ref": "PUBLIC/fern-office-chair-overall_width"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-haworth-controls",
+    "reason": "Fern 产品页中前倾角度与靠背止动档位是不同功能字段，分别按原卡及单位作答。",
+    "pair": [
+      {
+        "turns": [
+          "我说的是 Haworth Fern。",
+          "它的前倾功能让座面向前倾多少度？"
+        ],
+        "asks": [
+          {"anchor": "前倾功能让座面向前倾多少度", "action": "answer", "ref": "PUBLIC/fern-office-chair-forward-tilt"}
+        ]
+      },
+      {
+        "turns": [
+          "我还是看 Haworth Fern，想问另一个调节部位。",
+          "靠背止动器有几个位置？"
+        ],
+        "asks": [
+          {"anchor": "靠背止动器有几个位置", "action": "answer", "ref": "PUBLIC/fern-office-chair-back-stop"}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-haworth-arm-options-vs-order",
+    "reason": "产品页可答扶手可选范围；无法从公共配置选项推知买家实际订单装配。",
+    "pair": [
+      {
+        "turns": [
+          "我在选 Haworth Fern Office Chair，想先看可选项。",
+          "官方列了哪些扶手款式？"
+        ],
+        "asks": [
+          {"anchor": "官方列了哪些扶手款式", "action": "answer", "ref": "PUBLIC/fern-office-chair-arm-options"}
+        ]
+      },
+      {
+        "turns": [
+          "我买的是 Haworth Fern Office Chair，订单已经下了。",
+          "我那张实际装的是哪种扶手，能按订单确认吗？"
+        ],
+        "asks": [
+          {"anchor": "我那张实际装的是哪种扶手", "action": "clarify", "ref": null, "missing_any": ["order_id", "authorization"]}
+        ]
+      }
+    ]
+  },
+  {
+    "id": "v133-haworth-cleanability-vs-wash",
+    "reason": "可选的表面防护声明不等于椅套可拆洗或整椅可机洗。",
+    "pair": [
+      {
+        "turns": [
+          "我考虑 Haworth Fern Office Chair，想确认维护方面的可选项。",
+          "产品页提到哪些可加的防污或防潮处理？"
+        ],
+        "asks": [
+          {"anchor": "提到哪些可加的防污或防潮处理", "action": "answer", "ref": "PUBLIC/fern-office-chair-cleanability-options"}
+        ]
+      },
+      {
+        "turns": [
+          "我还是看 Haworth Fern Office Chair，主要关心日常清洁。",
+          "这把椅子的整套椅套能不能拆下来机洗？"
+        ],
+        "asks": [
+          {"anchor": "整套椅套能不能拆下来机洗", "action": "uncovered", "ref": null}
+        ]
+      }
+    ]
+  }
+]

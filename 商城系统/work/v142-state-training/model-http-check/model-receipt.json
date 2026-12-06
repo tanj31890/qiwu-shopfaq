@@ -1,0 +1,38 @@
+{
+  "suite": "independent",
+  "mode": "verified",
+  "routes": {
+    "/api/chat": {
+      "requests": 24,
+      "http_200": 24,
+      "aligned": 23,
+      "wrong_public_citations": 0,
+      "supportable": 25,
+      "direct_exact_readback": 13,
+      "clarify_total": 3,
+      "clarify_correct": 1
+    },
+    "/api/commerce/knowledge": {
+      "requests": 24,
+      "http_200": 24,
+      "aligned": 22,
+      "wrong_public_citations": 0,
+      "supportable": 25,
+      "direct_exact_readback": 13,
+      "clarify_total": 3,
+      "clarify_correct": 2
+    }
+  },
+  "state_calls": 27,
+  "provider": "loopback",
+  "states_by_status": {
+    "abstain": 27
+  },
+  "verified_changes": 0,
+  "shadow_verified": 0,
+  "selection": "best development macro F1; ties prefer unadapted base",
+  "checkpoint": "product-transfer",
+  "checkpoint_sha256": "dc38008d58ca03f348e4fb072b4f7d2d20fd36768bb0d27c81ce426202c0c415",
+  "decision_minimum": 0.75,
+  "decision_margin": 0.1
+}

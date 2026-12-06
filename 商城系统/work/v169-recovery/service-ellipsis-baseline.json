@@ -1,0 +1,815 @@
+{
+  "panel_sha256": "67090e4962d7ef0f72c741257096ec95e2feac6fb66735794976585611b392bc",
+  "rows": 58,
+  "positives": 32,
+  "correct": 0,
+  "wrong": [],
+  "live": true,
+  "tenant_isolated": true,
+  "nonmutating": true,
+  "older_request_valid": true,
+  "examples": [
+    {
+      "text": "帮我查这件的退款金额和换发运单号",
+      "labels": [
+        "settlement",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "麻烦看一下售后申请的进度以及这件的已退金额。",
+      "labels": [
+        "claim",
+        "settlement"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "想核对本行的退货期限、原寄的承运商和售后申请审核结果",
+      "labels": [
+        "eligibility",
+        "parcel",
+        "claim"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "请分别列出换货申请状态、换发件物流轨迹、账本的实退金额和还能退几件",
+      "labels": [
+        "claim",
+        "parcel",
+        "settlement",
+        "eligibility"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "给我查下这盒的退货条件和退回的货款数额",
+      "labels": [
+        "eligibility",
+        "settlement"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "能帮我查这双的换货门槛与换发件最后的走件网点吗",
+      "labels": [
+        "eligibility",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "eligibility"
+      }
+    },
+    {
+      "text": "看看这份的退件验收结论及账本已记退款几笔",
+      "labels": [
+        "claim",
+        "settlement"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "查下这套的寄回包裹第一次揽收时间、质检复核处置",
+      "labels": [
+        "parcel",
+        "claim"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "请问这瓶的已退总额和退货资格",
+      "labels": [
+        "settlement",
+        "eligibility"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "想知道这件能不能换一号，以及换货申请目前的状态",
+      "labels": [
+        "eligibility",
+        "claim"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "请核对这行退回来的钱进哪张卡和原发包裹运到哪",
+      "labels": [
+        "settlement",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "想查这只的允不允许换货、换货申请有没有答复和新件哪天派送",
+      "labels": [
+        "eligibility",
+        "claim",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "帮我看一下这件退费凭证的金额与替换件最近的分拨记录",
+      "labels": [
+        "settlement",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      }
+    },
+    {
+      "text": "麻烦对一下退货申请审核完没有和账本退了多少元",
+      "labels": [
+        "claim",
+        "settlement"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "给我列出这件在售后窗口内还能换的数量和退回快递最后一次扫描时间",
+      "labels": [
+        "eligibility",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "看下这行寄回的包裹到哪个站了、验货后给的回执是什么",
+      "labels": [
+        "parcel",
+        "claim"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "请核对这商品行退货的剩余时间和退回的钱在哪个账户",
+      "labels": [
+        "eligibility",
+        "settlement"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      }
+    },
+    {
+      "text": "能查看下这支的售后申请处理情况与退货包裹的当前位置吗",
+      "labels": [
+        "claim",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "帮我查到账本返款记录和原来发货的承运公司",
+      "labels": [
+        "settlement",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "想看这件退换门槛、现有退换申请环节、返给我的款往哪儿走",
+      "labels": [
+        "eligibility",
+        "claim",
+        "settlement"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "eligibility"
+      }
+    },
+    {
+      "text": "麻烦给出售后这件质检批示和实际退回来的钱对应的几笔流水",
+      "labels": [
+        "claim",
+        "settlement"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "请查新件快递哪一票以及仓库验件有没有回话",
+      "labels": [
+        "parcel",
+        "claim"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "给我看看这件已退货款的账目和退换是否还在有效期",
+      "labels": [
+        "settlement",
+        "eligibility"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "麻烦核对退发的面单号码和该行退件验货的回话",
+      "labels": [
+        "parcel",
+        "claim"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "帮我查看这件可退数量及这份退件申请是怎么批的",
+      "labels": [
+        "eligibility",
+        "claim"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "eligibility"
+      }
+    },
+    {
+      "text": "帮忙查下这件店家实返数额以及重新寄来的件经过的最后一个网点",
+      "labels": [
+        "settlement",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "想核实已退还给我的货款具体有几元、回寄快递最新一个站点",
+      "labels": [
+        "settlement",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "给出这件换新还有几天时效和商家质检最后的意见",
+      "labels": [
+        "eligibility",
+        "claim"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "claim"
+      }
+    },
+    {
+      "text": "帮忙看一下我这件已经退回来几块和换货申请受理没有",
+      "labels": [
+        "settlement",
+        "claim"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "claim"
+      }
+    },
+    {
+      "text": "麻烦查这件目前换新还受理吗以及换发物流哪家承运",
+      "labels": [
+        "eligibility",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "请核对这件的售后审核情况和退回的快递停在哪个分拨点",
+      "labels": [
+        "claim",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "我想一并查看这单这件的退换要求、验件结论和原寄运单号",
+      "labels": [
+        "eligibility",
+        "claim",
+        "parcel"
+      ],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "查这件的快递单号和收件人",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "parcel"
+      }
+    },
+    {
+      "text": "看这件退款金额和退款流水",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      }
+    },
+    {
+      "text": "核对退货申请的审核状态和拒绝理由",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "claim"
+      }
+    },
+    {
+      "text": "看看这件的退换期限和可退件数",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "eligibility"
+      }
+    },
+    {
+      "text": "查一下这件退款金额或者换发运单",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      }
+    },
+    {
+      "text": "帮我查这件退款金额和室友名下的运单号",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "请看这件退货期限和另一个订单的发货记录",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      }
+    },
+    {
+      "text": "查这件退款有多少和上一单物流到哪了",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      }
+    },
+    {
+      "text": "帮我查 L2 的实退金额和 L1 的换发运单号",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      }
+    },
+    {
+      "text": "查这件的退款金额和 SKU201 的回寄物流轨迹",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null,
+        "scope_confirmation_required": true
+      }
+    },
+    {
+      "text": "请帮我解释‘查退款金额和换发运单号’这个客服句子",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "帮我写一段查退换条件和申请状态的话术",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "先不要查这件退款和包裹的定位",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "不要重复说这件实退总额及换发快递号码",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      }
+    },
+    {
+      "text": "查查物流的运输记录和退款金额的意思是什么",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "核对这行退款金额和把申请给我撤掉",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "查下这件换发快递单号和尽快把货款打回银行卡",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "看看退款金额和帮我立刻把钱还回来",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "settlement"
+      }
+    },
+    {
+      "text": "查一下买之前退换资格与退回快递的签收时间",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "查下这件的退款金额和付过几次运费险",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "帮我查查这件的退款金额和爷爷包裹的物流轨迹",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "帮我查这件的‘退款金额和换发运单号’两个词怎么读",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "帮我看这一件退货申请状态和配料表",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "查看这件退货申请状态、实退金额及颜色",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    },
+    {
+      "text": "我看到这单售后申请已经通过和物流已经签收",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": "claim"
+      }
+    },
+    {
+      "text": "退款金额和运单号弄完了以后呢",
+      "labels": [],
+      "legacy_model": [],
+      "http": {
+        "scope": {
+          "order_id": "CO-1101",
+          "line_id": "L2"
+        },
+        "intent": null
+      }
+    }
+  ]
+}

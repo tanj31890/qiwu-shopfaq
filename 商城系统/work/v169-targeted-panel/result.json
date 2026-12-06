@@ -1,0 +1,246 @@
+{
+  "arms": {
+    "continuation": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+    "targeted": "27959623833877bd97877b1beecfabdc9f89fcae7b39e9d9b7bbb376b0451957"
+  },
+  "diagnostic_ranks": {
+    "new_families_direct": [
+      {
+        "case": "unseen-13-0-full",
+        "ranks": {
+          "continuation": 2,
+          "targeted": 2
+        },
+        "target": "安装占深"
+      },
+      {
+        "case": "unseen-14-0-full",
+        "ranks": {
+          "continuation": 2,
+          "targeted": 2
+        },
+        "target": "槽边离柜距"
+      }
+    ],
+    "new_families_followup": [
+      {
+        "case": "unseen-14-0-full-memory",
+        "ranks": {
+          "continuation": 1,
+          "targeted": 2
+        },
+        "target": "槽边离柜距"
+      }
+    ],
+    "regression_direct": [
+      {
+        "case": "unseen-04-0-full",
+        "ranks": {
+          "continuation": 2,
+          "targeted": 1
+        },
+        "target": "内腔可用长"
+      },
+      {
+        "case": "unseen-07-0-full",
+        "ranks": {
+          "continuation": 2,
+          "targeted": 2
+        },
+        "target": "外罩突出量"
+      },
+      {
+        "case": "unseen-10-0-full",
+        "ranks": {
+          "continuation": 2,
+          "targeted": 2
+        },
+        "target": "佩戴方式"
+      },
+      {
+        "case": "unseen-12-0-full",
+        "ranks": {
+          "continuation": 2,
+          "targeted": 2
+        },
+        "target": "外深"
+      }
+    ],
+    "regression_followup": [
+      {
+        "case": "unseen-07-0-full-memory",
+        "ranks": {
+          "continuation": 3,
+          "targeted": 3
+        },
+        "target": "外罩突出量"
+      },
+      {
+        "case": "unseen-12-0-full-memory",
+        "ranks": {
+          "continuation": 2,
+          "targeted": 2
+        },
+        "target": "外深"
+      }
+    ]
+  },
+  "logits_sha256": "8ce0026f3d4b56cef5145634baf6080dc8cb730433c15246ad86531501e88562",
+  "new_family_followup_top1_improved": false,
+  "optimizer_steps": 280,
+  "ranking_and_evidence_not_regressed": false,
+  "scoped_evidence_intact": true,
+  "seal": {
+    "labels.json": "63880629aaa6c3c55ec67d55f80d721d9b06745c3da731f5f0a000078a2ec75b",
+    "public.json": "c21e5e9cc44d5428949f4fd4320bddff1bdc30cf025b41e14e164e04d96bf994"
+  },
+  "sections": {
+    "new_families_direct": {
+      "continuation": {
+        "field_top1": 4,
+        "field_top2": 6,
+        "fields": 6,
+        "scoped": {
+          "clicks": 36,
+          "correct": 30,
+          "field_mrr": 0.8333333333333334,
+          "field_rows": 6,
+          "field_top1": 4,
+          "field_top2": 6,
+          "missing_rejected": 6,
+          "supported": 30,
+          "wrong": 0
+        },
+        "supported_raw_evidence_top1": 29
+      },
+      "targeted": {
+        "field_top1": 4,
+        "field_top2": 6,
+        "fields": 6,
+        "scoped": {
+          "clicks": 36,
+          "correct": 30,
+          "field_mrr": 0.8333333333333334,
+          "field_rows": 6,
+          "field_top1": 4,
+          "field_top2": 6,
+          "missing_rejected": 6,
+          "supported": 30,
+          "wrong": 0
+        },
+        "supported_raw_evidence_top1": 29
+      }
+    },
+    "new_families_followup": {
+      "continuation": {
+        "field_top1": 6,
+        "field_top2": 6,
+        "fields": 6,
+        "scoped": {
+          "clicks": 36,
+          "correct": 30,
+          "field_mrr": 1.0,
+          "field_rows": 6,
+          "field_top1": 6,
+          "field_top2": 6,
+          "missing_rejected": 6,
+          "supported": 30,
+          "wrong": 0
+        },
+        "supported_raw_evidence_top1": 30
+      },
+      "targeted": {
+        "field_top1": 5,
+        "field_top2": 6,
+        "fields": 6,
+        "scoped": {
+          "clicks": 36,
+          "correct": 30,
+          "field_mrr": 0.9166666666666666,
+          "field_rows": 6,
+          "field_top1": 5,
+          "field_top2": 6,
+          "missing_rejected": 6,
+          "supported": 30,
+          "wrong": 0
+        },
+        "supported_raw_evidence_top1": 30
+      }
+    },
+    "regression_direct": {
+      "continuation": {
+        "field_top1": 8,
+        "field_top2": 12,
+        "fields": 12,
+        "scoped": {
+          "clicks": 72,
+          "correct": 60,
+          "field_mrr": 1.0,
+          "field_rows": 12,
+          "field_top1": 12,
+          "field_top2": 12,
+          "missing_rejected": 12,
+          "supported": 60,
+          "wrong": 0
+        },
+        "supported_raw_evidence_top1": 60
+      },
+      "targeted": {
+        "field_top1": 9,
+        "field_top2": 12,
+        "fields": 12,
+        "scoped": {
+          "clicks": 72,
+          "correct": 60,
+          "field_mrr": 1.0,
+          "field_rows": 12,
+          "field_top1": 12,
+          "field_top2": 12,
+          "missing_rejected": 12,
+          "supported": 60,
+          "wrong": 0
+        },
+        "supported_raw_evidence_top1": 60
+      }
+    },
+    "regression_followup": {
+      "continuation": {
+        "field_top1": 10,
+        "field_top2": 11,
+        "fields": 12,
+        "scoped": {
+          "clicks": 72,
+          "correct": 60,
+          "field_mrr": 1.0,
+          "field_rows": 12,
+          "field_top1": 12,
+          "field_top2": 12,
+          "missing_rejected": 12,
+          "supported": 60,
+          "wrong": 0
+        },
+        "supported_raw_evidence_top1": 60
+      },
+      "targeted": {
+        "field_top1": 10,
+        "field_top2": 11,
+        "fields": 12,
+        "scoped": {
+          "clicks": 72,
+          "correct": 60,
+          "field_mrr": 1.0,
+          "field_rows": 12,
+          "field_top1": 12,
+          "field_top2": 12,
+          "missing_rejected": 12,
+          "supported": 60,
+          "wrong": 0
+        },
+        "supported_raw_evidence_top1": 60
+      }
+    }
+  },
+  "selected_weight": "continuation",
+  "train_groups": 2226,
+  "validation_groups": 432
+}

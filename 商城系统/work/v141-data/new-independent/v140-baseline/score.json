@@ -1,0 +1,23 @@
+{
+  "cases_sha256": "8d08907deeb60b0ae1682ffcf853c5e6ef894d53c9676f3c2cd9c70662044ea3",
+  "answer_denominator_per_route": 20,
+  "clarify_denominator_per_route": 20,
+  "routes": {
+    "/api/chat": {
+      "requests": 40,
+      "http_200": 40,
+      "direct_exact": 4,
+      "correct_clarify": 10,
+      "wrong_citation_requests": 0,
+      "perfect_pairs": 4
+    },
+    "/api/commerce/knowledge": {
+      "requests": 40,
+      "http_200": 40,
+      "direct_exact": 4,
+      "correct_clarify": 17,
+      "wrong_citation_requests": 0,
+      "perfect_pairs": 4
+    }
+  }
+}

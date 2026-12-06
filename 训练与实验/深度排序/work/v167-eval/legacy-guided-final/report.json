@@ -1,0 +1,282 @@
+{
+  "public_sha256": "abddde52377e4e69e974bf1cf20729e16dc0bc0381d8a8a91ba949de1567b8ed",
+  "predictions_sha256": "a8fed8aa5197ff3da39a46536b49fe40370adfc0ef4a26b8297bec9303944a85",
+  "labels_sha256": "7d7bc90655718e0fbfe92cb355a6c4cd455763a333cbe91249a752cd644b2aff",
+  "cases_total": 16,
+  "cases_passed": 16,
+  "claims_total": 32,
+  "claims_passed": 32,
+  "claims_by_status": {
+    "answered": {
+      "passed": 24,
+      "total": 24
+    },
+    "conflict": {
+      "passed": 2,
+      "total": 2
+    },
+    "missing": {
+      "passed": 6,
+      "total": 6
+    }
+  },
+  "failure_counts": {},
+  "checks": [
+    {
+      "id": "30f40298d014",
+      "checks": [
+        {
+          "key": "fit",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "depth",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "4a5fad28a001",
+      "checks": [
+        {
+          "key": "fit",
+          "expected_status": "missing",
+          "result": "pass"
+        },
+        {
+          "key": "pieces",
+          "expected_status": "missing",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "4bd48113d9fb",
+      "checks": [
+        {
+          "key": "delta",
+          "expected_status": "missing",
+          "result": "pass"
+        },
+        {
+          "key": "fits",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "56f273af33e1",
+      "checks": [
+        {
+          "key": "fit",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "depth",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "5d1ed06ddc57",
+      "checks": [
+        {
+          "key": "fit",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "pieces",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "6fd48c5d936c",
+      "checks": [
+        {
+          "key": "delta",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "fits",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "75521f11ed2d",
+      "checks": [
+        {
+          "key": "delta",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "fits",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "7c6eec597f48",
+      "checks": [
+        {
+          "key": "fit",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "pieces",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "b37d6f379127",
+      "checks": [
+        {
+          "key": "pieces",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "full_units",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "b6f4274b8539",
+      "checks": [
+        {
+          "key": "width",
+          "expected_status": "missing",
+          "result": "pass"
+        },
+        {
+          "key": "pieces",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "d2871c1f12c3",
+      "checks": [
+        {
+          "key": "width",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "pieces",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "db60b7499aff",
+      "checks": [
+        {
+          "key": "width",
+          "expected_status": "conflict",
+          "result": "pass"
+        },
+        {
+          "key": "pieces",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "ddd0fccf092d",
+      "checks": [
+        {
+          "key": "delta",
+          "expected_status": "conflict",
+          "result": "pass"
+        },
+        {
+          "key": "fits",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "e813a4ac96e6",
+      "checks": [
+        {
+          "key": "pieces",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "full_units",
+          "expected_status": "missing",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "eb615bf3ef86",
+      "checks": [
+        {
+          "key": "pieces",
+          "expected_status": "answered",
+          "result": "pass"
+        },
+        {
+          "key": "full_units",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "f275b653dcc1",
+      "checks": [
+        {
+          "key": "fit",
+          "expected_status": "missing",
+          "result": "pass"
+        },
+        {
+          "key": "depth",
+          "expected_status": "answered",
+          "result": "pass"
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

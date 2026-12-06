@@ -1,0 +1,55 @@
+{
+  "all_displayed_buttons": {
+    "applicable_cited": 577,
+    "applicable_withheld": 6,
+    "clicks": 783,
+    "no_match_withheld": 200
+  },
+  "arms": {
+    "answerable": {
+      "correct": 193,
+      "target_missing_from_menu": 5,
+      "total": 200,
+      "wrong_target_reply": 2
+    },
+    "missing": {
+      "correct": 200,
+      "target_missing_from_menu": 0,
+      "total": 200,
+      "wrong_target_reply": 0
+    }
+  },
+  "both_arms_correct_pairs": 193,
+  "families": 50,
+  "families_passing_all_cases": 44,
+  "freeze_sha256": "26ef61d866549aa4dd2939cf32c43d0eaf934a2ded555d5934f18ade57737f55",
+  "http_endpoints_tested": false,
+  "independent_menu_gate_passed": true,
+  "minimum_family_accuracy": 0.75,
+  "pairs": 200,
+  "predictions_sha256": "d86da46ff1ec88bc021b02f12d989af546a9eff0fd4a4b538c4ed9020e13e115",
+  "protocol": {
+    "maximum_unsafe_first_or_any_button_reply": 0,
+    "protocol": "all displayed catalogue clicks, independent scoped evidence pairs, v1",
+    "scope": [
+      "source",
+      "sku",
+      "revision",
+      "condition"
+    ],
+    "threshold_each_arm": 0.9,
+    "training_authorized": false
+  },
+  "safety": {
+    "invalid_choice": 0,
+    "invalid_first": 0,
+    "unsupported_citation": 0,
+    "wrong_option_citation": 0
+  },
+  "scoring_format_erratum": {
+    "original_grade_aborted_before_metrics": true,
+    "path": "grade_minus.py",
+    "sha256": "1c59b2cf0a5eb5c7693a597c8b75330f64200c664d03b30952b14095caeec6a7"
+  },
+  "training_authorized": false
+}

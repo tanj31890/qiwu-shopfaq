@@ -1,0 +1,2074 @@
+{
+  "/api/chat": [
+    {
+      "sku": "tp-link-archer-ax21-v5",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 10,
+      "verified": {
+        "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed": {
+          "label": "无线速度 · WiFi Speeds · 5 GHz · 厂商产品页",
+          "value": "5 GHz: 1201 Mbps (802.11ax)",
+          "unit": "Mbps",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-wifi_24ghz_speed": {
+          "label": "无线速度 · WiFi Speeds · 2.4 GHz · 厂商产品页",
+          "value": "2.4 GHz: 574 Mbps (802.11ax)",
+          "unit": "Mbps",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_5ghz": {
+          "label": "协议 · Standards and Protocols · 5 GHz · 厂商产品页",
+          "value": "IEEE 802.11ax/ac/n/a 5 GHz",
+          "unit": "",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_24ghz": {
+          "label": "协议 · Standards and Protocols · 2.4 GHz · 厂商产品页",
+          "value": "IEEE 802.11ax/n/b/g 2.4 GHz",
+          "unit": "",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-antenna_count": {
+          "label": "无线覆盖范围 · WiFi Range · Fixed High-Performance Antennas · 厂商产品页",
+          "value": "4× Fixed High-Performance Antennas",
+          "unit": "antennas",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-wan_port_count": {
+          "label": "端口 · Ethernet Ports · WAN · 厂商产品页",
+          "value": "1× Gigabit WAN Port",
+          "unit": "ports",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-lan_port_count": {
+          "label": "端口 · Ethernet Ports · LAN · 厂商产品页",
+          "value": "4× Gigabit LAN Ports",
+          "unit": "ports",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-power_input": {
+          "label": "供电规格 · Power · 厂商产品页",
+          "value": "12 V ⎓ 1.5 A",
+          "unit": "V; A",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-dimensions": {
+          "label": "尺寸 · Dimensions (W×D×H) · 厂商产品页",
+          "value": "10.3 × 5.3 × 1.6 in (261.1 × 134.5 × 41 mm)",
+          "unit": "in; mm (as printed)",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-package_contents": {
+          "label": "包装内容 · Package Content · 厂商产品页",
+          "value": "Wi-Fi Router Archer AX21 Power Adapter RJ45 Ethernet Cable Quick Installation Guide",
+          "unit": "",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "tp-link-archer-ax55",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 12,
+      "verified": {
+        "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed": {
+          "label": "无线速度 · WiFi Speeds · 5 GHz · 厂商产品页",
+          "value": "5 GHz: 2402 Mbps (802.11ax, HE160)",
+          "unit": "Mbps",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed": {
+          "label": "无线速度 · WiFi Speeds · 2.4 GHz · 厂商产品页",
+          "value": "2.4 GHz: 574 Mbps (802.11ax)",
+          "unit": "Mbps",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-wireless_standard_5ghz": {
+          "label": "协议 · Standards and Protocols · 5 GHz · 厂商产品页",
+          "value": "IEEE 802.11ax/ac/n/a 5 GHz",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-wireless_standard_24ghz": {
+          "label": "协议 · Standards and Protocols · 2.4 GHz · 厂商产品页",
+          "value": "IEEE 802.11ax/n/b/g 2.4 GHz",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-antenna_count": {
+          "label": "无线覆盖范围 · WiFi Range · Fixed High-Performance Antennas · 厂商产品页",
+          "value": "4× Fixed High-Performance Antennas",
+          "unit": "antennas",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-processor": {
+          "label": "处理器 · Processor · 厂商产品页",
+          "value": "Dual-Core CPU",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-wan_port_count": {
+          "label": "端口 · Ethernet Ports · WAN · 厂商产品页",
+          "value": "1× Gigabit WAN Port",
+          "unit": "ports",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-lan_port_count": {
+          "label": "端口 · Ethernet Ports · LAN · 厂商产品页",
+          "value": "4× Gigabit LAN Ports",
+          "unit": "ports",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-usb_port": {
+          "label": "USB支持 · USB Support · USB 3.0 Port · 厂商产品页",
+          "value": "1× USB 3.0 Port",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-power_input": {
+          "label": "供电规格 · Power · 厂商产品页",
+          "value": "12 V ⎓ 2 A",
+          "unit": "V; A",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-dimensions": {
+          "label": "尺寸 · Dimensions (W×D×H) · 厂商产品页",
+          "value": "10.2 × 5.3 × 1.5 in (261.1 × 134.5 × 41.0 mm)",
+          "unit": "in; mm (as printed)",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-package_contents": {
+          "label": "包装内容 · Package Content · 厂商产品页",
+          "value": "Wi-Fi Router Archer AX55 Power Adapter RJ45 Ethernet Cable Quick Installation Guide",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "brother-hl-l2405w",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 16,
+      "verified": {
+        "PUBLIC/brother-hl-l2405w-standard_interface": {
+          "label": "标准接口 · Standard Interface · 厂商产品页",
+          "value": "Wi Fi Direct , Dual Band Wireless: 802.11 b/g/n (2.4GHz), 802.11 a/n (5GHz) , Hi-Speed USB 2.0",
+          "unit": "",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-wifi_certified": {
+          "label": "无线认证 · WiFi Certified · 厂商产品页",
+          "value": "Yes",
+          "unit": "boolean",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-unit_weight": {
+          "label": "整机重量 · Unit Weight · 厂商产品页",
+          "value": "15.1",
+          "unit": "",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-unit_dimensions": {
+          "label": "整机尺寸 · Unit Dimensions · 厂商产品页",
+          "value": "14.0\" x 14.2\" x 7.2\"",
+          "unit": "in",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-carton_dimensions": {
+          "label": "外箱尺寸 · Carton Dimensions · 厂商产品页",
+          "value": "12\" x 18\" x 21\"",
+          "unit": "in",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-carton_weight": {
+          "label": "外箱重量 · Carton Weight · 厂商产品页",
+          "value": "17.5",
+          "unit": "",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-standard_memory": {
+          "label": "标准内存 · Standard Memory · 厂商产品页",
+          "value": "64",
+          "unit": "",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-paper_input_capacity": {
+          "label": "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+          "value": "250",
+          "unit": "sheets",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-output_capacity": {
+          "label": "出纸纸容量 · Output Paper Capacity (Sheets)‡ · 厂商产品页",
+          "value": "100",
+          "unit": "sheets",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-max_monthly_duty": {
+          "label": "最大月负荷 · Maximum Monthly Duty Cycle‡ · 厂商产品页",
+          "value": "Up to 35,000 pages",
+          "unit": "pages/month",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-recommended_monthly_volume": {
+          "label": "建议月打印量 · Recommended Monthly Print Volume‡ · 厂商产品页",
+          "value": "Up to 2,500 pages",
+          "unit": "pages/month",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-print_speed": {
+          "label": "最大黑白打印速度 · Black Print Speed‡ (max. ppm) · 厂商产品页",
+          "value": "30",
+          "unit": "ppm",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-duplex_printing": {
+          "label": "自动双面打印 · Automatic Duplex Printing · 厂商产品页",
+          "value": "No",
+          "unit": "boolean",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-print_resolution": {
+          "label": "打印分辨率 · Print Resolution · 厂商产品页",
+          "value": "1200 x 1200 dpi",
+          "unit": "dpi",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-first_page_out": {
+          "label": "最大首页打印时间 · First Page Out Time‡ (max. sec.) · 厂商产品页",
+          "value": "8.5",
+          "unit": "seconds",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-power_source": {
+          "label": "供电规格 · Power Source · 厂商产品页",
+          "value": "110-120 V AC 50 / 60 Hz",
+          "unit": "V AC; Hz",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "brother-hl-l2460dw",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 16,
+      "verified": {
+        "PUBLIC/brother-hl-l2460dw-standard_interface": {
+          "label": "标准接口 · Standard Interface · 厂商产品页",
+          "value": "Ethernet , Dual Band Wireless: 802.11 b/g/n (2.4GHz), 802.11 a/n (5GHz) , Hi-Speed USB 2.0",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-unit_weight": {
+          "label": "整机重量 · Unit Weight · 厂商产品页",
+          "value": "15.6",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-unit_dimensions": {
+          "label": "整机尺寸 · Unit Dimensions · 厂商产品页",
+          "value": "14.0\" x 14.2\" x 7.2\"",
+          "unit": "in",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-carton_dimensions": {
+          "label": "外箱尺寸 · Carton Dimensions · 厂商产品页",
+          "value": "11\" x 17\" x 21\"",
+          "unit": "in",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-carton_weight": {
+          "label": "外箱重量 · Carton Weight · 厂商产品页",
+          "value": "18",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-standard_memory": {
+          "label": "标准内存 · Standard Memory · 厂商产品页",
+          "value": "128",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-paper_input_capacity": {
+          "label": "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+          "value": "250",
+          "unit": "sheets",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-output_capacity": {
+          "label": "出纸纸容量 · Output Paper Capacity (Sheets)‡ · 厂商产品页",
+          "value": "100",
+          "unit": "sheets",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-duplex_paper_size": {
+          "label": "纸尺寸双面打印 · Paper Handling Size for Duplex Printing · 厂商产品页",
+          "value": "Letter, Legal",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-max_monthly_duty": {
+          "label": "最大月负荷 · Maximum Monthly Duty Cycle‡ · 厂商产品页",
+          "value": "Up to 35,000 pages",
+          "unit": "pages/month",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-recommended_monthly_volume": {
+          "label": "建议月打印量 · Recommended Monthly Print Volume‡ · 厂商产品页",
+          "value": "Up to 2,500 pages",
+          "unit": "pages/month",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-print_speed": {
+          "label": "最大黑白打印速度 · Black Print Speed‡ (max. ppm) · 厂商产品页",
+          "value": "36",
+          "unit": "ppm",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-duplex_printing": {
+          "label": "自动双面打印 · Automatic Duplex Printing · 厂商产品页",
+          "value": "Yes (default)",
+          "unit": "boolean",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-print_resolution": {
+          "label": "打印分辨率 · Print Resolution · 厂商产品页",
+          "value": "1200 x 1200 dpi",
+          "unit": "dpi",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-first_page_out": {
+          "label": "最大首页打印时间 · First Page Out Time‡ (max. sec.) · 厂商产品页",
+          "value": "8.5",
+          "unit": "seconds",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-power_source": {
+          "label": "供电规格 · Power Source · 厂商产品页",
+          "value": "110-120 V AC 50 / 60 Hz",
+          "unit": "V AC; Hz",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "v117-canon-eos-r50",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 17,
+      "verified": {
+        "PUBLIC/canon-r50-model": {
+          "label": "产品编号 · Model · 厂商规格表",
+          "value": "EOS R50",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-rf-lens": {
+          "label": "拍摄机身可配用的光学镜头类别或系统 · Compatible lenses (direct mount) · 厂商规格表",
+          "value": "Canon RF lens group, including RF-S lenses",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-ef-lens-adapter": {
+          "label": "拍摄机身可配用的光学镜头类别或系统 · Compatible lenses with adapter · mount adapter ef-eos r · 厂商规格表",
+          "value": "Canon EF or EF-S lenses; Mount Adapter EF-EOS R required",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-efm-exclusion": {
+          "label": "明确排除项 · Lens exclusion with adapter · mount adapter ef-eos r · 厂商规格表",
+          "value": "EF-M lenses excluded",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-mount": {
+          "label": "接合镜头与相机机体的机械安装接口 · Lens mount · 厂商规格表",
+          "value": "Canon RF mount",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-effective-pixels": {
+          "label": "尺寸 · Effective pixels · 厂商规格表",
+          "value": "Approx. 24.2",
+          "unit": "megapixels",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-total-pixels": {
+          "label": "尺寸 · Total pixels · 厂商规格表",
+          "value": "Approx. 25.5",
+          "unit": "megapixels",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-pixel-unit": {
+          "label": "感光芯片上一对邻接像素中心的间隔 · Pixel unit · 厂商规格表",
+          "value": "Approx. 3.72",
+          "unit": "µm square",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-dimensions": {
+          "label": "物体本身的外部形状尺寸 · Dimensions (W x H x D) · 厂商规格表",
+          "value": "Approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8 mm",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-uhsi": {
+          "label": "机体能接受的闪存记忆卡标准 · Recording media · sd · 厂商规格表",
+          "value": "One SD card slot; compatible with UHS-I",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-card-exclusion": {
+          "label": "厂商明确排除或不接受的记忆卡类别 · Unsupported cards · 厂商规格表",
+          "value": "Eye-Fi cards and Multimedia cards (MMC) are not supported",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-operating-temp": {
+          "label": "运行和通电使用期间允许的周围温度条件 · Working temperature range · 厂商规格表",
+          "value": "32–104°F / 0–40°C",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-operating-humidity": {
+          "label": "尺寸 · Working humidity range · 厂商规格表",
+          "value": "85% or less",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-battery-card-black": {
+          "label": "此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+          "value": "Approx. 375 g",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-battery-card-white": {
+          "label": "此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+          "value": "Approx. 376 g",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-only-black": {
+          "label": "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+          "value": "Approx. 328 g",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-only-white": {
+          "label": "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+          "value": "Approx. 329 g",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "v117-makita-xph14z",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 18,
+      "verified": {
+        "PUBLIC/makita-xph14z-model": {
+          "label": "产品编号 · Model · 厂商产品页",
+          "value": "XPH14Z",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-torque": {
+          "label": "动力工具绕旋转轴对紧固件施加的力矩 · Maximum torque · 厂商产品页",
+          "value": "1,250",
+          "unit": "in.lbs.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-speed": {
+          "label": "旋转机构每单位时间能完成的转数上下界 · No-load speed (2 speed) · 厂商产品页",
+          "value": "0–550 / 0–2,100",
+          "unit": "RPM",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-impact-rate": {
+          "label": "冲击装置单位时间发出的击打次数 · Blows per minute (2 speed) · 厂商产品页",
+          "value": "0–8,250 / 0–31,500",
+          "unit": "BPM",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-chuck": {
+          "label": "工具前端安装钻件的夹持器口径 · Chuck size · 厂商产品页",
+          "value": "1/2",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-length": {
+          "label": "长度 · Overall length · 厂商产品页",
+          "value": "7",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-wood-capacity": {
+          "label": "材料加工能力 · Capacity (wood) · 木材 · 厂商产品页",
+          "value": "3",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-steel-capacity": {
+          "label": "材料加工能力 · Capacity (steel) · 钢材 · 厂商产品页",
+          "value": "1/2",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-masonry-capacity": {
+          "label": "材料加工能力 · Capacity (masonry) · 砖石 · 厂商产品页",
+          "value": "5/8",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-weight": {
+          "label": "此指定配置所称出的机身质量；装有电池 · Net weight (with battery) · with_battery · 厂商产品页",
+          "value": "6",
+          "unit": "lbs.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-shipping-weight": {
+          "label": "厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "value": "5.73",
+          "unit": "lbs.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-packaging-dimensions": {
+          "label": "商品的包裹或包装盒的外廓大小 · Packaged dimensions (D x H x W) · 厂商产品页",
+          "value": "5.12 x 7.99 x 12.48",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-voltage": {
+          "label": "电压 · Battery platform voltage · 厂商产品页",
+          "value": "18",
+          "unit": "V",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-star-battery": {
+          "label": "兼容对象 · Compatible batteries · makita · 18 · lithium-ion · star · 厂商产品页",
+          "value": "Makita 18V Lithium-Ion batteries with a Star symbol",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-battery-not-included": {
+          "label": "明确排除项 · Included battery status · 厂商产品页",
+          "value": "Battery not included; battery sold separately",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-charger-not-included": {
+          "label": "明确排除项 · Included charger status · 厂商产品页",
+          "value": "Charger not included",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-upc": {
+          "label": "产品编号 · UPC code · 厂商产品页",
+          "value": "088381-729307",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-tool-only": {
+          "label": "包含项目 · XPH14Z supplied contents · 厂商手册",
+          "value": "Tool Only",
+          "unit": "",
+          "sha": "79806305ccb516dc7f4af16b1e6fa5a1ae2d3ce7bd516ab58483ca2accc29efb"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "v117-makita-xph14t",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 7,
+      "verified": {
+        "PUBLIC/makita-xph14t-model": {
+          "label": "产品编号 · Kit model · 厂商产品页",
+          "value": "XPH14T",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-charger-count": {
+          "label": "数量 · Rapid Optimum Charger count · XPH14T · 厂商产品页",
+          "value": "1",
+          "unit": "piece",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-charger-model": {
+          "label": "所附型号 · Rapid Optimum Charger model · XPH14T · 厂商产品页",
+          "value": "DC18RC",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-battery-count": {
+          "label": "数量 · 18V 5.0Ah battery count · XPH14T · 厂商产品页",
+          "value": "2",
+          "unit": "pieces",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-battery-model": {
+          "label": "所附型号 · 18V 5.0Ah battery model · XPH14T · 厂商产品页",
+          "value": "BL1850B",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-side-handle": {
+          "label": "包含项目 · Side handle · 厂商产品页",
+          "value": "Side Handle (122F12-0)",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-tool-bag": {
+          "label": "包含项目 · Tool bag · 厂商产品页",
+          "value": "Tool Bag",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "freedom-task",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 9,
+      "verified": {
+        "PUBLIC/freedom-task-overall_width": {
+          "label": "物体完整外轮廓的左右方向尺寸 · Dimensions width · 厂商规格表",
+          "value": "690mm (27.25”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-overall_depth": {
+          "label": "物体完整外轮廓的前后方向尺寸 · Dimensions depth · 厂商规格表",
+          "value": "415 - 470 mm (16.25“- 18.5”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-overall_height": {
+          "label": "物体完整外轮廓的竖直顶底尺寸 · Dimensions height · 厂商规格表",
+          "value": "850 - 1055 mm (33.5”- 41.5”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-product_weight": {
+          "label": "商品主体本身的质量 · Weight · 厂商规格表",
+          "value": "19.5kg (42.9 lbs.)",
+          "unit": "kg / lb",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-recline_range": {
+          "label": "尺寸 · Recline movement · 厂商规格表",
+          "value": "20 degrees",
+          "unit": "degree",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-back_tilt": {
+          "label": "尺寸 · Back tilt · 厂商规格表",
+          "value": "seven-degree",
+          "unit": "degree",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-arm_vertical_adjustment": {
+          "label": "用来搁放胳膊的扶手垂直升降幅度 · Arm vertical adjustment · 厂商规格表",
+          "value": "150mm (6”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-arm_length": {
+          "label": "尺寸 · Arm length · 厂商规格表",
+          "value": "330mm (13”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-arm_spacing": {
+          "label": "尺寸 · Distance between synchronous arms · 厂商规格表",
+          "value": "510mm (20”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "freedom-headrest",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 5,
+      "verified": {
+        "PUBLIC/freedom-headrest-overall_width": {
+          "label": "物体完整外轮廓的左右方向尺寸 · Dimensions width · 厂商规格表",
+          "value": "690mm (27.25”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-headrest-overall_depth": {
+          "label": "物体完整外轮廓的前后方向尺寸 · Dimensions depth · 厂商规格表",
+          "value": "415 - 470 mm (16.25“- 18.5”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-headrest-overall_height": {
+          "label": "物体完整外轮廓的竖直顶底尺寸 · Dimensions height · 厂商规格表",
+          "value": "1090 - 1345 mm (43”- 53”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-headrest-product_weight": {
+          "label": "商品主体本身的质量 · Weight · 厂商规格表",
+          "value": "22.3kg (49.1 lbs.)",
+          "unit": "kg / lb",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-headrest-headrest_vertical_adjustment": {
+          "label": "支撑头部的头靠能够上下移动的范围 · Headrest vertical adjustment · 厂商规格表",
+          "value": "125mm (5”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "fern-office-chair",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 10,
+      "verified": {
+        "PUBLIC/fern-office-chair-overall_height": {
+          "label": "物体完整外轮廓的竖直顶底尺寸 · Overall height · 厂商规格表",
+          "value": "41.5–47\"",
+          "unit": "in",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-overall_depth": {
+          "label": "物体完整外轮廓的前后方向尺寸 · Overall depth · 厂商规格表",
+          "value": "28.5\"",
+          "unit": "in",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-overall_width": {
+          "label": "物体完整外轮廓的左右方向尺寸 · Overall width · 厂商规格表",
+          "value": "29\"",
+          "unit": "in",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-forward-tilt": {
+          "label": "功能 · Forward tilt · 厂商规格表",
+          "value": "Forward tilt allows the seat pan to tilt 5° forward for upright postures",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-tilt-mechanism": {
+          "label": "功能 · Synchronized tilt · 厂商规格表",
+          "value": "Synchronized 3-point tilt enables comfortable, relaxed postures",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-back-stop": {
+          "label": "功能 · Back stop · 厂商规格表",
+          "value": "5-position back stop adjusts from upright to reclined",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-lumbar-adjustment": {
+          "label": "功能 · Lumbar support · 厂商规格表",
+          "value": "Height-adjustable lumbar support accommodates any user",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-arm-options": {
+          "label": "功能 · Arm configurations · 厂商规格表",
+          "value": "Fixed arms, height-adjustable arms, 4D arms, and armless options available",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-upholstery-options": {
+          "label": "功能 · Upholstery materials · 厂商规格表",
+          "value": "Available in digital knit, mesh, coated fabric, leather, or woven materials",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-cleanability-options": {
+          "label": "功能 · Cleanability options · 厂商规格表",
+          "value": "Alta dwr™ stain repellent or Alta Moisture Barrier may be added for enhanced cleanability and protection",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "osprey-daylite-13l",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 7,
+      "verified": {
+        "PUBLIC/osprey-daylite-13l-volume": {
+          "label": "背包主体容纳物品的标称总体积，以升衡量 · Volume · 厂商规格表",
+          "value": "13",
+          "unit": "L",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-compatible_target": {
+          "label": "兼容对象 · Attachment compatibility · 厂商规格表",
+          "value": "Attaches to a variety of compatible Osprey packs",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-sleeve_capacity": {
+          "label": "包内保护隔层所容纳的笔记本电脑规格 · Interior sleeve · 厂商规格表",
+          "value": "Multifunctional interior sleeve for hydration reservoir, 14\" laptop or tablet",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-compression_straps": {
+          "label": "功能 · Side compression straps · 厂商规格表",
+          "value": "Dual side compression straps",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-water_bottle_pockets": {
+          "label": "背包配置的饮水瓶存放袋 · Water bottle pockets · 厂商规格表",
+          "value": "Dual water bottle side mesh pockets",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-front_organization_pocket": {
+          "label": "功能 · Front pocket · 厂商规格表",
+          "value": "Front pocket with organization and key clip",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-luggage_pass_through": {
+          "label": "功能 · Harness grab handle · 厂商规格表",
+          "value": "Harness grab handle doubles as a luggage pass-thru",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "osprey-daylite-plus-20l",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 8,
+      "verified": {
+        "PUBLIC/osprey-daylite-plus-20l-volume": {
+          "label": "背包主体容纳物品的标称总体积，以升衡量 · Volume · 厂商规格表",
+          "value": "20",
+          "unit": "L",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-compatible_target": {
+          "label": "兼容对象 · Attachment compatibility · 厂商规格表",
+          "value": "Attaches to a variety of compatible Osprey packs",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-sleeve_capacity": {
+          "label": "包内保护隔层所容纳的笔记本电脑规格 · Padded interior sleeve · 厂商规格表",
+          "value": "Multifunctional padded interior sleeve for hydration reservoir, 14\" laptop or tablet",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-compression_straps": {
+          "label": "功能 · Side compression straps · 厂商规格表",
+          "value": "Dual side compression straps",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets": {
+          "label": "背包配置的饮水瓶存放袋 · Water bottle pockets · 厂商规格表",
+          "value": "Dual water bottle side mesh pockets",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-front_organization_pocket": {
+          "label": "功能 · Front pocket · 厂商规格表",
+          "value": "Front pocket with organization and key clip",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-front_slash_pocket": {
+          "label": "功能 · Front panel pocket · 厂商规格表",
+          "value": "Front panel zippered slash pocket",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-luggage_pass_through": {
+          "label": "功能 · Harness grab handle · 厂商规格表",
+          "value": "Harness grab handle doubles as a luggage pass-thru",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "delonghi-ecam29043sb",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 9,
+      "verified": {
+        "PUBLIC/delonghi-ecam29043sb-recipes": {
+          "label": "数量 · One-Touch Recipes · 厂商产品页",
+          "value": "6",
+          "unit": "drinks",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-weight": {
+          "label": "此指定配置所称出的机身质量 · Product Weight (lb) · 厂商产品页",
+          "value": "20.82",
+          "unit": "lb",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-water": {
+          "label": "设备储存液态水的容器容积 · Water container capacity (oz) · 厂商产品页",
+          "value": "60.87",
+          "unit": "oz",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-bean-hopper": {
+          "label": "设备用来存储未研磨咖啡原豆的容器容量 · Bean Hopper Capacity (oz) · 厂商产品页",
+          "value": "8.82",
+          "unit": "oz",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-grounds": {
+          "label": "容量 · Ground Container Capacity (oz) · 厂商产品页",
+          "value": "14",
+          "unit": "oz",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-pump": {
+          "label": "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+          "value": "15",
+          "unit": "bar",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-cup-height": {
+          "label": "放置饮品容器顶部所允许的最大竖直尺寸 · Maximum cup height (Inches) · 厂商产品页",
+          "value": "5.46",
+          "unit": "in",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-grinder-settings": {
+          "label": "研磨机构选择粉末颗粒尺寸的可调级别 · Built-in Conical Burr Grinder · 厂商产品页",
+          "value": "13",
+          "unit": "settings",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-frother": {
+          "label": "功能 · Traditional Milk Frother · 厂商产品页",
+          "value": "Traditional Milk Frother",
+          "unit": "",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "delonghi-ecam29084sb",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 5,
+      "verified": {
+        "PUBLIC/delonghi-ecam29084sb-drink-count": {
+          "label": "数量 · One Touch drink count · 厂商产品页",
+          "value": "7",
+          "unit": "drinks",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        },
+        "PUBLIC/delonghi-ecam29084sb-system": {
+          "label": "功能 · Milk frothing system · 厂商产品页",
+          "value": "LatteCrema System",
+          "unit": "",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        },
+        "PUBLIC/delonghi-ecam29084sb-recipes": {
+          "label": "功能 · One-touch or customized drinks · 厂商产品页",
+          "value": "espresso, cappuccino, latte macchiato, iced coffee, coffee, hot water, and My Latte",
+          "unit": "",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        },
+        "PUBLIC/delonghi-ecam29084sb-cleaning": {
+          "label": "功能 · Removable parts · 厂商产品页",
+          "value": "Removable and dishwasher-safe parts for easy cleaning",
+          "unit": "",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        },
+        "PUBLIC/delonghi-ecam29084sb-contents": {
+          "label": "包含项目 · What’s Included · 厂商产品页",
+          "value": "Carbon Active Filter, Measuring Scoop, Total Hardness Test, Cleaning Brush, Descaler 100mL, Instruction Manual & Quick Start Guide",
+          "unit": "",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        }
+      },
+      "missing": [],
+      "bad": []
+    }
+  ],
+  "/api/commerce/knowledge": [
+    {
+      "sku": "tp-link-archer-ax21-v5",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 10,
+      "verified": {
+        "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed": {
+          "label": "无线速度 · WiFi Speeds · 5 GHz · 厂商产品页",
+          "value": "5 GHz: 1201 Mbps (802.11ax)",
+          "unit": "Mbps",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-wifi_24ghz_speed": {
+          "label": "无线速度 · WiFi Speeds · 2.4 GHz · 厂商产品页",
+          "value": "2.4 GHz: 574 Mbps (802.11ax)",
+          "unit": "Mbps",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_5ghz": {
+          "label": "协议 · Standards and Protocols · 5 GHz · 厂商产品页",
+          "value": "IEEE 802.11ax/ac/n/a 5 GHz",
+          "unit": "",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_24ghz": {
+          "label": "协议 · Standards and Protocols · 2.4 GHz · 厂商产品页",
+          "value": "IEEE 802.11ax/n/b/g 2.4 GHz",
+          "unit": "",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-antenna_count": {
+          "label": "无线覆盖范围 · WiFi Range · Fixed High-Performance Antennas · 厂商产品页",
+          "value": "4× Fixed High-Performance Antennas",
+          "unit": "antennas",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-wan_port_count": {
+          "label": "端口 · Ethernet Ports · WAN · 厂商产品页",
+          "value": "1× Gigabit WAN Port",
+          "unit": "ports",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-lan_port_count": {
+          "label": "端口 · Ethernet Ports · LAN · 厂商产品页",
+          "value": "4× Gigabit LAN Ports",
+          "unit": "ports",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-power_input": {
+          "label": "供电规格 · Power · 厂商产品页",
+          "value": "12 V ⎓ 1.5 A",
+          "unit": "V; A",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-dimensions": {
+          "label": "尺寸 · Dimensions (W×D×H) · 厂商产品页",
+          "value": "10.3 × 5.3 × 1.6 in (261.1 × 134.5 × 41 mm)",
+          "unit": "in; mm (as printed)",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        },
+        "PUBLIC/tp-link-archer-ax21-v5-package_contents": {
+          "label": "包装内容 · Package Content · 厂商产品页",
+          "value": "Wi-Fi Router Archer AX21 Power Adapter RJ45 Ethernet Cable Quick Installation Guide",
+          "unit": "",
+          "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "tp-link-archer-ax55",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 12,
+      "verified": {
+        "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed": {
+          "label": "无线速度 · WiFi Speeds · 5 GHz · 厂商产品页",
+          "value": "5 GHz: 2402 Mbps (802.11ax, HE160)",
+          "unit": "Mbps",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed": {
+          "label": "无线速度 · WiFi Speeds · 2.4 GHz · 厂商产品页",
+          "value": "2.4 GHz: 574 Mbps (802.11ax)",
+          "unit": "Mbps",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-wireless_standard_5ghz": {
+          "label": "协议 · Standards and Protocols · 5 GHz · 厂商产品页",
+          "value": "IEEE 802.11ax/ac/n/a 5 GHz",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-wireless_standard_24ghz": {
+          "label": "协议 · Standards and Protocols · 2.4 GHz · 厂商产品页",
+          "value": "IEEE 802.11ax/n/b/g 2.4 GHz",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-antenna_count": {
+          "label": "无线覆盖范围 · WiFi Range · Fixed High-Performance Antennas · 厂商产品页",
+          "value": "4× Fixed High-Performance Antennas",
+          "unit": "antennas",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-processor": {
+          "label": "处理器 · Processor · 厂商产品页",
+          "value": "Dual-Core CPU",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-wan_port_count": {
+          "label": "端口 · Ethernet Ports · WAN · 厂商产品页",
+          "value": "1× Gigabit WAN Port",
+          "unit": "ports",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-lan_port_count": {
+          "label": "端口 · Ethernet Ports · LAN · 厂商产品页",
+          "value": "4× Gigabit LAN Ports",
+          "unit": "ports",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-usb_port": {
+          "label": "USB支持 · USB Support · USB 3.0 Port · 厂商产品页",
+          "value": "1× USB 3.0 Port",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-power_input": {
+          "label": "供电规格 · Power · 厂商产品页",
+          "value": "12 V ⎓ 2 A",
+          "unit": "V; A",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-dimensions": {
+          "label": "尺寸 · Dimensions (W×D×H) · 厂商产品页",
+          "value": "10.2 × 5.3 × 1.5 in (261.1 × 134.5 × 41.0 mm)",
+          "unit": "in; mm (as printed)",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        },
+        "PUBLIC/tp-link-archer-ax55-package_contents": {
+          "label": "包装内容 · Package Content · 厂商产品页",
+          "value": "Wi-Fi Router Archer AX55 Power Adapter RJ45 Ethernet Cable Quick Installation Guide",
+          "unit": "",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "brother-hl-l2405w",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 16,
+      "verified": {
+        "PUBLIC/brother-hl-l2405w-standard_interface": {
+          "label": "标准接口 · Standard Interface · 厂商产品页",
+          "value": "Wi Fi Direct , Dual Band Wireless: 802.11 b/g/n (2.4GHz), 802.11 a/n (5GHz) , Hi-Speed USB 2.0",
+          "unit": "",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-wifi_certified": {
+          "label": "无线认证 · WiFi Certified · 厂商产品页",
+          "value": "Yes",
+          "unit": "boolean",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-unit_weight": {
+          "label": "整机重量 · Unit Weight · 厂商产品页",
+          "value": "15.1",
+          "unit": "",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-unit_dimensions": {
+          "label": "整机尺寸 · Unit Dimensions · 厂商产品页",
+          "value": "14.0\" x 14.2\" x 7.2\"",
+          "unit": "in",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-carton_dimensions": {
+          "label": "外箱尺寸 · Carton Dimensions · 厂商产品页",
+          "value": "12\" x 18\" x 21\"",
+          "unit": "in",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-carton_weight": {
+          "label": "外箱重量 · Carton Weight · 厂商产品页",
+          "value": "17.5",
+          "unit": "",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-standard_memory": {
+          "label": "标准内存 · Standard Memory · 厂商产品页",
+          "value": "64",
+          "unit": "",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-paper_input_capacity": {
+          "label": "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+          "value": "250",
+          "unit": "sheets",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-output_capacity": {
+          "label": "出纸纸容量 · Output Paper Capacity (Sheets)‡ · 厂商产品页",
+          "value": "100",
+          "unit": "sheets",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-max_monthly_duty": {
+          "label": "最大月负荷 · Maximum Monthly Duty Cycle‡ · 厂商产品页",
+          "value": "Up to 35,000 pages",
+          "unit": "pages/month",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-recommended_monthly_volume": {
+          "label": "建议月打印量 · Recommended Monthly Print Volume‡ · 厂商产品页",
+          "value": "Up to 2,500 pages",
+          "unit": "pages/month",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-print_speed": {
+          "label": "最大黑白打印速度 · Black Print Speed‡ (max. ppm) · 厂商产品页",
+          "value": "30",
+          "unit": "ppm",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-duplex_printing": {
+          "label": "自动双面打印 · Automatic Duplex Printing · 厂商产品页",
+          "value": "No",
+          "unit": "boolean",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-print_resolution": {
+          "label": "打印分辨率 · Print Resolution · 厂商产品页",
+          "value": "1200 x 1200 dpi",
+          "unit": "dpi",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-first_page_out": {
+          "label": "最大首页打印时间 · First Page Out Time‡ (max. sec.) · 厂商产品页",
+          "value": "8.5",
+          "unit": "seconds",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        },
+        "PUBLIC/brother-hl-l2405w-power_source": {
+          "label": "供电规格 · Power Source · 厂商产品页",
+          "value": "110-120 V AC 50 / 60 Hz",
+          "unit": "V AC; Hz",
+          "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "brother-hl-l2460dw",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 16,
+      "verified": {
+        "PUBLIC/brother-hl-l2460dw-standard_interface": {
+          "label": "标准接口 · Standard Interface · 厂商产品页",
+          "value": "Ethernet , Dual Band Wireless: 802.11 b/g/n (2.4GHz), 802.11 a/n (5GHz) , Hi-Speed USB 2.0",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-unit_weight": {
+          "label": "整机重量 · Unit Weight · 厂商产品页",
+          "value": "15.6",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-unit_dimensions": {
+          "label": "整机尺寸 · Unit Dimensions · 厂商产品页",
+          "value": "14.0\" x 14.2\" x 7.2\"",
+          "unit": "in",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-carton_dimensions": {
+          "label": "外箱尺寸 · Carton Dimensions · 厂商产品页",
+          "value": "11\" x 17\" x 21\"",
+          "unit": "in",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-carton_weight": {
+          "label": "外箱重量 · Carton Weight · 厂商产品页",
+          "value": "18",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-standard_memory": {
+          "label": "标准内存 · Standard Memory · 厂商产品页",
+          "value": "128",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-paper_input_capacity": {
+          "label": "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+          "value": "250",
+          "unit": "sheets",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-output_capacity": {
+          "label": "出纸纸容量 · Output Paper Capacity (Sheets)‡ · 厂商产品页",
+          "value": "100",
+          "unit": "sheets",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-duplex_paper_size": {
+          "label": "纸尺寸双面打印 · Paper Handling Size for Duplex Printing · 厂商产品页",
+          "value": "Letter, Legal",
+          "unit": "",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-max_monthly_duty": {
+          "label": "最大月负荷 · Maximum Monthly Duty Cycle‡ · 厂商产品页",
+          "value": "Up to 35,000 pages",
+          "unit": "pages/month",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-recommended_monthly_volume": {
+          "label": "建议月打印量 · Recommended Monthly Print Volume‡ · 厂商产品页",
+          "value": "Up to 2,500 pages",
+          "unit": "pages/month",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-print_speed": {
+          "label": "最大黑白打印速度 · Black Print Speed‡ (max. ppm) · 厂商产品页",
+          "value": "36",
+          "unit": "ppm",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-duplex_printing": {
+          "label": "自动双面打印 · Automatic Duplex Printing · 厂商产品页",
+          "value": "Yes (default)",
+          "unit": "boolean",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-print_resolution": {
+          "label": "打印分辨率 · Print Resolution · 厂商产品页",
+          "value": "1200 x 1200 dpi",
+          "unit": "dpi",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-first_page_out": {
+          "label": "最大首页打印时间 · First Page Out Time‡ (max. sec.) · 厂商产品页",
+          "value": "8.5",
+          "unit": "seconds",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        },
+        "PUBLIC/brother-hl-l2460dw-power_source": {
+          "label": "供电规格 · Power Source · 厂商产品页",
+          "value": "110-120 V AC 50 / 60 Hz",
+          "unit": "V AC; Hz",
+          "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "v117-canon-eos-r50",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 17,
+      "verified": {
+        "PUBLIC/canon-r50-model": {
+          "label": "产品编号 · Model · 厂商规格表",
+          "value": "EOS R50",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-rf-lens": {
+          "label": "拍摄机身可配用的光学镜头类别或系统 · Compatible lenses (direct mount) · 厂商规格表",
+          "value": "Canon RF lens group, including RF-S lenses",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-ef-lens-adapter": {
+          "label": "拍摄机身可配用的光学镜头类别或系统 · Compatible lenses with adapter · mount adapter ef-eos r · 厂商规格表",
+          "value": "Canon EF or EF-S lenses; Mount Adapter EF-EOS R required",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-efm-exclusion": {
+          "label": "明确排除项 · Lens exclusion with adapter · mount adapter ef-eos r · 厂商规格表",
+          "value": "EF-M lenses excluded",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-mount": {
+          "label": "接合镜头与相机机体的机械安装接口 · Lens mount · 厂商规格表",
+          "value": "Canon RF mount",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-effective-pixels": {
+          "label": "尺寸 · Effective pixels · 厂商规格表",
+          "value": "Approx. 24.2",
+          "unit": "megapixels",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-total-pixels": {
+          "label": "尺寸 · Total pixels · 厂商规格表",
+          "value": "Approx. 25.5",
+          "unit": "megapixels",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-pixel-unit": {
+          "label": "感光芯片上一对邻接像素中心的间隔 · Pixel unit · 厂商规格表",
+          "value": "Approx. 3.72",
+          "unit": "µm square",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-dimensions": {
+          "label": "物体本身的外部形状尺寸 · Dimensions (W x H x D) · 厂商规格表",
+          "value": "Approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8 mm",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-uhsi": {
+          "label": "机体能接受的闪存记忆卡标准 · Recording media · sd · 厂商规格表",
+          "value": "One SD card slot; compatible with UHS-I",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-card-exclusion": {
+          "label": "厂商明确排除或不接受的记忆卡类别 · Unsupported cards · 厂商规格表",
+          "value": "Eye-Fi cards and Multimedia cards (MMC) are not supported",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-operating-temp": {
+          "label": "运行和通电使用期间允许的周围温度条件 · Working temperature range · 厂商规格表",
+          "value": "32–104°F / 0–40°C",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-operating-humidity": {
+          "label": "尺寸 · Working humidity range · 厂商规格表",
+          "value": "85% or less",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-battery-card-black": {
+          "label": "此指定配置所称出的机身质量；包含电池和记忆卡；外观黑色 · Body including battery and card, Black · 包含电池及存储卡 · 黑色 · 厂商规格表",
+          "value": "Approx. 375 g",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-battery-card-white": {
+          "label": "此指定配置所称出的机身质量；包含电池和记忆卡；外观白色 · Body including battery and card, White · 包含电池及存储卡 · 白色 · 厂商规格表",
+          "value": "Approx. 376 g",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-only-black": {
+          "label": "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观黑色 · Body only, Black · 仅机身 · 黑色 · 厂商规格表",
+          "value": "Approx. 328 g",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        },
+        "PUBLIC/canon-r50-body-only-white": {
+          "label": "只包含主体机壳在内的机体质量；仅空机，不含电池和记忆卡；外观白色 · Body only, White · 仅机身 · 白色 · 厂商规格表",
+          "value": "Approx. 329 g",
+          "unit": "",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "v117-makita-xph14z",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 18,
+      "verified": {
+        "PUBLIC/makita-xph14z-model": {
+          "label": "产品编号 · Model · 厂商产品页",
+          "value": "XPH14Z",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-torque": {
+          "label": "动力工具绕旋转轴对紧固件施加的力矩 · Maximum torque · 厂商产品页",
+          "value": "1,250",
+          "unit": "in.lbs.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-speed": {
+          "label": "旋转机构每单位时间能完成的转数上下界 · No-load speed (2 speed) · 厂商产品页",
+          "value": "0–550 / 0–2,100",
+          "unit": "RPM",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-impact-rate": {
+          "label": "冲击装置单位时间发出的击打次数 · Blows per minute (2 speed) · 厂商产品页",
+          "value": "0–8,250 / 0–31,500",
+          "unit": "BPM",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-chuck": {
+          "label": "工具前端安装钻件的夹持器口径 · Chuck size · 厂商产品页",
+          "value": "1/2",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-length": {
+          "label": "长度 · Overall length · 厂商产品页",
+          "value": "7",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-wood-capacity": {
+          "label": "材料加工能力 · Capacity (wood) · 木材 · 厂商产品页",
+          "value": "3",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-steel-capacity": {
+          "label": "材料加工能力 · Capacity (steel) · 钢材 · 厂商产品页",
+          "value": "1/2",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-masonry-capacity": {
+          "label": "材料加工能力 · Capacity (masonry) · 砖石 · 厂商产品页",
+          "value": "5/8",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-weight": {
+          "label": "此指定配置所称出的机身质量；装有电池 · Net weight (with battery) · with_battery · 厂商产品页",
+          "value": "6",
+          "unit": "lbs.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-shipping-weight": {
+          "label": "厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "value": "5.73",
+          "unit": "lbs.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-packaging-dimensions": {
+          "label": "商品的包裹或包装盒的外廓大小 · Packaged dimensions (D x H x W) · 厂商产品页",
+          "value": "5.12 x 7.99 x 12.48",
+          "unit": "in.",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-voltage": {
+          "label": "电压 · Battery platform voltage · 厂商产品页",
+          "value": "18",
+          "unit": "V",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-star-battery": {
+          "label": "兼容对象 · Compatible batteries · makita · 18 · lithium-ion · star · 厂商产品页",
+          "value": "Makita 18V Lithium-Ion batteries with a Star symbol",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-battery-not-included": {
+          "label": "明确排除项 · Included battery status · 厂商产品页",
+          "value": "Battery not included; battery sold separately",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-charger-not-included": {
+          "label": "明确排除项 · Included charger status · 厂商产品页",
+          "value": "Charger not included",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-upc": {
+          "label": "产品编号 · UPC code · 厂商产品页",
+          "value": "088381-729307",
+          "unit": "",
+          "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+        },
+        "PUBLIC/makita-xph14z-tool-only": {
+          "label": "包含项目 · XPH14Z supplied contents · 厂商手册",
+          "value": "Tool Only",
+          "unit": "",
+          "sha": "79806305ccb516dc7f4af16b1e6fa5a1ae2d3ce7bd516ab58483ca2accc29efb"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "v117-makita-xph14t",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 7,
+      "verified": {
+        "PUBLIC/makita-xph14t-model": {
+          "label": "产品编号 · Kit model · 厂商产品页",
+          "value": "XPH14T",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-charger-count": {
+          "label": "数量 · Rapid Optimum Charger count · XPH14T · 厂商产品页",
+          "value": "1",
+          "unit": "piece",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-charger-model": {
+          "label": "所附型号 · Rapid Optimum Charger model · XPH14T · 厂商产品页",
+          "value": "DC18RC",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-battery-count": {
+          "label": "数量 · 18V 5.0Ah battery count · XPH14T · 厂商产品页",
+          "value": "2",
+          "unit": "pieces",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-battery-model": {
+          "label": "所附型号 · 18V 5.0Ah battery model · XPH14T · 厂商产品页",
+          "value": "BL1850B",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-side-handle": {
+          "label": "包含项目 · Side handle · 厂商产品页",
+          "value": "Side Handle (122F12-0)",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        },
+        "PUBLIC/makita-xph14t-tool-bag": {
+          "label": "包含项目 · Tool bag · 厂商产品页",
+          "value": "Tool Bag",
+          "unit": "",
+          "sha": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "freedom-task",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 9,
+      "verified": {
+        "PUBLIC/freedom-task-overall_width": {
+          "label": "物体完整外轮廓的左右方向尺寸 · Dimensions width · 厂商规格表",
+          "value": "690mm (27.25”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-overall_depth": {
+          "label": "物体完整外轮廓的前后方向尺寸 · Dimensions depth · 厂商规格表",
+          "value": "415 - 470 mm (16.25“- 18.5”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-overall_height": {
+          "label": "物体完整外轮廓的竖直顶底尺寸 · Dimensions height · 厂商规格表",
+          "value": "850 - 1055 mm (33.5”- 41.5”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-product_weight": {
+          "label": "商品主体本身的质量 · Weight · 厂商规格表",
+          "value": "19.5kg (42.9 lbs.)",
+          "unit": "kg / lb",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-recline_range": {
+          "label": "尺寸 · Recline movement · 厂商规格表",
+          "value": "20 degrees",
+          "unit": "degree",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-back_tilt": {
+          "label": "尺寸 · Back tilt · 厂商规格表",
+          "value": "seven-degree",
+          "unit": "degree",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-arm_vertical_adjustment": {
+          "label": "用来搁放胳膊的扶手垂直升降幅度 · Arm vertical adjustment · 厂商规格表",
+          "value": "150mm (6”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-arm_length": {
+          "label": "尺寸 · Arm length · 厂商规格表",
+          "value": "330mm (13”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-task-arm_spacing": {
+          "label": "尺寸 · Distance between synchronous arms · 厂商规格表",
+          "value": "510mm (20”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "freedom-headrest",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 5,
+      "verified": {
+        "PUBLIC/freedom-headrest-overall_width": {
+          "label": "物体完整外轮廓的左右方向尺寸 · Dimensions width · 厂商规格表",
+          "value": "690mm (27.25”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-headrest-overall_depth": {
+          "label": "物体完整外轮廓的前后方向尺寸 · Dimensions depth · 厂商规格表",
+          "value": "415 - 470 mm (16.25“- 18.5”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-headrest-overall_height": {
+          "label": "物体完整外轮廓的竖直顶底尺寸 · Dimensions height · 厂商规格表",
+          "value": "1090 - 1345 mm (43”- 53”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-headrest-product_weight": {
+          "label": "商品主体本身的质量 · Weight · 厂商规格表",
+          "value": "22.3kg (49.1 lbs.)",
+          "unit": "kg / lb",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        },
+        "PUBLIC/freedom-headrest-headrest_vertical_adjustment": {
+          "label": "支撑头部的头靠能够上下移动的范围 · Headrest vertical adjustment · 厂商规格表",
+          "value": "125mm (5”)",
+          "unit": "mm / in",
+          "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "fern-office-chair",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 10,
+      "verified": {
+        "PUBLIC/fern-office-chair-overall_height": {
+          "label": "物体完整外轮廓的竖直顶底尺寸 · Overall height · 厂商规格表",
+          "value": "41.5–47\"",
+          "unit": "in",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-overall_depth": {
+          "label": "物体完整外轮廓的前后方向尺寸 · Overall depth · 厂商规格表",
+          "value": "28.5\"",
+          "unit": "in",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-overall_width": {
+          "label": "物体完整外轮廓的左右方向尺寸 · Overall width · 厂商规格表",
+          "value": "29\"",
+          "unit": "in",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-forward-tilt": {
+          "label": "功能 · Forward tilt · 厂商规格表",
+          "value": "Forward tilt allows the seat pan to tilt 5° forward for upright postures",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-tilt-mechanism": {
+          "label": "功能 · Synchronized tilt · 厂商规格表",
+          "value": "Synchronized 3-point tilt enables comfortable, relaxed postures",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-back-stop": {
+          "label": "功能 · Back stop · 厂商规格表",
+          "value": "5-position back stop adjusts from upright to reclined",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-lumbar-adjustment": {
+          "label": "功能 · Lumbar support · 厂商规格表",
+          "value": "Height-adjustable lumbar support accommodates any user",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-arm-options": {
+          "label": "功能 · Arm configurations · 厂商规格表",
+          "value": "Fixed arms, height-adjustable arms, 4D arms, and armless options available",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-upholstery-options": {
+          "label": "功能 · Upholstery materials · 厂商规格表",
+          "value": "Available in digital knit, mesh, coated fabric, leather, or woven materials",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        },
+        "PUBLIC/fern-office-chair-cleanability-options": {
+          "label": "功能 · Cleanability options · 厂商规格表",
+          "value": "Alta dwr™ stain repellent or Alta Moisture Barrier may be added for enhanced cleanability and protection",
+          "unit": "",
+          "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "osprey-daylite-13l",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 7,
+      "verified": {
+        "PUBLIC/osprey-daylite-13l-volume": {
+          "label": "背包主体容纳物品的标称总体积，以升衡量 · Volume · 厂商规格表",
+          "value": "13",
+          "unit": "L",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-compatible_target": {
+          "label": "兼容对象 · Attachment compatibility · 厂商规格表",
+          "value": "Attaches to a variety of compatible Osprey packs",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-sleeve_capacity": {
+          "label": "包内保护隔层所容纳的笔记本电脑规格 · Interior sleeve · 厂商规格表",
+          "value": "Multifunctional interior sleeve for hydration reservoir, 14\" laptop or tablet",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-compression_straps": {
+          "label": "功能 · Side compression straps · 厂商规格表",
+          "value": "Dual side compression straps",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-water_bottle_pockets": {
+          "label": "背包配置的饮水瓶存放袋 · Water bottle pockets · 厂商规格表",
+          "value": "Dual water bottle side mesh pockets",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-front_organization_pocket": {
+          "label": "功能 · Front pocket · 厂商规格表",
+          "value": "Front pocket with organization and key clip",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-13l-luggage_pass_through": {
+          "label": "功能 · Harness grab handle · 厂商规格表",
+          "value": "Harness grab handle doubles as a luggage pass-thru",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "osprey-daylite-plus-20l",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 8,
+      "verified": {
+        "PUBLIC/osprey-daylite-plus-20l-volume": {
+          "label": "背包主体容纳物品的标称总体积，以升衡量 · Volume · 厂商规格表",
+          "value": "20",
+          "unit": "L",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-compatible_target": {
+          "label": "兼容对象 · Attachment compatibility · 厂商规格表",
+          "value": "Attaches to a variety of compatible Osprey packs",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-sleeve_capacity": {
+          "label": "包内保护隔层所容纳的笔记本电脑规格 · Padded interior sleeve · 厂商规格表",
+          "value": "Multifunctional padded interior sleeve for hydration reservoir, 14\" laptop or tablet",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-compression_straps": {
+          "label": "功能 · Side compression straps · 厂商规格表",
+          "value": "Dual side compression straps",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-water_bottle_pockets": {
+          "label": "背包配置的饮水瓶存放袋 · Water bottle pockets · 厂商规格表",
+          "value": "Dual water bottle side mesh pockets",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-front_organization_pocket": {
+          "label": "功能 · Front pocket · 厂商规格表",
+          "value": "Front pocket with organization and key clip",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-front_slash_pocket": {
+          "label": "功能 · Front panel pocket · 厂商规格表",
+          "value": "Front panel zippered slash pocket",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        },
+        "PUBLIC/osprey-daylite-plus-20l-luggage_pass_through": {
+          "label": "功能 · Harness grab handle · 厂商规格表",
+          "value": "Harness grab handle doubles as a luggage pass-thru",
+          "unit": "",
+          "sha": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "delonghi-ecam29043sb",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 9,
+      "verified": {
+        "PUBLIC/delonghi-ecam29043sb-recipes": {
+          "label": "数量 · One-Touch Recipes · 厂商产品页",
+          "value": "6",
+          "unit": "drinks",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-weight": {
+          "label": "此指定配置所称出的机身质量 · Product Weight (lb) · 厂商产品页",
+          "value": "20.82",
+          "unit": "lb",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-water": {
+          "label": "设备储存液态水的容器容积 · Water container capacity (oz) · 厂商产品页",
+          "value": "60.87",
+          "unit": "oz",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-bean-hopper": {
+          "label": "设备用来存储未研磨咖啡原豆的容器容量 · Bean Hopper Capacity (oz) · 厂商产品页",
+          "value": "8.82",
+          "unit": "oz",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-grounds": {
+          "label": "容量 · Ground Container Capacity (oz) · 厂商产品页",
+          "value": "14",
+          "unit": "oz",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-pump": {
+          "label": "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+          "value": "15",
+          "unit": "bar",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-cup-height": {
+          "label": "放置饮品容器顶部所允许的最大竖直尺寸 · Maximum cup height (Inches) · 厂商产品页",
+          "value": "5.46",
+          "unit": "in",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-grinder-settings": {
+          "label": "研磨机构选择粉末颗粒尺寸的可调级别 · Built-in Conical Burr Grinder · 厂商产品页",
+          "value": "13",
+          "unit": "settings",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        },
+        "PUBLIC/delonghi-ecam29043sb-frother": {
+          "label": "功能 · Traditional Milk Frother · 厂商产品页",
+          "value": "Traditional Milk Frother",
+          "unit": "",
+          "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+        }
+      },
+      "missing": [],
+      "bad": []
+    },
+    {
+      "sku": "delonghi-ecam29084sb",
+      "first_size": 6,
+      "expanded": true,
+      "full_count": 5,
+      "verified": {
+        "PUBLIC/delonghi-ecam29084sb-drink-count": {
+          "label": "数量 · One Touch drink count · 厂商产品页",
+          "value": "7",
+          "unit": "drinks",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        },
+        "PUBLIC/delonghi-ecam29084sb-system": {
+          "label": "功能 · Milk frothing system · 厂商产品页",
+          "value": "LatteCrema System",
+          "unit": "",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        },
+        "PUBLIC/delonghi-ecam29084sb-recipes": {
+          "label": "功能 · One-touch or customized drinks · 厂商产品页",
+          "value": "espresso, cappuccino, latte macchiato, iced coffee, coffee, hot water, and My Latte",
+          "unit": "",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        },
+        "PUBLIC/delonghi-ecam29084sb-cleaning": {
+          "label": "功能 · Removable parts · 厂商产品页",
+          "value": "Removable and dishwasher-safe parts for easy cleaning",
+          "unit": "",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        },
+        "PUBLIC/delonghi-ecam29084sb-contents": {
+          "label": "包含项目 · What’s Included · 厂商产品页",
+          "value": "Carbon Active Filter, Measuring Scoop, Total Hardness Test, Cleaning Brush, Descaler 100mL, Instruction Manual & Quick Start Guide",
+          "unit": "",
+          "sha": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+        }
+      },
+      "missing": [],
+      "bad": []
+    }
+  ]
+}

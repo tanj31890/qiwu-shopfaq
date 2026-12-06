@@ -1,0 +1,119 @@
+{
+  "screenshot": [
+    {
+      "text": "「游隼沙滩筛具」的规格资料未列明整件商品的外形尺寸，无法核实它有多大。 可核对标签适用年龄、小零件警示、每盒筛具数。你可以选其中一项，或说“都显示”。",
+      "parts": [
+        {
+          "text": "「游隼沙滩筛具」的规格资料未列明整件商品的外形尺寸，无法核实它有多大。 可核对标签适用年龄、小零件警示、每盒筛具数。你可以选其中一项，或说“都显示”。",
+          "method": "missing",
+          "source": "成交商品资料",
+          "followup": {
+            "kind": "purchase_fields",
+            "fields": [
+              "标签适用年龄",
+              "小零件警示",
+              "每盒筛具数"
+            ]
+          }
+        }
+      ],
+      "context_question": "这个大概多大",
+      "source": "成交商品资料",
+      "followup": {
+        "kind": "purchase_fields",
+        "fields": [
+          "标签适用年龄",
+          "小零件警示",
+          "每盒筛具数"
+        ]
+      }
+    },
+    {
+      "text": "标签适用年龄为 六岁以上。\n小零件警示为 内含小零件。\n每盒筛具数为 5 件。",
+      "parts": [
+        {
+          "text": "标签适用年龄为 六岁以上。",
+          "method": "facts",
+          "source": "成交商品资料",
+          "title": "标签适用年龄"
+        },
+        {
+          "text": "小零件警示为 内含小零件。",
+          "method": "facts",
+          "source": "成交商品资料",
+          "title": "小零件警示"
+        },
+        {
+          "text": "每盒筛具数为 5 件。",
+          "method": "facts",
+          "source": "成交商品资料",
+          "title": "每盒筛具数"
+        }
+      ],
+      "context_question": "逐项核对商品资料：标签适用年龄｜小零件警示｜每盒筛具数",
+      "source": "成交商品资料"
+    },
+    {
+      "text": "你当时的原话是「这个大概多大」。",
+      "method": "facts",
+      "source": "本商品咨询记录",
+      "context_question": "这个大概多大"
+    },
+    {
+      "text": "标签适用年龄为 六岁以上。\n小零件警示为 内含小零件。\n每盒筛具数为 5 件。",
+      "parts": [
+        {
+          "text": "标签适用年龄为 六岁以上。",
+          "method": "facts",
+          "source": "成交商品资料",
+          "title": "标签适用年龄"
+        },
+        {
+          "text": "小零件警示为 内含小零件。",
+          "method": "facts",
+          "source": "成交商品资料",
+          "title": "小零件警示"
+        },
+        {
+          "text": "每盒筛具数为 5 件。",
+          "method": "facts",
+          "source": "成交商品资料",
+          "title": "每盒筛具数"
+        }
+      ],
+      "context_question": "逐项核对商品资料：标签适用年龄｜小零件警示｜每盒筛具数",
+      "source": "成交商品资料"
+    }
+  ],
+  "long_recall": {
+    "text": "你当时的原话是「这个大概多大」。",
+    "method": "facts",
+    "source": "本商品咨询记录",
+    "context_question": "这个大概多大"
+  },
+  "prior_version_menu": {
+    "text": "标签适用年龄为 六岁以上。\n小零件警示为 内含小零件。\n每盒筛具数为 5 件。",
+    "parts": [
+      {
+        "text": "标签适用年龄为 六岁以上。",
+        "method": "facts",
+        "source": "成交商品资料",
+        "title": "标签适用年龄"
+      },
+      {
+        "text": "小零件警示为 内含小零件。",
+        "method": "facts",
+        "source": "成交商品资料",
+        "title": "小零件警示"
+      },
+      {
+        "text": "每盒筛具数为 5 件。",
+        "method": "facts",
+        "source": "成交商品资料",
+        "title": "每盒筛具数"
+      }
+    ],
+    "context_question": "逐项核对商品资料：标签适用年龄｜小零件警示｜每盒筛具数",
+    "source": "成交商品资料"
+  }
+}

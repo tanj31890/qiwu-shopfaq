@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绮物集</title><link rel="stylesheet" href="/store.css"><link rel="stylesheet" href="/shop-brand.css"><link rel="stylesheet" href="/store-browse.css"><link rel="stylesheet" href="/store-basket.css"><script src="/store.js" type="module"></script><script src="/store-account.js" defer></script>
+</head>
+<body class="storefront-page" data-ambient-paused>
+<div class="market-ambient" aria-hidden="true">
+  <img class="ambient-branch ambient-branch-left" src="/store-sprig.webp" alt="">
+  <img class="ambient-branch ambient-branch-left-high" src="/store-bluebells.webp" alt="">
+  <img class="ambient-branch ambient-branch-right" src="/store-sprig.webp" alt="">
+  <img class="ambient-branch ambient-branch-right-low" src="/store-bluebells.webp" alt="">
+</div>
+<a class="skip" href="#main">跳至主要内容</a>
+<header class="store-header">
+  <div class="store-shell masthead">
+    <a class="wordmark shop-wordmark" href="/">绮物集</a>
+    <form id="store-search" role="search">
+      <label class="sr-only" for="store-query">搜索商品</label>
+      <div class="store-query-field">
+        <input id="store-query" type="search" role="combobox" aria-autocomplete="list" aria-expanded="false"
+          aria-controls="store-suggestions" placeholder="搜商品、品牌、规格或货号" autocomplete="off" maxlength="120">
+        <button id="clear-store-query" type="button" aria-label="清除关键词" hidden>×</button>
+      </div>
+      <button type="submit" class="primary">搜索</button>
+      <div id="store-suggestion-panel" hidden>
+        <p id="store-suggestion-scope" hidden></p>
+        <div id="store-suggestions" role="listbox" aria-label="搜索建议"></div>
+      </div>
+    </form>
+    <div class="header-actions">
+      <button type="button" id="open-favorites" disabled>收藏 <span id="favorite-count">0</span></button>
+      <button type="button" id="open-selection" disabled>选购清单 <span id="selection-count">0</span></button>
+      <div class="store-account" data-store-account><a class="login" data-account-login href="/after-sales#account-access">顾客登录</a><a class="account-operator" href="/operator" hidden>管理员入口</a></div>
+    </div>
+  </div>
+  <div class="store-shell market-strip">
+    <nav aria-label="主导航">
+      <button type="button" id="open-directory" class="header-directory" aria-haspopup="dialog" disabled>全部类目</button>
+      <a href="/" aria-current="page">逛商品</a><a id="shop-compare-link" href="/compare">商品对比</a><a href="/after-sales" aria-label="我的订单与售后">订单与售后</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="store-shell" tabindex="-1">
+<section id="browse" aria-labelledby="store-heading">
+  <nav class="department-rail" id="market-channels" aria-label="商品频道">
+    <div id="store-departments"></div>
+  </nav>
+  <div class="browse-layout">
+    <nav class="home-categories" aria-labelledby="home-categories-title">
+      <h2 id="home-categories-title">购物频道</h2>
+      <div id="home-categories"></div>
+      <button type="button" id="open-home-directory" aria-haspopup="dialog" disabled>查看全部类目</button>
+    </nav>
+    <div class="shelf">
+      <header class="market-results">
+        <div id="market-backdrop" class="market-backdrop" aria-hidden="true"></div>
+        <div id="market-wardrobe" class="market-wardrobe" aria-hidden="true">
+          <div class="wardrobe-rack">
+            <span class="wardrobe-garment wardrobe-cardigan"><img src="/store-wardrobe-cardigan.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="wardrobe-garment wardrobe-blue"><img src="/store-wardrobe-shirt.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="wardrobe-garment wardrobe-linen"><img src="/store-wardrobe-linen.webp" alt="" loading="lazy" decoding="async"></span>
+            <span class="wardrobe-garment wardrobe-dress" data-fabric="dress">
+              <img src="/store-wardrobe-dress.webp" alt="" loading="lazy" decoding="async"><canvas></canvas>
+            </span>
+            <span class="wardrobe-garment wardrobe-skirt" data-fabric="skirt">
+              <img src="/store-wardrobe-skirt.webp" alt="" loading="lazy" decoding="async"><canvas></canvas>
+            </span>
+          </div>
+          <span class="wardrobe-drape wardrobe-lining" data-fabric="lining">
+            <img id="wardrobe-curtain" src="/store-wardrobe-curtain.webp" alt="" loading="lazy" decoding="async"><canvas></canvas>
+          </span>
+          <span class="wardrobe-drape wardrobe-voile" data-fabric="voile">
+            <img src="/store-wardrobe-voile.webp" alt="" loading="lazy" decoding="async"><canvas></canvas>
+          </span>
+        </div>
+        <nav aria-label="当前位置" id="store-trail" class="store-trail" hidden></nav>
+        <div class="market-results-line">
+          <h1 id="store-heading" tabindex="-1">商品目录</h1>
+          <div class="market-actions">
+            <div class="view-switch" role="group" aria-label="商品展示方式" hidden>
+              <button type="button" data-view="grid" aria-pressed="true">网格</button>
+              <button type="button" data-view="list" aria-pressed="false">列表</button>
+            </div>
+            <button type="button" id="market-filter-toggle" aria-controls="market-filters" aria-expanded="false" hidden>筛选商品</button>
+          </div>
+        </div>
+      </header>
+      <nav id="leaf-navigation" class="leaf-navigation" aria-label="频道类目" hidden></nav>
+      <div class="market-filters" id="market-filters" aria-label="筛选商品" inert>
+        <label>类目<select id="store-category"><option value="">全部类目</option></select></label>
+        <label>品牌<select id="store-brand"><option value="">全部品牌</option></select></label>
+        <details id="spec-filters" class="market-specs">
+          <summary>按规格筛选</summary>
+          <div>
+            <label>规格类型<select id="store-axis"><option value="">全部类型</option></select></label>
+            <label id="option-filter" hidden><span id="option-label">规格值</span><select id="store-option"><option value="">全部规格</option></select></label>
+            <label id="second-axis-filter" hidden>第二规格<select id="store-axis-two"><option value="">不限制</option></select></label>
+            <label id="second-option-filter" hidden><span id="second-option-label">规格值</span><select id="store-option-two"><option value="">全部规格</option></select></label>
+          </div>
+        </details>
+        <label id="price-filter" hidden>价格<select id="store-price">
+          <option value="">不限</option><option value="under100">100 元以下</option>
+          <option value="100to299">100–299.99 元</option><option value="from300">300 元起</option>
+        </select></label>
+        <footer class="market-filter-footer">
+          <button type="button" id="view-filter-results" class="primary">查看筛选结果</button>
+        </footer>
+      </div>
+      <div id="scoped-brands" class="scoped-brands" role="group" aria-labelledby="scoped-brands-title" hidden>
+        <strong id="scoped-brands-title">品牌</strong>
+        <div id="brand-rail" class="brand-rail"></div>
+      </div>
+      <div class="shelf-head">
+        <p id="store-count" role="status" aria-atomic="true" tabindex="-1">正在读取商品目录…</p>
+        <button id="retry-store-catalogue" type="button" hidden>重试读取目录</button>
+        <div class="result-filters" inert>
+          <label class="sort-field"><span class="sort-label">排序</span><select id="store-sort"><option value="">推荐</option><option value="name">商品名</option><option value="options">可选规格数</option><option value="price-up">价格从低到高</option><option value="price-down">价格从高到低</option></select></label>
+          <div class="filter-toggles">
+            <label class="source-filter"><input type="checkbox" id="sourced-only"> 有品牌资料</label>
+            <label class="source-filter"><input type="checkbox" id="stock-only"> 仅看有货</label>
+          </div>
+        </div>
+        <div class="current-filters" id="current-filters" hidden>
+          <div id="filter-chips"></div>
+          <button type="button" id="clear-store-filters" hidden>清空筛选</button>
+        </div>
+      </div>
+      <p id="catalogue-product-unavailable" role="status" hidden>当前目录找不到这个商品规格，可以继续浏览其他商品。</p>
+      <div id="no-results" hidden></div>
+      <nav id="quick-scenes" class="quick-scenes" aria-label="按场景选购" hidden></nav>
+      <div class="shelf-content">
+        <div class="shelf-results">
+          <div id="store-list" class="store-list" aria-label="商品目录" aria-busy="true"></div>
+          <nav id="store-pagination" class="pagination" aria-label="商品列表分页" hidden>
+            <button id="store-prev" type="button" disabled>上一页</button><span id="store-page"></span><button id="store-next" type="button" disabled>下一页</button>
+          </nav>
+        </div>
+        <aside id="home-story" class="home-story" aria-labelledby="scene-heading" hidden>
+          <section class="scene-panel" aria-labelledby="scene-heading">
+            <h2 id="scene-heading">场景选购</h2>
+            <div class="hero-story">
+              <div class="story-photos" aria-hidden="true">
+                <img src="/store-mist-desk.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async">
+                <img src="/store-mist-tea.webp" width="1600" height="763" alt="" loading="lazy" decoding="async" hidden>
+                <img src="/store-mist-shelf.webp" width="1200" height="522" alt="" loading="lazy" decoding="async" hidden>
+              </div>
+              <div class="story-copy">
+                <h3 id="story-heading">日常通勤</h3>
+                <a id="shop-story" class="story-link" href="?dept=wear&amp;category=斜挎包">浏览斜挎包</a>
+                <div class="story-switch" aria-label="切换购物专题">
+                  <button type="button" data-story="0" aria-pressed="true">通勤</button>
+                  <button type="button" data-story="1" aria-pressed="false">餐厨</button>
+                  <button type="button" data-story="2" aria-pressed="false">收纳</button>
+                </div>
+              </div>
+            </div>
+          </section>
+          <nav id="shop-collections" class="shop-collections" aria-label="常逛类目" hidden></nav>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="selected-product" hidden aria-labelledby="selected-title">
+  <nav class="product-breadcrumb" aria-label="商品位置">
+    <a href="#" class="back-link">‹ 返回商品目录</a><span aria-hidden="true">/</span><a id="product-category-link" href="/"></a>
+    <a id="return-to-compare" href="/compare" hidden>返回对比</a>
+  </nav>
+  <div class="product-layout">
+    <header class="product-heading">
+      <div class="product-kicker"><p id="selected-category" class="caption"></p><span id="product-origin"></span></div>
+      <h1 id="selected-title" tabindex="-1"></h1>
+    </header>
+    <div class="product-media">
+      <div class="gallery-body">
+        <div class="gallery-stage">
+          <div id="product-photo" class="product-photo media"></div>
+          <div id="gallery-controls" hidden>
+            <button type="button" id="gallery-prev" aria-label="上一张商品图">‹</button>
+            <button type="button" id="gallery-next" aria-label="下一张商品图">›</button>
+          </div>
+          <p id="gallery-loading" class="gallery-loading" role="status" hidden></p>
+          <button type="button" id="open-product-photo" hidden>查看大图</button>
+        </div>
+        <div id="photo-gallery" class="photo-gallery" aria-label="商品图集"></div>
+      </div>
+      <div class="photo-foot"><p id="photo-caption" class="caption" role="status"></p><output id="gallery-position" aria-label="当前图片" hidden></output></div>
+    </div>
+    <div class="product-summary">
+      <div class="product-price-line">
+        <div id="product-price" class="product-price" hidden><span>单价</span><strong id="product-price-value"></strong></div>
+        <span id="stock-line" class="caption"></span>
+      </div>
+      <p id="product-overview" class="product-overview"></p>
+      <dl id="product-key-facts" class="product-key-facts" aria-label="所选规格要点" hidden></dl>
+      <details id="variant-combinations" class="variant-combinations" hidden>
+        <summary>查看全部规格组合<span id="variant-combination-count"></span></summary>
+        <label>选择完整规格<select id="exact-variant"></select></label>
+      </details>
+      <div id="variant-options" class="variant-options"></div>
+      <div id="alternative-stock" aria-label="查看同款有货规格" hidden></div>
+      <p id="variant-hint" class="variant-hint" hidden>部分选项需要同时更换规格。<button type="button" id="open-variant-combinations">选择其他组合</button></p>
+      <div class="quantity-row">
+        <span id="quantity-label">选择件数</span>
+        <div class="stepper">
+          <button id="quantity-minus" aria-label="减少数量" type="button">−</button>
+          <input id="product-quantity" type="number" min="1" step="1" aria-labelledby="quantity-label" inputmode="numeric" value="1">
+          <button id="quantity-plus" aria-label="增加数量" type="button">+</button>
+        </div>
+      </div>
+      <p id="product-subtotal" role="status" hidden></p>
+      <p id="product-bundle-total" class="product-bundle-total" role="status" hidden></p>
+      <div class="product-actions" id="purchase-actions">
+        <div class="purchase-context">
+          <div class="purchase-scope"><span id="purchase-spec"></span><span id="purchase-count"></span></div>
+          <strong id="purchase-total"></strong>
+        </div>
+        <div class="purchase-feedback">
+          <p id="selection-status" role="status"></p>
+          <button id="view-saved-after-add" type="button" aria-haspopup="dialog" hidden>查看清单</button>
+        </div>
+        <div class="purchase-buttons">
+          <button id="buy-selected" class="primary" type="button" hidden>立即下单</button>
+          <button id="save-selection" class="primary" type="button">加入选购清单</button>
+        </div>
+      </div>
+      <div class="product-tools">
+        <button id="ask-variant" type="button">咨询所选规格</button>
+        <button id="save-favorite" type="button" aria-pressed="false">收藏</button>
+        <button id="save-favorite-variant" type="button" hidden>记住所选规格</button>
+        <a href="/compare" id="compare-selected">商品对比</a>
+      </div>
+    </div>
+  </div>
+  <nav id="product-sections" class="product-sections" aria-label="商品详情导航">
+    <button type="button" data-section="description-title">商品说明</button>
+    <button type="button" data-section="consult-title">商品咨询</button>
+    <button type="button" data-section="related-heading">同类商品</button>
+  </nav>
+  <section class="product-description" aria-labelledby="description-title">
+    <div class="description-head"><h2 id="description-title" tabindex="-1">商品说明</h2><p id="description-scope"></p></div>
+    <p id="archived-source-note" hidden>品牌商品原页暂不可用，以下为商城留存的该款商品规格。</p>
+    <dl id="product-specs" class="product-specs"></dl>
+    <a id="product-source" target="_blank" rel="noreferrer noopener" hidden>查看品牌商品原页</a>
+    <details id="original-title" hidden><summary>查看品牌原名</summary><p></p></details>
+  </section>
+  <section id="product-consult" class="product-consult" aria-labelledby="consult-title">
+    <div class="consult-header">
+      <h2 id="consult-title" tabindex="-1">商品咨询</h2>
+      <button id="consult-change-variant" type="button" hidden>更换规格</button>
+    </div>
+    <div id="selected-scope" class="selection" aria-live="polite" aria-atomic="true">
+      <span class="consult-scope-photo" aria-hidden="true"></span>
+      <div class="consult-scope-copy">
+        <strong class="consult-scope-name"></strong>
+        <span class="consult-scope-variant"></span>
+      </div>
+    </div>
+    <p id="medicine-note" class="caption" hidden>可核对虚构包装标签。用药问题请咨询医生或药师。</p>
+    <form id="product-question">
+      <label for="product-question-input">按问题找资料</label>
+      <input id="product-question-input" maxlength="140" placeholder="想了解这款商品的哪些信息？" required>
+      <button class="primary" type="submit">查找资料</button>
+      <button id="mat-clearance-example" type="button" hidden>试填「<span>门缝 1 厘米，这块垫子会挡门吗？</span>」</button>
+      <button id="preparation-question" type="button" hidden></button>
+    </form>
+    <div id="consult-question-record" hidden>
+      <p><span id="consult-record-label">本次问题</span> <strong id="consult-question-text"></strong></p>
+      <button id="clear-consult" type="button">清空咨询</button>
+    </div>
+    <p id="product-status" class="caption" role="status"></p>
+    <button id="retry-consult" type="button" hidden>重试查找</button>
+    <section id="consult-fields-section" aria-labelledby="consult-fields-title" hidden>
+      <h3 id="consult-fields-title">直接核对商品资料</h3>
+      <p id="consult-source-scope" hidden></p>
+      <div id="product-fields" class="proof-tools"></div>
+    </section>
+    <article id="product-answer" class="product-answer" aria-live="polite" hidden></article>
+  </section>
+  <section id="related-products" class="related-products" aria-labelledby="related-heading" hidden>
+    <div><h2 id="related-heading" tabindex="-1">同类商品</h2><a id="browse-related" href="/">查看该类目</a></div>
+    <ul id="related-list"></ul>
+  </section>
+</section>
+</main>
+<dialog id="image-choices" class="portrait-sheet" aria-labelledby="image-choices-title">
+  <header class="saved-head">
+    <h2 id="image-choices-title">选择选项</h2>
+    <form method="dialog"><button type="submit">关闭</button></form>
+  </header>
+  <div class="image-choices-find">
+    <input id="image-choices-search" type="search" aria-label="查找选项" placeholder="查找选项" hidden>
+    <label class="image-choices-stock" hidden><input id="image-choices-stock" type="checkbox">仅看有货</label>
+    <p id="image-choices-status" role="status" hidden></p>
+  </div>
+  <div class="image-choices-body sheet-scroll">
+    <div id="image-choices-list" role="group" aria-labelledby="image-choices-title"></div>
+    <button id="image-choices-more" type="button" hidden>显示更多</button>
+  </div>
+</dialog>
+<dialog id="product-photo-dialog" aria-labelledby="photo-dialog-title">
+  <header class="saved-head">
+    <h2 id="photo-dialog-title">商品大图</h2>
+    <div class="photo-dialog-actions">
+      <button type="button" id="product-photo-zoom" aria-pressed="false" aria-controls="product-photo-large" hidden>放大细节</button>
+      <form method="dialog"><button type="submit" aria-label="关闭大图" autofocus>关闭</button></form>
+    </div>
+  </header>
+  <div id="product-photo-large" class="media" role="region" aria-label="商品大图"></div>
+  <div class="photo-dialog-footer">
+    <p id="photo-dialog-status" role="status"></p>
+    <div id="photo-dialog-nav" role="group" aria-label="大图翻页" hidden>
+      <button id="photo-dialog-prev" type="button" aria-label="上一张大图">上一张</button>
+      <output id="photo-dialog-position" aria-label="当前大图"></output>
+      <button id="photo-dialog-next" type="button" aria-label="下一张大图">下一张</button>
+    </div>
+  </div>
+</dialog>
+<dialog id="saved-dialog" aria-labelledby="saved-title">
+  <div class="saved-head"><h2 id="saved-title">选购清单</h2><button type="button" id="close-saved" aria-label="关闭">关闭</button></div>
+  <div id="saved-items" class="saved-items"></div>
+  <div id="saved-compare" class="saved-compare" hidden></div>
+</dialog>
+<dialog id="category-directory" class="portrait-sheet" aria-labelledby="directory-heading">
+  <div class="saved-head"><h2 id="directory-heading" tabindex="-1" autofocus>全部购物类目</h2><button type="button" id="close-directory">关闭</button></div>
+  <form class="directory-search" role="search" aria-label="搜索购物类目">
+    <label class="sr-only" for="directory-query">搜索类目</label>
+    <input type="search" id="directory-query" placeholder="搜类目，如双肩包、家居收纳" autocomplete="off" maxlength="50" enterkeyhint="search">
+    <div class="directory-search-status" hidden>
+      <p id="directory-status" role="status"></p>
+      <button id="clear-directory-query" type="button" hidden>清除类目搜索</button>
+    </div>
+  </form>
+  <div id="directory-content" class="sheet-scroll"></div>
+</dialog>
+<aside id="compare-bench" class="compare-bench" aria-label="商品对比清单" hidden>
+  <details>
+    <summary id="bench-count"><span>对比清单</span><span id="bench-slots">0 / 3</span></summary>
+    <p id="bench-limit" hidden>最多对比 3 个规格，请先移除一项。</p>
+    <ul id="bench-items"></ul>
+  </details>
+  <button type="button" id="clear-bench">清空清单</button>
+  <a id="open-bench-compare" class="primary" href="/compare" hidden>开始对比</a>
+</aside>
+<span id="bench-feedback" class="sr-only" role="status"></span>
+</body></html>

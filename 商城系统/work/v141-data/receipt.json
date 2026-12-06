@@ -1,0 +1,127 @@
+{
+  "input_sha256": {
+    "v133-astra-condition-training-intake/profile.jsonl": "d3e92e31ae89ecee094d97cee0b631cdbd797d7785047f7fca5f3885fd5e3d5c",
+    "v133-astra-condition-training-intake/prospective-split.json": "cf0ff70f28eb580c685cec38b22bc2c17e45c1de7b55a055bc946f6ffec90f6d",
+    "v133-astra-applicability/ids.json": "fbf612c1e605b4377769ff9b8d919c0c9d918a67b73defa479efcea539b4d718",
+    "v133-astra-compiled-source-runtime/shopfaq/native-catalogue-profile.json": "029497f74f0e196a595a1e8ae16c3276aea4f673ec95ae016340d0408c168114",
+    "v141-model-http/candidate_text.py": "e3998601da96869c351e66884e5f23c3a1bb9076177021272dfce0b0d240600e",
+    "v141-data/counterfactuals.py": "00ab5a4cde13aeb41665b9cd48f3482937beda83b07d8e11b543e5ea7e1ea658",
+    "v133-astra-frozen-size-test/inputs-8.jsonl": "76fd8fc08f84682209c95f4c707c36f9800e61f37cd5e404113d199c1b194079",
+    "v133-independent-certified/cases.json": "89c8c6c7166e86b14d86faa09933b32ba8c8e871cf48c293c574e10e2fbe71cf",
+    "v133-astra-applicability/buyer/labels.jsonl": "1997f020eefc9b23baaae8d9858d2239917b447fa5b792e405696705f51328d5",
+    "v133-astra-request-contract/augmentation/labels.jsonl": "a348a86d7f6e8e3dcc9b2fbdc6babaab17e0633847f0075176e4b9fdf3d58080",
+    "v133-astra-cross-family-training/labels.jsonl": "1e12bedb345b9e57244417ed123ac71203d698b387918d24be2a6c64908e6c1f",
+    "v133-astra-active-condition-corpus/labels.jsonl": "55a58eb1c12c139fb9e1056f984fa2985c75221a2f83383052ab9e6b92d15812"
+  },
+  "output_sha256": {
+    "dev-spans.jsonl": "a6244d9b5148904cc8aa3b33751e8422b74c3d9a69faf4e743c4b4293fb1961d",
+    "dev.jsonl": "6ee659d7a2e402e87f85043dc45e9b0d98053aa0d68bf59f606d9ad152aac50b",
+    "test-spans.jsonl": "06b383c8d09ce4fbc153c4786172cb838fb77a763a5ca5246b3e49dff6a663e1",
+    "test.jsonl": "d4c374d85da1721bfdf1561fca518139cdac5892d67065b2bec15bd04bc2058e",
+    "train-spans.jsonl": "613c7d18ca4358def07c7920a3209c4f511e47b906839e4dc36b2a25421d53e0",
+    "train-synthetic.jsonl": "3390d01fa35bd9bfecb84d24ffe7201f882ca5ce6dd481b0ce483ce7a8a48be4",
+    "train.jsonl": "f5f8e1d52deacf3662fcf005d3cc89bc221bd7daf491e512940a866ba84f7169"
+  },
+  "exclusions": {
+    "prior_panel_group": 56,
+    "cross_publisher_group": 6
+  },
+  "test_status": "internal existing-source holdout; external blind acceptance pending",
+  "real_customer_dialogues": 0,
+  "verified_raw_archives": {
+    "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0": "v133-astra-compiled-source-runtime/shopfaq/catalogue-installed/raw/brother-hl-l2405w.html",
+    "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9": "v133-astra-compiled-source-runtime/shopfaq/catalogue-installed/raw/brother-hl-l2460dw.html",
+    "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73": "v133-astra-compiled-source-runtime/shopfaq/catalogue-installed/raw/tp-link-archer-ax21.html",
+    "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd": "v133-astra-compiled-source-runtime/shopfaq/catalogue-installed/v118-manufacturer-reviewed/raw/canon-eos-r50-specifications.pdf",
+    "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37": "v133-astra-compiled-source-runtime/shopfaq/catalogue-installed/v118-manufacturer-reviewed/raw/makita-xph14z.html",
+    "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e": "v133-astra-compiled-source-runtime/shopfaq/catalogue-installed/v118-manufacturer-reviewed/raw/makita-xph14t.html",
+    "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4": "v133-astra-compiled-source-runtime/shopfaq/catalogue-installed/v119-independent-verified/raw/humanscale-freedom-brochure.pdf"
+  },
+  "synthetic": {
+    "rows": 54,
+    "groups": 13,
+    "arms": {
+      "choose_first": 13,
+      "switch": 13,
+      "undecided": 13,
+      "withdraw": 13,
+      "unpublished_combination": 2
+    },
+    "labels": {
+      "conflict": 26,
+      "support": 26,
+      "unknown": 52,
+      "no_evidence": 4
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 76,
+      "span_rows": 76,
+      "publishers": [
+        "brother",
+        "canon",
+        "makita"
+      ],
+      "groups": 26,
+      "original_documents": 5,
+      "families": 5,
+      "candidate_labels": {
+        "conflict": 5,
+        "unknown": 311,
+        "support": 44,
+        "no_evidence": 7
+      },
+      "supervised_labels": {
+        "conflict": 5,
+        "support": 44,
+        "no_evidence": 7,
+        "unknown": 7
+      }
+    },
+    "dev": {
+      "rows": 27,
+      "span_rows": 27,
+      "publishers": [
+        "tp-link"
+      ],
+      "groups": 10,
+      "original_documents": 1,
+      "families": 1,
+      "candidate_labels": {
+        "unknown": 111,
+        "support": 17,
+        "conflict": 1,
+        "no_evidence": 3
+      },
+      "supervised_labels": {
+        "support": 17,
+        "conflict": 1,
+        "unknown": 3,
+        "no_evidence": 3
+      }
+    },
+    "test": {
+      "rows": 18,
+      "span_rows": 18,
+      "publishers": [
+        "humanscale"
+      ],
+      "groups": 6,
+      "original_documents": 1,
+      "families": 2,
+      "candidate_labels": {
+        "unknown": 74,
+        "support": 11,
+        "conflict": 1,
+        "no_evidence": 2
+      },
+      "supervised_labels": {
+        "support": 11,
+        "conflict": 1,
+        "unknown": 2,
+        "no_evidence": 2
+      }
+    }
+  }
+}

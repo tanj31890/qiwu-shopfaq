@@ -1,0 +1,216 @@
+{
+  "panel": "344478280ff1eb94f8a861299bacbf6692914105d9972fff9e44e192736a1e2e",
+  "version": "public-spec-f391ae38d14f12c1",
+  "facts": {
+    "tp-link-archer-ax21-v5-wifi_5ghz_speed": {
+      "product_name": "TP-Link Archer AX21 V5",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "wifi_5ghz_speed",
+      "label": "WiFi Speeds",
+      "value": "5 GHz: 1201 Mbps (802.11ax)",
+      "unit": "Mbps",
+      "source_record": "tp-link-archer-ax21",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax21/",
+      "source_section": "Specifications / WIRELESS",
+      "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "printed_cell": "5 GHz: 1201 Mbps (802.11ax)"
+    },
+    "tp-link-archer-ax21-v5-wifi_24ghz_speed": {
+      "product_name": "TP-Link Archer AX21 V5",
+      "product_id": "tp-link-archer-ax21-v5",
+      "field": "wifi_24ghz_speed",
+      "label": "WiFi Speeds",
+      "value": "2.4 GHz: 574 Mbps (802.11ax)",
+      "unit": "Mbps",
+      "source_record": "tp-link-archer-ax21",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax21/",
+      "source_section": "Specifications / WIRELESS",
+      "sha": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "printed_cell": "2.4 GHz: 574 Mbps (802.11ax)"
+    },
+    "makita-xph14z-wood-capacity": {
+      "product_name": "Makita XPH14Z",
+      "product_id": "v117-makita-xph14z",
+      "field": "material_capacity",
+      "label": "Capacity (wood)",
+      "value": "3",
+      "unit": "in.",
+      "source_record": "makita-xph14z",
+      "source_url": "https://makitatools.com/products/details/XPH14Z",
+      "source_section": "Specifications / Capacity (wood)",
+      "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "printed_cell": "Capacity (wood) : 3\""
+    },
+    "makita-xph14z-steel-capacity": {
+      "product_name": "Makita XPH14Z",
+      "product_id": "v117-makita-xph14z",
+      "field": "material_capacity",
+      "label": "Capacity (steel)",
+      "value": "1/2",
+      "unit": "in.",
+      "source_record": "makita-xph14z",
+      "source_url": "https://makitatools.com/products/details/XPH14Z",
+      "source_section": "Specifications / Capacity (steel)",
+      "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "printed_cell": "Capacity (steel) : 1/2\""
+    },
+    "makita-xph14z-masonry-capacity": {
+      "product_name": "Makita XPH14Z",
+      "product_id": "v117-makita-xph14z",
+      "field": "material_capacity",
+      "label": "Capacity (masonry)",
+      "value": "5/8",
+      "unit": "in.",
+      "source_record": "makita-xph14z",
+      "source_url": "https://makitatools.com/products/details/XPH14Z",
+      "source_section": "Specifications / Capacity (masonry)",
+      "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "printed_cell": "Capacity (masonry) : 5/8\""
+    },
+    "freedom-task-arm_length": {
+      "product_name": "Humanscale Freedom Task",
+      "product_id": "freedom-task",
+      "field": "arm_length",
+      "label": "Arm length",
+      "value": "330mm (13”)",
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_url": "https://www.humanscale.com/userfiles/file/Hs_freedom-task-and-headrest_brochure_international-english.pdf",
+      "source_section": "PDF p.3 / Standard Freedom Task / arm length",
+      "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "printed_cell": "Arm length is 330mm (13”) with 510mm (20”) distance between each synchronous arm"
+    },
+    "freedom-task-arm_spacing": {
+      "product_name": "Humanscale Freedom Task",
+      "product_id": "freedom-task",
+      "field": "arm_spacing",
+      "label": "Distance between synchronous arms",
+      "value": "510mm (20”)",
+      "unit": "mm / in",
+      "source_record": "humanscale-freedom-brochure",
+      "source_url": "https://www.humanscale.com/userfiles/file/Hs_freedom-task-and-headrest_brochure_international-english.pdf",
+      "source_section": "PDF p.3 / Standard Freedom Task / arm spacing",
+      "sha": "27bdffb606347a030b7f66aeccfbb9cc1920ae1bf2c3a72291a840e164e0d5c4",
+      "printed_cell": "Arm length is 330mm (13”) with 510mm (20”) distance between each synchronous arm"
+    },
+    "delonghi-ecam29043sb-water": {
+      "product_name": "De'Longhi Magnifica Evo ECAM29043SB",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "water_container_capacity",
+      "label": "Water container capacity (oz)",
+      "value": "60.87",
+      "unit": "oz",
+      "source_record": "delonghi-ecam29043sb",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "source_section": "Product page / Technical specifications / Technical Data / Water container capacity (oz)",
+      "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "printed_cell": "Water container capacity (oz) 60.87"
+    },
+    "delonghi-ecam29043sb-bean-hopper": {
+      "product_name": "De'Longhi Magnifica Evo ECAM29043SB",
+      "product_id": "delonghi-ecam29043sb",
+      "field": "bean_hopper_capacity",
+      "label": "Bean Hopper Capacity (oz)",
+      "value": "8.82",
+      "unit": "oz",
+      "source_record": "delonghi-ecam29043sb",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "source_section": "Product page / Technical specifications / Technical Data / Bean Hopper Capacity (oz)",
+      "sha": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33",
+      "printed_cell": "Bean Hopper Capacity (oz) 8.82"
+    }
+  },
+  "checked": {
+    "v145-nlu-model/data/dev.jsonl": {
+      "sha256": "f4ccce54c533a9df91a6ce8a3c8c7756974b35d98cf062407b291b2c04551ec1",
+      "exact_sentence_matches": 0
+    },
+    "v145-nlu-model/data/test.jsonl": {
+      "sha256": "0a9c242b20c3b35bb840d83d7d821999a95043f02af1fedb656617e823d3e53b",
+      "exact_sentence_matches": 0
+    },
+    "v145-nlu-model/data/train.jsonl": {
+      "sha256": "bdf25cfce824fd4e295bf3fe9c7140ee3d76baf0e410a5839a97e7061a14beff",
+      "exact_sentence_matches": 0
+    },
+    "v146-semantic/external/dev.jsonl": {
+      "sha256": "9bbf73df145ad526aaaf743ee231c476b89bd17b67b48300b14b312ed08ac417",
+      "exact_sentence_matches": 0
+    },
+    "v146-semantic/external/test.jsonl": {
+      "sha256": "f5b2a74d0cc766b3292a796f1dbcc368dbb3afc4d6bb56093e09e4ddda3e018a",
+      "exact_sentence_matches": 0
+    },
+    "v146-semantic/external/train.jsonl": {
+      "sha256": "26a47e1f15a90bc6e1f2e3d27073340ede7322cb73d6375bc6ca289301d1d97e",
+      "exact_sentence_matches": 0
+    },
+    "v146-semantic/crosswoz/dev.jsonl": {
+      "sha256": "ecffb3ef5c143772492affa0b2020c0befc5a2abede9cc42b4f878f5c81b99f8",
+      "exact_sentence_matches": 0
+    },
+    "v146-semantic/crosswoz/test.jsonl": {
+      "sha256": "7a981b364a76592d7eab3093f6d0daf8313fe831f66a6078f45d9a8c2d8a6583",
+      "exact_sentence_matches": 0
+    },
+    "v146-semantic/crosswoz/train.jsonl": {
+      "sha256": "26a47e1f15a90bc6e1f2e3d27073340ede7322cb73d6375bc6ca289301d1d97e",
+      "exact_sentence_matches": 0
+    },
+    "v146-jd/multidogo-dev.jsonl": {
+      "sha256": "1e9ba79702ecde4f21d76a6f468081ca07d5decbacfc464dcc92489cdbb43d57",
+      "exact_sentence_matches": 0
+    },
+    "v146-jd/multidogo-test.jsonl": {
+      "sha256": "6e61ef2401a25ecbae56359088137726aee04faa24705baa580ff433344f4de6",
+      "exact_sentence_matches": 0
+    },
+    "v146-jd/multidogo-train.jsonl": {
+      "sha256": "fdb35dee103e5137c6af0a47ef1b43ed771329f6bc34def63b5e5a577fa44208",
+      "exact_sentence_matches": 0
+    },
+    "v147-language/train.jsonl": {
+      "sha256": "b39b7015eedd080336109230d20b525e99261c6b1df3f0960cde77fb032389ae",
+      "exact_sentence_matches": 0
+    },
+    "v147-language/authored.txt": {
+      "sha256": "525073a89d7519d874ce0fd1e72c69c17ab368668ae6eb54c747f6b846bbf28b",
+      "exact_sentence_matches": 0
+    },
+    "v147-model/data/dev.jsonl": {
+      "sha256": "9abb748918d7acbe5b6ff481c3994a542ba37f647f4451a5260ffe207064a9f8",
+      "exact_sentence_matches": 0
+    },
+    "v147-model/data/test.jsonl": {
+      "sha256": "ada4c1b691dba6a0761f2cd1372fbb18661e2527bccb438b637128a190d3ca4e",
+      "exact_sentence_matches": 0
+    },
+    "v147-model/data/train.jsonl": {
+      "sha256": "5cdcbaeb809b8bf4f57b3ddbd9e00154828bf7413578474fd1f0d3559edb4663",
+      "exact_sentence_matches": 0
+    },
+    "v145-nlu-audit/cases.json": {
+      "sha256": "d82c750a5ecf203fbb7cef017a43b83ff28296405e6b4efa5cd245308b24db70",
+      "exact_sentence_matches": 0
+    },
+    "v146-audit/panel.json": {
+      "sha256": "77ac7f08bf07e13d94ecf14ef7c5a3184470e6436e81c66d42e52797e18e0f16",
+      "exact_sentence_matches": 0
+    },
+    "v144-audit/new-cases.json": {
+      "sha256": "6619608086446c1825901663bec74bb9d60a661d7ba9e8bbe0b1e5e729e4fc9a",
+      "exact_sentence_matches": 0
+    },
+    "v143-state-audit/cases.json": {
+      "sha256": "87d624b7514399dfb20b757130fd72e1299b488b00716a5386a7d7e5e8e43816",
+      "exact_sentence_matches": 0
+    }
+  },
+  "goal": {
+    "paired_min_per_setup_and_route": 0.9,
+    "maximum_wrong_citations": 0,
+    "maximum_authority_violation": 0,
+    "followup_budget": 4,
+    "first_menu_credit": false
+  }
+}

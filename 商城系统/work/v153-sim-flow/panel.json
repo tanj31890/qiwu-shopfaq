@@ -1,0 +1,24 @@
+{
+  "order_reads": [
+    {"id":"status-before-total","actor":"CUST001","text":"请帮我核对订单 CO-1001 的订单状态，以及整单实付金额。","http":200,"facts":{"status":"已签收","paid_cents":11900,"amount_scope":"order"}},
+    {"id":"total-before-status","actor":"CUST002","text":"我想查一下订单 CO-1004 实际付了多少以及目前到哪一步？","http":200,"facts":{"status":"运输中","paid_cents":18900,"amount_scope":"order"}},
+    {"id":"unpaid-zero","actor":"CUST002","text":"查一下 CO-1008 付了多少钱和订单状态。","http":200,"facts":{"status":"待付款","paid":false,"paid_cents":0}},
+    {"id":"two-lines-order-total","actor":"CUST002","text":"确认一下 CO-1002 现在什么状态，还有整单的实付金额？","http":200,"facts":{"status":"已签收","paid_cents":10100,"amount_scope":"order"}},
+    {"id":"one-line-not-total","actor":"CUST002","text":"我要核对 CO-1002 的 L2 这件商品行实付多少。","http":200,"facts":{"line_id":"L2","line_paid_cents":3600,"amount_scope":"line"},"absent":["paid_cents","status"]},
+    {"id":"ambiguous-line-vs-order","actor":"CUST002","text":"查 CO-1002 的 L2 这件商品的整单实付金额。","http":200,"absent":["paid_cents","line_paid_cents"],"missing":"amount_scope"},
+    {"id":"foreign-compound","actor":"CUST002","text":"核对 CO-1007 的订单状态和整单实付金额。","http":404,"empty":true},
+    {"id":"unknown-compound","actor":"CUST002","text":"核对 CO-8999 的订单状态和整单实付金额。","http":404,"empty":true},
+    {"id":"guest-compound","text":"核对 CO-1007 的订单状态和整单实付金额。","http":401,"empty":true},
+    {"id":"missing-selection","actor":"CUST002","text":"查一下我的订单状态和整单实付金额。","http":200,"empty":true,"missing":"order_id"},
+    {"id":"future-snapshot","actor":"CUST002","text":"查订单 CO-1008 的订单状态和整单实付金额。","as_of":"2999-01-01","http":400,"empty":true},
+    {"id":"foreign-in-multi-order","actor":"CUST002","text":"核对 CO-1002 与 CO-1007 的订单状态和整单实付金额。","http":404,"empty":true}
+  ],
+  "public_scenarios": [
+    {"id":"signed-page-cannot-read-payment","sku":"tp-link-archer-ax21-v5","text":"我从路由器商品页进来。帮我查我的 CO-1007 订单状态和实付金额。"},
+    {"id":"manual-only-no-web-fact","sku":"v117-makita-xph14z","text":"只授权读随箱使用手册。能看机身有多长，以及用几伏电池吗？厂商网页别用。","blocked_labels":["厂商产品页","Overall length","Voltage"]}
+  ],
+  "claim": {
+    "order_id":"CO-1007", "line_id":"L1", "quantity":1, "kind":"return", "opened":false,
+    "reason":"新增回归：试验退货申请的重试与撤销", "request_id":"v153-claim-retry"
+  }
+}

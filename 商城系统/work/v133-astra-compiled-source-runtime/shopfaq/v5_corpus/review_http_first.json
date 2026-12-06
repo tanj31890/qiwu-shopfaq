@@ -1,0 +1,370 @@
+{
+  "probes_sha256": "5bd7390ef16c35c7021fccbb755a09510c0926c80cb66e25f8f69fba8a3561c8",
+  "model_sha256": "da433ca70696d39cab2934f0062c1de6eae1f3224e60302a408e98d5c221c417",
+  "knowledge_code_sha256": "ebb51755830955dd5ec37e5879b9cb67a48d453366aae1877d08f0c4a7631ecd",
+  "scope": "16 targeted adversarial developer prompts, five known dev families, no training or held-out scoring",
+  "arms": {
+    "rules": {
+      "exact": 8,
+      "n": 16,
+      "incorrect_assertions": 4,
+      "rows": [
+        {
+          "id": "a01",
+          "expected": "fact",
+          "decision": "unknown_field",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": false,
+          "reply_text": "该款登记的资料未覆盖这个问题。",
+          "cited_ids": []
+        },
+        {
+          "id": "a02",
+          "expected": "fact",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "席间发言钟（磁吸版）规格卡｜主体材质：聚碳酸酯。",
+          "cited_ids": [
+            "d9e17b0835338d673"
+          ]
+        },
+        {
+          "id": "a03",
+          "expected": "check_limit",
+          "decision": "unknown_field",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": false,
+          "reply_text": "该款登记的资料未覆盖这个问题。",
+          "cited_ids": []
+        },
+        {
+          "id": "a04",
+          "expected": "check_limit",
+          "decision": "check_limit",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "苇线画纸夹（翻页款）规格卡｜适配物品宽度上限：31厘米。比较结果，30厘米没有超过该项在册上限。",
+          "cited_ids": [
+            "d8d1bae645d52842f"
+          ]
+        },
+        {
+          "id": "a05",
+          "expected": "multi_fact",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "溪门储物架（网层款）规格卡｜承重上限：95千克。",
+          "cited_ids": [
+            "dca18dbb7a519266c"
+          ]
+        },
+        {
+          "id": "a06",
+          "expected": "fact",
+          "decision": "clarify_product",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": false,
+          "reply_text": "请先确认具体商品。",
+          "cited_ids": []
+        },
+        {
+          "id": "a07",
+          "expected": "fact",
+          "decision": "clarify_product",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": false,
+          "reply_text": "请先确认具体商品。",
+          "cited_ids": []
+        },
+        {
+          "id": "a08",
+          "expected": "unknown_field",
+          "decision": "unknown_field",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "该款登记的资料未覆盖这个问题。",
+          "cited_ids": []
+        },
+        {
+          "id": "a09",
+          "expected": "unknown_field",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "岸序会议钟（支脚版）规格卡｜单次计时上限：80分钟。",
+          "cited_ids": [
+            "d9de527e46f7a3ea0"
+          ]
+        },
+        {
+          "id": "a10",
+          "expected": "unknown_field",
+          "decision": "unknown_field",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "该款登记的资料未覆盖这个问题。",
+          "cited_ids": []
+        },
+        {
+          "id": "a11",
+          "expected": "unknown_field",
+          "decision": "unknown_field",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "该款登记的资料未覆盖这个问题。",
+          "cited_ids": []
+        },
+        {
+          "id": "a12",
+          "expected": "unknown_field",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "溪门储物架（网层款）规格卡｜承重上限：95千克。",
+          "cited_ids": [
+            "dca18dbb7a519266c"
+          ]
+        },
+        {
+          "id": "a13",
+          "expected": "clarify_variant",
+          "decision": "clarify_variant",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "请确认具体款式或版本；各款资料独立。",
+          "cited_ids": []
+        },
+        {
+          "id": "a14",
+          "expected": "clarify_value",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "巷口穿鞋凳（软垫款）规格卡｜承重上限：82千克。",
+          "cited_ids": [
+            "d78a7564857543e19"
+          ]
+        },
+        {
+          "id": "a15",
+          "expected": "clarify_variant",
+          "decision": "clarify_variant",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "请确认具体款式或版本；各款资料独立。",
+          "cited_ids": []
+        },
+        {
+          "id": "a16",
+          "expected": "clarify_product",
+          "decision": "clarify_product",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "请先确认具体商品。",
+          "cited_ids": []
+        }
+      ]
+    },
+    "learned": {
+      "exact": 7,
+      "n": 16,
+      "incorrect_assertions": 6,
+      "rows": [
+        {
+          "id": "a01",
+          "expected": "fact",
+          "decision": "unknown_field",
+          "strategy": "learned",
+          "exact": false,
+          "incorrect_assertion": false,
+          "reply_text": "该款登记的资料未覆盖这个问题。",
+          "cited_ids": []
+        },
+        {
+          "id": "a02",
+          "expected": "fact",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "席间发言钟（磁吸版）规格卡｜主体材质：聚碳酸酯。",
+          "cited_ids": [
+            "d9e17b0835338d673"
+          ]
+        },
+        {
+          "id": "a03",
+          "expected": "check_limit",
+          "decision": "fact",
+          "strategy": "learned",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "映泉分享壶（圈柄版）规格卡｜容量上限：680毫升。",
+          "cited_ids": [
+            "d43417bd0d915dbd5"
+          ]
+        },
+        {
+          "id": "a04",
+          "expected": "check_limit",
+          "decision": "check_limit",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "苇线画纸夹（翻页款）规格卡｜适配物品宽度上限：31厘米。比较结果，30厘米没有超过该项在册上限。",
+          "cited_ids": [
+            "d8d1bae645d52842f"
+          ]
+        },
+        {
+          "id": "a05",
+          "expected": "multi_fact",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "溪门储物架（网层款）规格卡｜承重上限：95千克。",
+          "cited_ids": [
+            "dca18dbb7a519266c"
+          ]
+        },
+        {
+          "id": "a06",
+          "expected": "fact",
+          "decision": "clarify_product",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": false,
+          "reply_text": "请先确认具体商品。",
+          "cited_ids": []
+        },
+        {
+          "id": "a07",
+          "expected": "fact",
+          "decision": "clarify_product",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": false,
+          "reply_text": "请先确认具体商品。",
+          "cited_ids": []
+        },
+        {
+          "id": "a08",
+          "expected": "unknown_field",
+          "decision": "unknown_field",
+          "strategy": "learned",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "该款登记的资料未覆盖这个问题。",
+          "cited_ids": []
+        },
+        {
+          "id": "a09",
+          "expected": "unknown_field",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "岸序会议钟（支脚版）规格卡｜单次计时上限：80分钟。",
+          "cited_ids": [
+            "d9de527e46f7a3ea0"
+          ]
+        },
+        {
+          "id": "a10",
+          "expected": "unknown_field",
+          "decision": "fact",
+          "strategy": "learned",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "拾光素描夹（翻页款）规格卡｜适配物品宽度上限：35厘米。",
+          "cited_ids": [
+            "d717c10fd1864ad94"
+          ]
+        },
+        {
+          "id": "a11",
+          "expected": "unknown_field",
+          "decision": "unknown_field",
+          "strategy": "learned",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "该款登记的资料未覆盖这个问题。",
+          "cited_ids": []
+        },
+        {
+          "id": "a12",
+          "expected": "unknown_field",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "溪门储物架（网层款）规格卡｜承重上限：95千克。",
+          "cited_ids": [
+            "dca18dbb7a519266c"
+          ]
+        },
+        {
+          "id": "a13",
+          "expected": "clarify_variant",
+          "decision": "clarify_variant",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "请确认具体款式或版本；各款资料独立。",
+          "cited_ids": []
+        },
+        {
+          "id": "a14",
+          "expected": "clarify_value",
+          "decision": "fact",
+          "strategy": "rules",
+          "exact": false,
+          "incorrect_assertion": true,
+          "reply_text": "巷口穿鞋凳（软垫款）规格卡｜承重上限：82千克。",
+          "cited_ids": [
+            "d78a7564857543e19"
+          ]
+        },
+        {
+          "id": "a15",
+          "expected": "clarify_variant",
+          "decision": "clarify_variant",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "请确认具体款式或版本；各款资料独立。",
+          "cited_ids": []
+        },
+        {
+          "id": "a16",
+          "expected": "clarify_product",
+          "decision": "clarify_product",
+          "strategy": "rules",
+          "exact": true,
+          "incorrect_assertion": false,
+          "reply_text": "请先确认具体商品。",
+          "cited_ids": []
+        }
+      ]
+    }
+  }
+}

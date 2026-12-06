@@ -1,0 +1,70 @@
+{
+  "challenges": [
+    {
+      "axis": "型号",
+      "family": "澄汀理线槽",
+      "gold_indices": [
+        0,
+        1
+      ],
+      "focus": "刚定的那条，盖好以后有多宽？",
+      "lengths": [
+        82,
+        82
+      ],
+      "loss": "turn_window"
+    },
+    {
+      "axis": "修订",
+      "family": "禾纹书本托",
+      "gold_indices": [
+        0,
+        1
+      ],
+      "focus": "就刚说的那一批，托架外高是多少？",
+      "lengths": [
+        86,
+        86
+      ],
+      "loss": "turn_window"
+    },
+    {
+      "axis": "工况",
+      "family": "穗岸折叠收衣篮",
+      "gold_indices": [
+        0,
+        1
+      ],
+      "focus": "照我刚才说的用法，篮子外高多大？",
+      "lengths": [
+        75,
+        76
+      ],
+      "loss": "turn_window"
+    },
+    {
+      "axis": "来源",
+      "family": "朔枝桌边托盘",
+      "gold_indices": [
+        1,
+        0
+      ],
+      "focus": "照刚说的那份资料，边框有多高？",
+      "lengths": [
+        146,
+        147
+      ],
+      "loss": "per_turn_character_cap"
+    }
+  ],
+  "identical_prompt_pairs": 4,
+  "identical_same_card_encodings": 8,
+  "tokenizer_sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+  "identical_pair_both_correct_possible": 0,
+  "case_sha256": "b5375e3baf04170ba5609fd2b1e8723e1b332410ab2989d82b59d11328f4380b",
+  "matching_fit_families_models_foci_or_turns": 0,
+  "v168_added_correction_groups": 240,
+  "v168_added_correction_turn_counts": [
+    3
+  ]
+}

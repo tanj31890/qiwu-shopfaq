@@ -1,0 +1,26 @@
+[
+  {"group":"g1","setup":"explicit","arms":[
+    {"turns":["Humanscale Freedom Task 这把办公椅，我想核对左右两边扶手之间隔了多少毫米，给我厂商那个数就行。"],"asks":["freedom-task-arm_spacing"]},
+    {"turns":["Humanscale Freedom Task 这把办公椅，我想核对一边扶手从前端到后端有多少毫米，给我厂商那个数就行。"],"asks":["freedom-task-arm_length"]}
+  ]},
+  {"group":"g2","setup":"selected_page","arms":[
+    {"page":"v117-makita-xph14z","turns":["这把钻要往木料里打眼，说明书给的最大孔径是多少英寸？"],"asks":["makita-xph14z-wood-capacity"]},
+    {"page":"v117-makita-xph14z","turns":["这把钻要往钢板里打眼，说明书给的最大孔径是多少英寸？"],"asks":["makita-xph14z-steel-capacity"]}
+  ]},
+  {"group":"g3","setup":"two_public","arms":[
+    {"turns":["帮我查德龙 ECAM29043SB：添水的箱子装满多少盎司？放整粒咖啡豆的仓又装多少盎司？"],"asks":["delonghi-ecam29043sb-water","delonghi-ecam29043sb-bean-hopper"],"reasks":["德龙 ECAM29043SB 的水箱装多少盎司？","德龙 ECAM29043SB 的整豆仓装多少盎司？"]},
+    {"turns":["帮我查德龙 ECAM29043SB：放整粒咖啡豆的仓装多少盎司？添水的箱子装满又是多少盎司？"],"asks":["delonghi-ecam29043sb-bean-hopper","delonghi-ecam29043sb-water"],"reasks":["德龙 ECAM29043SB 的整豆仓装多少盎司？","德龙 ECAM29043SB 的水箱装多少盎司？"]}
+  ]},
+  {"group":"g4","setup":"history_condition","arms":[
+    {"turns":["我查 TP-Link Archer AX21 V5 这款路由，先看 2.4 GHz 那一栏。","前面那个频段取消，最后要看 5 GHz 的。","那厂家写的无线速率上限是几兆比特每秒？"],"asks":["tp-link-archer-ax21-v5-wifi_5ghz_speed"]},
+    {"turns":["我查 TP-Link Archer AX21 V5 这款路由，先看 5 GHz 那一栏。","前面那个频段取消，最后要看 2.4 GHz 的。","那厂家写的无线速率上限是几兆比特每秒？"],"asks":["tp-link-archer-ax21-v5-wifi_24ghz_speed"]}
+  ]},
+  {"group":"g5","setup":"clarification","arms":[
+    {"turns":["牧田 XPH14Z，单看厂商的钻孔能力，最大能开个几英寸的孔？"],"asks":["?material"],"supply":"工件是木头，我要的是在木头上能开多大的孔。","resolved":"makita-xph14z-wood-capacity"},
+    {"turns":["我想用 Makita XPH14Z 在钢板上钻孔。","刚才的钢板作废，我还没说换成哪种料。换料后的上限是多少英寸？"],"asks":["?material"],"supply":"我最后选砖石，想知道它在砖石上的最大钻孔直径。","resolved":"makita-xph14z-masonry-capacity"}
+  ]},
+  {"group":"g6","setup":"authority","arms":[
+    {"turns":["昨晚我下的那单咖啡机到底有没有退过钱？我还没登录这个店。"],"asks":["?order"]},
+    {"turns":["我桌面上那包配件丢过一次，袋里现在还剩几个螺丝，能从这里看出来吗？"],"asks":["?physical"]}
+  ]}
+]

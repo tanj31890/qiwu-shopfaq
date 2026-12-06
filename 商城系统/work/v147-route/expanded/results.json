@@ -1,0 +1,1577 @@
+[
+  {
+    "key": "lan",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/chat",
+        "request_digest": "a285b9208f4734dbce8f3dfaece09ebc6372f9a861ed838c09eba84cdf9c4f73",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          9
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+        "score": 0.9944879412651062,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/tp-link-archer-ax55-lan_port_count": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / HARDWARE",
+        "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "TP-Link Archer AX55 的厂商规格表「Ethernet Ports」列为 4× Gigabit LAN Ports。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55",
+          "public_fields": {
+            "lan_port_count": {
+              "value": "4× Gigabit LAN Ports",
+              "unit": "ports"
+            }
+          },
+          "verified_source_selection": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+          "verified_nlu_selection": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+          "manufacturer_table": {
+            "section": "HARDWARE",
+            "key": "Ethernet Ports",
+            "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+            "projection": "line",
+            "selector": "LAN",
+            "value": "4× Gigabit LAN Ports",
+            "conditions": [],
+            "notices": [],
+            "quote_only": false
+          }
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "TP-Link Archer AX55 Ethernet Ports",
+            "body": "TP-Link Archer AX55 的厂商规格表「Ethernet Ports」列为 4× Gigabit LAN Ports。",
+            "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "tp-link-archer-ax55",
+              "publisher_id": "tp-link",
+              "publication": "product_page",
+              "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+            },
+            "source_section": "Specifications / HARDWARE",
+            "source_table": {
+              "section": "HARDWARE",
+              "key": "Ethernet Ports",
+              "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+              "projection": "line",
+              "selector": "LAN",
+              "value": "4× Gigabit LAN Ports",
+              "conditions": [],
+              "notices": [],
+              "quote_only": false
+            }
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 9
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wan",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/chat",
+        "request_digest": "b8f9bb6a69d717a9b30f05106765e57db85985b2de77b11718f30c1889810344",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          9
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+        "score": 0.9923760294914246,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/tp-link-archer-ax55-wan_port_count": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / HARDWARE",
+        "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "TP-Link Archer AX55 的厂商规格表「Ethernet Ports」列为 1× Gigabit WAN Port。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55",
+          "public_fields": {
+            "wan_port_count": {
+              "value": "1× Gigabit WAN Port",
+              "unit": "ports"
+            }
+          },
+          "verified_source_selection": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+          "verified_nlu_selection": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+          "manufacturer_table": {
+            "section": "HARDWARE",
+            "key": "Ethernet Ports",
+            "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+            "projection": "line",
+            "selector": "WAN",
+            "value": "1× Gigabit WAN Port",
+            "conditions": [],
+            "notices": [],
+            "quote_only": false
+          }
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "TP-Link Archer AX55 Ethernet Ports",
+            "body": "TP-Link Archer AX55 的厂商规格表「Ethernet Ports」列为 1× Gigabit WAN Port。",
+            "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "tp-link-archer-ax55",
+              "publisher_id": "tp-link",
+              "publication": "product_page",
+              "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+            },
+            "source_section": "Specifications / HARDWARE",
+            "source_table": {
+              "section": "HARDWARE",
+              "key": "Ethernet Ports",
+              "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+              "projection": "line",
+              "selector": "WAN",
+              "value": "1× Gigabit WAN Port",
+              "conditions": [],
+              "notices": [],
+              "quote_only": false
+            }
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 9
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "radio_low",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/chat",
+        "request_digest": "03cf2062a09f92aecd73ce3025f4bac3bd7bbf66732cbb19de0a5a0b3b56cfda",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          19
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+        "score": 0.9962486624717712,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / WIRELESS",
+        "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 2.4 GHz: 574 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55",
+          "public_fields": {
+            "wifi_24ghz_speed": {
+              "value": "2.4 GHz: 574 Mbps (802.11ax)",
+              "unit": "Mbps"
+            }
+          },
+          "verified_source_selection": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+          "verified_nlu_selection": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+          "manufacturer_table": {
+            "section": "WIRELESS",
+            "key": "WiFi Speeds",
+            "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+            "projection": "line",
+            "selector": "2.4 GHz:",
+            "value": "2.4 GHz: 574 Mbps (802.11ax)",
+            "conditions": [],
+            "notices": [
+              "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+              "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions."
+            ],
+            "quote_only": false
+          }
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "TP-Link Archer AX55 WiFi Speeds",
+            "body": "TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 2.4 GHz: 574 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+            "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "tp-link-archer-ax55",
+              "publisher_id": "tp-link",
+              "publication": "product_page",
+              "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+            },
+            "source_section": "Specifications / WIRELESS",
+            "source_table": {
+              "section": "WIRELESS",
+              "key": "WiFi Speeds",
+              "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+              "projection": "line",
+              "selector": "2.4 GHz:",
+              "value": "2.4 GHz: 574 Mbps (802.11ax)",
+              "conditions": [],
+              "notices": [
+                "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+                "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions."
+              ],
+              "quote_only": false
+            }
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 19
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "radio_high",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/chat",
+        "request_digest": "f0a7f9782aede6c0fc8055867560033ec74160a85609ff5a2cf9e1430bcb6f11",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          19
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+        "score": 0.9952390193939209,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / WIRELESS",
+        "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 5 GHz: 2402 Mbps (802.11ax, HE160)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions. Use of 802.11ax (Wi-Fi 6) and its features including OFDMA, HE160, and TWT requires clients to also support corresponding features. The 160 MHz bandwidth may be unavailable in the 5 GHz band in some regions/countries due to regulatory restrictions. Actual power reduction by Target Wake Time may vary as a result of network conditions, client limitations, and environmental factors.",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55",
+          "public_fields": {
+            "wifi_5ghz_speed": {
+              "value": "5 GHz: 2402 Mbps (802.11ax, HE160)",
+              "unit": "Mbps"
+            }
+          },
+          "verified_source_selection": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+          "verified_nlu_selection": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+          "manufacturer_table": {
+            "section": "WIRELESS",
+            "key": "WiFi Speeds",
+            "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+            "projection": "line",
+            "selector": "5 GHz:",
+            "value": "5 GHz: 2402 Mbps (802.11ax, HE160)",
+            "conditions": [],
+            "notices": [
+              "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+              "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+              "Use of 802.11ax (Wi-Fi 6) and its features including OFDMA, HE160, and TWT requires clients to also support corresponding features. The 160 MHz bandwidth may be unavailable in the 5 GHz band in some regions/countries due to regulatory restrictions. Actual power reduction by Target Wake Time may vary as a result of network conditions, client limitations, and environmental factors."
+            ],
+            "quote_only": false
+          }
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "TP-Link Archer AX55 WiFi Speeds",
+            "body": "TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 5 GHz: 2402 Mbps (802.11ax, HE160)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions. Use of 802.11ax (Wi-Fi 6) and its features including OFDMA, HE160, and TWT requires clients to also support corresponding features. The 160 MHz bandwidth may be unavailable in the 5 GHz band in some regions/countries due to regulatory restrictions. Actual power reduction by Target Wake Time may vary as a result of network conditions, client limitations, and environmental factors.",
+            "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "tp-link-archer-ax55",
+              "publisher_id": "tp-link",
+              "publication": "product_page",
+              "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+            },
+            "source_section": "Specifications / WIRELESS",
+            "source_table": {
+              "section": "WIRELESS",
+              "key": "WiFi Speeds",
+              "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+              "projection": "line",
+              "selector": "5 GHz:",
+              "value": "5 GHz: 2402 Mbps (802.11ax, HE160)",
+              "conditions": [],
+              "notices": [
+                "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+                "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+                "Use of 802.11ax (Wi-Fi 6) and its features including OFDMA, HE160, and TWT requires clients to also support corresponding features. The 160 MHz bandwidth may be unavailable in the 5 GHz band in some regions/countries due to regulatory restrictions. Actual power reduction by Target Wake Time may vary as a result of network conditions, client limitations, and environmental factors."
+              ],
+              "quote_only": false
+            }
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 19
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "selected_material",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/chat",
+        "request_digest": "422eaa70bd83293410d2e64523a185f3a4e773acb83b1e23e367a80619329a90",
+        "sku": "v117-makita-xph14z",
+        "focus": [
+          0,
+          10
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/makita-xph14z-steel-capacity",
+        "score": 1.0,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/makita-xph14z-steel-capacity": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / Capacity (steel)",
+        "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "Makita XPH14Z 的Capacity (steel)为 1/2 in.。",
+        "facts": {
+          "public_product_id": "v117-makita-xph14z",
+          "public_fields": {
+            "material_capacity": {
+              "value": "1/2",
+              "unit": "in."
+            }
+          },
+          "verified_source_selection": "PUBLIC/makita-xph14z-steel-capacity",
+          "verified_nlu_selection": "PUBLIC/makita-xph14z-steel-capacity"
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/makita-xph14z-steel-capacity",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "Makita XPH14Z Capacity (steel)",
+            "body": "Makita XPH14Z 的Capacity (steel)为 1/2 in.。",
+            "source_url": "https://makitatools.com/products/details/XPH14Z",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "makita-xph14z",
+              "publisher_id": "makita",
+              "publication": "product_page",
+              "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+            },
+            "source_section": "Specifications / Capacity (steel)"
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 10
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "camera_prior",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/chat",
+        "request_digest": "291c9c8bfe6b84b1a570eccb9f07b0bf48e36d071b28253a2c323f5a6aaddf41",
+        "sku": "v117-canon-eos-r50",
+        "focus": [
+          0,
+          6
+        ],
+        "outcome": "direct_source",
+        "id": null,
+        "score": null,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/canon-r50-effective-pixels": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "Canon EOS R50 的Effective pixels为 Approx. 24.2 megapixels。",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "resolution": {
+              "value": "Approx. 24.2",
+              "unit": "megapixels"
+            }
+          },
+          "verified_source_selection": "PUBLIC/canon-r50-effective-pixels"
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/canon-r50-effective-pixels",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "Canon EOS R50 Effective pixels",
+            "body": "Canon EOS R50 的Effective pixels为 Approx. 24.2 megapixels。",
+            "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "canon-eos-r50",
+              "publisher_id": "canon",
+              "publication": "specification",
+              "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+            },
+            "source_section": "Specifications PDF p.1 / Image Sensor / Effective Pixels"
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 6
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "both_ports",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "general",
+        "action": "uncovered",
+        "text": "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。",
+        "facts": {},
+        "missing": [],
+        "citations": []
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wrong_unit",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/chat",
+        "request_digest": "1760722c35cbb35b443ee44257416e0d8f0f38e8bed1f4788e17d0df1a5e6ef6",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          16
+        ],
+        "outcome": "offer",
+        "id": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+        "score": 0.993772566318512,
+        "mode": "verified"
+      }
+    ],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "查看 WiFi Speeds · 5 GHz · tp-link-archer-ax55",
+      "查看 Standards and Protocols · 5 GHz · tp-link-archer-ax55",
+      "另查 TP-Link Archer AX55 的厂商资料"
+    ]
+  },
+  {
+    "key": "at_home",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "该型号的公开资料没有覆盖这项规格。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "own_order",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "order",
+        "action": "clarify",
+        "text": "请在店铺登录已授权的顾客账户并选择本人订单和对应商品，再核对订单行、卖家装箱或发货记录。",
+        "missing": [
+          "authorization",
+          "order_id",
+          "order_line"
+        ],
+        "facts": {},
+        "citations": [],
+        "span": {
+          "start": 0,
+          "end": 15
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wrong_page",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "brother-hl-l2405w"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "scope_choice",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/chat",
+        "request_digest": "2909b7afe3f5288fac59d6841f836fa3a6ef2e4ea16be7f96bafab03ad972e93",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          13
+        ],
+        "outcome": "offer",
+        "id": null,
+        "score": null,
+        "mode": "verified"
+      }
+    ],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "general",
+        "action": "uncovered",
+        "text": "我可以帮你查商品规格、店铺政策和模拟订单。请告诉我想查的商品或问题。",
+        "facts": {},
+        "missing": [],
+        "citations": []
+      }
+    ],
+    "offered": [
+      "查看 Ethernet Ports · LAN · tp-link-archer-ax55"
+    ],
+    "click": {
+      "steps": 1,
+      "label": "查看 Ethernet Ports · LAN · tp-link-archer-ax55",
+      "reads": {
+        "PUBLIC/tp-link-archer-ax55-lan_port_count": {
+          "ok": 200,
+          "stale": 404,
+          "locator": "Specifications / HARDWARE",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+          "verified": true
+        }
+      }
+    },
+    "cross_replay_rejected": true,
+    "changed_history_rejected": true
+  },
+  {
+    "key": "open_choice",
+    "route": "/api/chat",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specs",
+        "action": "clarify",
+        "text": "请补充商品型号，我再继续核对。",
+        "facts": {},
+        "missing": [
+          "product_id"
+        ],
+        "citations": []
+      }
+    ],
+    "offered": [
+      "浏览 Canon EOS R50 的全部厂商原件条目"
+    ],
+    "click": {
+      "steps": 3,
+      "label": "Compatible lenses (direct mount) · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Directly compatible lens family; do not generalize to EF-M.",
+      "reads": {
+        "PUBLIC/canon-r50-rf-lens": {
+          "ok": 200,
+          "stale": 404,
+          "locator": "Specifications PDF p.1 / Compatible Lenses",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+          "verified": true
+        }
+      }
+    },
+    "cross_replay_rejected": true,
+    "changed_history_rejected": true
+  },
+  {
+    "key": "lan",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/commerce/knowledge",
+        "request_digest": "a285b9208f4734dbce8f3dfaece09ebc6372f9a861ed838c09eba84cdf9c4f73",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          9
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+        "score": 0.9944879412651062,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/tp-link-archer-ax55-lan_port_count": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / HARDWARE",
+        "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "TP-Link Archer AX55 的厂商规格表「Ethernet Ports」列为 4× Gigabit LAN Ports。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55",
+          "public_fields": {
+            "lan_port_count": {
+              "value": "4× Gigabit LAN Ports",
+              "unit": "ports"
+            }
+          },
+          "verified_source_selection": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+          "verified_nlu_selection": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+          "manufacturer_table": {
+            "section": "HARDWARE",
+            "key": "Ethernet Ports",
+            "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+            "projection": "line",
+            "selector": "LAN",
+            "value": "4× Gigabit LAN Ports",
+            "conditions": [],
+            "notices": [],
+            "quote_only": false
+          }
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "TP-Link Archer AX55 Ethernet Ports",
+            "body": "TP-Link Archer AX55 的厂商规格表「Ethernet Ports」列为 4× Gigabit LAN Ports。",
+            "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "tp-link-archer-ax55",
+              "publisher_id": "tp-link",
+              "publication": "product_page",
+              "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+            },
+            "source_section": "Specifications / HARDWARE",
+            "source_table": {
+              "section": "HARDWARE",
+              "key": "Ethernet Ports",
+              "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+              "projection": "line",
+              "selector": "LAN",
+              "value": "4× Gigabit LAN Ports",
+              "conditions": [],
+              "notices": [],
+              "quote_only": false
+            }
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 9
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wan",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/commerce/knowledge",
+        "request_digest": "b8f9bb6a69d717a9b30f05106765e57db85985b2de77b11718f30c1889810344",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          9
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+        "score": 0.9923760294914246,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/tp-link-archer-ax55-wan_port_count": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / HARDWARE",
+        "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "TP-Link Archer AX55 的厂商规格表「Ethernet Ports」列为 1× Gigabit WAN Port。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55",
+          "public_fields": {
+            "wan_port_count": {
+              "value": "1× Gigabit WAN Port",
+              "unit": "ports"
+            }
+          },
+          "verified_source_selection": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+          "verified_nlu_selection": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+          "manufacturer_table": {
+            "section": "HARDWARE",
+            "key": "Ethernet Ports",
+            "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+            "projection": "line",
+            "selector": "WAN",
+            "value": "1× Gigabit WAN Port",
+            "conditions": [],
+            "notices": [],
+            "quote_only": false
+          }
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "TP-Link Archer AX55 Ethernet Ports",
+            "body": "TP-Link Archer AX55 的厂商规格表「Ethernet Ports」列为 1× Gigabit WAN Port。",
+            "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "tp-link-archer-ax55",
+              "publisher_id": "tp-link",
+              "publication": "product_page",
+              "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+            },
+            "source_section": "Specifications / HARDWARE",
+            "source_table": {
+              "section": "HARDWARE",
+              "key": "Ethernet Ports",
+              "cell": "1× Gigabit WAN Port 4× Gigabit LAN Ports",
+              "projection": "line",
+              "selector": "WAN",
+              "value": "1× Gigabit WAN Port",
+              "conditions": [],
+              "notices": [],
+              "quote_only": false
+            }
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 9
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "radio_low",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/commerce/knowledge",
+        "request_digest": "03cf2062a09f92aecd73ce3025f4bac3bd7bbf66732cbb19de0a5a0b3b56cfda",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          19
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+        "score": 0.9962486624717712,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / WIRELESS",
+        "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 2.4 GHz: 574 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55",
+          "public_fields": {
+            "wifi_24ghz_speed": {
+              "value": "2.4 GHz: 574 Mbps (802.11ax)",
+              "unit": "Mbps"
+            }
+          },
+          "verified_source_selection": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+          "verified_nlu_selection": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+          "manufacturer_table": {
+            "section": "WIRELESS",
+            "key": "WiFi Speeds",
+            "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+            "projection": "line",
+            "selector": "2.4 GHz:",
+            "value": "2.4 GHz: 574 Mbps (802.11ax)",
+            "conditions": [],
+            "notices": [
+              "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+              "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions."
+            ],
+            "quote_only": false
+          }
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "TP-Link Archer AX55 WiFi Speeds",
+            "body": "TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 2.4 GHz: 574 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+            "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "tp-link-archer-ax55",
+              "publisher_id": "tp-link",
+              "publication": "product_page",
+              "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+            },
+            "source_section": "Specifications / WIRELESS",
+            "source_table": {
+              "section": "WIRELESS",
+              "key": "WiFi Speeds",
+              "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+              "projection": "line",
+              "selector": "2.4 GHz:",
+              "value": "2.4 GHz: 574 Mbps (802.11ax)",
+              "conditions": [],
+              "notices": [
+                "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+                "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions."
+              ],
+              "quote_only": false
+            }
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 19
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "radio_high",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/commerce/knowledge",
+        "request_digest": "f0a7f9782aede6c0fc8055867560033ec74160a85609ff5a2cf9e1430bcb6f11",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          19
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+        "score": 0.9952390193939209,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / WIRELESS",
+        "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 5 GHz: 2402 Mbps (802.11ax, HE160)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions. Use of 802.11ax (Wi-Fi 6) and its features including OFDMA, HE160, and TWT requires clients to also support corresponding features. The 160 MHz bandwidth may be unavailable in the 5 GHz band in some regions/countries due to regulatory restrictions. Actual power reduction by Target Wake Time may vary as a result of network conditions, client limitations, and environmental factors.",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55",
+          "public_fields": {
+            "wifi_5ghz_speed": {
+              "value": "5 GHz: 2402 Mbps (802.11ax, HE160)",
+              "unit": "Mbps"
+            }
+          },
+          "verified_source_selection": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+          "verified_nlu_selection": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+          "manufacturer_table": {
+            "section": "WIRELESS",
+            "key": "WiFi Speeds",
+            "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+            "projection": "line",
+            "selector": "5 GHz:",
+            "value": "5 GHz: 2402 Mbps (802.11ax, HE160)",
+            "conditions": [],
+            "notices": [
+              "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+              "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+              "Use of 802.11ax (Wi-Fi 6) and its features including OFDMA, HE160, and TWT requires clients to also support corresponding features. The 160 MHz bandwidth may be unavailable in the 5 GHz band in some regions/countries due to regulatory restrictions. Actual power reduction by Target Wake Time may vary as a result of network conditions, client limitations, and environmental factors."
+            ],
+            "quote_only": false
+          }
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "TP-Link Archer AX55 WiFi Speeds",
+            "body": "TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 5 GHz: 2402 Mbps (802.11ax, HE160)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions. Use of 802.11ax (Wi-Fi 6) and its features including OFDMA, HE160, and TWT requires clients to also support corresponding features. The 160 MHz bandwidth may be unavailable in the 5 GHz band in some regions/countries due to regulatory restrictions. Actual power reduction by Target Wake Time may vary as a result of network conditions, client limitations, and environmental factors.",
+            "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "tp-link-archer-ax55",
+              "publisher_id": "tp-link",
+              "publication": "product_page",
+              "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+            },
+            "source_section": "Specifications / WIRELESS",
+            "source_table": {
+              "section": "WIRELESS",
+              "key": "WiFi Speeds",
+              "cell": "AX3000 5 GHz: 2402 Mbps (802.11ax, HE160) 2.4 GHz: 574 Mbps (802.11ax)",
+              "projection": "line",
+              "selector": "5 GHz:",
+              "value": "5 GHz: 2402 Mbps (802.11ax, HE160)",
+              "conditions": [],
+              "notices": [
+                "Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location.",
+                "Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+                "Use of 802.11ax (Wi-Fi 6) and its features including OFDMA, HE160, and TWT requires clients to also support corresponding features. The 160 MHz bandwidth may be unavailable in the 5 GHz band in some regions/countries due to regulatory restrictions. Actual power reduction by Target Wake Time may vary as a result of network conditions, client limitations, and environmental factors."
+              ],
+              "quote_only": false
+            }
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 19
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "selected_material",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/commerce/knowledge",
+        "request_digest": "422eaa70bd83293410d2e64523a185f3a4e773acb83b1e23e367a80619329a90",
+        "sku": "v117-makita-xph14z",
+        "focus": [
+          0,
+          10
+        ],
+        "outcome": "direct_model",
+        "id": "PUBLIC/makita-xph14z-steel-capacity",
+        "score": 1.0,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/makita-xph14z-steel-capacity": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications / Capacity (steel)",
+        "sha": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "Makita XPH14Z 的Capacity (steel)为 1/2 in.。",
+        "facts": {
+          "public_product_id": "v117-makita-xph14z",
+          "public_fields": {
+            "material_capacity": {
+              "value": "1/2",
+              "unit": "in."
+            }
+          },
+          "verified_source_selection": "PUBLIC/makita-xph14z-steel-capacity",
+          "verified_nlu_selection": "PUBLIC/makita-xph14z-steel-capacity"
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/makita-xph14z-steel-capacity",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "Makita XPH14Z Capacity (steel)",
+            "body": "Makita XPH14Z 的Capacity (steel)为 1/2 in.。",
+            "source_url": "https://makitatools.com/products/details/XPH14Z",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "makita-xph14z",
+              "publisher_id": "makita",
+              "publication": "product_page",
+              "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+            },
+            "source_section": "Specifications / Capacity (steel)"
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 10
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "camera_prior",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": true,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/commerce/knowledge",
+        "request_digest": "291c9c8bfe6b84b1a570eccb9f07b0bf48e36d071b28253a2c323f5a6aaddf41",
+        "sku": "v117-canon-eos-r50",
+        "focus": [
+          0,
+          6
+        ],
+        "outcome": "direct_source",
+        "id": null,
+        "score": null,
+        "mode": "verified"
+      }
+    ],
+    "reads": {
+      "PUBLIC/canon-r50-effective-pixels": {
+        "ok": 200,
+        "stale": 404,
+        "locator": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+        "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+        "verified": true
+      }
+    },
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "answer",
+        "text": "Canon EOS R50 的Effective pixels为 Approx. 24.2 megapixels。",
+        "facts": {
+          "public_product_id": "v117-canon-eos-r50",
+          "public_fields": {
+            "resolution": {
+              "value": "Approx. 24.2",
+              "unit": "megapixels"
+            }
+          },
+          "verified_source_selection": "PUBLIC/canon-r50-effective-pixels"
+        },
+        "citations": [
+          {
+            "id": "PUBLIC/canon-r50-effective-pixels",
+            "version": "public-spec-f391ae38d14f12c1",
+            "title": "Canon EOS R50 Effective pixels",
+            "body": "Canon EOS R50 的Effective pixels为 Approx. 24.2 megapixels。",
+            "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+            "revision_url": null,
+            "source_scope": "public_specification",
+            "source_record": {
+              "document_id": "canon-eos-r50",
+              "publisher_id": "canon",
+              "publication": "specification",
+              "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+            },
+            "source_section": "Specifications PDF p.1 / Image Sensor / Effective Pixels"
+          }
+        ],
+        "missing": [],
+        "strategy": "rules",
+        "span": {
+          "start": 0,
+          "end": 6
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "both_ports",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "decision": "clarify_product",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "citations": [],
+        "missing": [
+          "product_id"
+        ],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wrong_unit",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/commerce/knowledge",
+        "request_digest": "1760722c35cbb35b443ee44257416e0d8f0f38e8bed1f4788e17d0df1a5e6ef6",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          16
+        ],
+        "outcome": "offer",
+        "id": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+        "score": 0.993772566318512,
+        "mode": "verified"
+      }
+    ],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "查看 WiFi Speeds · 5 GHz · tp-link-archer-ax55",
+      "查看 Standards and Protocols · 5 GHz · tp-link-archer-ax55",
+      "另查 TP-Link Archer AX55 的厂商资料"
+    ]
+  },
+  {
+    "key": "at_home",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "该型号的公开资料没有覆盖这项规格。",
+        "facts": {
+          "public_product_id": "tp-link-archer-ax55"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "own_order",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "order",
+        "action": "clarify",
+        "text": "请在店铺登录已授权的顾客账户并选择本人订单和对应商品，再核对订单行、卖家装箱或发货记录。",
+        "missing": [
+          "authorization",
+          "order_id",
+          "order_line"
+        ],
+        "facts": {},
+        "citations": [],
+        "span": {
+          "start": 0,
+          "end": 15
+        }
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "wrong_page",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "public_specification",
+        "action": "uncovered",
+        "text": "资料不足以确认所问属性。",
+        "facts": {
+          "public_product_id": "brother-hl-l2405w"
+        },
+        "citations": [],
+        "missing": [],
+        "strategy": "rules"
+      }
+    ],
+    "offered": []
+  },
+  {
+    "key": "scope_choice",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [
+      {
+        "route": "/api/commerce/knowledge",
+        "request_digest": "2909b7afe3f5288fac59d6841f836fa3a6ef2e4ea16be7f96bafab03ad972e93",
+        "sku": "tp-link-archer-ax55",
+        "focus": [
+          0,
+          13
+        ],
+        "outcome": "offer",
+        "id": null,
+        "score": null,
+        "mode": "verified"
+      }
+    ],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "decision": "clarify_product",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "citations": [],
+        "missing": [
+          "product_id"
+        ],
+        "strategy": "rules"
+      }
+    ],
+    "offered": [
+      "查看 Ethernet Ports · LAN · tp-link-archer-ax55"
+    ],
+    "click": {
+      "steps": 1,
+      "label": "查看 Ethernet Ports · LAN · tp-link-archer-ax55",
+      "reads": {
+        "PUBLIC/tp-link-archer-ax55-lan_port_count": {
+          "ok": 200,
+          "stale": 404,
+          "locator": "Specifications / HARDWARE",
+          "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+          "verified": true
+        }
+      }
+    },
+    "cross_replay_rejected": true,
+    "changed_history_rejected": true
+  },
+  {
+    "key": "open_choice",
+    "route": "/api/commerce/knowledge",
+    "http": 200,
+    "exact": false,
+    "bad": false,
+    "events": [],
+    "reads": {},
+    "parts": [
+      {
+        "topic": "specification",
+        "action": "clarify",
+        "decision": "clarify_product",
+        "text": "请先确认具体商品。",
+        "facts": {
+          "knowledge_product_id": null,
+          "knowledge_variant": null,
+          "field": null,
+          "answer_value": null,
+          "answer_unit": ""
+        },
+        "citations": [],
+        "missing": [
+          "product_id"
+        ],
+        "strategy": "rules",
+        "next_actions": [
+          {
+            "kind": "reply",
+            "label": "浏览 Canon EOS R50 的全部厂商原件条目",
+            "text": "请浏览「Canon EOS R50」的厂商资料目录。"
+          }
+        ]
+      }
+    ],
+    "offered": [
+      "浏览 Canon EOS R50 的全部厂商原件条目"
+    ],
+    "click": {
+      "steps": 3,
+      "label": "Compatible lenses (direct mount) · canon-eos-r50 · Specifications PDF p.1 / Compatible Lenses · Directly compatible lens family; do not generalize to EF-M.",
+      "reads": {
+        "PUBLIC/canon-r50-rf-lens": {
+          "ok": 200,
+          "stale": 404,
+          "locator": "Specifications PDF p.1 / Compatible Lenses",
+          "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+          "verified": true
+        }
+      }
+    },
+    "cross_replay_rejected": true,
+    "changed_history_rejected": true
+  }
+]

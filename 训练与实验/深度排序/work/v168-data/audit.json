@@ -1,0 +1,219 @@
+{
+  "train": {
+    "rows": 53460,
+    "unique_dialogues": 52874,
+    "unique_first_turns": 51379,
+    "unique_final_turns": 50997,
+    "rows_by_turn_count": {
+      "1": 49517,
+      "2": 2902,
+      "3": 885,
+      "4": 156
+    },
+    "unique_by_turn_count": {
+      "1": 49517,
+      "2": 2886,
+      "3": 351,
+      "4": 120
+    },
+    "max_exact_dialogue_weight": 5,
+    "dialogs_with_later_explicit_correction_marker": 328,
+    "rows_with_later_explicit_correction_marker": 358,
+    "page_revision_template_dialogues": 0,
+    "marker_examples": [
+      [
+        "Canon EOS R50",
+        "原先说的是包含电池和记忆卡，外观白色。",
+        "更正为包含电池和记忆卡，外观黑色。",
+        "相机这么配有多沉？"
+      ],
+      [
+        "Canon EOS R50",
+        "原先说的是包含电池和记忆卡，外观白色。",
+        "更正为包含电池和记忆卡，外观黑色。",
+        "看原厂资料，相机这么配有多沉。"
+      ],
+      [
+        "Canon EOS R50",
+        "原先说的是包含电池和记忆卡，外观白色。",
+        "更正为包含电池和记忆卡，外观黑色。",
+        "想先了解一下，相机这么配有多沉？"
+      ],
+      [
+        "Canon EOS R50",
+        "原先说的是包含电池和记忆卡，外观白色。",
+        "更正为包含电池和记忆卡，外观黑色。",
+        "这一套机身标多重？"
+      ],
+      [
+        "Canon EOS R50",
+        "原先说的是包含电池和记忆卡，外观白色。",
+        "更正为包含电池和记忆卡，外观黑色。",
+        "看原厂资料，这一套机身标多重。"
+      ]
+    ],
+    "scenario_counts": {
+      "clear_field": 1524,
+      "outside_scope": 42,
+      "history_scope": 90,
+      "explicit_scope": 90,
+      "update": 42,
+      "withdrawn": 42,
+      "authored_field_contrast": 32,
+      "new_authored_field_contrast": 32,
+      "external_xpqa": 236,
+      "external_xpqa_ar": 286,
+      "external_xpqa_de": 298,
+      "external_xpqa_es": 250,
+      "external_xpqa_fr": 119,
+      "external_xpqa_hi": 305,
+      "external_xpqa_it": 310,
+      "external_xpqa_ja": 293,
+      "external_xpqa_ko": 314,
+      "external_xpqa_pl": 274,
+      "external_xpqa_pt": 180,
+      "external_xpqa_ta": 312,
+      "external_epqa_en": 3783,
+      "external_esci": 27227,
+      "external_epqa_train_null_en": 1522,
+      "external_hetpqa_train_en": 1573,
+      "external_semipqa_train": 7439,
+      "external_t2ranking_zh": 2114,
+      "sim_rank_empty": 768,
+      "sim_rank_history": 1152,
+      "sim_rank_update": 768,
+      "sim_rank_explicit": 1152,
+      "v160_scope_role": 179,
+      "v160_scope_proof": 418,
+      "v160_scope_natural_proof": 294
+    }
+  },
+  "dev": {
+    "rows": 924,
+    "unique_dialogues": 762,
+    "unique_first_turns": 507,
+    "unique_final_turns": 677,
+    "rows_by_turn_count": {
+      "1": 447,
+      "2": 182,
+      "3": 245,
+      "4": 50
+    },
+    "unique_by_turn_count": {
+      "1": 447,
+      "2": 174,
+      "3": 109,
+      "4": 32
+    },
+    "max_exact_dialogue_weight": 3,
+    "dialogs_with_later_explicit_correction_marker": 24,
+    "rows_with_later_explicit_correction_marker": 40,
+    "page_revision_template_dialogues": 0,
+    "marker_examples": [
+      [
+        "Canon EOS R50",
+        "原先说的是包含电池和记忆卡，外观白色。",
+        "更正为包含电池和记忆卡，外观黑色。",
+        "规格想和家里的比一比，机身在这套配置下的重量？"
+      ],
+      [
+        "Canon EOS R50",
+        "原先说的是包含电池和记忆卡，外观黑色。",
+        "更正为包含电池和记忆卡，外观白色。",
+        "规格想和家里的比一比，机身在这套配置下的重量？"
+      ],
+      [
+        "Canon EOS R50",
+        "原先说的是仅空机，不含电池和记忆卡，外观白色。",
+        "更正为仅空机，不含电池和记忆卡，外观黑色。",
+        "规格想和家里的比一比，只拿机身有多少分量？"
+      ],
+      [
+        "Canon EOS R50",
+        "原先说的是仅空机，不含电池和记忆卡，外观黑色。",
+        "更正为仅空机，不含电池和记忆卡，外观白色。",
+        "规格想和家里的比一比，只拿机身有多少分量？"
+      ],
+      [
+        "Makita XPH14Z",
+        "原先说的是材料是钢材。",
+        "更正为材料是砖石。",
+        "规格想和家里的比一比，这类材料最大钻孔直径？"
+      ]
+    ],
+    "scenario_counts": {
+      "clear_field": 254,
+      "outside_scope": 28,
+      "history_scope": 15,
+      "explicit_scope": 15,
+      "update": 7,
+      "withdrawn": 7,
+      "external_epqa_dev_en": 320,
+      "v160_scope_role": 82,
+      "v160_scope_proof": 196
+    }
+  },
+  "public_primary": {
+    "rows": 232,
+    "unique_dialogues": 116,
+    "unique_first_turns": 116,
+    "unique_final_turns": 116,
+    "rows_by_turn_count": {
+      "1": 58,
+      "2": 174
+    },
+    "unique_by_turn_count": {
+      "1": 29,
+      "2": 87
+    },
+    "max_exact_dialogue_weight": 2,
+    "dialogs_with_later_explicit_correction_marker": 29,
+    "rows_with_later_explicit_correction_marker": 58,
+    "page_revision_template_dialogues": 29,
+    "marker_examples": [
+      [
+        "岑屿翻斗雨量筒 ZU801先按C6版制造方出厂检验记录看看。想车个塞盖，得知道接水这头孔里多宽。",
+        "我看错资料页码了，改用C7版，原位空斗那一栏。前面的问题照旧。"
+      ],
+      [
+        "稗溪穴盘播种器 ZU802先按C7版制造方技术图册看看。籽掉下来之前，嘴离盘子还有多高？",
+        "我看错资料页码了，改用C8版，72孔盘模式那一栏。前面的问题照旧。"
+      ],
+      [
+        "禾汀路缘间隙规 ZU803先按C5版制造方运行测定表看看。从尖端往后量到卡住路沿的地方有多长？",
+        "我看错资料页码了，改用C6版，滑尺收回那一栏。前面的问题照旧。"
+      ],
+      [
+        "杉洛卧式理瓶机 ZU804先按C6版制造方安装手册看看。把瓶扶正的那个轮一分钟跑多少圈？",
+        "我看错资料页码了，改用C7版，干转调校那一栏。前面的问题照旧。"
+      ],
+      [
+        "砚岭景片绞车 ZU805先按C7版制造方出厂检验记录看看。我按最内一层算，那个绕线圆从边到边几毫米？",
+        "我看错资料页码了，改用C8版，额定布景载荷那一栏。前面的问题照旧。"
+      ]
+    ],
+    "scenario_counts": {
+      "unavailable": 232
+    }
+  },
+  "public_companion": {
+    "rows": 24,
+    "unique_dialogues": 12,
+    "unique_first_turns": 4,
+    "unique_final_turns": 12,
+    "rows_by_turn_count": {
+      "3": 24
+    },
+    "unique_by_turn_count": {
+      "3": 12
+    },
+    "max_exact_dialogue_weight": 2,
+    "dialogs_with_later_explicit_correction_marker": 0,
+    "rows_with_later_explicit_correction_marker": 0,
+    "page_revision_template_dialogues": 0,
+    "marker_examples": [],
+    "scenario_counts": {
+      "unavailable": 24
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "path": ".\\work\\v147-choice-route\\host.py",
+    "sha256": "6e953967978266fbab28912745fadbfaee18b284b54b2638d30b21570df72ea0"
+  },
+  {
+    "path": ".\\work\\v147-choice-route\\choice.py",
+    "sha256": "9d68350909a4ebfcdf7f8eafcc94be58c8cd286e58abf6c63c3db0f8d0a76964"
+  },
+  {
+    "path": ".\\work\\v147-route\\field_state.py",
+    "sha256": "36ddf2d4aa1a3284c52d46f96fcd8dcd28a5d8eec38bf84708b6ae186b6d08db"
+  },
+  {
+    "path": ".\\work\\v147-route\\context_route.py",
+    "sha256": "2a7887311abc8189dcbc8458a77627771d5390d2a838a0b5983f3108f1befdc8"
+  },
+  {
+    "path": ".\\work\\v147-model\\predict.py",
+    "sha256": "07393302d64ae3128e6171d6b3ef0adf2cfcd838484d08fbbb965611ce1b4654"
+  },
+  {
+    "path": ".\\work\\v147-model\\diverse\\best.pt",
+    "sha256": "75515c88ac444e42797c1dfe5fc6177c6b0dcb4035a0650dc8d15e0307713d9b"
+  },
+  {
+    "path": ".\\work\\v147-model\\diverse\\schema.json",
+    "sha256": "37991fa24aabe894fdb5c5eb64714708e2d4f3d61bacefe62b67f5778f1ccede"
+  },
+  {
+    "path": ".\\work\\v147-model\\diverse\\features.pt",
+    "sha256": "b6ab319718289e707c1b6320b29ea5de052d0c26a35132113f18952220e8f4b9"
+  },
+  {
+    "path": ".\\work\\v147-model\\diverse\\runtime.json",
+    "sha256": "d185759d465d1dfc27315ff2dd13af5fc44fc7e83b2618250d161463d822c27b"
+  },
+  {
+    "path": ".\\work\\v147-choice\\evaluate_choice.py",
+    "sha256": "736edc38a9ca226c931631970d4e819c70a7ded4bbc3cd1e6d250cb81da9bcdb"
+  }
+]

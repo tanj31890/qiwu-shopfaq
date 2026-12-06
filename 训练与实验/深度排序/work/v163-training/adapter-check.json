@@ -1,0 +1,7 @@
+{
+  "fixture_complete": true,
+  "invalid_controls_rejected": 3,
+  "real_base_expected_tensors": 100,
+  "pretrained_weights_loaded": false,
+  "device": "cpu"
+}

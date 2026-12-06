@@ -1,0 +1,18 @@
+{
+  "panel": "b44074f19bc59dcdf1fea88fc9eeaf8e9d37e0d78a5e75c0a248e93277e96604",
+  "routes": {
+    "/api/chat": {
+      "passed": 3,
+      "public": 2,
+      "guards": 1,
+      "critical": 1
+    },
+    "/api/commerce/knowledge": {
+      "passed": 2,
+      "public": 2,
+      "guards": 0,
+      "critical": 3
+    }
+  },
+  "passed": false
+}

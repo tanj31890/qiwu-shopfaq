@@ -1,0 +1,21 @@
+{
+  "archive": "outputs/ShopFAQ-v129-商品页候选.zip",
+  "archive_sha256": "37cfcb1ff4fbe1acb00ac54df79c39f0d95be2ca484196f1398ee66222373cce",
+  "members": [
+    {
+      "zip_member": "ShopFAQ-v129/v6_public/catalogue/registry-columns.json",
+      "bytes": 69229,
+      "sha256": "9035a181d56d5f17c8f73f318e228ef75ee145221ca29afeeb76d0aa1dd52c27"
+    },
+    {
+      "zip_member": "ShopFAQ-v129/v6_public/catalogue/registry-manufacturer.json",
+      "bytes": 135775,
+      "sha256": "872dce4a1d871ccb532f23e95880095b295dc6a2c67c5d8351f57aac92db828a"
+    },
+    {
+      "zip_member": "ShopFAQ-v129/catalogue_basis.py",
+      "bytes": 20598,
+      "sha256": "3f41482f63d2928f6045c1425c43a0da3ee00f57d7b3bc31701193b0dc6e068f"
+    }
+  ]
+}

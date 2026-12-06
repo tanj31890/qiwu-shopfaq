@@ -1,0 +1,19 @@
+{"device": "cpu", "torch": "2.6.0+cpu", "cuda": null, "memory_bytes": null}
+{"step": 1, "epoch": 0, "loss": 1.09759521484375}
+{"epoch": 0, "step": 2, "dev": {"groups": 4, "eligible": 2, "top1": 1, "top3": 2, "top5": 2, "mrr": 0.75, "mean_choice_position": 1.5, "null": 2, "null_correct": 2, "accepted": 0, "accepted_correct": 0, "ndcg10": 0.8154648767857288}, "auxiliary_dev": null}
+{"step": 2, "epoch": 0, "loss": 1.1010377407073975}
+{"device": "cpu", "torch": "2.6.0+cpu", "cuda": null, "memory_bytes": null}
+{"step": 3, "epoch": 1, "loss": 1.097769021987915}
+{"epoch": 1, "step": 4, "dev": {"groups": 4, "eligible": 2, "top1": 1, "top3": 2, "top5": 2, "mrr": 0.75, "mean_choice_position": 1.5, "null": 2, "null_correct": 2, "accepted": 0, "accepted_correct": 0, "ndcg10": 0.8154648767857288}, "auxiliary_dev": null}
+{"step": 4, "epoch": 1, "loss": 1.1004161834716797}
+{"device": "cpu", "torch": "2.6.0+cpu", "cuda": null, "memory_bytes": null, "optimizer_steps": 4, "session_steps": 2, "selected_step": 2, "trainable_params": 145, "dev": {"groups": 4, "eligible": 2, "top1": 1, "top3": 2, "top5": 2, "mrr": 0.75, "mean_choice_position": 1.5, "null": 2, "null_correct": 2, "accepted": 0, "accepted_correct": 0, "ndcg10": 0.8154648767857288}, "auxiliary_dev": null, "weights_sha256": "d5045c88089735b25fadf6922139362cfa2467e671905d380c0ddc5c92460e9a", "train_groups": 4, "tokens_per_second": 1941.860465049249, "peak_allocated": null, "peak_reserved": null}
+{"device": "cpu", "torch": "2.6.0+cpu", "cuda": null, "memory_bytes": null}
+{"step": 1, "epoch": 0, "loss": 1.09759521484375}
+{"epoch": 0, "step": 2, "dev": {"groups": 4, "eligible": 2, "top1": 1, "top3": 2, "top5": 2, "mrr": 0.75, "mean_choice_position": 1.5, "null": 2, "null_correct": 2, "accepted": 0, "accepted_correct": 0, "ndcg10": 0.8154648767857288}, "auxiliary_dev": null}
+{"step": 2, "epoch": 0, "loss": 1.1010377407073975}
+{"step": 3, "epoch": 1, "loss": 1.097769021987915}
+{"epoch": 1, "step": 4, "dev": {"groups": 4, "eligible": 2, "top1": 1, "top3": 2, "top5": 2, "mrr": 0.75, "mean_choice_position": 1.5, "null": 2, "null_correct": 2, "accepted": 0, "accepted_correct": 0, "ndcg10": 0.8154648767857288}, "auxiliary_dev": null}
+{"step": 4, "epoch": 1, "loss": 1.1004161834716797}
+{"device": "cpu", "torch": "2.6.0+cpu", "cuda": null, "memory_bytes": null, "optimizer_steps": 4, "session_steps": 4, "selected_step": 2, "trainable_params": 145, "dev": {"groups": 4, "eligible": 2, "top1": 1, "top3": 2, "top5": 2, "mrr": 0.75, "mean_choice_position": 1.5, "null": 2, "null_correct": 2, "accepted": 0, "accepted_correct": 0, "ndcg10": 0.8154648767857288}, "auxiliary_dev": null, "weights_sha256": "d5045c88089735b25fadf6922139362cfa2467e671905d380c0ddc5c92460e9a", "train_groups": 4, "tokens_per_second": 3425.6410255183187, "peak_allocated": null, "peak_reserved": null}
+{"device": "cpu", "torch": "2.6.0+cpu", "cuda": null, "memory_bytes": null}
+{"device": "cpu", "torch": "2.6.0+cpu", "cuda": null, "memory_bytes": null, "optimizer_steps": 4, "session_steps": 0, "selected_step": 2, "trainable_params": 145, "dev": {"groups": 4, "eligible": 2, "top1": 1, "top3": 2, "top5": 2, "mrr": 0.75, "mean_choice_position": 1.5, "null": 2, "null_correct": 2, "accepted": 0, "accepted_correct": 0, "ndcg10": 0.8154648767857288}, "auxiliary_dev": null, "weights_sha256": "d5045c88089735b25fadf6922139362cfa2467e671905d380c0ddc5c92460e9a", "train_groups": 4, "tokens_per_second": 0.0, "peak_allocated": null, "peak_reserved": null}

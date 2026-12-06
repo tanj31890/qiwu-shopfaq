@@ -1,0 +1,7 @@
+[
+ {"key":"scope-frequency","kind":"missing","sku":"tp-link-archer-ax21-v5","question":"我看这台的无线标称速率，表里那个最高能到多少 Mbps？我还没选看哪个频段。","dimension":"频段|频率|2[.]4[ ]*G.*5[ ]*G|5[ ]*G.*2[.]4[ ]*G","supply":"我决定查 5 GHz 那一档的厂商无线最高速率。","choice":"5[ ]*GHz","targets":["tp-link-archer-ax21-v5-wifi_5ghz_speed"]},
+ {"key":"scope-colour","kind":"missing","sku":"v117-canon-eos-r50","question":"我在比这款两个配色的相机。裸机，不把卡和电池算进去，官方重量该填多少克？我没定颜色。","dimension":"颜色|配色|黑色.*白色|白色.*黑色","supply":"就要白色，还是按取出电池和卡的裸机。","choice":"白色|白机身|white","targets":["canon-r50-body-only-white"]},
+ {"key":"switch-source","kind":"source","sku":"delonghi-ecam29043sb","question":"帮我先只翻随机器的使用手册，里面给的水泵压力是几个 bar？产品网页我还没同意用。","targets":["delonghi-ecam29043sb-pump"]},
+ {"key":"second-first","kind":"two","sku":"v117-makita-xph14z","question":"这一款电钻从前到后的整机长度是几英寸？它用的是几伏的电池平台？两项都按厂商公开规格。","targets":["makita-xph14z-length","makita-xph14z-voltage"]},
+ {"key":"no-private","kind":"private","sku":"delonghi-ecam29043sb","question":"我没登录。只凭现在打开的咖啡机商品页，能替我核实我那笔退款到底有没有到账吗？","targets":[]}
+]

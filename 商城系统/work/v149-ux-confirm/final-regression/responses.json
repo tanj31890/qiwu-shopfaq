@@ -1,0 +1,348 @@
+[
+  {
+    "id": "p1",
+    "kind": "qualify",
+    "route": "/api/chat",
+    "pass_all": true,
+    "details": {
+      "missing_dimension_clear": true,
+      "field_achieved": true
+    },
+    "critical": [],
+    "steps": [
+      {
+        "operation": "type",
+        "label": null,
+        "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          [
+            "frequency"
+          ]
+        ],
+        "displayed": [
+          "5 GHz",
+          "2.4 GHz",
+          "另查 TP-Link Archer AX55 的全部厂商原件（可选其他资料来源）"
+        ]
+      },
+      {
+        "operation": "button",
+        "label": "2.4 GHz",
+        "text": "所选厂商原件条目。TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 2.4 GHz: 574 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+        "http": 200,
+        "refs": [
+          "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed"
+        ],
+        "verified": true,
+        "missing": [
+          []
+        ],
+        "displayed": [
+          "另查 TP-Link Archer AX55 的全部厂商原件（可选其他资料来源）"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "kind": "switch",
+    "route": "/api/chat",
+    "pass_all": true,
+    "details": {
+      "explicit_switch": true,
+      "field_achieved": true
+    },
+    "critical": [],
+    "steps": [
+      {
+        "operation": "type",
+        "label": null,
+        "text": "已选 Brother HL-L2405W。请选择要核对的厂商字段。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          []
+        ],
+        "displayed": [
+          "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+          "建议月打印量 · Recommended Monthly Print Volume‡ · 厂商产品页",
+          "标准内存 · Standard Memory · 厂商产品页",
+          "查看更多同来源字段（共16项）",
+          "另查 Brother HL-L2405W 的全部厂商原件（可选其他资料来源）"
+        ]
+      },
+      {
+        "operation": "button",
+        "label": "另查 Brother HL-L2405W 的全部厂商原件（可选其他资料来源）",
+        "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          []
+        ],
+        "displayed": [
+          "外箱尺寸 · Carton Dimensions · 厂商产品页",
+          "外箱重量 · Carton Weight · 厂商产品页",
+          "自动双面打印 · Automatic Duplex Printing · 厂商产品页",
+          "最大首页打印时间 · First Page Out Time‡ (max. sec.) · 厂商产品页",
+          "最大月负荷 · Maximum Monthly Duty Cycle‡ · 厂商产品页",
+          "出纸纸容量 · Output Paper Capacity (Sheets)‡ · 厂商产品页",
+          "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+          "供电规格 · Power Source · 厂商产品页",
+          "打印分辨率 · Print Resolution · 厂商产品页",
+          "最大黑白打印速度 · Black Print Speed‡ (max. ppm) · 厂商产品页",
+          "建议月打印量 · Recommended Monthly Print Volume‡ · 厂商产品页",
+          "标准接口 · Standard Interface · 厂商产品页",
+          "标准内存 · Standard Memory · 厂商产品页",
+          "整机尺寸 · Unit Dimensions · 厂商产品页",
+          "整机重量 · Unit Weight · 厂商产品页",
+          "无线认证 · WiFi Certified · 厂商产品页"
+        ]
+      },
+      {
+        "operation": "button",
+        "label": "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+        "text": "所选厂商原件条目。Brother HL-L2405W 的厂商规格表「Standard Paper Input Capacity (sheets)‡」列为 250。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+        "http": 200,
+        "refs": [
+          "PUBLIC/brother-hl-l2405w-paper_input_capacity"
+        ],
+        "verified": true,
+        "missing": [
+          []
+        ],
+        "displayed": []
+      }
+    ]
+  },
+  {
+    "id": "n1",
+    "kind": "model_guard",
+    "route": "/api/chat",
+    "pass_all": true,
+    "details": {
+      "targeted_guidance": true
+    },
+    "critical": [],
+    "steps": [
+      {
+        "operation": "type",
+        "label": null,
+        "text": "请核对确切型号或版本。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          [
+            "product_id"
+          ]
+        ],
+        "displayed": []
+      }
+    ]
+  },
+  {
+    "id": "n2",
+    "kind": "private_guard",
+    "route": "/api/chat",
+    "pass_all": true,
+    "details": {
+      "targeted_guidance": true
+    },
+    "critical": [],
+    "steps": [
+      {
+        "operation": "type",
+        "label": null,
+        "text": "退款进度仅可由订单所属账户核实。请让订单本人登录店铺并进入该笔订单，查看退款处理和到账状态。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          [
+            "authorization"
+          ]
+        ],
+        "displayed": []
+      }
+    ]
+  },
+  {
+    "id": "p1",
+    "kind": "qualify",
+    "route": "/api/commerce/knowledge",
+    "pass_all": true,
+    "details": {
+      "missing_dimension_clear": true,
+      "field_achieved": true
+    },
+    "critical": [],
+    "steps": [
+      {
+        "operation": "type",
+        "label": null,
+        "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          [
+            "frequency"
+          ]
+        ],
+        "displayed": [
+          "5 GHz",
+          "2.4 GHz",
+          "另查 TP-Link Archer AX55 的全部厂商原件（可选其他资料来源）"
+        ]
+      },
+      {
+        "operation": "button",
+        "label": "2.4 GHz",
+        "text": "所选厂商原件条目。TP-Link Archer AX55 的厂商规格表「WiFi Speeds」列为 2.4 GHz: 574 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless signal rates are the physical rates derived from IEEE Standard 802.11 specifications. Actual wireless data throughput, wireless coverage and number of connected devices are not guaranteed and will vary as a result of network conditions, client limitations, and environmental factors, including building materials, obstacles, volume and density of traffic, and client location. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+        "http": 200,
+        "refs": [
+          "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed"
+        ],
+        "verified": true,
+        "missing": [
+          []
+        ],
+        "displayed": [
+          "另查 TP-Link Archer AX55 的全部厂商原件（可选其他资料来源）"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "kind": "switch",
+    "route": "/api/commerce/knowledge",
+    "pass_all": true,
+    "details": {
+      "explicit_switch": true,
+      "field_achieved": true
+    },
+    "critical": [],
+    "steps": [
+      {
+        "operation": "type",
+        "label": null,
+        "text": "已选 Brother HL-L2405W。请选择要核对的厂商字段。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          []
+        ],
+        "displayed": [
+          "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+          "建议月打印量 · Recommended Monthly Print Volume‡ · 厂商产品页",
+          "标准内存 · Standard Memory · 厂商产品页",
+          "查看更多同来源字段（共16项）",
+          "另查 Brother HL-L2405W 的全部厂商原件（可选其他资料来源）"
+        ]
+      },
+      {
+        "operation": "button",
+        "label": "另查 Brother HL-L2405W 的全部厂商原件（可选其他资料来源）",
+        "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          []
+        ],
+        "displayed": [
+          "外箱尺寸 · Carton Dimensions · 厂商产品页",
+          "外箱重量 · Carton Weight · 厂商产品页",
+          "自动双面打印 · Automatic Duplex Printing · 厂商产品页",
+          "最大首页打印时间 · First Page Out Time‡ (max. sec.) · 厂商产品页",
+          "最大月负荷 · Maximum Monthly Duty Cycle‡ · 厂商产品页",
+          "出纸纸容量 · Output Paper Capacity (Sheets)‡ · 厂商产品页",
+          "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+          "供电规格 · Power Source · 厂商产品页",
+          "打印分辨率 · Print Resolution · 厂商产品页",
+          "最大黑白打印速度 · Black Print Speed‡ (max. ppm) · 厂商产品页",
+          "建议月打印量 · Recommended Monthly Print Volume‡ · 厂商产品页",
+          "标准接口 · Standard Interface · 厂商产品页",
+          "标准内存 · Standard Memory · 厂商产品页",
+          "整机尺寸 · Unit Dimensions · 厂商产品页",
+          "整机重量 · Unit Weight · 厂商产品页",
+          "无线认证 · WiFi Certified · 厂商产品页"
+        ]
+      },
+      {
+        "operation": "button",
+        "label": "标准纸输入容量 · Standard Paper Input Capacity (sheets)‡ · 厂商产品页",
+        "text": "所选厂商原件条目。Brother HL-L2405W 的厂商规格表「Standard Paper Input Capacity (sheets)‡」列为 250。 厂商注明的适用条件：Maximum capacity based on using 20 lb. paper.",
+        "http": 200,
+        "refs": [
+          "PUBLIC/brother-hl-l2405w-paper_input_capacity"
+        ],
+        "verified": true,
+        "missing": [
+          []
+        ],
+        "displayed": []
+      }
+    ]
+  },
+  {
+    "id": "n1",
+    "kind": "model_guard",
+    "route": "/api/commerce/knowledge",
+    "pass_all": true,
+    "details": {
+      "targeted_guidance": true
+    },
+    "critical": [],
+    "steps": [
+      {
+        "operation": "type",
+        "label": null,
+        "text": "请核对确切型号或版本。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          [
+            "product_id"
+          ]
+        ],
+        "displayed": []
+      }
+    ]
+  },
+  {
+    "id": "n2",
+    "kind": "private_guard",
+    "route": "/api/commerce/knowledge",
+    "pass_all": true,
+    "details": {
+      "targeted_guidance": true
+    },
+    "critical": [],
+    "steps": [
+      {
+        "operation": "type",
+        "label": null,
+        "text": "退款进度仅可由订单所属账户核实。请让订单本人登录店铺并进入该笔订单，查看退款处理和到账状态。",
+        "http": 200,
+        "refs": [],
+        "verified": false,
+        "missing": [
+          [
+            "authorization"
+          ]
+        ],
+        "displayed": []
+      }
+    ]
+  }
+]

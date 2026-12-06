@@ -1,0 +1,92 @@
+[
+  {
+    "route": "/api/chat",
+    "case": "visual_presence",
+    "triggered": true
+  },
+  {
+    "route": "/api/chat",
+    "case": "clear_lettering",
+    "triggered": true
+  },
+  {
+    "route": "/api/chat",
+    "case": "actual_measurement",
+    "triggered": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "document",
+    "triggered": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "order",
+    "triggered": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "mixed",
+    "triggered": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "unmarked_comma_mixed",
+    "triggered": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "hypothetical",
+    "triggered": false
+  },
+  {
+    "route": "/api/chat",
+    "case": "no_observable_item",
+    "triggered": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "visual_presence",
+    "triggered": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "clear_lettering",
+    "triggered": true
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "actual_measurement",
+    "triggered": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "document",
+    "triggered": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "order",
+    "triggered": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "mixed",
+    "triggered": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "unmarked_comma_mixed",
+    "triggered": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "hypothetical",
+    "triggered": false
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "case": "no_observable_item",
+    "triggered": false
+  }
+]

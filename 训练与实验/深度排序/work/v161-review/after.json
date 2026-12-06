@@ -1,0 +1,251 @@
+{
+  "passed": 35,
+  "total": 35,
+  "checks": [
+    {
+      "name": "逐字引用 −18.25 °C",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "逐字引用 −3 ℃",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "逐字引用 －１２．５℃",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "逐字引用 −4 ℉",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "逐字引用 −0.73 mL",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "逐字引用 ＋３．２％",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "逐字引用 -0.6毫升",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "逐字引用 １２格",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "畸形混入 −-5 °C",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "conflicting_values"
+    },
+    {
+      "name": "畸形混入 − 5 °C",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "conflicting_values"
+    },
+    {
+      "name": "畸形混入 5−2°C",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "conflicting_values"
+    },
+    {
+      "name": "畸形混入 −2  ℃",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "conflicting_values"
+    },
+    {
+      "name": "畸形混入 5℃℃",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "conflicting_values"
+    },
+    {
+      "name": "畸形混入 -2℃上下",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "conflicting_values"
+    },
+    {
+      "name": "畸形混入 −½℃",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "conflicting_values"
+    },
+    {
+      "name": "畸形混入 −3⁵℃",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "conflicting_values"
+    },
+    {
+      "name": "畸形混入 −2\t°C",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "conflicting_values"
+    },
+    {
+      "name": "同值异排版保留被点原件",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "相反符号",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "measurement_scope_not_unique"
+    },
+    {
+      "name": "不同数量",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "measurement_scope_not_unique"
+    },
+    {
+      "name": "不同单位",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "measurement_scope_not_unique"
+    },
+    {
+      "name": "相邻但不适用 sku",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "no_applicable_fact"
+    },
+    {
+      "name": "相邻但不适用 source",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "no_applicable_fact"
+    },
+    {
+      "name": "相邻但不适用 state",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "no_applicable_fact"
+    },
+    {
+      "name": "相邻但不适用 revision",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "no_applicable_fact"
+    },
+    {
+      "name": "同值异源须选来源",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "select_catalogue_source"
+    },
+    {
+      "name": "字段有释义但原件全部撤回",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "no_applicable_fact"
+    },
+    {
+      "name": "同定义的无证选项不可借邻项原件",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "measurement_scope_not_unique"
+    },
+    {
+      "name": "部分点选也不能借用同定义候选",
+      "passed": true,
+      "offered": true,
+      "result": "clarify",
+      "reason": "measurement_scope_not_unique"
+    },
+    {
+      "name": "未撤回的相邻选项仍可点",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "重新上架只回最新字面值",
+      "passed": true,
+      "offered": true,
+      "result": "cite",
+      "reason": null
+    },
+    {
+      "name": "排除上下文 我问这台摔过的实物。",
+      "passed": true,
+      "offered": false,
+      "result": "clarify",
+      "reason": "measure_current_item_or_configuration"
+    },
+    {
+      "name": "排除上下文 不用查了。",
+      "passed": true,
+      "offered": false,
+      "result": "clarify",
+      "reason": "request_withdrawn"
+    },
+    {
+      "name": "排除上下文 请问本批次的检测。",
+      "passed": true,
+      "offered": false,
+      "result": "clarify",
+      "reason": "seek_lot_documentation"
+    },
+    {
+      "name": "未指明型号和版次",
+      "passed": true,
+      "offered": false,
+      "result": "clarify",
+      "reason": "select_measurement_scope"
+    }
+  ]
+}

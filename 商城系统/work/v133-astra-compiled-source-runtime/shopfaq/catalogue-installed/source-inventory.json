@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "brother-hl-l2405w": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "brother",
+      "publisher_host": "www.brother-usa.com",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+      "archive": "raw/brother-hl-l2405w.html",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+      "byte_count": 879193,
+      "facts": [
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-standard_interface",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value connectivity table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-wifi_certified",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value connectivity table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-unit_weight",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value physical table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-unit_dimensions",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value physical table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-carton_dimensions",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value physical table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-carton_weight",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value physical table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-standard_memory",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value memory table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-paper_input_capacity",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value paper table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-output_capacity",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value paper table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-max_monthly_duty",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value duty table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-recommended_monthly_volume",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value duty table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-print_speed",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value printing table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-duplex_printing",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value printing table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-print_resolution",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value printing table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-first_page_out",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value printing table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2405w-power_source",
+          "product_id": "brother-hl-l2405w",
+          "source_section": "Specifications / Feature-Value power table"
+        }
+      ]
+    },
+    "brother-hl-l2460dw": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "brother",
+      "publisher_host": "www.brother-usa.com",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
+      "archive": "raw/brother-hl-l2460dw.html",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+      "byte_count": 882461,
+      "facts": [
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-standard_interface",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value connectivity table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-unit_weight",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value physical table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-unit_dimensions",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value physical table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-carton_dimensions",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value physical table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-carton_weight",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value physical table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-standard_memory",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value memory table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-paper_input_capacity",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value paper table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-output_capacity",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value paper table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-duplex_paper_size",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value paper table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-max_monthly_duty",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value duty table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-recommended_monthly_volume",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value duty table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-print_speed",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value printing table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-duplex_printing",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value printing table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-print_resolution",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value printing table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-first_page_out",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value printing table"
+        },
+        {
+          "ref": "PUBLIC/brother-hl-l2460dw-power_source",
+          "product_id": "brother-hl-l2460dw",
+          "source_section": "Specifications / Feature-Value power table"
+        }
+      ]
+    },
+    "tp-link-archer-ax21": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "tp-link",
+      "publisher_host": "www.tp-link.com",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax21/",
+      "archive": "raw/tp-link-archer-ax21.html",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+      "byte_count": 228496,
+      "facts": [
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-wifi_24ghz_speed",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_5ghz",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_24ghz",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-antenna_count",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-wan_port_count",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / HARDWARE"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-lan_port_count",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / HARDWARE"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-power_input",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / HARDWARE"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-dimensions",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / PHYSICAL"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax21-v5-package_contents",
+          "product_id": "tp-link-archer-ax21-v5",
+          "source_section": "Specifications / PHYSICAL"
+        }
+      ]
+    },
+    "tp-link-archer-ax55": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "tp-link",
+      "publisher_host": "www.tp-link.com",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+      "archive": "raw/tp-link-archer-ax55.html",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075",
+      "byte_count": 232202,
+      "facts": [
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-wifi_5ghz_speed",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-wifi_24ghz_speed",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-wireless_standard_5ghz",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-wireless_standard_24ghz",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-antenna_count",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / WIRELESS"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-processor",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / HARDWARE"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-wan_port_count",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / HARDWARE"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-lan_port_count",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / HARDWARE"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-usb_port",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / HARDWARE"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-power_input",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / HARDWARE"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-dimensions",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / PHYSICAL"
+        },
+        {
+          "ref": "PUBLIC/tp-link-archer-ax55-package_contents",
+          "product_id": "tp-link-archer-ax55",
+          "source_section": "Specifications / PHYSICAL"
+        }
+      ]
+    }
+  }
+}

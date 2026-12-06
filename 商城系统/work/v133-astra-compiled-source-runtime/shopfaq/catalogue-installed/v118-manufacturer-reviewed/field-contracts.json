@@ -1,0 +1,841 @@
+{
+  "catalog_sha256": "bfd7c0dde9dfb819516f8f0b5ac85a0bb95adc294319f919a0d0d745f7f1b1be",
+  "contracts": [
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-model",
+      "field": "model",
+      "product_id": "v117-canon-eos-r50",
+      "relation": "product_number",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Type",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "product",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-rf-lens",
+      "field": "lens_compatibility",
+      "product_id": "v117-canon-eos-r50",
+      "relation": "compatible_target",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Compatible Lenses",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_lens",
+      "unit": "",
+      "source_relation": {
+        "kind": "direct_family",
+        "targets": [
+          "rf",
+          "rf-s"
+        ],
+        "condition": {},
+        "excluded": [],
+        "locator": {
+          "form": "pdf_row",
+          "page": 1,
+          "section": "type",
+          "key": "compatible lenses",
+          "entry": "canon rf lens group (including rf-s lenses) when using mount adapter ef-eos r: canon ef or ef-s lenses (excluding ef-m lenses)"
+        }
+      }
+    },
+    {
+      "conditions": {
+        "adapter": "mount adapter ef-eos r"
+      },
+      "fact_id": "PUBLIC/canon-r50-ef-lens-adapter",
+      "field": "lens_compatibility",
+      "product_id": "v117-canon-eos-r50",
+      "relation": "compatible_target",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Compatible Lenses",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_lens",
+      "unit": "",
+      "source_relation": {
+        "kind": "adapted_family",
+        "targets": [
+          "ef",
+          "ef-s"
+        ],
+        "condition": {
+          "adapter": "mount adapter ef-eos r"
+        },
+        "excluded": [
+          "ef-m"
+        ],
+        "locator": {
+          "form": "pdf_row",
+          "page": 1,
+          "section": "type",
+          "key": "compatible lenses",
+          "entry": "canon rf lens group (including rf-s lenses) when using mount adapter ef-eos r: canon ef or ef-s lenses (excluding ef-m lenses)"
+        }
+      }
+    },
+    {
+      "conditions": {
+        "adapter": "mount adapter ef-eos r"
+      },
+      "fact_id": "PUBLIC/canon-r50-efm-exclusion",
+      "field": "incompatibility",
+      "product_id": "v117-canon-eos-r50",
+      "relation": "explicit_exclusion",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Compatible Lenses",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_lens",
+      "unit": "",
+      "source_relation": {
+        "kind": "excluded_family",
+        "targets": [
+          "ef-m"
+        ],
+        "condition": {
+          "adapter": "mount adapter ef-eos r"
+        },
+        "excluded": [],
+        "locator": {
+          "form": "pdf_row",
+          "page": 1,
+          "section": "type",
+          "key": "compatible lenses",
+          "entry": "canon rf lens group (including rf-s lenses) when using mount adapter ef-eos r: canon ef or ef-s lenses (excluding ef-m lenses)"
+        }
+      }
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-mount",
+      "field": "mount",
+      "pdf_spec": {
+        "kind": "lens_mount",
+        "locator": {
+          "cell": "canon rf mount",
+          "key": "lens mount",
+          "page": 1,
+          "section": "type"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "product_number",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Lens Mount",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_body",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-effective-pixels",
+      "field": "resolution",
+      "pdf_spec": {
+        "kind": "effective_pixels",
+        "locator": {
+          "cell": "approx. 24.2 megapixels",
+          "key": "effective pixels",
+          "page": 1,
+          "section": "image sensor"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "dimensions",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Image Sensor / Effective Pixels",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "image_sensor",
+      "unit": "megapixels"
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-total-pixels",
+      "field": "resolution",
+      "pdf_spec": {
+        "kind": "total_pixels",
+        "locator": {
+          "cell": "approx. 25.5 megapixels",
+          "key": "total pixels",
+          "page": 1,
+          "section": "image sensor"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "dimensions",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Image Sensor / Total Pixels",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "image_sensor",
+      "unit": "megapixels"
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-pixel-unit",
+      "field": "pixel_pitch",
+      "pdf_spec": {
+        "kind": "pixel_pitch",
+        "locator": {
+          "cell": "approx. 3.72 μm square",
+          "key": "pixel unit",
+          "page": 1,
+          "section": "image sensor"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "dimensions",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Image Sensor / Pixel Unit",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "image_sensor",
+      "unit": "µm square"
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-body-dimensions",
+      "field": "physical_dimensions",
+      "pdf_spec": {
+        "kind": "dimensions",
+        "locator": {
+          "cell": "approx. 4.58 x 3.37 x 2.71 in. / 116.3 x 85.5 x 68.8 mm • based on cipa standards.",
+          "key": "dimensions (w x h x d)",
+          "page": 15,
+          "section": "dimensions and weight"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "dimensions",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.15 / Dimensions and Weight / Dimensions",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_body",
+      "unit": ""
+    },
+    {
+      "conditions": {
+        "slot": "sd"
+      },
+      "fact_id": "PUBLIC/canon-r50-uhsi",
+      "field": "card_compatibility",
+      "product_id": "v117-canon-eos-r50",
+      "relation": "compatible_target",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Recording Media",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "memory_card",
+      "unit": "",
+      "source_relation": {
+        "kind": "supported_media",
+        "targets": [
+          "uhs-i"
+        ],
+        "condition": {
+          "slot": "sd"
+        },
+        "excluded": [],
+        "locator": {
+          "form": "pdf_row",
+          "page": 1,
+          "section": "type",
+          "key": "recording media",
+          "entry": "(one) sd card slot • compatible with uhs-i • eye-fi cards and multimedia cards (mmc) are not supported."
+        }
+      }
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-card-exclusion",
+      "field": "card_exclusion",
+      "product_id": "v117-canon-eos-r50",
+      "relation": "explicit_exclusion",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.1 / Recording Media",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "memory_card",
+      "unit": "",
+      "source_relation": {
+        "kind": "excluded_media",
+        "targets": [
+          "eye-fi",
+          "multimedia",
+          "mmc"
+        ],
+        "condition": {},
+        "excluded": [],
+        "locator": {
+          "form": "pdf_row",
+          "page": 1,
+          "section": "type",
+          "key": "recording media",
+          "entry": "(one) sd card slot • compatible with uhs-i • eye-fi cards and multimedia cards (mmc) are not supported."
+        }
+      }
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-operating-temp",
+      "field": "operating_temperature",
+      "pdf_spec": {
+        "kind": "temperature",
+        "locator": {
+          "cell": "32–104°f / 0–40°c",
+          "key": "working temperature range",
+          "page": 15,
+          "section": "operating environment"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "dimensions",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.15 / Operating Environment",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_body",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/canon-r50-operating-humidity",
+      "field": "operating_humidity",
+      "pdf_spec": {
+        "kind": "humidity",
+        "locator": {
+          "cell": "85% or less",
+          "key": "working humidity range",
+          "page": 15,
+          "section": "operating environment"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "dimensions",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.15 / Operating Environment",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_body",
+      "unit": ""
+    },
+    {
+      "conditions": {
+        "configuration": "including_battery_and_card",
+        "exterior_color": "black"
+      },
+      "fact_id": "PUBLIC/canon-r50-body-battery-card-black",
+      "field": "weight",
+      "pdf_spec": {
+        "kind": "mass",
+        "locator": {
+          "cell": "Approx. 375 g",
+          "color": "black",
+          "configuration": "body (including battery and card)*1",
+          "key": "weight",
+          "page": 15,
+          "section": "dimensions and weight"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "weight",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_body",
+      "unit": ""
+    },
+    {
+      "conditions": {
+        "configuration": "including_battery_and_card",
+        "exterior_color": "white"
+      },
+      "fact_id": "PUBLIC/canon-r50-body-battery-card-white",
+      "field": "weight",
+      "pdf_spec": {
+        "kind": "mass",
+        "locator": {
+          "cell": "Approx. 376 g",
+          "color": "white",
+          "configuration": "body (including battery and card)*1",
+          "key": "weight",
+          "page": 15,
+          "section": "dimensions and weight"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "weight",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_body",
+      "unit": ""
+    },
+    {
+      "conditions": {
+        "configuration": "body_only",
+        "exterior_color": "black"
+      },
+      "fact_id": "PUBLIC/canon-r50-body-only-black",
+      "field": "body_weight",
+      "pdf_spec": {
+        "kind": "mass",
+        "locator": {
+          "cell": "Approx. 328 g",
+          "color": "black",
+          "configuration": "body only",
+          "key": "weight",
+          "page": 15,
+          "section": "dimensions and weight"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "weight",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_body",
+      "unit": ""
+    },
+    {
+      "conditions": {
+        "configuration": "body_only",
+        "exterior_color": "white"
+      },
+      "fact_id": "PUBLIC/canon-r50-body-only-white",
+      "field": "body_weight",
+      "pdf_spec": {
+        "kind": "mass",
+        "locator": {
+          "cell": "Approx. 329 g",
+          "color": "white",
+          "configuration": "body only",
+          "key": "weight",
+          "page": 15,
+          "section": "dimensions and weight"
+        }
+      },
+      "product_id": "v117-canon-eos-r50",
+      "relation": "weight",
+      "source_record": "canon-eos-r50",
+      "source_section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+      "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+      "subject": "camera_body",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-model",
+      "field": "model",
+      "product_id": "v117-makita-xph14z",
+      "relation": "product_number",
+      "source_record": "makita-xph14z",
+      "source_section": "Product page / model title",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "product",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-torque",
+      "field": "torque",
+      "html_spec": {
+        "key": "maximum torque (in.lbs.)",
+        "quote": "1,250 in.lbs."
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "torque",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Maximum Torque (in.lbs.)",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill",
+      "unit": "in.lbs."
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-speed",
+      "field": "speed_range",
+      "html_spec": {
+        "key": "no load speed (var. 2 spd)",
+        "quote": "0 - 550 / 0 - 2,100 rpm"
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "speed_range",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / No Load Speed (var. 2 spd)",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill",
+      "unit": "RPM"
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-impact-rate",
+      "field": "impact_rate_range",
+      "html_spec": {
+        "key": "blows per minute (2 speed)",
+        "quote": "0 - 8,250 / 0 - 31,500 bpm"
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "impact_rate_range",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Blows Per Minute (2 speed)",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill",
+      "unit": "BPM"
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-chuck",
+      "field": "chuck_size",
+      "html_spec": {
+        "key": "chuck size",
+        "quote": "1/2\""
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "chuck_size",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Chuck Size",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill_chuck",
+      "unit": "in."
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-length",
+      "field": "overall_length",
+      "html_spec": {
+        "key": "overall length",
+        "quote": "7\""
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "length",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Overall Length",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill",
+      "unit": "in."
+    },
+    {
+      "conditions": {
+        "material": "wood"
+      },
+      "fact_id": "PUBLIC/makita-xph14z-wood-capacity",
+      "field": "material_capacity",
+      "html_spec": {
+        "key": "capacity (wood)",
+        "quote": "3\""
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "material_capacity",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Capacity (wood)",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill",
+      "unit": "in."
+    },
+    {
+      "conditions": {
+        "material": "steel"
+      },
+      "fact_id": "PUBLIC/makita-xph14z-steel-capacity",
+      "field": "material_capacity",
+      "html_spec": {
+        "key": "capacity (steel)",
+        "quote": "1/2\""
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "material_capacity",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Capacity (steel)",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill",
+      "unit": "in."
+    },
+    {
+      "conditions": {
+        "material": "masonry"
+      },
+      "fact_id": "PUBLIC/makita-xph14z-masonry-capacity",
+      "field": "material_capacity",
+      "html_spec": {
+        "key": "capacity (masonry)",
+        "quote": "5/8\""
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "material_capacity",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Capacity (masonry)",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill",
+      "unit": "in."
+    },
+    {
+      "conditions": {
+        "configuration": "with_battery"
+      },
+      "fact_id": "PUBLIC/makita-xph14z-weight",
+      "field": "weight",
+      "html_spec": {
+        "key": "net weight (with battery)",
+        "quote": "6 lbs."
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "weight",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Net Weight (with battery)",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill",
+      "unit": "lbs."
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-shipping-weight",
+      "field": "shipping_weight",
+      "html_spec": {
+        "key": "shipping weight",
+        "quote": "5.73 lbs."
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "weight",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Shipping Weight",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "package",
+      "unit": "lbs."
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-packaging-dimensions",
+      "field": "packaging_dimensions",
+      "html_spec": {
+        "key": "packaged dimensions",
+        "quote": "5.12\" / 7.99\" / 12.48\""
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "dimensions",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Packaged Depth, Packaged Height, Packaged Width",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "package",
+      "unit": "in."
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-voltage",
+      "field": "motor_voltage",
+      "product_id": "v117-makita-xph14z",
+      "relation": "voltage",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / Battery",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill",
+      "unit": "V"
+    },
+    {
+      "conditions": {
+        "publisher": "makita",
+        "volts": "18",
+        "chemistry": "lithium-ion",
+        "mark": "star"
+      },
+      "fact_id": "PUBLIC/makita-xph14z-star-battery",
+      "field": "accessory_compatibility",
+      "product_id": "v117-makita-xph14z",
+      "relation": "compatible_target",
+      "source_record": "makita-xph14z",
+      "source_section": "Features / Compatible batteries",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "drill_battery",
+      "unit": "",
+      "source_relation": {
+        "kind": "qualified_battery",
+        "targets": [
+          "battery"
+        ],
+        "condition": {
+          "publisher": "makita",
+          "volts": "18",
+          "chemistry": "lithium-ion",
+          "mark": "star"
+        },
+        "excluded": [],
+        "locator": {
+          "form": "html_feature",
+          "key": "features",
+          "entry": "compatible with makita 18v lithium-ion batteries with a star symbol (battery sold separately)"
+        }
+      }
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-battery-not-included",
+      "field": "incompatibility",
+      "html_spec": {
+        "key": "includes",
+        "quote": "includes: tool only (battery and charger not included)"
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "explicit_exclusion",
+      "source_record": "makita-xph14z",
+      "source_section": "Overview / INCLUDES; Features / Compatible batteries",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "battery",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-charger-not-included",
+      "field": "incompatibility",
+      "html_spec": {
+        "key": "includes",
+        "quote": "includes: tool only (battery and charger not included)"
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "explicit_exclusion",
+      "source_record": "makita-xph14z",
+      "source_section": "Overview / INCLUDES",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "charger",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-upc",
+      "field": "upc",
+      "html_spec": {
+        "key": "upc code",
+        "quote": "088381-729307"
+      },
+      "product_id": "v117-makita-xph14z",
+      "relation": "product_number",
+      "source_record": "makita-xph14z",
+      "source_section": "Specifications / UPC Code",
+      "source_sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37",
+      "subject": "product",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14t-model",
+      "field": "model",
+      "product_id": "v117-makita-xph14t",
+      "relation": "product_number",
+      "source_record": "makita-xph14t",
+      "source_section": "Product page / model title and page heading",
+      "source_sha256": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e",
+      "subject": "product",
+      "unit": ""
+    },
+    {
+      "conditions": {
+        "kit": "XPH14T"
+      },
+      "fact_id": "PUBLIC/makita-xph14t-charger-count",
+      "field": "supplied_item_count",
+      "html_spec": {
+        "key": "includes",
+        "quote": "(1) 18v lxt rapid optimum charger (dc18rc)"
+      },
+      "product_id": "v117-makita-xph14t",
+      "relation": "count",
+      "source_record": "makita-xph14t",
+      "source_section": "Product page / Includes list (detail-includes)",
+      "source_sha256": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e",
+      "subject": "charger",
+      "unit": "piece"
+    },
+    {
+      "conditions": {
+        "kit": "XPH14T"
+      },
+      "fact_id": "PUBLIC/makita-xph14t-charger-model",
+      "field": "supplied_item_model",
+      "html_spec": {
+        "key": "includes",
+        "quote": "(1) 18v lxt rapid optimum charger (dc18rc)"
+      },
+      "product_id": "v117-makita-xph14t",
+      "relation": "included_model",
+      "source_record": "makita-xph14t",
+      "source_section": "Product page / Includes list (detail-includes)",
+      "source_sha256": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e",
+      "subject": "charger",
+      "unit": ""
+    },
+    {
+      "conditions": {
+        "kit": "XPH14T"
+      },
+      "fact_id": "PUBLIC/makita-xph14t-battery-count",
+      "field": "supplied_item_count",
+      "html_spec": {
+        "key": "includes",
+        "quote": "(2) 18v lxt 5.0ah battery (bl1850b)"
+      },
+      "product_id": "v117-makita-xph14t",
+      "relation": "count",
+      "source_record": "makita-xph14t",
+      "source_section": "Product page / Includes list (detail-includes)",
+      "source_sha256": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e",
+      "subject": "battery",
+      "unit": "pieces"
+    },
+    {
+      "conditions": {
+        "kit": "XPH14T"
+      },
+      "fact_id": "PUBLIC/makita-xph14t-battery-model",
+      "field": "supplied_item_model",
+      "html_spec": {
+        "key": "includes",
+        "quote": "(2) 18v lxt 5.0ah battery (bl1850b)"
+      },
+      "product_id": "v117-makita-xph14t",
+      "relation": "included_model",
+      "source_record": "makita-xph14t",
+      "source_section": "Product page / Includes list (detail-includes)",
+      "source_sha256": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e",
+      "subject": "battery",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14t-side-handle",
+      "field": "supplied_item",
+      "html_spec": {
+        "key": "includes",
+        "quote": "(1) side handle (122f12-0)"
+      },
+      "product_id": "v117-makita-xph14t",
+      "relation": "inclusion",
+      "source_record": "makita-xph14t",
+      "source_section": "Product page / Includes list (detail-includes)",
+      "source_sha256": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e",
+      "subject": "side handle",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14t-tool-bag",
+      "field": "supplied_item",
+      "html_spec": {
+        "key": "includes",
+        "quote": "(1) tool bag"
+      },
+      "product_id": "v117-makita-xph14t",
+      "relation": "inclusion",
+      "source_record": "makita-xph14t",
+      "source_section": "Product page / Includes list (detail-includes)",
+      "source_sha256": "a28cc3b6aab922942068dc66a14b26dbb904e967f7bebd352783f9f9e2def38e",
+      "subject": "tool bag",
+      "unit": ""
+    },
+    {
+      "conditions": {},
+      "fact_id": "PUBLIC/makita-xph14z-tool-only",
+      "field": "inclusion",
+      "product_id": "v117-makita-xph14z",
+      "relation": "inclusion",
+      "source_record": "makita-xph14-overview",
+      "source_section": "New Tool Overview PDF p.2 / Standard Equipment / XPH14Z",
+      "source_sha256": "79806305ccb516dc7f4af16b1e6fa5a1ae2d3ce7bd516ab58483ca2accc29efb",
+      "subject": "kit_component",
+      "unit": ""
+    }
+  ],
+  "schema_version": 1
+}

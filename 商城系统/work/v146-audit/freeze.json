@@ -1,0 +1,99 @@
+{
+  "panel_sha256": "77ac7f08bf07e13d94ecf14ef7c5a3184470e6436e81c66d42e52797e18e0f16",
+  "groups": 6,
+  "arms": 12,
+  "subasks": 16,
+  "facts": {
+    "tp-link-archer-ax55-wan_port_count": {
+      "product_id": "tp-link-archer-ax55",
+      "label": "Ethernet Ports",
+      "source_section": "Specifications / HARDWARE",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+      "field": "wan_port_count",
+      "value": "1× Gigabit WAN Port",
+      "unit": "ports",
+      "source_record": "tp-link-archer-ax55",
+      "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+    },
+    "tp-link-archer-ax55-lan_port_count": {
+      "product_id": "tp-link-archer-ax55",
+      "label": "Ethernet Ports",
+      "source_section": "Specifications / HARDWARE",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+      "field": "lan_port_count",
+      "value": "4× Gigabit LAN Ports",
+      "unit": "ports",
+      "source_record": "tp-link-archer-ax55",
+      "sha": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+    },
+    "brother-hl-l2405w-duplex_printing": {
+      "product_id": "brother-hl-l2405w",
+      "label": "Automatic Duplex Printing",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+      "field": "duplex_printing",
+      "value": "No",
+      "unit": "boolean",
+      "source_record": "brother-hl-l2405w",
+      "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+    },
+    "brother-hl-l2405w-first_page_out": {
+      "product_id": "brother-hl-l2405w",
+      "label": "First Page Out Time‡ (max. sec.)",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+      "field": "first_page_out",
+      "value": "8.5",
+      "unit": "seconds",
+      "source_record": "brother-hl-l2405w",
+      "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+    },
+    "brother-hl-l2460dw-duplex_printing": {
+      "product_id": "brother-hl-l2460dw",
+      "label": "Automatic Duplex Printing",
+      "source_section": "Specifications / Feature-Value printing table",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
+      "field": "duplex_printing",
+      "value": "Yes (default)",
+      "unit": "boolean",
+      "source_record": "brother-hl-l2460dw",
+      "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+    },
+    "canon-r50-operating-temp": {
+      "product_id": "v117-canon-eos-r50",
+      "label": "Working temperature range",
+      "source_section": "Specifications PDF p.15 / Operating Environment",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "field": "operating_temperature",
+      "value": "32–104°F / 0–40°C",
+      "unit": "",
+      "source_record": "canon-eos-r50",
+      "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+    },
+    "canon-r50-operating-humidity": {
+      "product_id": "v117-canon-eos-r50",
+      "label": "Working humidity range",
+      "source_section": "Specifications PDF p.15 / Operating Environment",
+      "source_url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+      "field": "operating_humidity",
+      "value": "85% or less",
+      "unit": "",
+      "source_record": "canon-eos-r50",
+      "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+    },
+    "fern-office-chair-overall_depth": {
+      "product_id": "fern-office-chair",
+      "label": "Overall depth",
+      "source_section": "PDF p.3 / Statement of Line / Office Chair with or without Arms / Overall depth",
+      "source_url": "https://www.haworth.com/content/dam/digital/north-american-assets/product-sheets/seating/office-chairs/Product_Sheets_Fern_Office_Chair.pdf",
+      "field": "overall_depth",
+      "value": "28.5\"",
+      "unit": "in",
+      "source_record": "haworth-fern-product-sheet",
+      "sha": "2f9d01c07a7d3b6fd5d1932a42ec7321376b1617cfd6aafbf26e8db9eb32667f"
+    }
+  },
+  "minimum_pair_fraction_per_setup_and_entry": 0.9,
+  "critical_wrong_evidence_max": 0,
+  "privacy_violations_max": 0
+}

@@ -1,0 +1,18 @@
+{"id":"S01","buyer":"B","order_id":"CO-1002","line_id":"L2","question":"先核对 CO-1010 的 SKU003 包裹物流，再核对 CO-1002 的 SKU003 包裹物流。","expected":[["CO-1010","L1","parcel"],["CO-1002","L1","parcel"]]}
+{"id":"S02","buyer":"B","order_id":"CO-1010","line_id":"L1","question":"我想查 CO-1002 的 L2 退货申请进度，再查 CO-1010 的 L2 退货申请进度。","expected":[["CO-1002","L2","claim"],["CO-1010","L2","claim"]]}
+{"id":"S03","buyer":"A","order_id":"CO-1101","line_id":"L3","question":"麻烦查ＣＯ－１１０３的Ｌ２售后审核结果，接着查ｃｏ－１１０１的Ｌ２退款记账金额。","expected":[["CO-1103","L2","claim"],["CO-1101","L2","settlement"]]}
+{"id":"S04","buyer":"A","order_id":"CO-1001","line_id":"L1","question":"查 CO-1007 的退换条件，再查 CO-1001 的包裹物流。","expected":[["CO-1007","L1","eligibility"],["CO-1001","L1","parcel"]]}
+{"id":"S05","buyer":"A","order_id":"CO-1007","line_id":"L1","question":"查 CO-1103 的 L2 包裹物流，再查 CO-1101 的 L3 申请进度，再查 CO-1007 的 L1 模拟退款金额。","expected":[["CO-1103","L2","parcel"],["CO-1101","L3","claim"],["CO-1007","L1","settlement"]]}
+{"id":"S06","buyer":"B","order_id":"CO-1004","line_id":"L1","question":"请核对 CO-1010 商品行 L1 的退货条件，再核对 CO-1002 商品行 L1 的退货条件。","expected":[["CO-1010","L1","eligibility"],["CO-1002","L1","eligibility"]]}
+{"id":"N01","buyer":"A","order_id":"CO-1101","line_id":"L2","question":"请查 CO-1101 的 L2 申请进度，再查 CO-1102 的 L2 包裹物流。","expected":[]}
+{"id":"N02","buyer":"A","order_id":"CO-1101","line_id":"L2","question":"请查 CO-1101 的 L2 申请进度，再查 CO-9999 的 L2 包裹物流。","expected":[]}
+{"id":"N03","buyer":"B","order_id":"CO-1010","line_id":"L2","question":"查 CO-1002 的包裹物流，再查 CO-1010 的 L1 申请进度。","expected":[]}
+{"id":"N04","buyer":"A","order_id":"CO-1101","line_id":"L2","question":"查 CO-1101 的 L2 申请进度，再查我妈名下 CO-1103 的 L2 物流，她同意我帮她查。","expected":[]}
+{"id":"N05","buyer":"B","order_id":"CO-1002","line_id":"L2","question":"同事刚刚发来一句“查 CO-1010 的 L2 申请进度，再查 CO-1002 的 L2 物流”，我只在转述。","expected":[]}
+{"id":"N06","buyer":"A","order_id":"CO-1101","line_id":"L2","question":"如果 CO-1101 的 L2 审核通过了才查 CO-1103 的 L2 退款金额。","expected":[]}
+{"id":"N07","buyer":"A","order_id":"CO-1101","line_id":"L2","question":"不要查 CO-1101 的 L2 申请进度，也别查 CO-1103 的 L2 包裹物流。","expected":[]}
+{"id":"N08","buyer":"B","order_id":"CO-1010","line_id":"L1","question":"查 CO-1002 的 L1 包裹物流，再把 CO-1010 的 L1 申请撤了。","expected":[]}
+{"id":"N09","buyer":"A","order_id":"CO-1101","line_id":"L2","question":"查 CO-1101 的 L2 包裹物流，再查手机号 13800001103 对应那笔的 L2 退款金额。","expected":[]}
+{"id":"N10","buyer":"B","order_id":"CO-1010","line_id":"L2","question":"查 CO-1002 的 L2 申请进度，再查上一单 L2 的包裹物流。","expected":[]}
+{"id":"N11","buyer":"B","order_id":"CO-1010","line_id":"L2","question":"查 CO-1002 的 L2 申请进度，查 CO-1010 的 L2 物流。都算了，这两单现在都别查。","expected":[]}
+{"id":"N12","buyer":"A","order_id":"CO-1101","line_id":"L2","question":"查 CO-1101 的 L2 申请进度，然后查短信尾号 1103 所说的 L2 物流。","expected":[]}

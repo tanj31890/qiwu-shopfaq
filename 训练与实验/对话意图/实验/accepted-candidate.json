@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "39e9402cf694c8083b8532dcc39cf28a458946a0760380fc1a981ad4f936136f",
+  "previous_sha256": "52c375e0a2a358900fe3bbe7996f75fc73e6a3a2c4445e143e08c1261135b9cf",
+  "verified_manifest_entries": 6559,
+  "changed": [
+    "checks/after-sales-history-reading.py",
+    "models/bge-small-zh-dialogue/README.md",
+    "models/bge-small-zh-dialogue/config.json",
+    "models/bge-small-zh-dialogue/intent.json",
+    "models/bge-small-zh-dialogue/model.safetensors",
+    "models/bge-small-zh-dialogue/special_tokens_map.json",
+    "models/bge-small-zh-dialogue/tokenizer.json",
+    "models/bge-small-zh-dialogue/tokenizer_config.json",
+    "models/bge-small-zh-dialogue/vocab.txt",
+    "work/v169-runtime/order_dialogue_model.py",
+    "work/v169-runtime/store_order_consult.py"
+  ]
+}

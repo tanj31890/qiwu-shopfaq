@@ -1,0 +1,92 @@
+[
+  {
+    "ref": "brother-hl-l2405w-paper_input_capacity",
+    "labels": [
+      "Brother HL-L2405W",
+      "容量",
+      "Standard Paper Input Capacity (sheets)‡ · brother-hl-l2405w · Specifications / Feature-Value paper table"
+    ],
+    "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+    "reader_visible": true
+  },
+  {
+    "ref": "brother-hl-l2405w-print_speed",
+    "labels": [
+      "Brother HL-L2405W",
+      "打印速度",
+      "Black Print Speed‡ (max. ppm) · brother-hl-l2405w · Specifications / Feature-Value printing table"
+    ],
+    "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+    "reader_visible": true
+  },
+  {
+    "ref": "brother-hl-l2460dw-output_capacity",
+    "labels": [
+      "Brother HL-L2460DW",
+      "容量",
+      "Output Paper Capacity (Sheets)‡ · brother-hl-l2460dw · Specifications / Feature-Value paper table"
+    ],
+    "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+    "reader_visible": true
+  },
+  {
+    "ref": "brother-hl-l2460dw-print_speed",
+    "labels": [
+      "Brother HL-L2460DW",
+      "打印速度",
+      "Black Print Speed‡ (max. ppm) · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+    ],
+    "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+    "reader_visible": true
+  },
+  {
+    "ref": "canon-r50-effective-pixels",
+    "labels": [
+      "Canon EOS R50",
+      "尺寸",
+      "Effective pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Effective Pixels"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  },
+  {
+    "ref": "canon-r50-total-pixels",
+    "labels": [
+      "Canon EOS R50",
+      "尺寸",
+      "Total pixels · canon-eos-r50 · Specifications PDF p.1 / Image Sensor / Total Pixels"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  },
+  {
+    "ref": "canon-r50-body-battery-card-black",
+    "labels": [
+      "Canon EOS R50",
+      "重量",
+      "Body including battery and card, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=black"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  },
+  {
+    "ref": "canon-r50-body-battery-card-white",
+    "labels": [
+      "Canon EOS R50",
+      "重量",
+      "Body including battery and card, White · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; including battery and card. · configuration=including_battery_and_card、exterior_color=white"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  },
+  {
+    "ref": "canon-r50-body-only-black",
+    "labels": [
+      "Canon EOS R50",
+      "重量",
+      "Body only, Black · canon-eos-r50 · Specifications PDF p.15 / Dimensions and Weight / Weight · Color-specific; body only. · configuration=body_only、exterior_color=black"
+    ],
+    "source_sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+    "reader_visible": true
+  }
+]

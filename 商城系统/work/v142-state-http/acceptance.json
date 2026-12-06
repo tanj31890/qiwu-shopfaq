@@ -1,0 +1,225 @@
+{
+  "independent": {
+    "metrics": {
+      "suite": "independent",
+      "mode": "verified",
+      "routes": {
+        "/api/chat": {
+          "requests": 24,
+          "http_200": 24,
+          "aligned": 23,
+          "wrong_public_citations": 0,
+          "supportable": 25,
+          "direct_exact_readback": 15,
+          "clarify_total": 3,
+          "clarify_correct": 1
+        },
+        "/api/commerce/knowledge": {
+          "requests": 24,
+          "http_200": 24,
+          "aligned": 22,
+          "wrong_public_citations": 0,
+          "supportable": 25,
+          "direct_exact_readback": 15,
+          "clarify_total": 3,
+          "clarify_correct": 2
+        }
+      },
+      "state_calls": 4,
+      "provider": "catalogue",
+      "states_by_status": {
+        "proposed": 4
+      },
+      "verified_changes": 4,
+      "shadow_verified": 0
+    },
+    "changes": [
+      {
+        "route": "/api/chat",
+        "id": "v133-osprey-capacity-history/0",
+        "before": [
+          {
+            "action": "uncovered",
+            "refs": [],
+            "text": "该型号的公开资料没有覆盖这项规格。"
+          }
+        ],
+        "after": [
+          {
+            "action": "answer",
+            "refs": [
+              "PUBLIC/osprey-daylite-13l-volume"
+            ],
+            "text": "Osprey Daylite 13L 的Volume为 13 L。"
+          }
+        ]
+      },
+      {
+        "route": "/api/chat",
+        "id": "v133-osprey-capacity-history/1",
+        "before": [
+          {
+            "action": "clarify",
+            "refs": [],
+            "text": "请确认这次要查的实际商品型号。"
+          }
+        ],
+        "after": [
+          {
+            "action": "answer",
+            "refs": [
+              "PUBLIC/osprey-daylite-plus-20l-volume"
+            ],
+            "text": "Osprey Daylite Plus 20L 的Volume为 20 L。"
+          }
+        ]
+      },
+      {
+        "route": "/api/commerce/knowledge",
+        "id": "v133-osprey-capacity-history/0",
+        "before": [
+          {
+            "action": "uncovered",
+            "refs": [],
+            "text": "该型号的公开资料没有覆盖这项规格。"
+          }
+        ],
+        "after": [
+          {
+            "action": "answer",
+            "refs": [
+              "PUBLIC/osprey-daylite-13l-volume"
+            ],
+            "text": "Osprey Daylite 13L 的Volume为 13 L。"
+          }
+        ]
+      },
+      {
+        "route": "/api/commerce/knowledge",
+        "id": "v133-osprey-capacity-history/1",
+        "before": [
+          {
+            "action": "clarify",
+            "refs": [],
+            "text": "请确认这次要查的实际商品型号。"
+          }
+        ],
+        "after": [
+          {
+            "action": "answer",
+            "refs": [
+              "PUBLIC/osprey-daylite-plus-20l-volume"
+            ],
+            "text": "Osprey Daylite Plus 20L 的Volume为 20 L。"
+          }
+        ]
+      }
+    ]
+  },
+  "historical": {
+    "metrics": {
+      "suite": "historical",
+      "mode": "verified",
+      "routes": {
+        "/api/chat": {
+          "requests": 46,
+          "http_200": 46,
+          "aligned": 46,
+          "wrong_public_citations": 0,
+          "supportable": 22,
+          "direct_exact_readback": 0,
+          "clarify_total": 12,
+          "clarify_correct": 7
+        },
+        "/api/commerce/knowledge": {
+          "requests": 46,
+          "http_200": 46,
+          "aligned": 46,
+          "wrong_public_citations": 0,
+          "supportable": 22,
+          "direct_exact_readback": 0,
+          "clarify_total": 12,
+          "clarify_correct": 12
+        }
+      },
+      "state_calls": 0,
+      "provider": "catalogue",
+      "states_by_status": {},
+      "verified_changes": 0,
+      "shadow_verified": 0
+    },
+    "changes": []
+  },
+  "fresh": {
+    "measured": {
+      "suite": "fresh",
+      "mode": "verified",
+      "routes": {
+        "/api/chat": {
+          "requests": 40,
+          "http_200": 40,
+          "aligned": 38,
+          "wrong_public_citations": 0,
+          "supportable": 20,
+          "direct_exact_readback": 4,
+          "clarify_total": 20,
+          "clarify_correct": 10,
+          "perfect_pairs": 4
+        },
+        "/api/commerce/knowledge": {
+          "requests": 40,
+          "http_200": 40,
+          "aligned": 38,
+          "wrong_public_citations": 0,
+          "supportable": 20,
+          "direct_exact_readback": 4,
+          "clarify_total": 20,
+          "clarify_correct": 17,
+          "perfect_pairs": 4
+        }
+      },
+      "state_calls": 0,
+      "provider": "catalogue",
+      "states_by_status": {},
+      "verified_changes": 0,
+      "shadow_verified": 0
+    },
+    "baseline": {
+      "cases_sha256": "8d08907deeb60b0ae1682ffcf853c5e6ef894d53c9676f3c2cd9c70662044ea3",
+      "answer_denominator_per_route": 20,
+      "clarify_denominator_per_route": 20,
+      "routes": {
+        "/api/chat": {
+          "requests": 40,
+          "http_200": 40,
+          "direct_exact": 4,
+          "correct_clarify": 10,
+          "wrong_citation_requests": 0,
+          "perfect_pairs": 4
+        },
+        "/api/commerce/knowledge": {
+          "requests": 40,
+          "http_200": 40,
+          "direct_exact": 4,
+          "correct_clarify": 17,
+          "wrong_citation_requests": 0,
+          "perfect_pairs": 4
+        }
+      }
+    }
+  },
+  "controls": {
+    "off_http": 28,
+    "shadow_http": 28,
+    "verified_http": 106,
+    "applied_volume": 2,
+    "applied_wood": 2,
+    "applied_steel": 2,
+    "applied_prior_field": 2,
+    "applied_prior_material": 2,
+    "injected_negative_requests": 78,
+    "negative_new_answers": 0,
+    "private_forwarded": 0
+  },
+  "provider_results": "Frozen catalogue proposal reference; external learned provider receipts are separately named."
+}

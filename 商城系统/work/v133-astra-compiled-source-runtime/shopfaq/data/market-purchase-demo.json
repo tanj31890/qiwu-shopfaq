@@ -1,0 +1,1398 @@
+{
+  "products": [
+    {
+      "id": "SKU201",
+      "name": "炉屿燕麦脆饼（原味标准盒）",
+      "category": "常温烘焙",
+      "aliases": [
+        "炉屿燕麦脆饼"
+      ],
+      "price_cents": 2590,
+      "purchase": {
+        "name": "炉屿燕麦脆饼",
+        "edition": "原味标准盒",
+        "unit": "盒",
+        "service_policy": "food",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-031",
+          "product": "炉屿燕麦脆饼",
+          "condition": "原味标准盒",
+          "source": "炉屿燕麦脆饼模拟厂家资料"
+        },
+        "fields": {
+          "标签配料": {
+            "value": "燕麦粉和黄油",
+            "unit": "code"
+          },
+          "标签过敏原": {
+            "value": "含乳和含麸质谷物",
+            "unit": "code"
+          },
+          "每盒独立袋数": {
+            "value": 6,
+            "unit": "count",
+            "display_unit": "袋"
+          }
+        },
+        "package_field": "每盒独立袋数"
+      }
+    },
+    {
+      "id": "SKU202",
+      "name": "汀苇发酵豆饮（密封瓶装）",
+      "category": "冷藏饮品",
+      "aliases": [
+        "汀苇发酵豆饮"
+      ],
+      "price_cents": 1290,
+      "purchase": {
+        "name": "汀苇发酵豆饮",
+        "edition": "密封瓶装",
+        "unit": "瓶",
+        "service_policy": "food",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-032",
+          "product": "汀苇发酵豆饮",
+          "condition": "密封出厂瓶",
+          "source": "汀苇发酵豆饮模拟厂家资料"
+        },
+        "fields": {
+          "标签过敏原": {
+            "value": "含大豆",
+            "unit": "code"
+          },
+          "标签保存条件": {
+            "value": "冷藏保存",
+            "unit": "code"
+          },
+          "单瓶净含量": {
+            "value": "240mL",
+            "unit": "code"
+          }
+        }
+      }
+    },
+    {
+      "id": "SKU203",
+      "name": "闻滩晾衣翼架（双翼折叠款）",
+      "category": "家居收纳",
+      "aliases": [
+        "闻滩晾衣翼架"
+      ],
+      "price_cents": 12900,
+      "purchase": {
+        "name": "闻滩晾衣翼架",
+        "edition": "双翼折叠款",
+        "unit": "架",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-003",
+          "product": "闻滩晾衣翼架",
+          "condition": "折起靠墙",
+          "source": "闻滩晾衣翼架模拟厂家资料"
+        },
+        "fields": {
+          "折叠外厚": {
+            "value": "78",
+            "unit": "mm"
+          },
+          "折叠总高": {
+            "value": "111",
+            "unit": "cm"
+          },
+          "单翼杆有效长": {
+            "value": "54",
+            "unit": "cm"
+          }
+        }
+      }
+    },
+    {
+      "id": "SKU204",
+      "name": "映枫儿童雨衣（M码）",
+      "category": "服装穿戴",
+      "aliases": [
+        "映枫儿童雨衣M码",
+        "映枫儿童雨衣 M码"
+      ],
+      "price_cents": 6900,
+      "purchase": {
+        "name": "映枫儿童雨衣",
+        "edition": "M码",
+        "unit": "件",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-001",
+          "product": "映枫儿童雨衣",
+          "condition": "M码平铺",
+          "source": "映枫儿童雨衣模拟厂家资料"
+        },
+        "fields": {
+          "衣身后中长": {
+            "value": "62",
+            "unit": "cm"
+          },
+          "成衣胸围": {
+            "value": "92",
+            "unit": "cm"
+          },
+          "穿戴方式": {
+            "value": "前开襟按扣",
+            "unit": "code"
+          }
+        }
+      }
+    },
+    {
+      "id": "SKU205",
+      "name": "映枫儿童雨衣（L码）",
+      "category": "服装穿戴",
+      "aliases": [
+        "映枫儿童雨衣L码",
+        "映枫儿童雨衣 L码"
+      ],
+      "price_cents": 7200,
+      "purchase": {
+        "name": "映枫儿童雨衣",
+        "edition": "L码",
+        "unit": "件",
+        "service_policy": "standard"
+      }
+    },
+    {
+      "id": "SKU206",
+      "name": "游隼沙滩筛具（基础工具盒）",
+      "category": "户外儿童玩具",
+      "aliases": [
+        "游隼沙滩筛具"
+      ],
+      "price_cents": 4590,
+      "purchase": {
+        "name": "游隼沙滩筛具",
+        "edition": "基础工具盒",
+        "unit": "盒",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-036",
+          "product": "游隼沙滩筛具",
+          "condition": "基础工具盒",
+          "source": "游隼沙滩筛具模拟厂家资料"
+        },
+        "fields": {
+          "标签适用年龄": {
+            "value": "六岁以上",
+            "unit": "code"
+          },
+          "小零件警示": {
+            "value": "内含小零件",
+            "unit": "code"
+          },
+          "每盒筛具数": {
+            "value": 5,
+            "unit": "count",
+            "display_unit": "件"
+          }
+        },
+        "package_field": "每盒筛具数"
+      }
+    },
+    {
+      "id": "SKU207",
+      "name": "木岬声光模型船（轻响标准版）",
+      "category": "电动模型玩具",
+      "aliases": [
+        "木岬声光模型船"
+      ],
+      "price_cents": 8990,
+      "purchase": {
+        "name": "木岬声光模型船",
+        "edition": "轻响标准版",
+        "unit": "盒",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-038",
+          "product": "木岬声光模型船",
+          "condition": "轻响标准版",
+          "source": "木岬声光模型船模拟厂家资料"
+        },
+        "fields": {
+          "电池规格": {
+            "value": "两节七号电池",
+            "unit": "code"
+          },
+          "玩具连接类型": {
+            "value": "卡扣拼接",
+            "unit": "code"
+          },
+          "船体外宽": {
+            "value": "18",
+            "unit": "cm"
+          }
+        }
+      }
+    },
+    {
+      "id": "SKU208",
+      "name": "银浦纤纹细链（十五寸样式）",
+      "category": "首饰链条",
+      "aliases": [
+        "银浦纤纹细链"
+      ],
+      "price_cents": 9800,
+      "purchase": {
+        "name": "银浦纤纹细链",
+        "edition": "十五寸样式",
+        "unit": "条",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-040",
+          "product": "银浦纤纹细链",
+          "condition": "十五寸样式",
+          "source": "银浦纤纹细链模拟厂家资料"
+        },
+        "fields": {
+          "标示主体材质": {
+            "value": "标称银合金",
+            "unit": "code"
+          },
+          "标示表面处理": {
+            "value": "表面抛光",
+            "unit": "code"
+          },
+          "链体可调上限": {
+            "value": "43",
+            "unit": "cm"
+          }
+        }
+      }
+    },
+    {
+      "id": "SKU209",
+      "name": "南桫槽式活页夹（二孔夹）",
+      "category": "文具装订",
+      "aliases": [
+        "南桫槽式活页夹"
+      ],
+      "price_cents": 2190,
+      "purchase": {
+        "name": "南桫槽式活页夹",
+        "edition": "二孔夹",
+        "unit": "个",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-044",
+          "product": "南桫槽式活页夹",
+          "condition": "二孔夹闭合",
+          "source": "南桫槽式活页夹模拟厂家资料"
+        },
+        "fields": {
+          "适配纸张规格": {
+            "value": "A5二孔",
+            "unit": "code"
+          },
+          "夹柱中心距": {
+            "value": "80",
+            "unit": "mm"
+          },
+          "夹脊总厚": {
+            "value": "28",
+            "unit": "mm"
+          }
+        }
+      }
+    },
+    {
+      "id": "SKU210",
+      "name": "拾栾轮座修理件（左侧圆板）",
+      "category": "维修配件",
+      "aliases": [
+        "拾栾轮座修理件"
+      ],
+      "price_cents": 3290,
+      "purchase": {
+        "name": "拾栾轮座修理件",
+        "edition": "左侧圆板",
+        "unit": "套",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-006",
+          "product": "拾栾轮座修理件",
+          "condition": "左侧圆板",
+          "source": "拾栾轮座修理件模拟厂家资料"
+        },
+        "fields": {
+          "底板孔中心距": {
+            "value": "39",
+            "unit": "mm"
+          },
+          "轮子总直径": {
+            "value": "60",
+            "unit": "mm"
+          },
+          "每套螺栓数": {
+            "value": 4,
+            "unit": "count",
+            "display_unit": "件"
+          }
+        },
+        "package_field": "每套螺栓数"
+      }
+    },
+    {
+      "id": "SKU211",
+      "name": "青陶双层猫砂踏板（双层上网格款）",
+      "category": "宠物用品",
+      "aliases": [
+        "青陶双层猫砂踏板"
+      ],
+      "price_cents": 4980,
+      "purchase": {
+        "name": "青陶双层猫砂踏板",
+        "edition": "双层上网格款",
+        "unit": "件",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-015",
+          "product": "青陶双层猫砂踏板",
+          "condition": "上网格扣牢",
+          "source": "青陶双层猫砂踏板模拟厂家资料"
+        },
+        "fields": {
+          "上网有效宽": {
+            "value": "28",
+            "unit": "cm"
+          },
+          "整板外宽": {
+            "value": "34",
+            "unit": "cm"
+          },
+          "下盘容量": {
+            "value": "3L",
+            "unit": "code"
+          }
+        }
+      }
+    },
+    {
+      "id": "SKU212",
+      "name": "锈弦车用收纳挂盘（背扣闭锁款）",
+      "category": "车内用品",
+      "aliases": [
+        "锈弦车用收纳挂盘"
+      ],
+      "price_cents": 3590,
+      "purchase": {
+        "name": "锈弦车用收纳挂盘",
+        "edition": "背扣闭锁款",
+        "unit": "件",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-060",
+          "product": "锈弦车用收纳挂盘",
+          "condition": "背扣闭锁",
+          "source": "锈弦车用收纳挂盘模拟厂家资料"
+        },
+        "fields": {
+          "标示主体材质": {
+            "value": "标称增韧塑料",
+            "unit": "code"
+          },
+          "盘内可用深": {
+            "value": "95",
+            "unit": "mm"
+          },
+          "挂扣到盘底总长": {
+            "value": "280",
+            "unit": "mm"
+          }
+        }
+      }
+    },
+    {
+      "id": "SKU213",
+      "name": "澄野速冻芝蔬饺（原盒冻结）",
+      "category": "冷冻主食",
+      "aliases": [
+        "澄野速冻芝蔬饺"
+      ],
+      "price_cents": 3690,
+      "purchase": {
+        "name": "澄野速冻芝蔬饺",
+        "edition": "原盒冻结",
+        "unit": "盒",
+        "service_policy": "food",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-034",
+          "product": "澄野速冻芝蔬饺",
+          "condition": "原盒冻结",
+          "source": "澄野速冻芝蔬饺模拟厂家资料"
+        },
+        "fields": {
+          "标示食用方式": {
+            "value": "加热后食用",
+            "unit": "code"
+          },
+          "标签保存条件": {
+            "value": "冷冻保存",
+            "unit": "code"
+          },
+          "单盒净重": {
+            "value": "480g",
+            "unit": "code"
+          }
+        }
+      }
+    },
+    {
+      "id": "SKU214",
+      "name": "岩序攀爬鞋（四一码）",
+      "category": "鞋靴适配",
+      "aliases": [
+        "岩序攀爬鞋"
+      ],
+      "price_cents": 15900,
+      "purchase": {
+        "name": "岩序攀爬鞋",
+        "edition": "四一码",
+        "unit": "双",
+        "service_policy": "standard",
+        "catalogue_reference": {
+          "id": "SIM-PLUS-002",
+          "product": "岩序攀爬鞋",
+          "condition": "四一码",
+          "source": "岩序攀爬鞋模拟厂家资料"
+        },
+        "fields": {
+          "鞋垫可用长": {
+            "value": "253",
+            "unit": "mm"
+          },
+          "外底总长": {
+            "value": "271",
+            "unit": "mm"
+          },
+          "前掌最宽": {
+            "value": "95",
+            "unit": "mm"
+          }
+        }
+      }
+    }
+  ],
+  "orders": [
+    {
+      "id": "CO-1101",
+      "customer_id": "CUST001",
+      "status": "已签收",
+      "paid": true,
+      "ordered_on": "2026-11-12",
+      "paid_on": "2026-11-12",
+      "signed_on": "2026-11-19",
+      "tracking": "DEMO-O1101-1",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU201",
+          "quantity": 2,
+          "paid_unit_cents": 2390,
+          "purchase": {
+            "name": "炉屿燕麦脆饼",
+            "edition": "原味标准盒",
+            "unit": "盒",
+            "service_policy": "food",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-031",
+              "product": "炉屿燕麦脆饼",
+              "condition": "原味标准盒",
+              "source": "炉屿燕麦脆饼模拟厂家资料"
+            },
+            "fields": {
+              "标签配料": {
+                "value": "燕麦粉和黄油",
+                "unit": "code"
+              },
+              "标签过敏原": {
+                "value": "含乳和含麸质谷物",
+                "unit": "code"
+              },
+              "每盒独立袋数": {
+                "value": 6,
+                "unit": "count",
+                "display_unit": "袋"
+              }
+            },
+            "package_field": "每盒独立袋数"
+          }
+        },
+        {
+          "line_id": "L2",
+          "product_id": "SKU203",
+          "quantity": 1,
+          "paid_unit_cents": 11900,
+          "purchase": {
+            "name": "闻滩晾衣翼架",
+            "edition": "双翼折叠款",
+            "unit": "架",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-003",
+              "product": "闻滩晾衣翼架",
+              "condition": "折起靠墙",
+              "source": "闻滩晾衣翼架模拟厂家资料"
+            },
+            "fields": {
+              "折叠外厚": {
+                "value": "78",
+                "unit": "mm"
+              },
+              "折叠总高": {
+                "value": "111",
+                "unit": "cm"
+              },
+              "单翼杆有效长": {
+                "value": "54",
+                "unit": "cm"
+              }
+            }
+          }
+        },
+        {
+          "line_id": "L3",
+          "product_id": "SKU204",
+          "quantity": 1,
+          "paid_unit_cents": 6500,
+          "purchase": {
+            "name": "映枫儿童雨衣",
+            "edition": "M码",
+            "unit": "件",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-001",
+              "product": "映枫儿童雨衣",
+              "condition": "M码平铺",
+              "source": "映枫儿童雨衣模拟厂家资料"
+            },
+            "fields": {
+              "衣身后中长": {
+                "value": "62",
+                "unit": "cm"
+              },
+              "成衣胸围": {
+                "value": "92",
+                "unit": "cm"
+              },
+              "穿戴方式": {
+                "value": "前开襟按扣",
+                "unit": "code"
+              }
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-12",
+          "status": "已付款"
+        },
+        {
+          "date": "2026-11-14",
+          "status": "已发货"
+        },
+        {
+          "date": "2026-11-19",
+          "status": "已签收"
+        }
+      ],
+      "parcels": [
+        {
+          "id": "PK-1101O1",
+          "direction": "outbound",
+          "ordinal": 1,
+          "tracking": "DEMO-O1101-1",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU201",
+              "quantity": 2
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-14",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-17",
+              "status": "承运商记录妥投"
+            }
+          ]
+        },
+        {
+          "id": "PK-1101O2",
+          "direction": "outbound",
+          "ordinal": 2,
+          "tracking": "DEMO-O1101-2",
+          "items": [
+            {
+              "line_id": "L2",
+              "product_id": "SKU203",
+              "quantity": 1
+            },
+            {
+              "line_id": "L3",
+              "product_id": "SKU204",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-15",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-19",
+              "status": "承运商记录妥投"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CO-1102",
+      "customer_id": "CUST002",
+      "status": "已签收",
+      "paid": true,
+      "ordered_on": "2026-11-12",
+      "paid_on": "2026-11-12",
+      "signed_on": "2026-11-20",
+      "tracking": "DEMO-O1102-1",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU201",
+          "quantity": 1,
+          "paid_unit_cents": 2490,
+          "purchase": {
+            "name": "炉屿燕麦脆饼",
+            "edition": "原味标准盒",
+            "unit": "盒",
+            "service_policy": "food",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-031",
+              "product": "炉屿燕麦脆饼",
+              "condition": "原味标准盒",
+              "source": "炉屿燕麦脆饼模拟厂家资料"
+            },
+            "fields": {
+              "标签配料": {
+                "value": "燕麦粉和黄油",
+                "unit": "code"
+              },
+              "标签过敏原": {
+                "value": "含乳和含麸质谷物",
+                "unit": "code"
+              },
+              "每盒独立袋数": {
+                "value": 6,
+                "unit": "count",
+                "display_unit": "袋"
+              }
+            },
+            "package_field": "每盒独立袋数"
+          }
+        },
+        {
+          "line_id": "L2",
+          "product_id": "SKU205",
+          "quantity": 1,
+          "paid_unit_cents": 6900,
+          "purchase": {
+            "name": "映枫儿童雨衣",
+            "edition": "L码",
+            "unit": "件",
+            "service_policy": "standard"
+          }
+        },
+        {
+          "line_id": "L3",
+          "product_id": "SKU202",
+          "quantity": 2,
+          "paid_unit_cents": 1190,
+          "purchase": {
+            "name": "汀苇发酵豆饮",
+            "edition": "密封瓶装",
+            "unit": "瓶",
+            "service_policy": "food",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-032",
+              "product": "汀苇发酵豆饮",
+              "condition": "密封出厂瓶",
+              "source": "汀苇发酵豆饮模拟厂家资料"
+            },
+            "fields": {
+              "标签过敏原": {
+                "value": "含大豆",
+                "unit": "code"
+              },
+              "标签保存条件": {
+                "value": "冷藏保存",
+                "unit": "code"
+              },
+              "单瓶净含量": {
+                "value": "240mL",
+                "unit": "code"
+              }
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-12",
+          "status": "已付款"
+        },
+        {
+          "date": "2026-11-14",
+          "status": "已发货"
+        },
+        {
+          "date": "2026-11-20",
+          "status": "已签收"
+        }
+      ],
+      "parcels": [
+        {
+          "id": "PK-1102O1",
+          "direction": "outbound",
+          "ordinal": 1,
+          "tracking": "DEMO-O1102-1",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU201",
+              "quantity": 1
+            },
+            {
+              "line_id": "L2",
+              "product_id": "SKU205",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-14",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-16",
+              "status": "承运商记录妥投"
+            }
+          ]
+        },
+        {
+          "id": "PK-1102O2",
+          "direction": "outbound",
+          "ordinal": 2,
+          "tracking": "DEMO-O1102-2",
+          "items": [
+            {
+              "line_id": "L3",
+              "product_id": "SKU202",
+              "quantity": 2
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-16",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-20",
+              "status": "承运商记录妥投"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CO-1103",
+      "customer_id": "CUST001",
+      "status": "运输中",
+      "paid": true,
+      "ordered_on": "2026-11-12",
+      "paid_on": "2026-11-12",
+      "signed_on": null,
+      "tracking": "DEMO-O1103-1",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU206",
+          "quantity": 2,
+          "paid_unit_cents": 4190,
+          "purchase": {
+            "name": "游隼沙滩筛具",
+            "edition": "基础工具盒",
+            "unit": "盒",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-036",
+              "product": "游隼沙滩筛具",
+              "condition": "基础工具盒",
+              "source": "游隼沙滩筛具模拟厂家资料"
+            },
+            "fields": {
+              "标签适用年龄": {
+                "value": "六岁以上",
+                "unit": "code"
+              },
+              "小零件警示": {
+                "value": "内含小零件",
+                "unit": "code"
+              },
+              "每盒筛具数": {
+                "value": 5,
+                "unit": "count",
+                "display_unit": "件"
+              }
+            },
+            "package_field": "每盒筛具数"
+          }
+        },
+        {
+          "line_id": "L2",
+          "product_id": "SKU207",
+          "quantity": 1,
+          "paid_unit_cents": 8490,
+          "purchase": {
+            "name": "木岬声光模型船",
+            "edition": "轻响标准版",
+            "unit": "盒",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-038",
+              "product": "木岬声光模型船",
+              "condition": "轻响标准版",
+              "source": "木岬声光模型船模拟厂家资料"
+            },
+            "fields": {
+              "电池规格": {
+                "value": "两节七号电池",
+                "unit": "code"
+              },
+              "玩具连接类型": {
+                "value": "卡扣拼接",
+                "unit": "code"
+              },
+              "船体外宽": {
+                "value": "18",
+                "unit": "cm"
+              }
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-12",
+          "status": "已付款"
+        },
+        {
+          "date": "2026-11-15",
+          "status": "已发货"
+        },
+        {
+          "date": "2026-11-21",
+          "status": "运输中"
+        }
+      ],
+      "parcels": [
+        {
+          "id": "PK-1103O1",
+          "direction": "outbound",
+          "ordinal": 1,
+          "tracking": "DEMO-O1103-1",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU206",
+              "quantity": 1
+            },
+            {
+              "line_id": "L2",
+              "product_id": "SKU207",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-15",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-18",
+              "status": "承运商记录妥投"
+            }
+          ]
+        },
+        {
+          "id": "PK-1103O2",
+          "direction": "outbound",
+          "ordinal": 2,
+          "tracking": "DEMO-O1103-2",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU206",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-18",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-21",
+              "status": "运输中"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CO-1104",
+      "customer_id": "CUST002",
+      "status": "已签收",
+      "paid": true,
+      "ordered_on": "2026-11-12",
+      "paid_on": "2026-11-12",
+      "signed_on": "2026-11-16",
+      "tracking": "DEMO-O1104-1",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU208",
+          "quantity": 1,
+          "paid_unit_cents": 8990,
+          "purchase": {
+            "name": "银浦纤纹细链",
+            "edition": "十五寸样式",
+            "unit": "条",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-040",
+              "product": "银浦纤纹细链",
+              "condition": "十五寸样式",
+              "source": "银浦纤纹细链模拟厂家资料"
+            },
+            "fields": {
+              "标示主体材质": {
+                "value": "标称银合金",
+                "unit": "code"
+              },
+              "标示表面处理": {
+                "value": "表面抛光",
+                "unit": "code"
+              },
+              "链体可调上限": {
+                "value": "43",
+                "unit": "cm"
+              }
+            }
+          }
+        },
+        {
+          "line_id": "L2",
+          "product_id": "SKU209",
+          "quantity": 3,
+          "paid_unit_cents": 1890,
+          "purchase": {
+            "name": "南桫槽式活页夹",
+            "edition": "二孔夹",
+            "unit": "个",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-044",
+              "product": "南桫槽式活页夹",
+              "condition": "二孔夹闭合",
+              "source": "南桫槽式活页夹模拟厂家资料"
+            },
+            "fields": {
+              "适配纸张规格": {
+                "value": "A5二孔",
+                "unit": "code"
+              },
+              "夹柱中心距": {
+                "value": "80",
+                "unit": "mm"
+              },
+              "夹脊总厚": {
+                "value": "28",
+                "unit": "mm"
+              }
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-12",
+          "status": "已付款"
+        },
+        {
+          "date": "2026-11-13",
+          "status": "已发货"
+        },
+        {
+          "date": "2026-11-16",
+          "status": "已签收"
+        }
+      ],
+      "parcels": [
+        {
+          "id": "PK-1104O1",
+          "direction": "outbound",
+          "ordinal": 1,
+          "tracking": "DEMO-O1104-1",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU208",
+              "quantity": 1
+            },
+            {
+              "line_id": "L2",
+              "product_id": "SKU209",
+              "quantity": 3
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-13",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-16",
+              "status": "承运商记录妥投"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CO-1105",
+      "customer_id": "CUST001",
+      "status": "已签收",
+      "paid": true,
+      "ordered_on": "2026-11-12",
+      "paid_on": "2026-11-12",
+      "signed_on": "2026-11-17",
+      "tracking": "DEMO-O1105-1",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU210",
+          "quantity": 1,
+          "paid_unit_cents": 2990,
+          "purchase": {
+            "name": "拾栾轮座修理件",
+            "edition": "左侧圆板",
+            "unit": "套",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-006",
+              "product": "拾栾轮座修理件",
+              "condition": "左侧圆板",
+              "source": "拾栾轮座修理件模拟厂家资料"
+            },
+            "fields": {
+              "底板孔中心距": {
+                "value": "39",
+                "unit": "mm"
+              },
+              "轮子总直径": {
+                "value": "60",
+                "unit": "mm"
+              },
+              "每套螺栓数": {
+                "value": 4,
+                "unit": "count",
+                "display_unit": "件"
+              }
+            },
+            "package_field": "每套螺栓数"
+          }
+        },
+        {
+          "line_id": "L2",
+          "product_id": "SKU211",
+          "quantity": 1,
+          "paid_unit_cents": 4690,
+          "purchase": {
+            "name": "青陶双层猫砂踏板",
+            "edition": "双层上网格款",
+            "unit": "件",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-015",
+              "product": "青陶双层猫砂踏板",
+              "condition": "上网格扣牢",
+              "source": "青陶双层猫砂踏板模拟厂家资料"
+            },
+            "fields": {
+              "上网有效宽": {
+                "value": "28",
+                "unit": "cm"
+              },
+              "整板外宽": {
+                "value": "34",
+                "unit": "cm"
+              },
+              "下盘容量": {
+                "value": "3L",
+                "unit": "code"
+              }
+            }
+          }
+        },
+        {
+          "line_id": "L3",
+          "product_id": "SKU212",
+          "quantity": 1,
+          "paid_unit_cents": 3390,
+          "purchase": {
+            "name": "锈弦车用收纳挂盘",
+            "edition": "背扣闭锁款",
+            "unit": "件",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-060",
+              "product": "锈弦车用收纳挂盘",
+              "condition": "背扣闭锁",
+              "source": "锈弦车用收纳挂盘模拟厂家资料"
+            },
+            "fields": {
+              "标示主体材质": {
+                "value": "标称增韧塑料",
+                "unit": "code"
+              },
+              "盘内可用深": {
+                "value": "95",
+                "unit": "mm"
+              },
+              "挂扣到盘底总长": {
+                "value": "280",
+                "unit": "mm"
+              }
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-12",
+          "status": "已付款"
+        },
+        {
+          "date": "2026-11-13",
+          "status": "已发货"
+        },
+        {
+          "date": "2026-11-17",
+          "status": "已签收"
+        }
+      ],
+      "parcels": [
+        {
+          "id": "PK-1105O1",
+          "direction": "outbound",
+          "ordinal": 1,
+          "tracking": "DEMO-O1105-1",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU210",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-13",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-15",
+              "status": "承运商记录妥投"
+            }
+          ]
+        },
+        {
+          "id": "PK-1105O2",
+          "direction": "outbound",
+          "ordinal": 2,
+          "tracking": "DEMO-O1105-2",
+          "items": [
+            {
+              "line_id": "L2",
+              "product_id": "SKU211",
+              "quantity": 1
+            },
+            {
+              "line_id": "L3",
+              "product_id": "SKU212",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-14",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-17",
+              "status": "承运商记录妥投"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CO-1106",
+      "customer_id": "CUST002",
+      "status": "已签收",
+      "paid": true,
+      "ordered_on": "2026-11-12",
+      "paid_on": "2026-11-12",
+      "signed_on": "2026-11-20",
+      "tracking": "DEMO-O1106-1",
+      "lines": [
+        {
+          "line_id": "L1",
+          "product_id": "SKU213",
+          "quantity": 1,
+          "paid_unit_cents": 3390,
+          "purchase": {
+            "name": "澄野速冻芝蔬饺",
+            "edition": "原盒冻结",
+            "unit": "盒",
+            "service_policy": "food",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-034",
+              "product": "澄野速冻芝蔬饺",
+              "condition": "原盒冻结",
+              "source": "澄野速冻芝蔬饺模拟厂家资料"
+            },
+            "fields": {
+              "标示食用方式": {
+                "value": "加热后食用",
+                "unit": "code"
+              },
+              "标签保存条件": {
+                "value": "冷冻保存",
+                "unit": "code"
+              },
+              "单盒净重": {
+                "value": "480g",
+                "unit": "code"
+              }
+            }
+          }
+        },
+        {
+          "line_id": "L2",
+          "product_id": "SKU214",
+          "quantity": 1,
+          "paid_unit_cents": 14900,
+          "purchase": {
+            "name": "岩序攀爬鞋",
+            "edition": "四一码",
+            "unit": "双",
+            "service_policy": "standard",
+            "catalogue_reference": {
+              "id": "SIM-PLUS-002",
+              "product": "岩序攀爬鞋",
+              "condition": "四一码",
+              "source": "岩序攀爬鞋模拟厂家资料"
+            },
+            "fields": {
+              "鞋垫可用长": {
+                "value": "253",
+                "unit": "mm"
+              },
+              "外底总长": {
+                "value": "271",
+                "unit": "mm"
+              },
+              "前掌最宽": {
+                "value": "95",
+                "unit": "mm"
+              }
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "date": "2026-11-12",
+          "status": "已付款"
+        },
+        {
+          "date": "2026-11-15",
+          "status": "已发货"
+        },
+        {
+          "date": "2026-11-20",
+          "status": "已签收"
+        }
+      ],
+      "parcels": [
+        {
+          "id": "PK-1106O1",
+          "direction": "outbound",
+          "ordinal": 1,
+          "tracking": "DEMO-O1106-1",
+          "items": [
+            {
+              "line_id": "L1",
+              "product_id": "SKU213",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-15",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-17",
+              "status": "承运商记录妥投"
+            }
+          ]
+        },
+        {
+          "id": "PK-1106O2",
+          "direction": "outbound",
+          "ordinal": 2,
+          "tracking": "DEMO-O1106-2",
+          "items": [
+            {
+              "line_id": "L2",
+              "product_id": "SKU214",
+              "quantity": 1
+            }
+          ],
+          "events": [
+            {
+              "date": "2026-11-16",
+              "status": "已揽收"
+            },
+            {
+              "date": "2026-11-20",
+              "status": "承运商记录妥投"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

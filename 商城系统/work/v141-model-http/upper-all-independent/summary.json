@@ -1,0 +1,35 @@
+{
+  "suite": "independent",
+  "mode": "nominate",
+  "routes": {
+    "/api/chat": {
+      "requests": 24,
+      "http_200": 24,
+      "aligned": 23,
+      "wrong_public_citations": 0,
+      "supportable": 25,
+      "direct_exact_readback": 13,
+      "clarify_total": 3,
+      "clarify_correct": 1
+    },
+    "/api/commerce/knowledge": {
+      "requests": 24,
+      "http_200": 24,
+      "aligned": 22,
+      "wrong_public_citations": 0,
+      "supportable": 25,
+      "direct_exact_readback": 13,
+      "clarify_total": 3,
+      "clarify_correct": 2
+    }
+  },
+  "model_status": {
+    "ok": 54
+  },
+  "model_records": {
+    "rank": 54,
+    "released": 40,
+    "nomination": 30
+  },
+  "new_proven": 0
+}

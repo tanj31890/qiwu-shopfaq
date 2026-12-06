@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "tea-choice",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "四盒总共有多少个茶包？买两盒应付多少钱？",
+    "expected": {
+      "price": 2,
+      "has_parts": true
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "产品形态",
+        "包装规格",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-rishi-47738462535930",
+          "question": "四盒总共有多少个茶包？买两盒应付多少钱？",
+          "topics": [
+            "price",
+            "tea_bags"
+          ],
+          "units": [
+            "件",
+            "份",
+            "盒"
+          ]
+        }
+      },
+      "buying_first": false,
+      "questions": [
+        {
+          "question": "四盒总共有多少个茶包",
+          "basis": "model",
+          "fields": [
+            "包装规格"
+          ],
+          "measurement_choices": [],
+          "message": "当前规格每份含 10 个茶包。按提问中的 4 份计算，共 40 个茶包。",
+          "quantity_topic": "tea_bags"
+        }
+      ],
+      "buying": {
+        "sku": "RETAIL-rishi-47738462535930",
+        "stock": 11,
+        "unit_price_cents": 6800,
+        "quote_quantity": 2,
+        "subtotal_cents": 13600
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "tea-choice",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "那三盒呢？",
+    "expected": {
+      "choices": [
+        "买三盒一共多少钱？",
+        "三盒一共有多少个茶包？"
+      ]
+    },
+    "answer": {
+      "mode": "reference_options",
+      "fields": [
+        "产品形态",
+        "包装规格",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "message": "请选要按新数量核对的内容。",
+      "quantity_choices": true,
+      "history_options": [
+        "买三盒一共多少钱？",
+        "三盒一共有多少个茶包？"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-rishi-47738462535930",
+          "question": "那三盒呢？",
+          "topics": [
+            "price",
+            "tea_bags"
+          ],
+          "units": [
+            "件",
+            "份",
+            "盒"
+          ]
+        }
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "tea-choice",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "买三盒一共多少钱？",
+    "expected": {
+      "price": 3
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "产品形态",
+        "包装规格",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "buying_turn": {
+          "sku": "RETAIL-rishi-47738462535930",
+          "question": "买三盒一共多少钱？",
+          "topic": "price"
+        }
+      },
+      "buying": {
+        "sku": "RETAIL-rishi-47738462535930",
+        "stock": 11,
+        "unit_price_cents": 6800,
+        "quote_quantity": 3,
+        "subtotal_cents": 20400
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "tea-choice",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "改成四盒呢？",
+    "expected": {
+      "price": 4
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "产品形态",
+        "包装规格",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "buying_turn": {
+          "sku": "RETAIL-rishi-47738462535930",
+          "question": "改成四盒呢？",
+          "topic": "price"
+        }
+      },
+      "buying": {
+        "sku": "RETAIL-rishi-47738462535930",
+        "stock": 11,
+        "unit_price_cents": 6800,
+        "quote_quantity": 4,
+        "subtotal_cents": 27200
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "label-is-unchanged",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "贴身内层是什么布料？我只买两件，要多少钱？",
+    "expected": {
+      "price": 2,
+      "has_parts": true
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-wilderdog-42400829669549",
+          "question": "贴身内层是什么布料？我只买两件，要多少钱？",
+          "topics": [
+            "price"
+          ],
+          "units": [
+            "件",
+            "份"
+          ]
+        }
+      },
+      "buying_first": false,
+      "questions": [
+        {
+          "question": "贴身内层是什么布料",
+          "basis": "matched",
+          "fields": [
+            "内层"
+          ],
+          "measurement_choices": [],
+          "message": ""
+        }
+      ],
+      "buying": {
+        "sku": "RETAIL-wilderdog-42400829669549",
+        "stock": 14,
+        "unit_price_cents": 6200,
+        "quote_quantity": 2,
+        "subtotal_cents": 12400
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "label-is-unchanged",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "那三件呢？",
+    "expected": {
+      "price": 3
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "referenced_question": "买三件一共多少钱？",
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "buying_turn": {
+          "sku": "RETAIL-wilderdog-42400829669549",
+          "question": "那三件呢？",
+          "topic": "price"
+        }
+      },
+      "buying": {
+        "sku": "RETAIL-wilderdog-42400829669549",
+        "stock": 14,
+        "unit_price_cents": 6200,
+        "quote_quantity": 3,
+        "subtotal_cents": 18600
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "label-is-unchanged",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "改成四件呢？",
+    "expected": {
+      "price": 4
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "buying_turn": {
+          "sku": "RETAIL-wilderdog-42400829669549",
+          "question": "改成四件呢？",
+          "topic": "price"
+        }
+      },
+      "buying": {
+        "sku": "RETAIL-wilderdog-42400829669549",
+        "stock": 14,
+        "unit_price_cents": 6200,
+        "quote_quantity": 4,
+        "subtotal_cents": 24800
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "stock-or-price",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "贴身内层是什么布料？三件有没有现货？买两件多少钱？",
+    "expected": {
+      "price": 2,
+      "stock": 3,
+      "has_parts": true
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-wilderdog-42400829669549",
+          "question": "贴身内层是什么布料？三件有没有现货？买两件多少钱？",
+          "topics": [
+            "price",
+            "stock"
+          ],
+          "units": [
+            "件",
+            "份"
+          ]
+        }
+      },
+      "buying_first": false,
+      "questions": [
+        {
+          "question": "贴身内层是什么布料",
+          "basis": "matched",
+          "fields": [
+            "内层"
+          ],
+          "measurement_choices": [],
+          "message": ""
+        }
+      ],
+      "buying": {
+        "sku": "RETAIL-wilderdog-42400829669549",
+        "stock": 14,
+        "stock_request_quantity": 3,
+        "unit_price_cents": 6200,
+        "quote_quantity": 2,
+        "subtotal_cents": 12400
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "stock-or-price",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "那五件呢？",
+    "expected": {
+      "choices": [
+        "买五件一共多少钱？",
+        "买五件还有库存吗？"
+      ]
+    },
+    "answer": {
+      "mode": "reference_options",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "message": "请选要按新数量核对的内容。",
+      "quantity_choices": true,
+      "history_options": [
+        "买五件一共多少钱？",
+        "买五件还有库存吗？"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-wilderdog-42400829669549",
+          "question": "那五件呢？",
+          "topics": [
+            "price",
+            "stock"
+          ],
+          "units": [
+            "件",
+            "份"
+          ]
+        }
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "stock-or-price",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "买五件还有库存吗？",
+    "expected": {
+      "stock": 5
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "buying_turn": {
+          "sku": "RETAIL-wilderdog-42400829669549",
+          "question": "买五件还有库存吗？",
+          "topic": "stock"
+        }
+      },
+      "buying": {
+        "sku": "RETAIL-wilderdog-42400829669549",
+        "stock": 14,
+        "stock_request_quantity": 5
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "stock-or-price",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "改成六件呢？",
+    "expected": {
+      "stock": 6
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "buying_turn": {
+          "sku": "RETAIL-wilderdog-42400829669549",
+          "question": "改成六件呢？",
+          "topic": "stock"
+        }
+      },
+      "buying": {
+        "sku": "RETAIL-wilderdog-42400829669549",
+        "stock": 14,
+        "stock_request_quantity": 6
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "package-or-price",
+    "sku": "RETAIL-eaglecreek-48360523399305",
+    "question": "四份共几个整理包？我只买两份得付多少钱？",
+    "expected": {
+      "price": 2,
+      "has_parts": true
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "内含物品",
+        "品牌",
+        "品牌货号",
+        "外部尺寸",
+        "收纳方式",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Pack-It® Reveal Compression Cube Set"
+          ],
+          [
+            "condition",
+            "Citrus Orange"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-eaglecreek-48360523399305",
+          "question": "四份共几个整理包？我只买两份得付多少钱？",
+          "topics": [
+            "price",
+            "bundle"
+          ],
+          "units": [
+            "件",
+            "份",
+            "套",
+            "盒",
+            "组"
+          ]
+        }
+      },
+      "buying_first": false,
+      "brand_reference": true,
+      "questions": [
+        {
+          "question": "四份共几个整理包",
+          "basis": "matched",
+          "fields": [
+            "内含物品"
+          ],
+          "measurement_choices": [],
+          "message": "按问题中的 4 份计算，合计 8 个压缩整理包（S 号、M 号各 4 个）。",
+          "brand_reference": true,
+          "quantity_topic": "bundle"
+        }
+      ],
+      "buying": {
+        "sku": "RETAIL-eaglecreek-48360523399305",
+        "stock": 10,
+        "unit_price_cents": 8600,
+        "quote_quantity": 2,
+        "subtotal_cents": 17200
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "package-or-price",
+    "sku": "RETAIL-eaglecreek-48360523399305",
+    "question": "三份呢？",
+    "expected": {
+      "choices": [
+        "买三份一共多少钱？",
+        "三份一共包含多少物品？"
+      ]
+    },
+    "answer": {
+      "mode": "reference_options",
+      "fields": [
+        "内含物品",
+        "品牌",
+        "品牌货号",
+        "外部尺寸",
+        "收纳方式",
+        "颜色"
+      ],
+      "message": "请选要按新数量核对的内容。",
+      "quantity_choices": true,
+      "history_options": [
+        "买三份一共多少钱？",
+        "三份一共包含多少物品？"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Pack-It® Reveal Compression Cube Set"
+          ],
+          [
+            "condition",
+            "Citrus Orange"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-eaglecreek-48360523399305",
+          "question": "三份呢？",
+          "topics": [
+            "price",
+            "bundle"
+          ],
+          "units": [
+            "件",
+            "份",
+            "套",
+            "盒",
+            "组"
+          ]
+        }
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "package-or-price",
+    "sku": "RETAIL-eaglecreek-48360523399305",
+    "question": "三份一共包含多少物品？",
+    "expected": {
+      "text": [
+        "合计 6 个"
+      ],
+      "no_purchase": true
+    },
+    "answer": {
+      "fields": [
+        "内含物品",
+        "品牌",
+        "品牌货号",
+        "外部尺寸",
+        "收纳方式",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Pack-It® Reveal Compression Cube Set"
+          ],
+          [
+            "condition",
+            "Citrus Orange"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "mode": "directory",
+      "recommendation": {
+        "basis": "matched",
+        "fields": [
+          "内含物品"
+        ]
+      },
+      "qualification": "按问题中的 3 份计算，合计 6 个压缩整理包（S 号、M 号各 3 个）。",
+      "brand_reference": true,
+      "quantity_topic": "bundle"
+    },
+    "problems": []
+  },
+  {
+    "id": "uncertain-count",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "四盒总共有多少个茶包？买两盒应付多少钱？",
+    "expected": {
+      "price": 2,
+      "has_parts": true
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "产品形态",
+        "包装规格",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-rishi-47738462535930",
+          "question": "四盒总共有多少个茶包？买两盒应付多少钱？",
+          "topics": [
+            "price",
+            "tea_bags"
+          ],
+          "units": [
+            "件",
+            "份",
+            "盒"
+          ]
+        }
+      },
+      "buying_first": false,
+      "questions": [
+        {
+          "question": "四盒总共有多少个茶包",
+          "basis": "model",
+          "fields": [
+            "包装规格"
+          ],
+          "measurement_choices": [],
+          "message": "当前规格每份含 10 个茶包。按提问中的 4 份计算，共 40 个茶包。",
+          "quantity_topic": "tea_bags"
+        }
+      ],
+      "buying": {
+        "sku": "RETAIL-rishi-47738462535930",
+        "stock": 11,
+        "unit_price_cents": 6800,
+        "quote_quantity": 2,
+        "subtotal_cents": 13600
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "uncertain-count",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "那三四盒呢？",
+    "expected": {
+      "no_purchase": true,
+      "text": [
+        "确定的购买数量"
+      ]
+    },
+    "answer": {
+      "mode": "reference_options",
+      "fields": [
+        "产品形态",
+        "包装规格",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "message": "请给出一个确定的购买数量，我再按该数量核对。",
+      "quantity_choices": true,
+      "history_options": [],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-rishi-47738462535930",
+          "question": "那三四盒呢？",
+          "topics": [
+            "price",
+            "tea_bags"
+          ],
+          "units": [
+            "件",
+            "份",
+            "盒"
+          ]
+        }
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "incompatible-unit",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "四盒总共有多少个茶包？买两盒应付多少钱？",
+    "expected": {
+      "price": 2,
+      "has_parts": true
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "产品形态",
+        "包装规格",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-rishi-47738462535930",
+          "question": "四盒总共有多少个茶包？买两盒应付多少钱？",
+          "topics": [
+            "price",
+            "tea_bags"
+          ],
+          "units": [
+            "件",
+            "份",
+            "盒"
+          ]
+        }
+      },
+      "buying_first": false,
+      "questions": [
+        {
+          "question": "四盒总共有多少个茶包",
+          "basis": "model",
+          "fields": [
+            "包装规格"
+          ],
+          "measurement_choices": [],
+          "message": "当前规格每份含 10 个茶包。按提问中的 4 份计算，共 40 个茶包。",
+          "quantity_topic": "tea_bags"
+        }
+      ],
+      "buying": {
+        "sku": "RETAIL-rishi-47738462535930",
+        "stock": 11,
+        "unit_price_cents": 6800,
+        "quote_quantity": 2,
+        "subtotal_cents": 13600
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "incompatible-unit",
+    "sku": "RETAIL-rishi-47738462535930",
+    "question": "那三瓶呢？",
+    "expected": {
+      "no_purchase": true,
+      "text": [
+        "当前规格的整份数量"
+      ]
+    },
+    "answer": {
+      "mode": "reference_options",
+      "fields": [
+        "产品形态",
+        "包装规格",
+        "咖啡因标示",
+        "品牌",
+        "品牌货号"
+      ],
+      "message": "请确认是按当前规格的整份数量核对。",
+      "quantity_choices": true,
+      "history_options": [],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Cranberry Yuzu"
+          ],
+          [
+            "condition",
+            "10 Count"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-rishi-47738462535930",
+          "question": "那三瓶呢？",
+          "topics": [
+            "price",
+            "tea_bags"
+          ],
+          "units": [
+            "件",
+            "份",
+            "盒"
+          ]
+        }
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "topic-change",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "贴身内层是什么布料？我只买两件，要多少钱？",
+    "expected": {
+      "price": 2,
+      "has_parts": true
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-wilderdog-42400829669549",
+          "question": "贴身内层是什么布料？我只买两件，要多少钱？",
+          "topics": [
+            "price"
+          ],
+          "units": [
+            "件",
+            "份"
+          ]
+        }
+      },
+      "buying_first": false,
+      "questions": [
+        {
+          "question": "贴身内层是什么布料",
+          "basis": "matched",
+          "fields": [
+            "内层"
+          ],
+          "measurement_choices": [],
+          "message": ""
+        }
+      ],
+      "buying": {
+        "sku": "RETAIL-wilderdog-42400829669549",
+        "stock": 14,
+        "unit_price_cents": 6200,
+        "quote_quantity": 2,
+        "subtotal_cents": 12400
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "topic-change",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "现在查外层的防水标示。",
+    "expected": {
+      "no_purchase": true
+    },
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "外层防水标示",
+        "内层",
+        "尺寸",
+        "品牌货号",
+        "颜色",
+        "品牌"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "外层防水标示"
+        ]
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "topic-change",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "那三件呢？",
+    "expected": {
+      "no_purchase": true,
+      "no_choices": true
+    },
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "尺寸",
+        "品牌货号",
+        "品牌",
+        "外层防水标示",
+        "颜色",
+        "内层"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "尺寸"
+        ]
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "sku-change",
+    "sku": "RETAIL-wilderdog-42400829669549",
+    "question": "贴身内层是什么布料？我只买两件，要多少钱？",
+    "expected": {
+      "price": 2,
+      "has_parts": true
+    },
+    "answer": {
+      "mode": "buying",
+      "fields": [
+        "内层",
+        "品牌",
+        "品牌货号",
+        "外层防水标示",
+        "尺寸",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Dog Rain Jacket"
+          ],
+          [
+            "condition",
+            "Small / Yellow"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false,
+        "quantity_turn": {
+          "sku": "RETAIL-wilderdog-42400829669549",
+          "question": "贴身内层是什么布料？我只买两件，要多少钱？",
+          "topics": [
+            "price"
+          ],
+          "units": [
+            "件",
+            "份"
+          ]
+        }
+      },
+      "buying_first": false,
+      "questions": [
+        {
+          "question": "贴身内层是什么布料",
+          "basis": "matched",
+          "fields": [
+            "内层"
+          ],
+          "measurement_choices": [],
+          "message": ""
+        }
+      ],
+      "buying": {
+        "sku": "RETAIL-wilderdog-42400829669549",
+        "stock": 14,
+        "unit_price_cents": 6200,
+        "quote_quantity": 2,
+        "subtotal_cents": 12400
+      }
+    },
+    "problems": []
+  },
+  {
+    "id": "sku-change",
+    "sku": "RETAIL-wilderdog-42400829702317",
+    "question": "那三件呢？",
+    "expected": {
+      "sku": "RETAIL-wilderdog-42400829702317",
+      "no_purchase": true,
+      "no_choices": true
+    },
+    "answer": {
+      "error": "商品或资料范围已经变化，请重新选择。"
+    },
+    "problems": []
+  }
+]

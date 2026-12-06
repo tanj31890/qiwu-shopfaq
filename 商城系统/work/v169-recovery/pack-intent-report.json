@@ -1,0 +1,405 @@
+{
+  "training": {
+    "seed": 29081,
+    "steps": 324,
+    "selected_step": 198,
+    "training_rows": 1715,
+    "development_rows": 195,
+    "training_families": 49,
+    "development_families": 15,
+    "development_correct_advice": 45,
+    "initialized_from_sha256": "f729adbf8d18993a7aec7e4b10eb4738ef16ea68b50b32d62fa009f9ec8b9e30"
+  },
+  "threshold": 0.38,
+  "summary": {
+    "buy": {
+      "total": 10,
+      "raw_correct": 9,
+      "model_hints": 5,
+      "rule_hints": 3
+    },
+    "fact": {
+      "total": 10,
+      "raw_correct": 9,
+      "model_hints": 0,
+      "rule_hints": 0
+    },
+    "aggregate": {
+      "total": 10,
+      "raw_correct": 9,
+      "model_hints": 0,
+      "rule_hints": 0
+    },
+    "other": {
+      "total": 10,
+      "raw_correct": 8,
+      "model_hints": 0,
+      "rule_hints": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "pack-buy-01",
+      "question": "桌脚垫实测要17只，详情写每袋6只，至少拍几袋才贴得完？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.59,
+      "model_hint": true,
+      "rule_hint": true
+    },
+    {
+      "id": "pack-buy-02",
+      "question": "教室四扇窗合计要二十三个卡扣，四只一盒得选几盒才够？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.4314,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-buy-03",
+      "question": "要换26个挂钩，货架标签写8枚一板，起码拿几板？我刚才那单已经签收了，跟这回没关系。",
+      "kind": "buy",
+      "raw": "fact",
+      "confidence": 0.2951,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-buy-04",
+      "question": "窗帘已经数好要配15个吊环，只按整包卖，这款得买几包？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.6802,
+      "model_hint": true,
+      "rule_hint": true
+    },
+    {
+      "id": "pack-buy-05",
+      "question": "还差整整十二片杯垫，三片封一包，凑齐最少要几包？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.7068,
+      "model_hint": true,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-buy-06",
+      "question": "木条至少得用41根，商品按10根一捆走，怎么拍能刚好够用或者只多一点？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.3145,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-buy-07",
+      "question": "会议要备一百零一只纸杯，一筒标50只，要买多少筒兜住？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.4248,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-buy-08",
+      "question": "抽屉标签已经核对过，需要9张。散张不给单买，5张一包，总共得下单几包？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.4874,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-buy-09",
+      "question": "如果给两张桌子装要14枚，给三张桌子装要21枚，同一个链接每包8枚，这两种方案各最少下几包？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.4606,
+      "model_hint": true,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-buy-10",
+      "question": "花盆底托我确定要11片，你们是小袋4片、大袋6片吧？如果整单只买一种，两种分别得买几袋？",
+      "kind": "buy",
+      "raw": "buy",
+      "confidence": 0.3867,
+      "model_hint": true,
+      "rule_hint": true
+    },
+    {
+      "id": "pack-fact-01",
+      "question": "薄荷色封口夹按袋上架，那一袋标配多少个？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.4068,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-fact-02",
+      "question": "六毫米那款胶塞，页面上一小盒写的是几只？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.61,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-fact-03",
+      "question": "我看到起订量是三盒，单独的一盒里面到底标了多少枚纽扣？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.4316,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-fact-04",
+      "question": "白色扎带页面有五十和一百两个数字，这款单包的标注数量是哪一个？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.5424,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-fact-05",
+      "question": "订单尾号3817是刚才问快递用的。我现在想问新款滤纸，详情上每包是几张？",
+      "kind": "fact",
+      "raw": "other",
+      "confidence": 0.3317,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-fact-06",
+      "question": "补充装一排有三个小袋，我想确认单个小袋里有几颗香薰珠。",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.4792,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-fact-07",
+      "question": "包装图上写了9×12，我问这款牛皮纸袋一扎里面有多少只。",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.7265,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-fact-08",
+      "question": "蓝盖和灰盖那两个版本，商品资料分别写了一盒配多少个卡头？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.4783,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-fact-09",
+      "question": "单提纸巾外套上印的是多少包？我只想确认每提的内装规格。",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.6369,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-fact-10",
+      "question": "请帮我读下网兜的包装规格，页面写的是五只一组还是十只一组？",
+      "kind": "fact",
+      "raw": "fact",
+      "confidence": 0.5454,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-01",
+      "question": "我就买四盒，厂标每盒9件，合起来会有几件？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.5942,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-02",
+      "question": "勾选的数量是三包扎带，每包二十根，我一共拿到多少根？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.7819,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-03",
+      "question": "我已决定白款2扎、黄款1扎，白款一扎8张黄款一扎12张，总共有多少张？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.3504,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-04",
+      "question": "这次固定拿两箱，一箱有四提，每提六袋，收到的一共是几袋？",
+      "kind": "aggregate",
+      "raw": "other",
+      "confidence": 0.3788,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-05",
+      "question": "我会一次买7板，每板就3枚，总数量写到报销单上该是多少枚？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.6019,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-06",
+      "question": "采购数量已定在5到6盒之间，每盒10只，这批总共会有多少只的范围？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.7715,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-07",
+      "question": "订单尾号2738我另找售后，顺便确认我现在准备拍的三包吸盘，每包5只，三包是多少只？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.5698,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-08",
+      "question": "我买的都是同规格，打算先订1卷，备选就是订4卷，每卷印16张贴纸。两种买法分别会收到多少张？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.5425,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-09",
+      "question": "我就下单这三袋备用螺丝，每袋厂家配几颗我没看懂，三袋加起来能给我一个颗数吗？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.3984,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-aggregate-10",
+      "question": "就两提纸杯，一提25只；页面还写满三提优惠。我只买两提，总共是多少只？",
+      "kind": "aggregate",
+      "raw": "aggregate",
+      "confidence": 0.5933,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-01",
+      "question": "订单尾号9604，下单整盒的铰链拆开少了螺钉，能从这单补寄吗？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4203,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-02",
+      "question": "详情里写了个12，没说是件数还是尺寸，我现在连要多少也没核好，能先帮我认一下这个12是什么吗？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.6166,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-03",
+      "question": "毛毡脚垫套装怎么贴在带弧度的椅脚上？",
+      "kind": "other",
+      "raw": "fact",
+      "confidence": 0.3527,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-04",
+      "question": "这个收纳袋口能不能塞进29厘米宽的切菜板？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4842,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-05",
+      "question": "上回买的美纹纸有一卷没发来，物流说包裹已签收，订单上哪里能申报漏发？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.6227,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-06",
+      "question": "普通款和组合款的 8、16 我看不懂是层数还是型号，先帮我确认这些数字指什么。",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4329,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-07",
+      "question": "标签有5和10，我手上大概就缺一些，型号也没选好，所以先想知道两档是不是同一个孔径。",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.4178,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-08",
+      "question": "图片像一包，也可能只是摆了三颗。我手上有一个三件套，到底哪个选项才能配得上这个接口？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.3933,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-09",
+      "question": "一个柜子有几个需要贴的角我还没数，脚垫尺寸也没定，你能告诉我怎么量柜脚吗？",
+      "kind": "other",
+      "raw": "other",
+      "confidence": 0.7717,
+      "model_hint": false,
+      "rule_hint": false
+    },
+    {
+      "id": "pack-other-10",
+      "question": "详情说一套有孔位图，12和18标在两条线上，装到门板上该按哪条线打孔？",
+      "kind": "other",
+      "raw": "buy",
+      "confidence": 0.4797,
+      "model_hint": false,
+      "rule_hint": false
+    }
+  ],
+  "adopted": true,
+  "weights_sha256": "f26a69a619acabd7465c2c75aeaa1a8cc1fabbe2536b749397bf9e0ab0b03e96",
+  "holdout_sha256": "ce874eda77961b34db0d9a88336be566b7954b6ec20e702b983b8a707525d351"
+}

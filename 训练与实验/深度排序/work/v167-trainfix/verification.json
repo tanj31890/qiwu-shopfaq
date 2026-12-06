@@ -1,0 +1,21 @@
+{
+  "legacy_accepted_four_step_cpu_as_complete": true,
+  "completed_cpu_fixture_verified": true,
+  "previous_terminal_copy_verified": true,
+  "rejected": [
+    "cpu_smoke_as_formal",
+    "unrelated_run_with_edited_counts",
+    "changed_initialization",
+    "changed_files",
+    "changed_seed",
+    "changed_microbatch",
+    "clean_process_exit_without_delivery",
+    "missing_journal",
+    "only_early_committed_states",
+    "reexport_from_incomplete_run",
+    "different_tensor_with_matching_receipt_hash"
+  ],
+  "gpu_used": false,
+  "blind_labels_opened": false,
+  "partial_export_repaired_at_zero_additional_updates": true
+}

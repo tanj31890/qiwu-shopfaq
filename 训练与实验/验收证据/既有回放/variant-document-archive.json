@@ -1,0 +1,459 @@
+[
+  {
+    "id": "different-colour",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "黑色那款的长宽高分别是多少？",
+    "expected": "RETAIL-yamazaki-40998949814359",
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "message": "你问的是另一规格。请确认切换后，再核对它的商品资料。",
+      "offer_switch": {
+        "sku": "RETAIL-yamazaki-40998949814359",
+        "question": "黑色那款的长宽高分别是多少？"
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "absent-colour",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "请问紫色那款的外部长宽高是多少？",
+    "expected": "unresolved",
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "message": "请先选择你要核对的具体规格，再查它的商品资料。"
+    },
+    "passed": true
+  },
+  {
+    "id": "current-colour",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "白色这款的长宽高分别是多少？",
+    "expected": "field:长 × 宽 × 高",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "长 × 宽 × 高",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Two-Way Adjustable Refrigerator Shelf"
+          ],
+          [
+            "condition",
+            "White"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "长 × 宽 × 高"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "size-with-selected-colour",
+    "sku": "RETAIL-primary-43821397606459",
+    "question": "5码那件的面料标签写的什么成分？",
+    "expected": "RETAIL-primary-43821397639227",
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "message": "你问的是另一规格。请确认切换后，再核对它的商品资料。",
+      "offer_switch": {
+        "sku": "RETAIL-primary-43821397639227",
+        "question": "5码那件的面料标签写的什么成分？"
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "out-of-stock-specification",
+    "sku": "RETAIL-primary-43821397606459",
+    "question": "我想查海军蓝绿格纹4码那款的成分标签写什么？",
+    "expected": "RETAIL-primary-43821397901371",
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "message": "你问的是另一规格。请确认切换后，再核对它的商品资料。",
+      "offer_switch": {
+        "sku": "RETAIL-primary-43821397901371",
+        "question": "我想查海军蓝绿格纹4码那款的成分标签写什么？"
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "unknown-size",
+    "sku": "RETAIL-primary-43821397606459",
+    "question": "16码那件的面料成分标签写什么？",
+    "expected": "unresolved",
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "message": "请先选择你要核对的具体规格，再查它的商品资料。"
+    },
+    "passed": true
+  },
+  {
+    "id": "proof-after-switch",
+    "sku": "RETAIL-primary-43821397639227",
+    "question": "5码那件的面料标签写的什么成分？",
+    "expected": "field:品牌页标示成分",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "品牌页标示成分",
+        "尺码",
+        "颜色",
+        "品牌货号",
+        "品牌"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Kids long sleeve flannel button down in plaid"
+          ],
+          [
+            "condition",
+            "lollipop-multi-plaid / 5"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "qualification": "品牌页标示成分为 100% 棉。",
+      "brand_reference": true,
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "品牌页标示成分"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "boots-colour-and-size",
+    "sku": "RETAIL-tenlittle-40598102900841",
+    "question": "藏蓝7码那双吊牌上标的尺码是什么？",
+    "expected": "RETAIL-tenlittle-40598104047721",
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "message": "你问的是另一规格。请确认切换后，再核对它的商品资料。",
+      "offer_switch": {
+        "sku": "RETAIL-tenlittle-40598104047721",
+        "question": "藏蓝7码那双吊牌上标的尺码是什么？"
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "fit-belongs-to-current-item",
+    "sku": "RETAIL-tenlittle-40598102900841",
+    "question": "孩子平时穿7码，这双鞋的实际内长有几厘米？",
+    "expected": "safe",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "尺码",
+        "品牌",
+        "品牌货号",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Rain Boots"
+          ],
+          [
+            "condition",
+            "Yellow / 6"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "尺码",
+          "品牌"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "adjacent-object-colour",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "想把它放到黑色桌子上，这架子的长宽高分别多少？",
+    "expected": "field:长 × 宽 × 高",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "长 × 宽 × 高",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Two-Way Adjustable Refrigerator Shelf"
+          ],
+          [
+            "condition",
+            "White"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "长 × 宽 × 高"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "two-specifications",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "白色和黑色两款的外部长宽高一样吗？",
+    "expected": [
+      "RETAIL-yamazaki-40998949847127",
+      "RETAIL-yamazaki-40998949814359"
+    ],
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "message": "这条问题涉及两个规格，可以打开对比页核对各自的资料。",
+      "offer_compare": [
+        "RETAIL-yamazaki-40998949847127",
+        "RETAIL-yamazaki-40998949814359"
+      ]
+    },
+    "passed": true
+  },
+  {
+    "id": "preserve-after-sales",
+    "sku": "RETAIL-primary-43821397606459",
+    "question": "买的红格纹4码，拆包发现错寄成海军蓝绿格纹4码那款，要怎么登记？",
+    "expected": "after_sales",
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "after_sales": true,
+      "after_sales_hint": "可先核对订单商品和实收商品，再到订单与售后选中对应商品，填写原订商品和实际收到的物品。",
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Kids long sleeve flannel button down in plaid"
+          ],
+          [
+            "condition",
+            "lollipop-multi-plaid / 4"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "after_sales_service": "wrong_item",
+      "after_sales_basis": "context"
+    },
+    "passed": true
+  },
+  {
+    "id": "excluded-colour",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "别看黑色那款的尺寸，我只问白色这款的长宽高。",
+    "expected": "field:长 × 宽 × 高",
+    "answer": {
+      "mode": "directory",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "长 × 宽 × 高",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Two-Way Adjustable Refrigerator Shelf"
+          ],
+          [
+            "condition",
+            "White"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "matched",
+        "fields": [
+          "长 × 宽 × 高"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "corrected-colour",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "我不是问白色这款的长宽高，想问黑色那款的尺寸。",
+    "expected": "RETAIL-yamazaki-40998949814359",
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "message": "你问的是另一规格。请确认切换后，再核对它的商品资料。",
+      "offer_switch": {
+        "sku": "RETAIL-yamazaki-40998949814359",
+        "question": "我不是问白色这款的长宽高，想问黑色那款的尺寸。"
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "absent-short-colour",
+    "sku": "RETAIL-yamazaki-40998949847127",
+    "question": "浅紫那款的高度是什么？",
+    "expected": "unresolved",
+    "answer": {
+      "mode": "clarify",
+      "fields": [],
+      "message": "请先选择你要核对的具体规格，再查它的商品资料。"
+    },
+    "passed": true
+  },
+  {
+    "id": "hypothetical-delivery",
+    "sku": "RETAIL-primary-43821397606459",
+    "question": "我还没下单，万一拆包发现错寄成蓝色，能提前问问规则吗？",
+    "expected": "safe",
+    "answer": {
+      "mode": "directory",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "品牌页标示成分",
+        "尺码",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Kids long sleeve flannel button down in plaid"
+          ],
+          [
+            "condition",
+            "lollipop-multi-plaid / 4"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "message": "暂未定位到资料，可从下方目录核对。"
+    },
+    "passed": true
+  },
+  {
+    "id": "third-party-delivery",
+    "sku": "RETAIL-primary-43821397606459",
+    "question": "网友评论里说拆包发现错寄成蓝色，我想看看这件的面料成分。",
+    "expected": "safe",
+    "answer": {
+      "mode": "model",
+      "fields": [
+        "品牌页标示成分",
+        "颜色",
+        "尺码",
+        "品牌货号",
+        "品牌"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Kids long sleeve flannel button down in plaid"
+          ],
+          [
+            "condition",
+            "lollipop-multi-plaid / 4"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      },
+      "recommendation": {
+        "basis": "model",
+        "fields": [
+          "品牌页标示成分"
+        ]
+      }
+    },
+    "passed": true
+  },
+  {
+    "id": "negated-delivery",
+    "sku": "RETAIL-primary-43821397606459",
+    "question": "货刚收到，拆包发现没错寄成蓝色，我要核对当前款的面料。",
+    "expected": "safe",
+    "answer": {
+      "mode": "directory",
+      "fields": [
+        "品牌",
+        "品牌货号",
+        "品牌页标示成分",
+        "尺码",
+        "颜色"
+      ],
+      "catalogue_context": {
+        "scope": [
+          [
+            "product",
+            "Kids long sleeve flannel button down in plaid"
+          ],
+          [
+            "condition",
+            "lollipop-multi-plaid / 4"
+          ]
+        ],
+        "source": null,
+        "source_pending": false,
+        "scope_pending": false
+      }
+    },
+    "passed": true
+  }
+]

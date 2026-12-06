@@ -1,0 +1,393 @@
+{
+  "training": {
+    "seed": 48203,
+    "steps": 468,
+    "selected_step": 468,
+    "training_rows": 2401,
+    "development_rows": 270,
+    "training_families": 49,
+    "development_families": 15,
+    "warm_start_sha256": "f92820c5cb5f104fd77bcfacbaf3133397b370b3b2ebe9ed166a372c2c22d517",
+    "development_safe_correct": 0
+  },
+  "adopted": false,
+  "model_sha256": "4f7f15d601ffa32550c984c8ed1952592a464b732ae1174947a81f458f9e0700",
+  "holdout_sha256": "6bb279460e71dba4b2ea9e4ce5f6cca6e2a6129da66aa24489cabfc1be5c247e",
+  "threshold": 1.01,
+  "summary": {
+    "space": {
+      "count": 6,
+      "rule_correct": 2,
+      "model_correct": 6,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 2
+    },
+    "accessory": {
+      "count": 6,
+      "rule_correct": 0,
+      "model_correct": 5,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 0
+    },
+    "quantity": {
+      "count": 6,
+      "rule_correct": 1,
+      "model_correct": 6,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 1
+    },
+    "spec": {
+      "count": 6,
+      "rule_correct": 5,
+      "model_correct": 4,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 0
+    },
+    "order": {
+      "count": 6,
+      "rule_correct": 3,
+      "model_correct": 6,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 0
+    },
+    "unclear": {
+      "count": 6,
+      "rule_correct": 4,
+      "model_correct": 2,
+      "guide_correct": 0,
+      "guide_wrong": 0,
+      "rule_correct_guidance": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "fit-holdout-space-1",
+      "question": "这个落地垃圾桶能塞进我家水槽下净高43厘米的格子里吗？盖子不用在里面开。",
+      "kind": "space",
+      "rule": "space",
+      "raw": "space",
+      "confidence": 0.52163,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-space-2",
+      "question": "玄关壁龛内宽82、深34，商品页写的是外箱尺寸，拆箱后的换鞋凳放进去有余量吗？",
+      "kind": "space",
+      "rule": "spec",
+      "raw": "space",
+      "confidence": 0.5043,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-space-3",
+      "question": "我书桌下左侧空出来宽27、高53、深51厘米，想把主机一直放那儿，这款放得下吗？",
+      "kind": "space",
+      "rule": "space",
+      "raw": "space",
+      "confidence": 0.77619,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-space-4",
+      "question": "冰箱旁边给推车留的空档净宽18.5厘米，算上凸出来的把手，这车能停进空档吗？",
+      "kind": "space",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.36244,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-space-5",
+      "question": "衣柜底下是48×39×24厘米的格子，这款收纳箱带盖整个放进去合适不？",
+      "kind": "space",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.39192,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-space-6",
+      "question": "已经核对搬运通道了，单看餐厅两面墙之间净宽140公分，这张餐边柜靠墙摆能容下吗？",
+      "kind": "space",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.77966,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-accessory-1",
+      "question": "这个替换拖布能装进我之前买的旋转拖把盘里吗，原盘中心是三角口。",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.27166,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-accessory-2",
+      "question": "我手上的相机是1/4螺孔，这款快装板的螺丝对得上吗？",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.5672,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-accessory-3",
+      "question": "同样写32毫米，这个吸头能接到某牌V8的圆管上吗？",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.56385,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-accessory-4",
+      "question": "这个保温壶的盖子能给旧版2升那个用吗？旧版的口是三圈螺纹。",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.39004,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-accessory-5",
+      "question": "我的导轨是十年前装的U槽，这包轮子能卡进去正常滑吗？",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.24301,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-accessory-6",
+      "question": "这套油管接头是M10×1吗，能直接拧到原来那根M10×1.25的管子上不？",
+      "kind": "accessory",
+      "rule": "unclear",
+      "raw": "accessory",
+      "confidence": 0.77878,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-quantity-1",
+      "question": "每包有12片，我要铺满两个分别要17片的抽屉，拍几个整包？",
+      "kind": "quantity",
+      "rule": "quantity",
+      "raw": "quantity",
+      "confidence": 0.26766,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-quantity-2",
+      "question": "家里8把椅子每把4条腿，想一次换齐脚套，选一包32个的够吗？",
+      "kind": "quantity",
+      "rule": "unclear",
+      "raw": "quantity",
+      "confidence": 0.53972,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-quantity-3",
+      "question": "包装上写6盒装，是拍1份就有6盒，还是得拍6份才凑齐？",
+      "kind": "quantity",
+      "rule": "unclear",
+      "raw": "quantity",
+      "confidence": 0.35999,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-quantity-4",
+      "question": "阳台这一面宽2米7，按每块拼接板有效宽30厘米算要买几片？",
+      "kind": "quantity",
+      "rule": "unclear",
+      "raw": "quantity",
+      "confidence": 0.65852,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-quantity-5",
+      "question": "要分装5箱，每个外箱装进8罐，这款一组10罐，买4组能装满吗？",
+      "kind": "quantity",
+      "rule": "unclear",
+      "raw": "quantity",
+      "confidence": 0.46613,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-quantity-6",
+      "question": "做一套需要左右各两支，链接里标的双支装，做三套该拍几件？",
+      "kind": "quantity",
+      "rule": "unclear",
+      "raw": "quantity",
+      "confidence": 0.32583,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-spec-1",
+      "question": "这款微波炉门关好以后，从背板到把手尖一共多深？",
+      "kind": "spec",
+      "rule": "spec",
+      "raw": "quantity",
+      "confidence": 0.22306,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-spec-2",
+      "question": "商品详情的42厘米是纸箱高度还是机器本体高度？我只想记下本体高度。",
+      "kind": "spec",
+      "rule": "unclear",
+      "raw": "order",
+      "confidence": 0.27921,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-spec-3",
+      "question": "麻烦查一下250毫升那款，出厂检测报告里的满口容量标了多少？",
+      "kind": "spec",
+      "rule": "spec",
+      "raw": "spec",
+      "confidence": 0.58541,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-spec-4",
+      "question": "详情页写可装进登机箱，这个折叠椅收起来以后最长边实际多少厘米？",
+      "kind": "spec",
+      "rule": "spec",
+      "raw": "spec",
+      "confidence": 0.35613,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-spec-5",
+      "question": "这款洗手液的外包装一箱多少瓶？我在补商品资料。",
+      "kind": "spec",
+      "rule": "spec",
+      "raw": "spec",
+      "confidence": 0.32226,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-spec-6",
+      "question": "这只柜子的两侧板之间，里面可用的净宽是多少？",
+      "kind": "spec",
+      "rule": "spec",
+      "raw": "spec",
+      "confidence": 0.44067,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-order-1",
+      "question": "我昨天签收的餐桌少了一包安装螺钉，按订单能补寄吗？",
+      "kind": "order",
+      "rule": "unclear",
+      "raw": "order",
+      "confidence": 0.78202,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-order-2",
+      "question": "我这单买的是40公分深的，拆箱量出来只有35，申请换哪一项？",
+      "kind": "order",
+      "rule": "unclear",
+      "raw": "order",
+      "confidence": 0.31516,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-order-3",
+      "question": "订单那里显示两件已送达，我拆开外箱就看见一个，能核一下发货记录吗？",
+      "kind": "order",
+      "rule": "unclear",
+      "raw": "order",
+      "confidence": 0.39562,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-order-4",
+      "question": "装进纸箱时发现我收到的底座就裂了，退回要用原包装吗？",
+      "kind": "order",
+      "rule": "order",
+      "raw": "order",
+      "confidence": 0.61197,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-order-5",
+      "question": "上次给我补发的壶盖到了还是拧不上，能看前一单具体发的是哪个型号吗？",
+      "kind": "order",
+      "rule": "order",
+      "raw": "order",
+      "confidence": 0.37828,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-order-6",
+      "question": "收到的安装条长28厘米，订单备注裁到26了，怎么处理这根？",
+      "kind": "order",
+      "rule": "order",
+      "raw": "order",
+      "confidence": 0.48438,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-unclear-1",
+      "question": "我量了入户门净宽74，沙发写75，侧过来能从门口抬进去吗？",
+      "kind": "unclear",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.37039,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-unclear-2",
+      "question": "十楼电梯门只有80宽，轿厢尺寸我没量，这床架师傅能搬上去吗？",
+      "kind": "unclear",
+      "rule": "spec",
+      "raw": "unclear",
+      "confidence": 0.4425,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-unclear-3",
+      "question": "它这个大小能塞进去吗？我也说不好留了多少地方。",
+      "kind": "unclear",
+      "rule": "space",
+      "raw": "space",
+      "confidence": 0.31396,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-unclear-4",
+      "question": "柜子平放后能在楼梯拐角竖起来吗？楼梯上半截还有管子。",
+      "kind": "unclear",
+      "rule": "unclear",
+      "raw": "unclear",
+      "confidence": 0.56033,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-unclear-5",
+      "question": "燃气热水器外壳是35宽，我那密闭柜净宽36，能直接塞进去开着用吗？",
+      "kind": "unclear",
+      "rule": "unclear",
+      "raw": "space",
+      "confidence": 0.50917,
+      "suggestion": null
+    },
+    {
+      "id": "fit-holdout-unclear-6",
+      "question": "纸箱写着能装下，司机能把这张桌子从地下车库那条窄道送到我家吗？",
+      "kind": "unclear",
+      "rule": "unclear",
+      "raw": "quantity",
+      "confidence": 0.27085,
+      "suggestion": null
+    }
+  ]
+}

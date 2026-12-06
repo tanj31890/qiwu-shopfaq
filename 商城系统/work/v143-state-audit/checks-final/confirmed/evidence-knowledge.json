@@ -1,0 +1,42 @@
+[
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/v58-ergotron-45-241-026-support_pole_nominal_height",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "Ergotron LX 桌装显示器支架 45-241-026 的立杆标称高度为 7 英寸。口径：厂商资料 2020-12-15。该版资料中随箱立杆的标称尺寸。",
+    "section": "p. 2 • LX Desk Monitor Arm • Includes",
+    "url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf",
+    "sha256": "af28388406c55e72ba90d9142f04b183426e43559e403a924a36812310416658"
+  },
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/v58-ergotron-45-295-026-support_pole_nominal_height",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "Ergotron LX 高杆桌装显示器支架 45-295-026 的立杆标称高度为 12 英寸。口径：厂商资料 2020-12-15。该版资料中随箱高杆的标称尺寸。",
+    "section": "p. 2 • LX Desk Monitor Arm, Tall Pole • Includes",
+    "url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf",
+    "sha256": "af28388406c55e72ba90d9142f04b183426e43559e403a924a36812310416658"
+  },
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/v61-ergotron-45-295-026-vesa_plate_hole_patterns",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "Ergotron LX 高杆桌装显示器支架 45-295-026 的原装挂板 VESA 孔距为 75 × 75 或 100 × 100 毫米。口径：厂商资料 2020-12-15。适用 45-295-026 原厂显示器挂板。",
+    "section": "p. 2 • LX Desk Monitor Arm, Tall Pole • VESA",
+    "url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf",
+    "sha256": "af28388406c55e72ba90d9142f04b183426e43559e403a924a36812310416658"
+  },
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/v58-ergotron-45-490-216-grommet_mount_in_box",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "Ergotron LX 桌装显示器支架 45-490-216 的原厂穿孔固定件随箱为 原箱清单未含穿孔固定件。口径：厂商资料 2020-12-15。限 45-490-216 的原厂标配清单。",
+    "section": "p. 2 • LX Desk Monitor Arm • Includes",
+    "url": "https://media.ergotron.com/reserved/resources/lx-arms-fur-all-ea-orig.pdf",
+    "sha256": "af28388406c55e72ba90d9142f04b183426e43559e403a924a36812310416658"
+  }
+]

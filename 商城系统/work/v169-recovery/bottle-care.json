@@ -1,0 +1,771 @@
+{
+  "care_source": "https://www.kleankanteen.com/pages/care-use",
+  "caps": {
+    "arch": {
+      "name": "拱形提环盖（Arch Loop Cap）",
+      "method": "可放入洗碗机，也可用温水和洗洁精手洗。",
+      "source_url": "https://www.kleankanteen.com/products/classic-arch-loop-cap"
+    },
+    "bamboo": {
+      "name": "不锈钢竹盖",
+      "method": "只能手洗。用温水和洗洁精清洁，冲净后立即擦干；不要浸泡或放入洗碗机。",
+      "source_url": "https://www.kleankanteen.com/pages/care-use"
+    },
+    "twist": {
+      "name": "旋转吸管盖（Twist Cap）",
+      "method": "可放入洗碗机。",
+      "source_url": "https://www.kleankanteen.com/products/tkwide-twist-cap-with-straw-kit"
+    },
+    "cafe": {
+      "name": "咖啡盖（Café Cap）",
+      "method": "可放入洗碗机。",
+      "source_url": "https://www.kleankanteen.com/products/tkwide-cafe-cap"
+    },
+    "chug": {
+      "name": "大口饮水盖（Chug Cap）",
+      "method": "可机洗，只能放在洗碗机上层。",
+      "source_url": "https://www.kleankanteen.com/products/tkwide-chug-cap"
+    },
+    "classic_loop": {
+      "name": "经典提环盖（Classic Loop Cap）",
+      "method": "可放入洗碗机。",
+      "source_url": "https://www.kleankanteen.com/products/loop-cap-with-bale"
+    },
+    "wide_loop": {
+      "name": "广口提环盖（Wide Loop Cap）",
+      "method": "可放入洗碗机。",
+      "source_url": "https://www.kleankanteen.com/products/wide-loop-cap-with-bale"
+    },
+    "tk_loop": {
+      "name": "保温广口提环盖（TKWide Loop Cap）",
+      "method": "可放入洗碗机。",
+      "source_url": "https://www.kleankanteen.com/products/tkwide-insulated-wide-loop-cap"
+    },
+    "sport": {
+      "name": "翻扣运动盖（Flip Seal Sport Cap）",
+      "method": "可放入洗碗机。",
+      "source_url": "https://www.kleankanteen.com/products/classic-flip-seal-sport-cap-with-straw"
+    },
+    "slide": {
+      "name": "滑动杯盖（Slide Lid）",
+      "method": "可放入洗碗机。",
+      "source_url": "https://www.kleankanteen.com/products/slide-lid"
+    },
+    "sippy": {
+      "name": "儿童鸭嘴盖（Sippy Cap）",
+      "method": "可放入洗碗机。",
+      "source_url": "https://www.kleankanteen.com/products/kid-kanteen-sippy-cap"
+    }
+  },
+  "products": {
+    "https://www.kleankanteen.com/products/insulated-water-bottle-20oz-rise-classic-gold-floral": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "arch",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-56694667346292"
+      ],
+      "print_name": "金色印花",
+      "machine_evidence": "Features: Dishwasher safe"
+    },
+    "https://www.kleankanteen.com/products/16oz-tkwide-insulated-water-bottle-with-twist-cap-mossy-oak-camo": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "twist",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-51674493518196"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/insulated-tumbler-16oz-tkwide-with-cafe-cap-winter-fox": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "cafe",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-56566332752244"
+      ]
+    },
+    "https://www.kleankanteen.com/products/12oz-camp-mug-snowflakes": {
+      "body": "graphic",
+      "vessel": "杯身",
+      "cap": null,
+      "cap_status": "unverified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-56565943697780"
+      ],
+      "machine_evidence": "Features: Dishwasher safe"
+    },
+    "https://www.kleankanteen.com/products/12oz-camp-mug-polar-bears": {
+      "body": "graphic",
+      "vessel": "杯身",
+      "cap": null,
+      "cap_status": "unverified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-56565932032372"
+      ],
+      "machine_evidence": "Features: Dishwasher safe"
+    },
+    "https://www.kleankanteen.com/products/20oz-classic-insulated-water-bottle-with-loop-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "classic_loop",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-56512347603316",
+        "RETAIL-kleankanteen-56512347570548"
+      ]
+    },
+    "https://www.kleankanteen.com/products/20-oz-classic-insulated-water-bottle-with-loop-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "classic_loop",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-54611524059508"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-54611524059508"
+      ]
+    },
+    "https://www.kleankanteen.com/products/18oz-classic-with-flip-seal-sport-cap-screaming-grizzly": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "sport",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-54166810919284"
+      ],
+      "machine_evidence": "Features: Dishwasher safe"
+    },
+    "https://www.kleankanteen.com/products/water-bottle-27oz-classic-poppies-flowers": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "bamboo",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-56454021054836"
+      ],
+      "uncoated": true
+    },
+    "https://www.kleankanteen.com/products/16oz-tkwide-tumbler-with-cafe-cap-lily-of-the-valley-graphics": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "cafe",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-56161718632820"
+      ]
+    },
+    "https://www.kleankanteen.com/products/12oz-camp-mug-santa-cruz": {
+      "body": "graphic",
+      "vessel": "杯身",
+      "cap": null,
+      "cap_status": "unverified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-56082904285556",
+        "RETAIL-kleankanteen-56082904220020",
+        "RETAIL-kleankanteen-56082904252788",
+        "RETAIL-kleankanteen-56082904187252"
+      ],
+      "machine_evidence": "Features: Dishwasher safe"
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-santa-cruz-64oz-chug-cap": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "chug",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-54964642677108"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/16-oz-rise-insulated-tumbler-cup": {
+      "body": "dishwasher",
+      "vessel": "杯身",
+      "cap": "slide",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-53832745320820",
+        "RETAIL-kleankanteen-53832745353588",
+        "RETAIL-kleankanteen-53832745484660",
+        "RETAIL-kleankanteen-53832745419124",
+        "RETAIL-kleankanteen-53832745451892",
+        "RETAIL-kleankanteen-53832745386356"
+      ]
+    },
+    "https://www.kleankanteen.com/products/8oz-rise-insulated-tumbler-lowball": {
+      "body": "dishwasher",
+      "vessel": "杯身",
+      "cap": "slide",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-53824232980852",
+        "RETAIL-kleankanteen-53824232620404",
+        "RETAIL-kleankanteen-53824232653172",
+        "RETAIL-kleankanteen-53824233046388",
+        "RETAIL-kleankanteen-53824233013620",
+        "RETAIL-kleankanteen-53824232685940"
+      ]
+    },
+    "https://www.kleankanteen.com/products/12oz-rise-insulated-coffee-mug": {
+      "body": "dishwasher",
+      "vessel": "杯身",
+      "cap": "slide",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-53824376799604",
+        "RETAIL-kleankanteen-53824376832372",
+        "RETAIL-kleankanteen-53824376963444",
+        "RETAIL-kleankanteen-53824376897908",
+        "RETAIL-kleankanteen-53824376930676",
+        "RETAIL-kleankanteen-53824376865140"
+      ]
+    },
+    "https://www.kleankanteen.com/products/16oz-steel-pint-cup-santa-cruz": {
+      "body": "graphic",
+      "vessel": "杯身",
+      "cap": null,
+      "cap_status": "compatible_only",
+      "verified_skus": [
+        "RETAIL-kleankanteen-56275331481972",
+        "RETAIL-kleankanteen-56275331580276",
+        "RETAIL-kleankanteen-56275331514740",
+        "RETAIL-kleankanteen-56275331547508",
+        "RETAIL-kleankanteen-54553605308788",
+        "RETAIL-kleankanteen-54553605276020",
+        "RETAIL-kleankanteen-54553605243252",
+        "RETAIL-kleankanteen-53715993985396",
+        "RETAIL-kleankanteen-53715993919860",
+        "RETAIL-kleankanteen-53715993952628",
+        "RETAIL-kleankanteen-53715994018164",
+        "RETAIL-kleankanteen-55269499699572"
+      ],
+      "machine_evidence": "Features: Dishwasher safe"
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-32oz-tkwide-chug-cap-santa-cruz-screaming-hand": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "chug",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-54553645646196"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-32oz-tkwide-straw-cap-santa-cruz": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "twist",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-53360883302772",
+        "RETAIL-kleankanteen-53360883335540"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-20oz-tkwide-twist-cap-santa-cruz-graphics": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "twist",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-53358126891380",
+        "RETAIL-kleankanteen-53358126825844",
+        "RETAIL-kleankanteen-53358126858612"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/insulated-coffee-tumbler-16oz-tkwide-cafe-cap-santa-cruz-graphics": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "cafe",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-53359689269620",
+        "RETAIL-kleankanteen-53359689302388"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/water-bottle-27oz-classic-flip-seal-sport-cap-straw-santa-cruz": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "sport",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-54166852469108",
+        "RETAIL-kleankanteen-54166852501876",
+        "RETAIL-kleankanteen-54166852534644",
+        "RETAIL-kleankanteen-54166852436340"
+      ],
+      "machine_evidence": "Features: Dishwasher safe"
+    },
+    "https://www.kleankanteen.com/products/steel-water-bottle-40oz-loop-cap-santa-cruz-graphic": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "wide_loop",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-53359750087028"
+      ],
+      "machine_evidence": "Features: Dishwasher safe"
+    },
+    "https://www.kleankanteen.com/products/water-bottle-wide-mouth-27-oz": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "wide_loop",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-41869657702595"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-41869657702595"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-tumbler-26oz-rise-straw-lid": {
+      "body": "dishwasher",
+      "vessel": "杯身",
+      "cap": null,
+      "cap_status": "unverified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-52347138310516",
+        "RETAIL-kleankanteen-52347138343284",
+        "RETAIL-kleankanteen-53835385504116",
+        "RETAIL-kleankanteen-52347138376052",
+        "RETAIL-kleankanteen-53835385471348",
+        "RETAIL-kleankanteen-53835385438580",
+        "RETAIL-kleankanteen-52347138277748",
+        "RETAIL-kleankanteen-52347138244980"
+      ]
+    },
+    "https://www.kleankanteen.com/products/plastic-free-insulated-water-bottle-12oz-rise-reflect-bamboo-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "bamboo",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-52347121009012"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-52347121009012"
+      ]
+    },
+    "https://www.kleankanteen.com/products/plastic-free-insulated-water-bottle-16oz-rise-reflect-bamboo-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "bamboo",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-52347092435316"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-52347092435316"
+      ]
+    },
+    "https://www.kleankanteen.com/products/plastic-free-insulated-water-bottle-20oz-rise-reflect-bamboo-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "bamboo",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-52347082277236"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-52347082277236"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-16oz-rise-classic-flip-seal-sport-cap-with-straw": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "sport",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-54835060474228",
+        "RETAIL-kleankanteen-54835060506996",
+        "RETAIL-kleankanteen-54835060539764",
+        "RETAIL-kleankanteen-54835060572532",
+        "RETAIL-kleankanteen-54835060605300",
+        "RETAIL-kleankanteen-54835060638068"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-12oz-rise-classic-arch-loop-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "arch",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-52346466795892",
+        "RETAIL-kleankanteen-52346466763124",
+        "RETAIL-kleankanteen-52346466664820",
+        "RETAIL-kleankanteen-52346466828660",
+        "RETAIL-kleankanteen-52346466632052",
+        "RETAIL-kleankanteen-53447018021236",
+        "RETAIL-kleankanteen-53447017988468",
+        "RETAIL-kleankanteen-53447018054004"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-20oz-rise-classic-arch-loop-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "arch",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-52346350272884",
+        "RETAIL-kleankanteen-52346339066228",
+        "RETAIL-kleankanteen-52346350141812",
+        "RETAIL-kleankanteen-52346350109044",
+        "RETAIL-kleankanteen-52346350207348",
+        "RETAIL-kleankanteen-52346350174580",
+        "RETAIL-kleankanteen-53446874628468",
+        "RETAIL-kleankanteen-53446874661236",
+        "RETAIL-kleankanteen-54223664513396",
+        "RETAIL-kleankanteen-54823470858612"
+      ]
+    },
+    "https://www.kleankanteen.com/products/16oz-tkwide-insulated-coffee-tumbler-with-cafe-cap-mossy-oak-camo": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "cafe",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-51674493256052",
+        "RETAIL-kleankanteen-52362551034228",
+        "RETAIL-kleankanteen-52362551066996",
+        "RETAIL-kleankanteen-52362551099764",
+        "RETAIL-kleankanteen-52362551165300",
+        "RETAIL-kleankanteen-52362551132532",
+        "RETAIL-kleankanteen-53488473604468",
+        "RETAIL-kleankanteen-53488473637236"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/20oz-tkwide-insulated-water-bottle-with-twist-cap-mossy-oak-camo": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "twist",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-51674493583732",
+        "RETAIL-kleankanteen-52362046439796",
+        "RETAIL-kleankanteen-52362046472564",
+        "RETAIL-kleankanteen-52362541826420",
+        "RETAIL-kleankanteen-52362046538100",
+        "RETAIL-kleankanteen-52362046505332",
+        "RETAIL-kleankanteen-53488350495092",
+        "RETAIL-kleankanteen-53488350527860"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/20oz-tkwide-insulated-coffee-tumbler-with-cafe-cap-mossy-oak-camo": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "cafe",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-51674493550964",
+        "RETAIL-kleankanteen-52362545332596",
+        "RETAIL-kleankanteen-52362545365364",
+        "RETAIL-kleankanteen-52362545398132",
+        "RETAIL-kleankanteen-52362545463668",
+        "RETAIL-kleankanteen-52362545430900",
+        "RETAIL-kleankanteen-53488426549620",
+        "RETAIL-kleankanteen-53488426582388"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/12oz-tkwide-insulated-water-bottle-with-twist-cap-mossy-oak-camo": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "twist",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-52362581803380",
+        "RETAIL-kleankanteen-52362581770612",
+        "RETAIL-kleankanteen-53488482582900",
+        "RETAIL-kleankanteen-53488482615668",
+        "RETAIL-kleankanteen-51674492043636",
+        "RETAIL-kleankanteen-52362581672308",
+        "RETAIL-kleankanteen-52362581705076",
+        "RETAIL-kleankanteen-52362581737844"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/12oz-tkwide-insulated-coffee-tumbler-with-cafe-cap-mossy-oak-camo": {
+      "body": "graphic",
+      "vessel": "瓶身",
+      "cap": "cafe",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-51674490274164",
+        "RETAIL-kleankanteen-52362571546996",
+        "RETAIL-kleankanteen-52362571579764",
+        "RETAIL-kleankanteen-52362571612532",
+        "RETAIL-kleankanteen-52362571645300",
+        "RETAIL-kleankanteen-52362571678068",
+        "RETAIL-kleankanteen-53488539533684",
+        "RETAIL-kleankanteen-53488539566452"
+      ],
+      "machine_evidence": "Product icons: Dishwasher Safe"
+    },
+    "https://www.kleankanteen.com/products/36oz-rise-tumbler-straw-lid-handle": {
+      "body": "dishwasher",
+      "vessel": "杯身",
+      "cap": null,
+      "cap_status": "unverified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-52395166499188",
+        "RETAIL-kleankanteen-52395166531956",
+        "RETAIL-kleankanteen-53835509530996",
+        "RETAIL-kleankanteen-52395166564724",
+        "RETAIL-kleankanteen-53835509498228",
+        "RETAIL-kleankanteen-53835509465460",
+        "RETAIL-kleankanteen-52395166466420",
+        "RETAIL-kleankanteen-52395166433652",
+        "RETAIL-kleankanteen-56117142356340"
+      ]
+    },
+    "https://www.kleankanteen.com/products/10-oz-kids-cup-with-straw": {
+      "body": "dishwasher",
+      "vessel": "杯身",
+      "cap": null,
+      "cap_status": "unverified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-54643997311348",
+        "RETAIL-kleankanteen-54643997344116",
+        "RETAIL-kleankanteen-54643997376884",
+        "RETAIL-kleankanteen-54643997409652",
+        "RETAIL-kleankanteen-54643997442420",
+        "RETAIL-kleankanteen-54643997475188"
+      ]
+    },
+    "https://www.kleankanteen.com/products/camp-mug": {
+      "body": "dishwasher",
+      "vessel": "杯身",
+      "cap": null,
+      "cap_status": "unverified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-55249204806004",
+        "RETAIL-kleankanteen-55249204740468",
+        "RETAIL-kleankanteen-55249204773236",
+        "RETAIL-kleankanteen-55249204838772",
+        "RETAIL-kleankanteen-56126757863796"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-tkwide-32-oz-twist-straw-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "twist",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-42298194591939",
+        "RETAIL-kleankanteen-37914432864451",
+        "RETAIL-kleankanteen-51721197060468",
+        "RETAIL-kleankanteen-43735750705347",
+        "RETAIL-kleankanteen-51721197158772",
+        "RETAIL-kleankanteen-51721197126004",
+        "RETAIL-kleankanteen-51721197093236"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-tkwide-32-oz-chug-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "chug",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-37914469040323"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-tkwide-20-oz-twist-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "twist",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-51721193357684",
+        "RETAIL-kleankanteen-37912575508675",
+        "RETAIL-kleankanteen-42298195181763",
+        "RETAIL-kleankanteen-43735678124227",
+        "RETAIL-kleankanteen-51721193423220",
+        "RETAIL-kleankanteen-51721193455988"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-tkwide-12-oz-twist-straw-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "twist",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-37912094507203",
+        "RETAIL-kleankanteen-51721133883764",
+        "RETAIL-kleankanteen-51721133818228",
+        "RETAIL-kleankanteen-51721133850996"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-water-bottle-tkwide-64oz-loop-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "tk_loop",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-42597302042819",
+        "RETAIL-kleankanteen-54611376898420"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-42597302042819"
+      ],
+      "body_faq": true
+    },
+    "https://www.kleankanteen.com/products/insulated-coffee-tumbler-tkwide-20oz": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "cafe",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-37912546214083",
+        "RETAIL-kleankanteen-51721181725044",
+        "RETAIL-kleankanteen-51721181757812",
+        "RETAIL-kleankanteen-51721181692276",
+        "RETAIL-kleankanteen-51721181790580",
+        "RETAIL-kleankanteen-37912544673987"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-coffee-tumbler-tkwide-16oz": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "cafe",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-37912212078787",
+        "RETAIL-kleankanteen-51721160491380",
+        "RETAIL-kleankanteen-51721160556916",
+        "RETAIL-kleankanteen-51721160589684",
+        "RETAIL-kleankanteen-51721160524148",
+        "RETAIL-kleankanteen-37912202936515"
+      ]
+    },
+    "https://www.kleankanteen.com/products/insulated-coffee-tumbler-tkwide-12oz": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "cafe",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-51721065202036",
+        "RETAIL-kleankanteen-20636310110319",
+        "RETAIL-kleankanteen-51721065169268",
+        "RETAIL-kleankanteen-51721065234804",
+        "RETAIL-kleankanteen-51721065267572",
+        "RETAIL-kleankanteen-37912061903043"
+      ]
+    },
+    "https://www.kleankanteen.com/products/kids-water-bottle-12-oz-sport-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "sport",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-55087249621364",
+        "RETAIL-kleankanteen-55087249588596",
+        "RETAIL-kleankanteen-55087249654132",
+        "RETAIL-kleankanteen-43649576075459",
+        "RETAIL-kleankanteen-51838193140084",
+        "RETAIL-kleankanteen-54879446270324"
+      ]
+    },
+    "https://www.kleankanteen.com/products/water-bottle-classic-27-oz": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "sport",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-54102882353524",
+        "RETAIL-kleankanteen-54102882419060",
+        "RETAIL-kleankanteen-54102882386292",
+        "RETAIL-kleankanteen-54102882451828",
+        "RETAIL-kleankanteen-1207988944921",
+        "RETAIL-kleankanteen-1208020238361",
+        "RETAIL-kleankanteen-1208018108441",
+        "RETAIL-kleankanteen-42298435043523"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-1208020238361"
+      ]
+    },
+    "https://www.kleankanteen.com/products/water-bottle-classic-18-oz": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "sport",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-54102880485748",
+        "RETAIL-kleankanteen-54102880452980",
+        "RETAIL-kleankanteen-51771398488436",
+        "RETAIL-kleankanteen-31238421315695",
+        "RETAIL-kleankanteen-51838175936884",
+        "RETAIL-kleankanteen-42298362790083"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-31238421315695"
+      ]
+    },
+    "https://www.kleankanteen.com/products/kids-water-bottle-12-oz-sippy-cap": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "sippy",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-55087917367668",
+        "RETAIL-kleankanteen-55087917334900",
+        "RETAIL-kleankanteen-55087917400436",
+        "RETAIL-kleankanteen-20023825530991",
+        "RETAIL-kleankanteen-20023824744559",
+        "RETAIL-kleankanteen-51838215258484"
+      ]
+    },
+    "https://www.kleankanteen.com/products/stainless-steel-pint-cup-16oz": {
+      "body": "dishwasher",
+      "vessel": "杯身",
+      "cap": null,
+      "cap_status": "compatible_only",
+      "verified_skus": [
+        "RETAIL-kleankanteen-42488268193987",
+        "RETAIL-kleankanteen-42488268161219",
+        "RETAIL-kleankanteen-42488268226755",
+        "RETAIL-kleankanteen-51851484135796",
+        "RETAIL-kleankanteen-54605672055156",
+        "RETAIL-kleankanteen-54605672087924",
+        "RETAIL-kleankanteen-54605672120692",
+        "RETAIL-kleankanteen-54605672153460"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-42488268161219"
+      ]
+    },
+    "https://www.kleankanteen.com/products/water-bottle-wide-mouth-64-oz": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "wide_loop",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-42597302599875"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-42597302599875"
+      ]
+    },
+    "https://www.kleankanteen.com/products/water-bottle-wide-mouth-40-oz": {
+      "body": "dishwasher",
+      "vessel": "瓶身",
+      "cap": "wide_loop",
+      "cap_status": "verified",
+      "verified_skus": [
+        "RETAIL-kleankanteen-41869700366531"
+      ],
+      "bare_steel_skus": [
+        "RETAIL-kleankanteen-41869700366531"
+      ]
+    }
+  },
+  "faq_source": "https://www.kleankanteen.com/pages/faq"
+}

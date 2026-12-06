@@ -1,0 +1,12 @@
+{
+  "checkpoint": "eb06c109eb27ccc321ccf6d2a1f66ce0ea4d6fcfc4a330ecdc00acc0b97326aa",
+  "dev": "077a95f30285c909c3266e2a2f96ac11f4ee6084b098db8ed0fdecb8ff3f8eea",
+  "dev_only": true,
+  "cutoff": 0.987316131591797,
+  "known_support": 39,
+  "known_negative": 26,
+  "accepted_support": 0,
+  "accepted_negative": 0,
+  "launch_mode": "shadow",
+  "state_authority": "existing independent verification"
+}

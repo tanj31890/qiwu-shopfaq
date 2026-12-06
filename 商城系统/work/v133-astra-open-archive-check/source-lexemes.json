@@ -1,0 +1,1112 @@
+{
+  "schema": 1,
+  "scope_sha256": "cab0b63bbf1da15dd7e257f3bea43ea63852fdf6eca85f94312c9a3dac4e767a",
+  "entries": [
+    {
+      "term": "成像像素",
+      "role": "subject",
+      "key": "subject",
+      "value": "imaging_sensor",
+      "source_ref": "PUBLIC/sony-ilce-6400-effective_sensor_pixels"
+    },
+    {
+      "term": "Image sensor",
+      "role": "subject",
+      "key": "subject",
+      "value": "imaging_sensor",
+      "source_ref": "PUBLIC/sony-ilce-6400-effective_sensor_pixels"
+    },
+    {
+      "term": "像素",
+      "role": "measure",
+      "key": "measure",
+      "value": "pixels",
+      "source_ref": "PUBLIC/sony-ilce-6400-effective_sensor_pixels"
+    },
+    {
+      "term": "pixel number",
+      "role": "measure",
+      "key": "measure",
+      "value": "pixels",
+      "source_ref": "PUBLIC/sony-ilce-6400-effective_sensor_pixels"
+    },
+    {
+      "term": "有效像素",
+      "role": "axis",
+      "key": "quantity_basis",
+      "value": "effective",
+      "source_ref": "PUBLIC/sony-ilce-6400-effective_sensor_pixels"
+    },
+    {
+      "term": "Effective pixel number",
+      "role": "axis",
+      "key": "quantity_basis",
+      "value": "effective",
+      "source_ref": "PUBLIC/sony-ilce-6400-effective_sensor_pixels"
+    },
+    {
+      "term": "约值",
+      "role": "axis",
+      "key": "approximate",
+      "value": true,
+      "source_ref": "PUBLIC/sony-ilce-6400-effective_sensor_pixels"
+    },
+    {
+      "term": "成像像素",
+      "role": "subject",
+      "key": "subject",
+      "value": "imaging_sensor",
+      "source_ref": "PUBLIC/sony-ilce-6400-total_sensor_pixels"
+    },
+    {
+      "term": "Image sensor",
+      "role": "subject",
+      "key": "subject",
+      "value": "imaging_sensor",
+      "source_ref": "PUBLIC/sony-ilce-6400-total_sensor_pixels"
+    },
+    {
+      "term": "像素",
+      "role": "measure",
+      "key": "measure",
+      "value": "pixels",
+      "source_ref": "PUBLIC/sony-ilce-6400-total_sensor_pixels"
+    },
+    {
+      "term": "pixel number",
+      "role": "measure",
+      "key": "measure",
+      "value": "pixels",
+      "source_ref": "PUBLIC/sony-ilce-6400-total_sensor_pixels"
+    },
+    {
+      "term": "总像素",
+      "role": "axis",
+      "key": "quantity_basis",
+      "value": "total",
+      "source_ref": "PUBLIC/sony-ilce-6400-total_sensor_pixels"
+    },
+    {
+      "term": "Total pixel number",
+      "role": "axis",
+      "key": "quantity_basis",
+      "value": "total",
+      "source_ref": "PUBLIC/sony-ilce-6400-total_sensor_pixels"
+    },
+    {
+      "term": "约值",
+      "role": "axis",
+      "key": "approximate",
+      "value": true,
+      "source_ref": "PUBLIC/sony-ilce-6400-total_sensor_pixels"
+    },
+    {
+      "term": "办公椅",
+      "role": "axis",
+      "key": "furniture_type",
+      "value": "chair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "Seating Specification Guide",
+      "role": "document",
+      "key": "document",
+      "value": "specification_sheet",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "扶手间距",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "Width Between Adjustable Arms",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "扶手间距",
+      "role": "measure",
+      "key": "measure",
+      "value": "separation",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "扶手间距",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "Width Between Adjustable Arms",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "可调扶手",
+      "role": "axis",
+      "key": "arms",
+      "value": "adjustable",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "Adjustable Arms",
+      "role": "axis",
+      "key": "arms",
+      "value": "adjustable",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "表格",
+      "role": "axis",
+      "key": "location",
+      "value": "table",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2022"
+    },
+    {
+      "term": "办公椅",
+      "role": "axis",
+      "key": "furniture_type",
+      "value": "chair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022"
+    },
+    {
+      "term": "Seating Specification Guide",
+      "role": "document",
+      "key": "document",
+      "value": "specification_sheet",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022"
+    },
+    {
+      "term": "扶手",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022"
+    },
+    {
+      "term": "Arm Height",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022"
+    },
+    {
+      "term": "扶手高度",
+      "role": "measure",
+      "key": "measure",
+      "value": "height",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022"
+    },
+    {
+      "term": "Arm Height",
+      "role": "measure",
+      "key": "measure",
+      "value": "height",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022"
+    },
+    {
+      "term": "座面至扶手",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "seat",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022"
+    },
+    {
+      "term": "从座面测到扶手",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "seat",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022"
+    },
+    {
+      "term": "Arm Height from Seat",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "seat",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2022"
+    },
+    {
+      "term": "办公椅",
+      "role": "axis",
+      "key": "furniture_type",
+      "value": "chair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "Seating Specification Guide",
+      "role": "document",
+      "key": "document",
+      "value": "specification_sheet",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "扶手间距",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "Width Between Adjustable Arms",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "扶手间距",
+      "role": "measure",
+      "key": "measure",
+      "value": "separation",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "扶手间距",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "Width Between Adjustable Arms",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "可调扶手",
+      "role": "axis",
+      "key": "arms",
+      "value": "adjustable",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "Adjustable Arms",
+      "role": "axis",
+      "key": "arms",
+      "value": "adjustable",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "表格",
+      "role": "axis",
+      "key": "location",
+      "value": "table",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_table_2026"
+    },
+    {
+      "term": "办公椅",
+      "role": "axis",
+      "key": "furniture_type",
+      "value": "chair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    },
+    {
+      "term": "Seating Specification Guide",
+      "role": "document",
+      "key": "document",
+      "value": "specification_sheet",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    },
+    {
+      "term": "扶手",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    },
+    {
+      "term": "Arm Height",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    },
+    {
+      "term": "扶手高度",
+      "role": "measure",
+      "key": "measure",
+      "value": "height",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    },
+    {
+      "term": "Arm Height",
+      "role": "measure",
+      "key": "measure",
+      "value": "height",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    },
+    {
+      "term": "座面至扶手",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "seat",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    },
+    {
+      "term": "从座面测到扶手",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "seat",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    },
+    {
+      "term": "Arm Height from Seat",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "seat",
+      "source_ref": "PUBLIC/steelcase-series1-chair-seat_to_arm_height_2026"
+    },
+    {
+      "term": "办公椅",
+      "role": "axis",
+      "key": "furniture_type",
+      "value": "chair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "扶手间距",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "Width between Arms",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "扶手间距",
+      "role": "measure",
+      "key": "measure",
+      "value": "separation",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "扶手间距",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "Width between Arms",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "可调扶手",
+      "role": "axis",
+      "key": "arms",
+      "value": "adjustable",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "图示",
+      "role": "axis",
+      "key": "location",
+      "value": "diagram",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "示意图",
+      "role": "axis",
+      "key": "location",
+      "value": "diagram",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "front view",
+      "role": "axis",
+      "key": "location",
+      "value": "diagram",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_diagram_2022"
+    },
+    {
+      "term": "办公椅",
+      "role": "axis",
+      "key": "furniture_type",
+      "value": "chair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026"
+    },
+    {
+      "term": "规格指南",
+      "role": "document",
+      "key": "document",
+      "value": "specification_sheet",
+      "source_ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026"
+    },
+    {
+      "term": "扶手",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest",
+      "source_ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026"
+    },
+    {
+      "term": "Arm to Floor",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest",
+      "source_ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026"
+    },
+    {
+      "term": "扶手高度",
+      "role": "measure",
+      "key": "measure",
+      "value": "height",
+      "source_ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026"
+    },
+    {
+      "term": "Arm to Floor",
+      "role": "measure",
+      "key": "measure",
+      "value": "height",
+      "source_ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026"
+    },
+    {
+      "term": "地面至扶手",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "floor",
+      "source_ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026"
+    },
+    {
+      "term": "从地面测到扶手",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "floor",
+      "source_ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026"
+    },
+    {
+      "term": "Arm to Floor",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "floor",
+      "source_ref": "PUBLIC/steelcase-series1-chair-floor_to_arm_height_2026"
+    },
+    {
+      "term": "高脚凳",
+      "role": "axis",
+      "key": "furniture_type",
+      "value": "stool",
+      "source_ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    },
+    {
+      "term": "规格指南",
+      "role": "document",
+      "key": "document",
+      "value": "specification_sheet",
+      "source_ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    },
+    {
+      "term": "扶手",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest",
+      "source_ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    },
+    {
+      "term": "Arm to Floor",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest",
+      "source_ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    },
+    {
+      "term": "扶手高度",
+      "role": "measure",
+      "key": "measure",
+      "value": "height",
+      "source_ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    },
+    {
+      "term": "Arm to Floor",
+      "role": "measure",
+      "key": "measure",
+      "value": "height",
+      "source_ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    },
+    {
+      "term": "地面至扶手",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "floor",
+      "source_ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    },
+    {
+      "term": "从地面测到扶手",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "floor",
+      "source_ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    },
+    {
+      "term": "Arm to Floor",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "floor",
+      "source_ref": "PUBLIC/steelcase-series1-stool-floor_to_arm_height_2026"
+    },
+    {
+      "term": "办公椅",
+      "role": "axis",
+      "key": "furniture_type",
+      "value": "chair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "产品页",
+      "role": "document",
+      "key": "document",
+      "value": "product_page",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "亚太",
+      "role": "axis",
+      "key": "region",
+      "value": "apac",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "含旋转",
+      "role": "axis",
+      "key": "config",
+      "value": "including_pivot",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "包含扶手旋转",
+      "role": "axis",
+      "key": "config",
+      "value": "including_pivot",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "including pivot",
+      "role": "axis",
+      "key": "config",
+      "value": "including_pivot",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "扶手间距",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "Width Between Arms",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "扶手间距",
+      "role": "measure",
+      "key": "measure",
+      "value": "separation",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "扶手间距",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "Width Between Arms",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_with_pivot_apac"
+    },
+    {
+      "term": "办公椅",
+      "role": "axis",
+      "key": "furniture_type",
+      "value": "chair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "产品页",
+      "role": "document",
+      "key": "document",
+      "value": "product_page",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "亚太",
+      "role": "axis",
+      "key": "region",
+      "value": "apac",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "常规扶手间距",
+      "role": "axis",
+      "key": "config",
+      "value": "standard_row",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "unparenthesized range",
+      "role": "axis",
+      "key": "config",
+      "value": "standard_row",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "扶手间距",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "Width Between Arms",
+      "role": "subject",
+      "key": "subject",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "扶手间距",
+      "role": "measure",
+      "key": "measure",
+      "value": "separation",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "扶手间距",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "Width Between Arms",
+      "role": "axis",
+      "key": "relative_to",
+      "value": "armrest_pair",
+      "source_ref": "PUBLIC/steelcase-series1-chair-arm_gap_standard_apac"
+    },
+    {
+      "term": "Environmental",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_operating"
+    },
+    {
+      "term": "运行湿度",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_operating"
+    },
+    {
+      "term": "运行",
+      "role": "axis",
+      "key": "power_state",
+      "value": "operating",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_operating"
+    },
+    {
+      "term": "湿度",
+      "role": "axis",
+      "key": "environmental_quantity",
+      "value": "humidity",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_operating"
+    },
+    {
+      "term": "湿度",
+      "role": "measure",
+      "key": "measure",
+      "value": "humidity",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_operating"
+    },
+    {
+      "term": "Humidity",
+      "role": "measure",
+      "key": "measure",
+      "value": "humidity",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_operating"
+    },
+    {
+      "term": "不凝露",
+      "role": "axis",
+      "key": "noncondensing",
+      "value": true,
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_operating"
+    },
+    {
+      "term": "Environmental",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_operating"
+    },
+    {
+      "term": "运行温度范围",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_operating"
+    },
+    {
+      "term": "运行",
+      "role": "axis",
+      "key": "power_state",
+      "value": "operating",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_operating"
+    },
+    {
+      "term": "温度范围",
+      "role": "axis",
+      "key": "environmental_quantity",
+      "value": "temperature",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_operating"
+    },
+    {
+      "term": "温度范围",
+      "role": "measure",
+      "key": "measure",
+      "value": "temperature",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_operating"
+    },
+    {
+      "term": "Temperature",
+      "role": "measure",
+      "key": "measure",
+      "value": "temperature",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_operating"
+    },
+    {
+      "term": "Environmental",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_operating"
+    },
+    {
+      "term": "运行最大海拔",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_operating"
+    },
+    {
+      "term": "运行",
+      "role": "axis",
+      "key": "power_state",
+      "value": "operating",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_operating"
+    },
+    {
+      "term": "海拔",
+      "role": "axis",
+      "key": "environmental_quantity",
+      "value": "altitude",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_operating"
+    },
+    {
+      "term": "海拔",
+      "role": "measure",
+      "key": "measure",
+      "value": "altitude",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_operating"
+    },
+    {
+      "term": "Maximum altitude",
+      "role": "measure",
+      "key": "measure",
+      "value": "altitude",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_operating"
+    },
+    {
+      "term": "最大海拔",
+      "role": "axis",
+      "key": "bound",
+      "value": "max",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_operating"
+    },
+    {
+      "term": "Maximum altitude",
+      "role": "axis",
+      "key": "bound",
+      "value": "max",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_operating"
+    },
+    {
+      "term": "Environmental",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+    },
+    {
+      "term": "停机储运湿度",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+    },
+    {
+      "term": "停机储运",
+      "role": "axis",
+      "key": "power_state",
+      "value": "storage_transport",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+    },
+    {
+      "term": "Nonoperating (storage and transportation)",
+      "role": "axis",
+      "key": "power_state",
+      "value": "storage_transport",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+    },
+    {
+      "term": "湿度",
+      "role": "axis",
+      "key": "environmental_quantity",
+      "value": "humidity",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+    },
+    {
+      "term": "湿度",
+      "role": "measure",
+      "key": "measure",
+      "value": "humidity",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+    },
+    {
+      "term": "Humidity",
+      "role": "measure",
+      "key": "measure",
+      "value": "humidity",
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+    },
+    {
+      "term": "不凝露",
+      "role": "axis",
+      "key": "noncondensing",
+      "value": true,
+      "source_ref": "PUBLIC/cisco-cbw150ax-humidity_storage_transport"
+    },
+    {
+      "term": "Environmental",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_storage_transport"
+    },
+    {
+      "term": "停机储运温度范围",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_storage_transport"
+    },
+    {
+      "term": "停机储运",
+      "role": "axis",
+      "key": "power_state",
+      "value": "storage_transport",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_storage_transport"
+    },
+    {
+      "term": "Nonoperating (storage and transportation)",
+      "role": "axis",
+      "key": "power_state",
+      "value": "storage_transport",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_storage_transport"
+    },
+    {
+      "term": "温度范围",
+      "role": "axis",
+      "key": "environmental_quantity",
+      "value": "temperature",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_storage_transport"
+    },
+    {
+      "term": "温度范围",
+      "role": "measure",
+      "key": "measure",
+      "value": "temperature",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_storage_transport"
+    },
+    {
+      "term": "Temperature",
+      "role": "measure",
+      "key": "measure",
+      "value": "temperature",
+      "source_ref": "PUBLIC/cisco-cbw150ax-temperature_storage_transport"
+    },
+    {
+      "term": "Environmental",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    },
+    {
+      "term": "停机储运最大海拔",
+      "role": "subject",
+      "key": "subject",
+      "value": "operating_environment",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    },
+    {
+      "term": "停机储运",
+      "role": "axis",
+      "key": "power_state",
+      "value": "storage_transport",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    },
+    {
+      "term": "Nonoperating (storage and transportation)",
+      "role": "axis",
+      "key": "power_state",
+      "value": "storage_transport",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    },
+    {
+      "term": "海拔",
+      "role": "axis",
+      "key": "environmental_quantity",
+      "value": "altitude",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    },
+    {
+      "term": "海拔",
+      "role": "measure",
+      "key": "measure",
+      "value": "altitude",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    },
+    {
+      "term": "Maximum altitude",
+      "role": "measure",
+      "key": "measure",
+      "value": "altitude",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    },
+    {
+      "term": "最大海拔",
+      "role": "axis",
+      "key": "bound",
+      "value": "max",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    },
+    {
+      "term": "Maximum altitude",
+      "role": "axis",
+      "key": "bound",
+      "value": "max",
+      "source_ref": "PUBLIC/cisco-cbw150ax-altitude_storage_transport"
+    },
+    {
+      "term": "仅接入点",
+      "role": "subject",
+      "key": "subject",
+      "value": "product",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_mass"
+    },
+    {
+      "term": "重量",
+      "role": "measure",
+      "key": "measure",
+      "value": "mass",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_mass"
+    },
+    {
+      "term": "Weight",
+      "role": "measure",
+      "key": "measure",
+      "value": "mass",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_mass"
+    },
+    {
+      "term": "不含安装支架和其它附件",
+      "role": "axis",
+      "key": "accessories",
+      "value": "excluded",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_mass"
+    },
+    {
+      "term": "无支架及附件",
+      "role": "axis",
+      "key": "accessories",
+      "value": "excluded",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_mass"
+    },
+    {
+      "term": "宽长高",
+      "role": "measure",
+      "key": "measure",
+      "value": "dimensions",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_dimensions"
+    },
+    {
+      "term": "Dimensions",
+      "role": "measure",
+      "key": "measure",
+      "value": "dimensions",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_dimensions"
+    },
+    {
+      "term": "不带安装支架",
+      "role": "axis",
+      "key": "mounting_bracket",
+      "value": "excluded",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_dimensions"
+    },
+    {
+      "term": "无安装支架",
+      "role": "axis",
+      "key": "mounting_bracket",
+      "value": "excluded",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_dimensions"
+    },
+    {
+      "term": "宽长高",
+      "role": "axis",
+      "key": "dimension_axes",
+      "value": "ordered_wlh",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_dimensions"
+    },
+    {
+      "term": "宽、长、高顺序",
+      "role": "axis",
+      "key": "dimension_axes",
+      "value": "ordered_wlh",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_dimensions"
+    },
+    {
+      "term": "W x L x H",
+      "role": "axis",
+      "key": "dimension_axes",
+      "value": "ordered_wlh",
+      "source_ref": "PUBLIC/cisco-cbw150ax-bare_access_point_dimensions"
+    }
+  ]
+}

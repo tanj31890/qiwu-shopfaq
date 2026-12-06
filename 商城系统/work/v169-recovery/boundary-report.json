@@ -1,0 +1,563 @@
+{
+  "acceptance": {
+    "independent_top1_gain": false,
+    "no_observed_rank_regression": true
+  },
+  "bge_adapter_sha256": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+  "enable_semantic_model": false,
+  "independent_sha256": "f3356ba36fb38a6c2b25ed95495e9bded82776a5fd69fc8516617322606acb83",
+  "sections": {
+    "independent_direct": {
+      "endpoint_top1": 9,
+      "endpoint_top2": 9,
+      "hybrid_top1": 9,
+      "hybrid_top2": 9,
+      "improved": 0,
+      "n": 9,
+      "name_top1": 7,
+      "name_top2": 9,
+      "runtime_top1": 9,
+      "runtime_top2": 9,
+      "worse": 0
+    },
+    "independent_followup": {
+      "endpoint_top1": 4,
+      "endpoint_top2": 7,
+      "hybrid_top1": 4,
+      "hybrid_top2": 7,
+      "improved": 0,
+      "n": 9,
+      "name_top1": 5,
+      "name_top2": 7,
+      "runtime_top1": 4,
+      "runtime_top2": 7,
+      "worse": 0
+    },
+    "independent_null": {
+      "n": 6,
+      "null_promoted": 0
+    },
+    "prior_direct": {
+      "endpoint_top1": 6,
+      "endpoint_top2": 6,
+      "hybrid_top1": 6,
+      "hybrid_top2": 6,
+      "improved": 0,
+      "n": 6,
+      "name_top1": 4,
+      "name_top2": 6,
+      "runtime_top1": 6,
+      "runtime_top2": 6,
+      "worse": 0
+    },
+    "prior_followup": {
+      "endpoint_top1": 4,
+      "endpoint_top2": 6,
+      "hybrid_top1": 5,
+      "hybrid_top2": 6,
+      "improved": 0,
+      "n": 6,
+      "name_top1": 5,
+      "name_top2": 6,
+      "runtime_top1": 5,
+      "runtime_top2": 6,
+      "worse": 0
+    }
+  },
+  "semantic_model_sha256": "79c20ea16b1c6ab35dd670305281d7fced1a388b110b3ae2fdeba8e0cfea8ba1",
+  "training": {
+    "archive_rehearsal": 16,
+    "authored": 84,
+    "epochs": 55,
+    "seed": 3297,
+    "train_sha256": "53c06dec5bc91a7b5e7b5f513a3500a899e63048177f67bc9c6bc631423fbd95",
+    "unique": 100,
+    "validation": 24,
+    "validation_accepted": 16,
+    "validation_sha256": "075adbead6f12d1066d686dd2c91154269e234d935b68418e4b4b70640123348",
+    "validation_top1": 22,
+    "validation_wrong_accepted": 0
+  },
+  "units": [
+    {
+      "carried": false,
+      "gold": "安装占深",
+      "key": "unseen-13-0-full",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 2,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 2.10659,
+        "name_only": -0.83034
+      }
+    },
+    {
+      "carried": false,
+      "gold": "槽边离柜距",
+      "key": "unseen-14-0-full",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 2,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 1.73643,
+        "name_only": -0.08423
+      }
+    },
+    {
+      "carried": false,
+      "gold": "两卡扣中点距",
+      "key": "unseen-15-0-full",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 9.70012,
+        "name_only": 6.64146
+      }
+    },
+    {
+      "carried": false,
+      "gold": "盒内最低处到盖净高",
+      "key": "unseen-16-0-full",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 8.34136,
+        "name_only": 6.54035
+      }
+    },
+    {
+      "carried": false,
+      "gold": "每筒环扣数",
+      "key": "unseen-17-0-full",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 8.7958,
+        "name_only": 9.0256
+      }
+    },
+    {
+      "carried": false,
+      "gold": "标示束法",
+      "key": "unseen-18-0-full",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 10.43387,
+        "name_only": 1.03795
+      }
+    },
+    {
+      "carried": false,
+      "gold": "安装占深",
+      "key": "unseen-13-0-full-memory",
+      "ranks": {
+        "endpoint": 2,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": -0.66258,
+        "name_only": 1.2242
+      }
+    },
+    {
+      "carried": false,
+      "gold": "槽边离柜距",
+      "key": "unseen-14-0-full-memory",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 1.1672,
+        "name_only": 0.74162
+      }
+    },
+    {
+      "carried": false,
+      "gold": "两卡扣中点距",
+      "key": "unseen-15-0-full-memory",
+      "ranks": {
+        "endpoint": 2,
+        "hybrid": 2,
+        "name": 1,
+        "runtime": 2
+      },
+      "raw_margin": {
+        "endpoint": -0.71669,
+        "name_only": 1.10053
+      }
+    },
+    {
+      "carried": false,
+      "gold": "盒内最低处到盖净高",
+      "key": "unseen-16-0-full-memory",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 4.52463,
+        "name_only": 0.38233
+      }
+    },
+    {
+      "carried": false,
+      "gold": "每筒环扣数",
+      "key": "unseen-17-0-full-memory",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 2.3992,
+        "name_only": 4.73901
+      }
+    },
+    {
+      "carried": false,
+      "gold": "标示束法",
+      "key": "unseen-18-0-full-memory",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 2,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 2.2508,
+        "name_only": -0.37813
+      }
+    },
+    {
+      "carried": false,
+      "gold": "伸台量",
+      "key": "independent-01",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 2,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 0.85935,
+        "name_only": -0.37356
+      }
+    },
+    {
+      "carried": false,
+      "gold": "过线腹深",
+      "key": "independent-02",
+      "ranks": {
+        "endpoint": 3,
+        "hybrid": 3,
+        "name": 3,
+        "runtime": 3
+      },
+      "raw_margin": {
+        "endpoint": -3.59864,
+        "name_only": -2.65497
+      }
+    },
+    {
+      "carried": false,
+      "gold": "两耳节距",
+      "key": "independent-03",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 3.14439,
+        "name_only": 2.01229
+      }
+    },
+    {
+      "changed": false,
+      "expected": null,
+      "key": "independent-04"
+    },
+    {
+      "carried": false,
+      "gold": "票仓里高",
+      "key": "independent-05",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 9.64253,
+        "name_only": 1.31074
+      }
+    },
+    {
+      "carried": false,
+      "gold": "台面外宽",
+      "key": "independent-06",
+      "ranks": {
+        "endpoint": 2,
+        "hybrid": 2,
+        "name": 2,
+        "runtime": 2
+      },
+      "raw_margin": {
+        "endpoint": -0.78525,
+        "name_only": -1.33913
+      }
+    },
+    {
+      "carried": false,
+      "gold": "屉底清尺",
+      "key": "independent-07",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 4.92515,
+        "name_only": 0.2894
+      }
+    },
+    {
+      "carried": false,
+      "gold": "探出值",
+      "key": "independent-08",
+      "ranks": {
+        "endpoint": 2,
+        "hybrid": 2,
+        "name": 2,
+        "runtime": 2
+      },
+      "raw_margin": {
+        "endpoint": -1.92757,
+        "name_only": -4.62875
+      }
+    },
+    {
+      "changed": false,
+      "expected": null,
+      "key": "independent-09"
+    },
+    {
+      "carried": false,
+      "gold": "足顶全高",
+      "key": "independent-10",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 6.97366,
+        "name_only": 2.07713
+      }
+    },
+    {
+      "carried": false,
+      "gold": "螺眼跨",
+      "key": "independent-11",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 5.20394,
+        "name_only": 0.71044
+      }
+    },
+    {
+      "carried": false,
+      "gold": "垂墙前占",
+      "key": "independent-12",
+      "ranks": {
+        "endpoint": 2,
+        "hybrid": 2,
+        "name": 1,
+        "runtime": 2
+      },
+      "raw_margin": {
+        "endpoint": -0.9682,
+        "name_only": 2.82485
+      }
+    },
+    {
+      "changed": false,
+      "expected": null,
+      "key": "independent-13"
+    },
+    {
+      "carried": false,
+      "gold": "架总阔",
+      "key": "independent-14",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 5.48869,
+        "name_only": 0.2195
+      }
+    },
+    {
+      "carried": false,
+      "gold": "匣室内高",
+      "key": "independent-15",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 4.88745,
+        "name_only": 3.52599
+      }
+    },
+    {
+      "carried": false,
+      "gold": "含轴净重",
+      "key": "independent-16",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 9.88493,
+        "name_only": 3.10189
+      }
+    },
+    {
+      "changed": false,
+      "expected": null,
+      "key": "independent-17"
+    },
+    {
+      "carried": false,
+      "gold": "固定眼跨",
+      "key": "independent-18",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 6.18157,
+        "name_only": 1.23626
+      }
+    },
+    {
+      "carried": false,
+      "gold": "框内清长",
+      "key": "independent-19",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 3.33072,
+        "name_only": 3.08421
+      }
+    },
+    {
+      "changed": false,
+      "expected": null,
+      "key": "independent-20"
+    },
+    {
+      "carried": false,
+      "gold": "梁面挑出",
+      "key": "independent-21",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 1,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 4.21558,
+        "name_only": 6.73139
+      }
+    },
+    {
+      "carried": false,
+      "gold": "打孔双心间距",
+      "key": "independent-22",
+      "ranks": {
+        "endpoint": 1,
+        "hybrid": 1,
+        "name": 2,
+        "runtime": 1
+      },
+      "raw_margin": {
+        "endpoint": 5.09068,
+        "name_only": -0.04592
+      }
+    },
+    {
+      "changed": false,
+      "expected": null,
+      "key": "independent-23"
+    },
+    {
+      "carried": false,
+      "gold": "整机标重",
+      "key": "independent-24",
+      "ranks": {
+        "endpoint": 3,
+        "hybrid": 3,
+        "name": 3,
+        "runtime": 3
+      },
+      "raw_margin": {
+        "endpoint": -3.77726,
+        "name_only": -4.11298
+      }
+    }
+  ]
+}

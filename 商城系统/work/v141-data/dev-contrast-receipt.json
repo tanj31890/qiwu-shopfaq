@@ -1,0 +1,36 @@
+{
+  "dev_unchanged_sha256": "6ee659d7a2e402e87f85043dc45e9b0d98053aa0d68bf59f606d9ad152aac50b",
+  "rows": 22,
+  "contrast_groups": 11,
+  "supervised_candidate_labels": {
+    "conflict": 22,
+    "support": 22
+  },
+  "merged_query_rows": 49,
+  "merged_supportable_query_rows": 39,
+  "merged_supervised_competition_query_rows": 22,
+  "unique_document_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73",
+  "other_split_document_overlap": 0,
+  "same_field_competitor_pairs": [
+    [
+      "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed",
+      "PUBLIC/tp-link-archer-ax21-v5-wifi_24ghz_speed"
+    ],
+    [
+      "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_5ghz",
+      "PUBLIC/tp-link-archer-ax21-v5-wireless_standard_24ghz"
+    ],
+    [
+      "PUBLIC/tp-link-archer-ax21-v5-wan_port_count",
+      "PUBLIC/tp-link-archer-ax21-v5-lan_port_count"
+    ]
+  ],
+  "renderer_sha256": "e3998601da96869c351e66884e5f23c3a1bb9076177021272dfce0b0d240600e",
+  "real_customer_dialogues": 0,
+  "independent_human_review_completed": false,
+  "sha256": {
+    "dev-contrast.jsonl": "8efe86946f717fee52ef9afa2c6b7d476c0a2b5440362c4540d63ddf031b405f",
+    "dev-contrast-audit.jsonl": "2e99dd354574c25fad6f9b55248bfa33e98f38adad348da18d496ab24effb2b7",
+    "dev-contrast-author.json": "d733f8461de5b9f2e2e292e0f2b581389222fea2823cbfb636e6def282e3557a"
+  }
+}

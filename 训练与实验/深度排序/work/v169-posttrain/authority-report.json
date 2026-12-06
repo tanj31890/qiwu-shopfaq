@@ -1,0 +1,18 @@
+{
+  "comparisons": {
+    "completed": false,
+    "historical_best_verified": false
+  },
+  "labels_sha256": "2662131d6bed0209e4ad6d4aeec68fc3435762f79a6ed21570c2f8a5e50ccd26",
+  "predictions_sha256": "9330ebc3fdf792a0588d72944edfc3d1e4e5cd094655dad093b1f77c0858f0e4",
+  "public_sha256": "0d3b9576252ae49e2d177b8daf0643ba820ddc156f64b6554678910d08dc51a5",
+  "scores": {
+    "authority_only": {
+      "clicks": 120,
+      "correct": 95,
+      "missing_rejected": 20,
+      "supported": 100,
+      "wrong": 0
+    }
+  }
+}

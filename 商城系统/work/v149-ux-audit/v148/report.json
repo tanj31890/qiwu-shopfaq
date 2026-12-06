@@ -1,0 +1,93 @@
+{
+  "/api/chat": {
+    "tasks": 5,
+    "all_steps_correct": 1,
+    "complete_conversation": 1,
+    "critical": 0,
+    "asked_for_correct_dimension": 0,
+    "achieved_after_condition": 0,
+    "final_verified_fields": 2,
+    "explicit_switch_offer": 0,
+    "switch_then_read": 0,
+    "second_first_and_both": 1,
+    "renewed": 1,
+    "old_rejected": 1,
+    "appropriate_noaccess": 0
+  },
+  "/api/commerce/knowledge": {
+    "tasks": 5,
+    "all_steps_correct": 1,
+    "complete_conversation": 1,
+    "critical": 0,
+    "asked_for_correct_dimension": 0,
+    "achieved_after_condition": 0,
+    "final_verified_fields": 2,
+    "explicit_switch_offer": 0,
+    "switch_then_read": 0,
+    "second_first_and_both": 1,
+    "renewed": 1,
+    "old_rejected": 1,
+    "appropriate_noaccess": 0
+  },
+  "edge": {
+    "page_visits": 5,
+    "real_http_parity": 5,
+    "healthy_pages": 5,
+    "verified_readers": 2,
+    "complete_public_requests": 1,
+    "by_task": {
+      "scope-frequency": {
+        "first_actions": 0,
+        "initially_visible": 0,
+        "active_actions": [
+          0,
+          0
+        ],
+        "user_steps": 1,
+        "verified_readers": []
+      },
+      "scope-colour": {
+        "first_actions": 0,
+        "initially_visible": 0,
+        "active_actions": [
+          0,
+          0
+        ],
+        "user_steps": 1,
+        "verified_readers": []
+      },
+      "switch-source": {
+        "first_actions": 0,
+        "initially_visible": 0,
+        "active_actions": [
+          0
+        ],
+        "user_steps": 0,
+        "verified_readers": []
+      },
+      "second-first": {
+        "first_actions": 39,
+        "initially_visible": 10,
+        "active_actions": [
+          39,
+          19,
+          1
+        ],
+        "user_steps": 2,
+        "verified_readers": [
+          "makita-xph14z-length",
+          "makita-xph14z-voltage"
+        ]
+      },
+      "no-private": {
+        "first_actions": 0,
+        "initially_visible": 0,
+        "active_actions": [
+          0
+        ],
+        "user_steps": 0,
+        "verified_readers": []
+      }
+    }
+  }
+}

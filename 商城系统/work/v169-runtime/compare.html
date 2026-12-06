@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>商品对比 · 绮物集</title>
+  <link rel="stylesheet" href="/store.css"><link rel="stylesheet" href="/shop-brand.css">
+  <link rel="stylesheet" href="/compare-page.css">
+  <script src="/compare-shop.js" type="module"></script>
+  <script src="/store-saved.js" type="module"></script>
+  <script src="/store-account.js" defer></script>
+</head>
+<body class="compare-page">
+  <a class="skip" href="#main">跳至主要内容</a>
+  <header class="store-header">
+  <div class="store-shell masthead">
+    <a class="wordmark shop-wordmark" href="/">绮物集</a>
+    <form id="store-search" action="/" role="search">
+      <label class="sr-only" for="store-query">搜索商品</label>
+      <div class="store-query-field"><input id="store-query" name="q" type="search" placeholder="搜商品、品牌、规格或货号" maxlength="120"></div>
+      <button type="submit" class="primary">搜索</button>
+    </form>
+    <div class="header-actions">
+      <a href="/?favorites=1" data-header-saved="favorites">收藏<span aria-hidden="true"></span></a>
+      <a href="/?selection=1" data-header-saved="saved">选购清单<span aria-hidden="true"></span></a>
+      <div class="store-account" data-store-account><a class="login" data-account-login href="/after-sales#account-access">顾客登录</a><a class="account-operator" href="/operator" hidden>管理员入口</a></div>
+    </div>
+  </div>
+  <div class="store-shell market-strip">
+    <nav aria-label="主导航">
+      <a class="header-directory" href="/?directory=1">全部类目</a>
+      <a href="/">逛商品</a><a id="shop-compare-link" href="/compare" aria-current="page">商品对比</a><a href="/after-sales" aria-label="我的订单与售后">订单与售后</a>
+    </nav>
+  </div>
+</header>
+  <main id="main" class="store-shell compare-shell" tabindex="-1">
+    <a id="compare-return" href="/" hidden>‹ 返回商品目录</a>
+    <div class="compare-heading market-mast"><div>
+      <h1>商品对比</h1>
+      <p>并排查看最多三个规格的价格、库存与品牌资料。</p>
+    </div><a class="expert-link" href="#advanced">高级核验</a></div>
+    <div class="compare-layout">
+      <section class="compare-main" aria-labelledby="compare-workbench">
+        <div class="compare-toolbar">
+          <div><h2 id="compare-workbench" tabindex="-1">规格对照</h2><p id="compare-count" role="status">正在读取商品目录…</p></div>
+          <div class="compare-actions">
+            <label id="difference-label" hidden><input id="differences-only" type="checkbox"> 只看差异</label>
+            <button id="clear-comparison" type="button" hidden>清空</button>
+            <button id="retry-compare-catalogue" type="button" hidden>重新载入</button>
+            <button id="open-picker" class="primary" type="button" disabled>添加商品</button>
+          </div>
+        </div>
+        <p id="compare-route-status" class="compare-route-status" role="status" hidden></p>
+        <div id="compare-candidate" hidden>
+          <p id="compare-candidate-label"></p>
+          <button id="append-compare-candidate" type="button">添加此规格</button>
+          <form id="replace-compare-candidate" hidden>
+            <label for="compare-candidate-slot">选择要替换的规格</label>
+            <select id="compare-candidate-slot" required aria-describedby="compare-candidate-label"></select>
+            <button type="submit" class="primary" disabled>替换为此规格</button>
+          </form>
+        </div>
+        <div id="compare-content"></div>
+      </section>
+      <aside class="compare-suggestions" aria-labelledby="suggestion-heading">
+        <h2 id="suggestion-heading">选商品</h2>
+        <div id="compare-suggestions"></div>
+      </aside>
+    </div>
+    <details id="advanced" class="advanced-tools">
+      <summary>高级规格核验</summary>
+      <p class="advanced-lede">测摆放空间、算整包数量或核验配件时，按已发布资料逐项计算。</p>
+      <p id="advanced-status" role="status" hidden></p>
+      <details class="comparison-assist">
+        <summary>描述想查的规格，选择字段</summary>
+        <form id="field-help-form">
+          <div class="helper-inputs">
+            <label>商品<select id="field-help-product" required></select></label>
+            <label>具体规格<select id="field-help-condition" required></select></label>
+            <label class="helper-question">想核对什么<textarea id="field-help-question" maxlength="140" rows="2" required></textarea></label>
+          </div>
+          <div class="controls">
+            <button id="field-help-submit" type="submit" class="primary" disabled>显示可核对字段</button>
+            <button id="field-help-review" type="button">从历史问题选</button>
+            <button id="field-help-source-picker" type="button">选择资料来源</button>
+          </div>
+        </form>
+        <p id="field-help-status" role="status"></p>
+        <div id="field-help-earlier" class="controls" aria-label="可继续核对的历史问题"></div>
+        <div id="field-help-options" class="controls"></div>
+        <div id="field-help-answer" aria-live="polite"></div>
+      </details>
+      <form id="comparison-form">
+        <div id="jobs"></div>
+        <div class="controls">
+          <button id="add-job" type="button" disabled>再加一项</button>
+          <button id="run-jobs" type="submit" class="primary" disabled>核对所选资料</button>
+        </div>
+      </form>
+      <p id="comparison-status" role="status"></p>
+      <section id="comparison-results" aria-label="高级核对结果"></section>
+    </details>
+  </main>
+  <dialog id="compare-picker" class="portrait-sheet" aria-labelledby="picker-title">
+    <div class="picker-header"><h2 id="picker-title">添加到对比</h2><button id="close-picker" type="button">关闭</button></div>
+    <div class="picker-query">
+      <label for="picker-query">搜索商品、品牌、规格或货号</label>
+      <div class="picker-search"><input id="picker-query" type="search" placeholder="例如 伯爵茶、棉衬衫、积木"><button id="reset-picker" type="button" hidden>清空搜索</button></div>
+      <p id="picker-status" role="status"></p>
+    </div>
+    <div class="picker-body sheet-scroll">
+      <div id="picker-results"></div>
+    </div>
+  </dialog>
+</body>
+</html>

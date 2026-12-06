@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "dbb058ae84d07a6d9cfbce9180e64fdea7fbc9ecbf8440892643dd7e09be0a3c",
+  "documents": {
+    "osprey-s24-workbook": {
+      "issuer": "manufacturer",
+      "publication": "specification",
+      "publisher_id": "osprey",
+      "publisher_host": "www.osprey.com",
+      "source_url": "https://www.osprey.com/media/wysiwyg/article/assets/S24_Corporate_Workbook.pdf",
+      "source_sha256": "27f0215a61e571f9681e2ee83c60e2997096dc48372d0b74e03f3f4a4e09ece6"
+    },
+    "delonghi-ecam29043sb": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "delonghi",
+      "publisher_host": "www.delonghi.com",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+      "source_sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+    },
+    "delonghi-ecam29084sb": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "delonghi",
+      "publisher_host": "www.delonghi.com",
+      "source_url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine--automatic-milk-frother/ECAM29084SB.html",
+      "source_sha256": "c012ffc6c3f06e8366d10ded51ff913988d3451a8c1f13ac0edca8ce5cfdc5b1"
+    }
+  }
+}

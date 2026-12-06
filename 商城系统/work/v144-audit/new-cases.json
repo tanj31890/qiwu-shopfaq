@@ -1,0 +1,26 @@
+[
+  {"id":"p01","arms":[
+    {"turns":["想给前台买打印机，Brother HL-L2460DW 和 HL-L2405W 贴一起了。","老板圈的是 HL-L2460DW。","黑白单面一口气打，官方最快一分钟出多少页？"],"asks":["brother-hl-l2460dw-print_speed"]},
+    {"turns":["想给前台买打印机，Brother HL-L2460DW 和 HL-L2405W 贴一起了。","刚才圈错了，订小的 HL-L2405W。","黑白单面一口气打，官方最快一分钟出多少页？"],"asks":["brother-hl-l2405w-print_speed"]}]},
+  {"id":"p02","arms":[
+    {"turns":["我要给 Canon EOS R50 配个小云台。","黑色那台，装上电池和卡，按官方称重口径。","相机这边我该预算多少克？"],"asks":["canon-r50-body-battery-card-black"]},
+    {"turns":["我要给 Canon EOS R50 配个小云台。","黑色那台，电池和卡都拿出来，按官方裸机口径。","相机这边我该预算多少克？"],"asks":["canon-r50-body-only-black"]}]},
+  {"id":"p03","arms":[
+    {"turns":["Canon EOS R50 我订了白色款，卡和电池都装上。","厂家标的重量我好抄进表里，是多少？"],"asks":["canon-r50-body-battery-card-white"]},
+    {"turns":["Canon EOS R50 我订了白色款，卡和电池都装上。","我的背带、快装板也挂上了，没放秤上。我手里这一套眼下重多少？"],"asks":["?physical"]}]},
+  {"id":"p04","arms":[
+    {"turns":["仓库问我 Brother HL-L2405W 那台怎么备纸。","进纸盘一次最多能塞几张？顺便查一下我买这台的那单东西寄到哪了。"],"asks":["brother-hl-l2405w-paper_input_capacity","?order"]},
+    {"turns":["仓库问我 Brother HL-L2405W 那台怎么备纸。","先看我买这台的那单东西寄到哪了。还有，进纸盘一次最多能塞几张？"],"asks":["?order","brother-hl-l2405w-paper_input_capacity"]}]},
+  {"id":"p05","arms":[
+    {"turns":["我的佳能 EOS R50 明天收货，先对一下参数。","机身总像素这栏官方写的是多少？"],"asks":["canon-r50-total-pixels"]},
+    {"turns":["我的佳能 EOS R50 明天收货，先对一下参数。","总像素就先别看了，改看有效像素。那栏官方写的是多少？"],"asks":["canon-r50-effective-pixels"]}]},
+  {"id":"p06","arms":[
+    {"turns":["我买了 Brother HL-L2460DW，单位做资产登记。","按官网的规格，收纸盘最多能堆多少张？我还想确认我自己的订单付款到底成功了没有。"],"asks":["brother-hl-l2460dw-output_capacity","?order"]},
+    {"turns":["我买了 Brother HL-L2460DW，单位做资产登记。","按官网的规格，收纸盘最多能堆多少张？我还想确认眼下我桌上那台的盘里实际有几张，我人没在工位。"],"asks":["brother-hl-l2460dw-output_capacity","?physical"]}]},
+  {"id":"p07","arms":[
+    {"turns":["我在比 Canon EOS R50，看的两栏都叫重量。","白色，官方数字，电池和卡都算上。","到底是多少克？"],"asks":["canon-r50-body-battery-card-white"]},
+    {"turns":["我在比 Canon EOS R50，看的两栏都叫重量。","白色没错。收回刚才那项，我还没弄清要填带电池和卡还是只算裸机。","到底是多少克？"],"asks":["?measure"]}]},
+  {"id":"p08","arms":[
+    {"turns":["我在楼下等快递。","帮忙看看我刚订的那台打印机发货了没，我还没登录店铺。"],"asks":["?order"]},
+    {"turns":["我在楼下等快递。","帮忙看看同事用他自己的账号订的打印机发货了没，他没授权给我。"],"asks":["?foreign"]}]}
+]

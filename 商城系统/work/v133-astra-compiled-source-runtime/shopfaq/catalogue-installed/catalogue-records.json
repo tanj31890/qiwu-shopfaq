@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "9b4c1c773b561dc7bfee811cffea5214b1396018f889e2facbead321e02e6d15",
+  "documents": {
+    "tp-link-archer-ax21": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "tp-link",
+      "publisher_host": "www.tp-link.com",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax21/",
+      "source_sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+    },
+    "tp-link-archer-ax55": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "tp-link",
+      "publisher_host": "www.tp-link.com",
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+      "source_sha256": "80edcf9e05c05e65fd4b20009946e084f1267c96481876b9d080c0d274ae8075"
+    },
+    "brother-hl-l2405w": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "brother",
+      "publisher_host": "www.brother-usa.com",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2405W",
+      "source_sha256": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0"
+    },
+    "brother-hl-l2460dw": {
+      "issuer": "manufacturer",
+      "publication": "product_page",
+      "publisher_id": "brother",
+      "publisher_host": "www.brother-usa.com",
+      "source_url": "https://www.brother-usa.com/p/laser-printers/HLL2460DW",
+      "source_sha256": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9"
+    }
+  }
+}

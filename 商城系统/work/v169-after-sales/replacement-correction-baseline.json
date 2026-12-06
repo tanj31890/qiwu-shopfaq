@@ -1,0 +1,38 @@
+{
+  "order": "CO-1007/L1",
+  "allowed_actions": [
+    "confirm_replacement_delivery"
+  ],
+  "correction_http": [
+    400,
+    {
+      "code": "invalid_request",
+      "error": "请求字段无效。"
+    }
+  ],
+  "void_http": [
+    400,
+    {
+      "code": "invalid_request",
+      "error": "请求字段无效。"
+    }
+  ],
+  "second_dispatch_http": [
+    409,
+    {
+      "code": "invalid_transition",
+      "error": "当前状态不支持该操作。"
+    }
+  ],
+  "status": "replacement_shipped",
+  "sqlite_shipments": [
+    [
+      "SIM-VOID-OLD",
+      2,
+      null
+    ]
+  ],
+  "sqlite_ledger": [],
+  "backend_sha256": "df0d5224390c0defb80b73b822628ea69e344a3e1785914d9c27465f921002be",
+  "archive_sha256": "a1a87abe6f15e5a90ea64a640ce3ebc51b89aba93e24fec1d27093e77b2d2ab5"
+}

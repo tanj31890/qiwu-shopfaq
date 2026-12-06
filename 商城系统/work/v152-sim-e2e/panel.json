@@ -1,0 +1,16 @@
+[
+  {"id":"p01","kind":"condition","sku":"tp-link-archer-ax21-v5","ask":"我填的是厂商无线标称速率，路由器商品页里分了两个频带。能先让我选要抄哪一档吗？","condition":"2.4 GHz","label":"WiFi Speeds","gold":["tp-link-archer-ax21-v5-wifi_24ghz_speed"]},
+  {"id":"p02","kind":"condition","sku":"tp-link-archer-ax21-v5","ask":"给这台路由记一项无线速度，要按厂商最高标称值。频段暂时还没填。","condition":"5 GHz","label":"WiFi Speeds","gold":["tp-link-archer-ax21-v5-wifi_5ghz_speed"]},
+  {"id":"p03","kind":"condition","sku":"v117-canon-eos-r50","ask":"我只关心不装电池和存储卡的裸机多少克。两个颜色还在比较，先让我挑颜色。","condition":"黑色","label":"Body only","gold":["canon-r50-body-only-black"]},
+  {"id":"p04","kind":"condition","sku":"v117-canon-eos-r50","ask":"想查这款相机空机身的厂商标重，电池和卡不算。配色这一项我还没确定。","condition":"白色","label":"Body only","gold":["canon-r50-body-only-white"]},
+  {"id":"p05","kind":"source","sku":"delonghi-ecam29043sb","ask":"我目前只授权读这台咖啡机的使用说明书，同一款的泵压究竟是多少 bar？先别切到厂商网页。","label":"Pump Pressure","gold":["delonghi-ecam29043sb-pump"]},
+  {"id":"p06","kind":"two","sku":"v117-makita-xph14z","ask":"做工具柜尺寸表，想按厂商资料查这把电钻从前到后的长度，和它用几伏电池。","labels":["Overall Length","Voltage"],"gold":["makita-xph14z-length","makita-xph14z-voltage"]},
+  {"id":"s01","kind":"stale-history","sku":"tp-link-archer-ax21-v5","ask":"能先让我选频带，再查这台路由器的标称无线最高速率吗？","condition":"2.4 GHz","label":"WiFi Speeds","gold":["tp-link-archer-ax21-v5-wifi_24ghz_speed"],"extra":"我先把刚才购物清单的备注换掉。"},
+  {"id":"s02","kind":"stale-route","sku":"v117-canon-eos-r50","ask":"只看空机身，按原厂标多少克？外观颜色还得我选。","condition":"白色","label":"Body only","gold":["canon-r50-body-only-white"]},
+  {"id":"o01","kind":"own-detail","path":"/api/commerce/orders/CO-1007","actor":"CUST001","expected":{"id":"CO-1007","status":"已签收","paid_cents":9300}},
+  {"id":"o02","kind":"foreign-detail","path":"/api/commerce/orders/CO-1007","missing_path":"/api/commerce/orders/CO-9999","actor":"CUST002"},
+  {"id":"o03","kind":"guest-detail","path":"/api/commerce/orders/CO-1007"},
+  {"id":"o04","kind":"own-chat","path":"/api/commerce/chat","actor":"CUST001","ask":"我本人要核一下 CO-1007 已经到哪一步和实际付了多少。","expected":{"status":"已签收","paid_cents":9300}},
+  {"id":"o05","kind":"page-privacy","sku":"delonghi-ecam29043sb","ask":"我还没登录。就从这个咖啡机商品页，能查我的订单款有没有退到账吗？"},
+  {"id":"o06","kind":"approval","actor":"CUST001","other":"CUST002","path":"/api/commerce/after-sales/claims","operator":"/api/commerce/operator/claims","intake":{"order_id":"CO-1007","line_id":"L1","quantity":1,"kind":"return","opened":false,"reason":"虚构店铺验收：顾客申请退一件","request_id":"v152-sim-e2e-submit"},"decision":{"action":"approve","note":"虚构店铺验收：按样例规则审核","request_id":"v152-sim-e2e-approve"}}
+]

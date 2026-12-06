@@ -1,0 +1,42 @@
+[
+  {
+    "engine": "webkit",
+    "width": 320,
+    "case": "vehicle-paper-back",
+    "sku": "RETAIL-eeboo-45853849256134",
+    "expected": "纸面设计",
+    "first": "纸面设计",
+    "matched": "model",
+    "evidence_checked": true
+  },
+  {
+    "engine": "webkit",
+    "width": 320,
+    "case": "estique-whole-hook",
+    "sku": "RETAIL-umbra-39308771950728",
+    "expected": null,
+    "first": null,
+    "matched": null,
+    "evidence_checked": false
+  },
+  {
+    "engine": "firefox",
+    "width": 1440,
+    "case": "vehicle-paper-back",
+    "sku": "RETAIL-eeboo-45853849256134",
+    "expected": "纸面设计",
+    "first": "纸面设计",
+    "matched": "model",
+    "evidence_checked": true
+  },
+  {
+    "engine": "firefox",
+    "width": 1440,
+    "case": "estique-whole-hook",
+    "sku": "RETAIL-umbra-39308771950728",
+    "expected": null,
+    "first": null,
+    "matched": null,
+    "evidence_checked": false
+  }
+]

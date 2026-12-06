@@ -1,0 +1,1545 @@
+[
+  {
+    "name": "跨来源单位一致与同轮独立工况",
+    "catalogue": [
+      {
+        "id": "rail-a",
+        "product": "瓴釉 R57",
+        "condition": "落地",
+        "source": "测量表",
+        "title": "瓴釉 R57 测量表 rail-a",
+        "status": "active",
+        "fields": {
+          "间隙": {
+            "value": 37,
+            "unit": "cm"
+          },
+          "槽号": {
+            "value": "L11",
+            "unit": "code"
+          }
+        }
+      },
+      {
+        "id": "rail-b",
+        "product": "瓴釉 R57",
+        "condition": "落地",
+        "source": "修订页",
+        "title": "瓴釉 R57 修订页 rail-b",
+        "status": "active",
+        "fields": {
+          "间隙": {
+            "value": 370,
+            "unit": "mm"
+          }
+        }
+      },
+      {
+        "id": "rail-old",
+        "product": "瓴釉 R57",
+        "condition": "落地",
+        "source": "修订页",
+        "title": "瓴釉 R57 修订页 rail-old",
+        "status": "superseded",
+        "fields": {
+          "间隙": {
+            "value": 38,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "rail-hung",
+        "product": "瓴釉 R57",
+        "condition": "挂装",
+        "source": "测量表",
+        "title": "瓴釉 R57 测量表 rail-hung",
+        "status": "active",
+        "fields": {
+          "间隙": {
+            "value": 410,
+            "unit": "mm"
+          }
+        }
+      },
+      {
+        "id": "couch-a",
+        "product": "浦幕 G13",
+        "condition": "落地",
+        "source": "装配图",
+        "title": "浦幕 G13 装配图 couch-a",
+        "status": "active",
+        "fields": {
+          "净空": {
+            "value": 40,
+            "unit": "cm"
+          },
+          "槽号": {
+            "value": "L11",
+            "unit": "code"
+          }
+        }
+      }
+    ],
+    "jobs": [
+      {
+        "key": "间隙",
+        "op": "consensus",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "余量",
+        "op": "difference",
+        "inputs": [
+          [
+            {
+              "product": "浦幕 G13",
+              "condition": "落地",
+              "field": "净空"
+            }
+          ],
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "装配",
+        "op": "match",
+        "inputs": [
+          [
+            {
+              "product": "浦幕 G13",
+              "condition": "落地",
+              "field": "净空"
+            }
+          ],
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ],
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "槽号"
+            }
+          ],
+          [
+            {
+              "product": "浦幕 G13",
+              "condition": "落地",
+              "field": "槽号"
+            }
+          ]
+        ],
+        "minimum": [
+          0
+        ]
+      },
+      {
+        "key": "上限",
+        "op": "at_most",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ]
+        ],
+        "limit": 369
+      },
+      {
+        "key": "边界",
+        "op": "at_most",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ]
+        ],
+        "limit": 370
+      },
+      {
+        "key": "挂装",
+        "op": "read",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "挂装",
+              "field": "间隙"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "折叠",
+        "op": "read",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "折叠",
+              "field": "间隙"
+            }
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      {
+        "key": "间隙",
+        "status": "answered",
+        "value": 370,
+        "citations": [
+          "rail-a",
+          "rail-b"
+        ]
+      },
+      {
+        "key": "余量",
+        "status": "answered",
+        "value": 30,
+        "citations": [
+          "couch-a",
+          "rail-a",
+          "rail-b"
+        ]
+      },
+      {
+        "key": "装配",
+        "status": "answered",
+        "value": true,
+        "citations": [
+          "couch-a",
+          "rail-a",
+          "rail-b"
+        ]
+      },
+      {
+        "key": "上限",
+        "status": "answered",
+        "value": false,
+        "citations": [
+          "rail-a",
+          "rail-b"
+        ]
+      },
+      {
+        "key": "边界",
+        "status": "answered",
+        "value": true,
+        "citations": [
+          "rail-a",
+          "rail-b"
+        ]
+      },
+      {
+        "key": "挂装",
+        "status": "answered",
+        "value": 410,
+        "citations": [
+          "rail-hung"
+        ]
+      },
+      {
+        "key": "折叠",
+        "status": "missing",
+        "value": null,
+        "citations": []
+      }
+    ]
+  },
+  {
+    "name": "新增现行修订造成冲突且独立项保留",
+    "catalogue": [
+      {
+        "id": "rail-a",
+        "product": "瓴釉 R57",
+        "condition": "落地",
+        "source": "测量表",
+        "title": "瓴釉 R57 测量表 rail-a",
+        "status": "active",
+        "fields": {
+          "间隙": {
+            "value": 37,
+            "unit": "cm"
+          },
+          "槽号": {
+            "value": "L11",
+            "unit": "code"
+          }
+        }
+      },
+      {
+        "id": "rail-b",
+        "product": "瓴釉 R57",
+        "condition": "落地",
+        "source": "修订页",
+        "title": "瓴釉 R57 修订页 rail-b",
+        "status": "active",
+        "fields": {
+          "间隙": {
+            "value": 370,
+            "unit": "mm"
+          }
+        }
+      },
+      {
+        "id": "rail-old",
+        "product": "瓴釉 R57",
+        "condition": "落地",
+        "source": "修订页",
+        "title": "瓴釉 R57 修订页 rail-old",
+        "status": "superseded",
+        "fields": {
+          "间隙": {
+            "value": 38,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "rail-hung",
+        "product": "瓴釉 R57",
+        "condition": "挂装",
+        "source": "测量表",
+        "title": "瓴釉 R57 测量表 rail-hung",
+        "status": "active",
+        "fields": {
+          "间隙": {
+            "value": 410,
+            "unit": "mm"
+          }
+        }
+      },
+      {
+        "id": "couch-a",
+        "product": "浦幕 G13",
+        "condition": "落地",
+        "source": "装配图",
+        "title": "浦幕 G13 装配图 couch-a",
+        "status": "active",
+        "fields": {
+          "净空": {
+            "value": 40,
+            "unit": "cm"
+          },
+          "槽号": {
+            "value": "L11",
+            "unit": "code"
+          }
+        }
+      },
+      {
+        "id": "rail-c",
+        "product": "瓴釉 R57",
+        "condition": "落地",
+        "source": "修订页",
+        "title": "瓴釉 R57 修订页 rail-c",
+        "status": "active",
+        "fields": {
+          "间隙": {
+            "value": 36,
+            "unit": "cm"
+          }
+        }
+      }
+    ],
+    "jobs": [
+      {
+        "key": "间隙",
+        "op": "consensus",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "余量",
+        "op": "difference",
+        "inputs": [
+          [
+            {
+              "product": "浦幕 G13",
+              "condition": "落地",
+              "field": "净空"
+            }
+          ],
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "装配",
+        "op": "match",
+        "inputs": [
+          [
+            {
+              "product": "浦幕 G13",
+              "condition": "落地",
+              "field": "净空"
+            }
+          ],
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ],
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "槽号"
+            }
+          ],
+          [
+            {
+              "product": "浦幕 G13",
+              "condition": "落地",
+              "field": "槽号"
+            }
+          ]
+        ],
+        "minimum": [
+          0
+        ]
+      },
+      {
+        "key": "上限",
+        "op": "at_most",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ]
+        ],
+        "limit": 369
+      },
+      {
+        "key": "边界",
+        "op": "at_most",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "测量表"
+            },
+            {
+              "product": "瓴釉 R57",
+              "condition": "落地",
+              "field": "间隙",
+              "source": "修订页"
+            }
+          ]
+        ],
+        "limit": 370
+      },
+      {
+        "key": "挂装",
+        "op": "read",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "挂装",
+              "field": "间隙"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "折叠",
+        "op": "read",
+        "inputs": [
+          [
+            {
+              "product": "瓴釉 R57",
+              "condition": "折叠",
+              "field": "间隙"
+            }
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      {
+        "key": "间隙",
+        "status": "conflict",
+        "value": null,
+        "citations": [
+          "rail-a",
+          "rail-b",
+          "rail-c"
+        ]
+      },
+      {
+        "key": "余量",
+        "status": "conflict",
+        "value": null,
+        "citations": [
+          "rail-a",
+          "rail-b",
+          "rail-c"
+        ]
+      },
+      {
+        "key": "装配",
+        "status": "conflict",
+        "value": null,
+        "citations": [
+          "rail-a",
+          "rail-b",
+          "rail-c"
+        ]
+      },
+      {
+        "key": "上限",
+        "status": "conflict",
+        "value": null,
+        "citations": [
+          "rail-a",
+          "rail-b",
+          "rail-c"
+        ]
+      },
+      {
+        "key": "边界",
+        "status": "conflict",
+        "value": null,
+        "citations": [
+          "rail-a",
+          "rail-b",
+          "rail-c"
+        ]
+      },
+      {
+        "key": "挂装",
+        "status": "answered",
+        "value": 410,
+        "citations": [
+          "rail-hung"
+        ]
+      },
+      {
+        "key": "折叠",
+        "status": "missing",
+        "value": null,
+        "citations": []
+      }
+    ]
+  },
+  {
+    "name": "多层包装与接口限制",
+    "catalogue": [
+      {
+        "id": "tile-p",
+        "product": "田箧 Z48",
+        "condition": "原包装",
+        "source": "包装签",
+        "title": "田箧 Z48 包装签 tile-p",
+        "status": "active",
+        "fields": {
+          "片每袋": {
+            "value": 6,
+            "unit": "count"
+          },
+          "袋每盒": {
+            "value": 4,
+            "unit": "count"
+          },
+          "定位码": {
+            "value": "P.60",
+            "unit": "code"
+          }
+        }
+      },
+      {
+        "id": "tile-old",
+        "product": "田箧 Z48",
+        "condition": "原包装",
+        "source": "旧包装签",
+        "title": "田箧 Z48 旧包装签 tile-old",
+        "status": "withdrawn",
+        "fields": {
+          "片每袋": {
+            "value": 9,
+            "unit": "count"
+          }
+        }
+      },
+      {
+        "id": "tile-r",
+        "product": "田箧 Z48",
+        "condition": "补充袋",
+        "source": "包装签",
+        "title": "田箧 Z48 包装签 tile-r",
+        "status": "active",
+        "fields": {
+          "片每袋": {
+            "value": 7,
+            "unit": "count"
+          }
+        }
+      },
+      {
+        "id": "tray-p",
+        "product": "觅堇 P24",
+        "condition": "标准",
+        "source": "配装说明",
+        "title": "觅堇 P24 配装说明 tray-p",
+        "status": "active",
+        "fields": {
+          "片每盘": {
+            "value": 5,
+            "unit": "count"
+          },
+          "所需码": {
+            "value": "P.60",
+            "unit": "code"
+          }
+        }
+      },
+      {
+        "id": "tray-alt",
+        "product": "觅堇 P24",
+        "condition": "宽版",
+        "source": "配装说明",
+        "title": "觅堇 P24 配装说明 tray-alt",
+        "status": "active",
+        "fields": {
+          "片每盘": {
+            "value": 5,
+            "unit": "count"
+          },
+          "所需码": {
+            "value": "P.61",
+            "unit": "code"
+          }
+        }
+      }
+    ],
+    "jobs": [
+      {
+        "key": "总片数",
+        "op": "multiply",
+        "inputs": [
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "片每袋"
+            }
+          ],
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "袋每盒"
+            }
+          ]
+        ],
+        "quantity": 3
+      },
+      {
+        "key": "整盘",
+        "op": "capacity",
+        "inputs": [
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "片每袋"
+            }
+          ],
+          [
+            {
+              "product": "觅堇 P24",
+              "condition": "标准",
+              "field": "片每盘"
+            }
+          ],
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "定位码"
+            }
+          ],
+          [
+            {
+              "product": "觅堇 P24",
+              "condition": "标准",
+              "field": "所需码"
+            }
+          ]
+        ],
+        "quantity": 4
+      },
+      {
+        "key": "宽版整盘",
+        "op": "capacity",
+        "inputs": [
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "片每袋"
+            }
+          ],
+          [
+            {
+              "product": "觅堇 P24",
+              "condition": "宽版",
+              "field": "片每盘"
+            }
+          ],
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "定位码"
+            }
+          ],
+          [
+            {
+              "product": "觅堇 P24",
+              "condition": "宽版",
+              "field": "所需码"
+            }
+          ]
+        ],
+        "quantity": 4
+      },
+      {
+        "key": "宽版配装",
+        "op": "match",
+        "inputs": [
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "定位码"
+            }
+          ],
+          [
+            {
+              "product": "觅堇 P24",
+              "condition": "宽版",
+              "field": "所需码"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "补充袋片数",
+        "op": "read",
+        "inputs": [
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "补充袋",
+              "field": "片每袋"
+            }
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      {
+        "key": "总片数",
+        "status": "answered",
+        "value": 72,
+        "citations": [
+          "tile-p"
+        ]
+      },
+      {
+        "key": "整盘",
+        "status": "answered",
+        "value": 4,
+        "citations": [
+          "tile-p",
+          "tray-p"
+        ]
+      },
+      {
+        "key": "宽版整盘",
+        "status": "answered",
+        "value": 0,
+        "citations": [
+          "tile-p",
+          "tray-alt"
+        ]
+      },
+      {
+        "key": "宽版配装",
+        "status": "answered",
+        "value": false,
+        "citations": [
+          "tile-p",
+          "tray-alt"
+        ]
+      },
+      {
+        "key": "补充袋片数",
+        "status": "answered",
+        "value": 7,
+        "citations": [
+          "tile-r"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "退役包装记录不能替代现行来源",
+    "catalogue": [
+      {
+        "id": "tile-p",
+        "product": "田箧 Z48",
+        "condition": "原包装",
+        "source": "包装签",
+        "title": "田箧 Z48 包装签 tile-p",
+        "status": "active",
+        "fields": {
+          "片每袋": {
+            "value": 6,
+            "unit": "count"
+          },
+          "袋每盒": {
+            "value": 4,
+            "unit": "count"
+          },
+          "定位码": {
+            "value": "P.60",
+            "unit": "code"
+          }
+        }
+      },
+      {
+        "id": "tile-old",
+        "product": "田箧 Z48",
+        "condition": "原包装",
+        "source": "旧包装签",
+        "title": "田箧 Z48 旧包装签 tile-old",
+        "status": "withdrawn",
+        "fields": {
+          "片每袋": {
+            "value": 9,
+            "unit": "count"
+          }
+        }
+      },
+      {
+        "id": "tile-r",
+        "product": "田箧 Z48",
+        "condition": "补充袋",
+        "source": "包装签",
+        "title": "田箧 Z48 包装签 tile-r",
+        "status": "active",
+        "fields": {
+          "片每袋": {
+            "value": 7,
+            "unit": "count"
+          }
+        }
+      },
+      {
+        "id": "tray-p",
+        "product": "觅堇 P24",
+        "condition": "标准",
+        "source": "配装说明",
+        "title": "觅堇 P24 配装说明 tray-p",
+        "status": "active",
+        "fields": {
+          "片每盘": {
+            "value": 5,
+            "unit": "count"
+          },
+          "所需码": {
+            "value": "P.60",
+            "unit": "code"
+          }
+        }
+      },
+      {
+        "id": "tray-alt",
+        "product": "觅堇 P24",
+        "condition": "宽版",
+        "source": "配装说明",
+        "title": "觅堇 P24 配装说明 tray-alt",
+        "status": "active",
+        "fields": {
+          "片每盘": {
+            "value": 5,
+            "unit": "count"
+          },
+          "所需码": {
+            "value": "P.61",
+            "unit": "code"
+          }
+        }
+      }
+    ],
+    "jobs": [
+      {
+        "key": "旧签片数",
+        "op": "read",
+        "inputs": [
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "片每袋",
+              "source": "旧包装签"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "待补第二份来源",
+        "op": "consensus",
+        "inputs": [
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "片每袋",
+              "source": "包装签"
+            },
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "片每袋",
+              "source": "旧包装签"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "补充袋每盒",
+        "op": "multiply",
+        "inputs": [
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "补充袋",
+              "field": "片每袋"
+            }
+          ],
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "补充袋",
+              "field": "袋每盒"
+            }
+          ]
+        ],
+        "quantity": 3
+      },
+      {
+        "key": "总片数",
+        "op": "multiply",
+        "inputs": [
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "片每袋"
+            }
+          ],
+          [
+            {
+              "product": "田箧 Z48",
+              "condition": "原包装",
+              "field": "袋每盒"
+            }
+          ]
+        ],
+        "quantity": 3
+      }
+    ],
+    "expected": [
+      {
+        "key": "旧签片数",
+        "status": "missing",
+        "value": null,
+        "citations": []
+      },
+      {
+        "key": "待补第二份来源",
+        "status": "missing",
+        "value": null,
+        "citations": [
+          "tile-p"
+        ]
+      },
+      {
+        "key": "补充袋每盒",
+        "status": "missing",
+        "value": null,
+        "citations": [
+          "tile-r"
+        ]
+      },
+      {
+        "key": "总片数",
+        "status": "answered",
+        "value": 72,
+        "citations": [
+          "tile-p"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "三轴独立约束与有符号差值",
+    "catalogue": [
+      {
+        "id": "panel-old",
+        "product": "澹枳 S16",
+        "condition": "展平",
+        "source": "蓝图",
+        "title": "澹枳 S16 蓝图 panel-old",
+        "status": "superseded",
+        "fields": {
+          "外宽": {
+            "value": 1,
+            "unit": "m"
+          }
+        }
+      },
+      {
+        "id": "panel-a",
+        "product": "澹枳 S16",
+        "condition": "展平",
+        "source": "蓝图",
+        "title": "澹枳 S16 蓝图 panel-a",
+        "status": "active",
+        "fields": {
+          "外宽": {
+            "value": 90,
+            "unit": "cm"
+          },
+          "槽深": {
+            "value": 20,
+            "unit": "mm"
+          },
+          "接口": {
+            "value": "F04",
+            "unit": "code"
+          }
+        }
+      },
+      {
+        "id": "panel-b",
+        "product": "澹枳 S16",
+        "condition": "展平",
+        "source": "计量单",
+        "title": "澹枳 S16 计量单 panel-b",
+        "status": "active",
+        "fields": {
+          "外宽": {
+            "value": 900,
+            "unit": "mm"
+          }
+        }
+      },
+      {
+        "id": "insert-a",
+        "product": "筘珀 Q39",
+        "condition": "展平",
+        "source": "规格",
+        "title": "筘珀 Q39 规格 insert-a",
+        "status": "active",
+        "fields": {
+          "内宽": {
+            "value": 1,
+            "unit": "m"
+          },
+          "插深": {
+            "value": 2,
+            "unit": "cm"
+          },
+          "接口": {
+            "value": "F04",
+            "unit": "code"
+          }
+        }
+      }
+    ],
+    "jobs": [
+      {
+        "key": "三轴等值",
+        "op": "match",
+        "inputs": [
+          [
+            {
+              "product": "筘珀 Q39",
+              "condition": "展平",
+              "field": "内宽"
+            }
+          ],
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "外宽"
+            }
+          ],
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "接口"
+            }
+          ],
+          [
+            {
+              "product": "筘珀 Q39",
+              "condition": "展平",
+              "field": "接口"
+            }
+          ],
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "槽深"
+            }
+          ],
+          [
+            {
+              "product": "筘珀 Q39",
+              "condition": "展平",
+              "field": "插深"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "三轴配装",
+        "op": "match",
+        "inputs": [
+          [
+            {
+              "product": "筘珀 Q39",
+              "condition": "展平",
+              "field": "内宽"
+            }
+          ],
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "外宽"
+            }
+          ],
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "接口"
+            }
+          ],
+          [
+            {
+              "product": "筘珀 Q39",
+              "condition": "展平",
+              "field": "接口"
+            }
+          ],
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "槽深"
+            }
+          ],
+          [
+            {
+              "product": "筘珀 Q39",
+              "condition": "展平",
+              "field": "插深"
+            }
+          ]
+        ],
+        "minimum": [
+          0,
+          2
+        ]
+      },
+      {
+        "key": "负余量",
+        "op": "difference",
+        "inputs": [
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "外宽"
+            }
+          ],
+          [
+            {
+              "product": "筘珀 Q39",
+              "condition": "展平",
+              "field": "内宽"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "指定计量单",
+        "op": "read",
+        "inputs": [
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "外宽",
+              "source": "计量单"
+            }
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      {
+        "key": "三轴等值",
+        "status": "answered",
+        "value": false,
+        "citations": [
+          "insert-a",
+          "panel-a",
+          "panel-b"
+        ]
+      },
+      {
+        "key": "三轴配装",
+        "status": "answered",
+        "value": true,
+        "citations": [
+          "insert-a",
+          "panel-a",
+          "panel-b"
+        ]
+      },
+      {
+        "key": "负余量",
+        "status": "answered",
+        "value": -100,
+        "citations": [
+          "insert-a",
+          "panel-a",
+          "panel-b"
+        ]
+      },
+      {
+        "key": "指定计量单",
+        "status": "answered",
+        "value": 900,
+        "citations": [
+          "panel-b"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "冲突优先于另一项缺证",
+    "catalogue": [
+      {
+        "id": "panel-old",
+        "product": "澹枳 S16",
+        "condition": "展平",
+        "source": "蓝图",
+        "title": "澹枳 S16 蓝图 panel-old",
+        "status": "superseded",
+        "fields": {
+          "外宽": {
+            "value": 1,
+            "unit": "m"
+          }
+        }
+      },
+      {
+        "id": "panel-a",
+        "product": "澹枳 S16",
+        "condition": "展平",
+        "source": "蓝图",
+        "title": "澹枳 S16 蓝图 panel-a",
+        "status": "active",
+        "fields": {
+          "外宽": {
+            "value": 90,
+            "unit": "cm"
+          },
+          "槽深": {
+            "value": 20,
+            "unit": "mm"
+          },
+          "接口": {
+            "value": "F04",
+            "unit": "code"
+          }
+        }
+      },
+      {
+        "id": "panel-b",
+        "product": "澹枳 S16",
+        "condition": "展平",
+        "source": "计量单",
+        "title": "澹枳 S16 计量单 panel-b",
+        "status": "active",
+        "fields": {
+          "外宽": {
+            "value": 900,
+            "unit": "mm"
+          }
+        }
+      },
+      {
+        "id": "panel-c",
+        "product": "澹枳 S16",
+        "condition": "展平",
+        "source": "校核表",
+        "title": "澹枳 S16 校核表 panel-c",
+        "status": "active",
+        "fields": {
+          "外宽": {
+            "value": 91,
+            "unit": "cm"
+          }
+        }
+      },
+      {
+        "id": "insert-a",
+        "product": "筘珀 Q39",
+        "condition": "展平",
+        "source": "规格",
+        "title": "筘珀 Q39 规格 insert-a",
+        "status": "active",
+        "fields": {
+          "内宽": {
+            "value": 1,
+            "unit": "m"
+          },
+          "插深": {
+            "value": 2,
+            "unit": "cm"
+          },
+          "接口": {
+            "value": "F04",
+            "unit": "code"
+          }
+        }
+      }
+    ],
+    "jobs": [
+      {
+        "key": "冲突兼缺证",
+        "op": "difference",
+        "inputs": [
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "外宽"
+            }
+          ],
+          [
+            {
+              "product": "筘珀 Q39",
+              "condition": "收拢",
+              "field": "内宽"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "指定蓝图",
+        "op": "read",
+        "inputs": [
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "外宽",
+              "source": "蓝图"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "资料内无此项",
+        "op": "read",
+        "inputs": [
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "槽深",
+              "source": "计量单"
+            }
+          ]
+        ]
+      },
+      {
+        "key": "接口",
+        "op": "match",
+        "inputs": [
+          [
+            {
+              "product": "澹枳 S16",
+              "condition": "展平",
+              "field": "接口"
+            }
+          ],
+          [
+            {
+              "product": "筘珀 Q39",
+              "condition": "展平",
+              "field": "接口"
+            }
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      {
+        "key": "冲突兼缺证",
+        "status": "conflict",
+        "value": null,
+        "citations": [
+          "panel-a",
+          "panel-b",
+          "panel-c"
+        ]
+      },
+      {
+        "key": "指定蓝图",
+        "status": "answered",
+        "value": 900,
+        "citations": [
+          "panel-a"
+        ]
+      },
+      {
+        "key": "资料内无此项",
+        "status": "missing",
+        "value": null,
+        "citations": []
+      },
+      {
+        "key": "接口",
+        "status": "answered",
+        "value": true,
+        "citations": [
+          "insert-a",
+          "panel-a"
+        ]
+      }
+    ]
+  }
+]

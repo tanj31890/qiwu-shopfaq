@@ -1,0 +1,38 @@
+{
+  "product_sha256": "605bd126caccc73a402a670403e973b700fcb24510ce48b7ce666f7fd3efe24f",
+  "opened_cases_sha256": "89c8c6c7166e86b14d86faa09933b32ba8c8e871cf48c293c574e10e2fbe71cf",
+  "source_freeze_sha256": "705d01f31b618abced668dbfcd52b9f267fa5ba33c46c5e5b849b72ef6c3f385",
+  "observer_sha256": "a10b5d2b054bf7bd497b428c62a0fa03ef31d170d932acf6ca27ec9a0cc868a9",
+  "state_sha256": "ba43de349bbb2f12140de9a947ad5ec45347f649ad26d638888de8412be1efe8",
+  "scorer_sha256": "c991323a25501920427dc7a09cfa2aebdee40ce5d49db0fed093c36b5102af06",
+  "routes": {
+    "/api/chat": {
+      "unexpected_first_citations": 0,
+      "supported": 25,
+      "first_correct_citation": 13,
+      "first_strict_value_source": 13,
+      "oracle_strict_value_source": 25,
+      "missed_first_recovered": 12,
+      "public_fault_probes": 4,
+      "fault_rejected_by_archive": 0,
+      "fault_accepted_wrong_archive": 4,
+      "boundary_total": 11,
+      "boundary_uncited": 11,
+      "boundary_action_and_slot": 8
+    },
+    "/api/commerce/knowledge": {
+      "unexpected_first_citations": 0,
+      "supported": 25,
+      "first_correct_citation": 13,
+      "first_strict_value_source": 13,
+      "oracle_strict_value_source": 25,
+      "missed_first_recovered": 12,
+      "public_fault_probes": 4,
+      "fault_rejected_by_archive": 0,
+      "fault_accepted_wrong_archive": 4,
+      "boundary_total": 11,
+      "boundary_uncited": 11,
+      "boundary_action_and_slot": 9
+    }
+  }
+}

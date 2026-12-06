@@ -1,0 +1,52 @@
+[
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "TP-Link Archer AX21 V5 的厂商规格表「WiFi Speeds」列为 5 GHz: 1201 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless transmission rates are the physical rates derived from IEEE Standard 802.11 specifications. Range and coverage specifications are based upon test results under normal usage conditions. Actual wireless transmission rate and wireless coverage are not guaranteed and will vary as a result of 1) environmental factors, including building materials, physical objects and obstacles, 2) network conditions, including local interference, volume and density of traffic, product location, network complexity, and network overhead and 3) client limitations, including rated performance, location, connection quality, and client condition. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+    "section": "Specifications / WIRELESS",
+    "url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax21/",
+    "sha256": "136a10f7d1417ca343b686dfd993cf9e8f7daa0e52acbc07289e3bc25f25be73"
+  },
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/canon-r50-body-only-white",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only.",
+    "section": "Specifications PDF p.15 / Dimensions and Weight / Weight",
+    "url": "https://downloads.canon.com/ow/camera/EOS-R50-Spec-Sheet.pdf",
+    "sha256": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd"
+  },
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/delonghi-ecam29043sb-pump",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "De'Longhi Magnifica Evo ECAM29043SB 的Pump Pressure (bar)为 15 bar。",
+    "section": "Product page / Technical specifications / Technical Data / Pump Pressure (bar)",
+    "url": "https://www.delonghi.com/en-us/p/magnifica-evo-magnifica-evo-espresso-machine/ECAM29043SB.html?pid=0132220070",
+    "sha256": "29e22b58cef15809f44023ed0692cab750e83fb868daba949efc2abda56e3c33"
+  },
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/makita-xph14z-voltage",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "Makita XPH14Z 的Battery platform voltage为 18 V。",
+    "section": "Specifications / Battery",
+    "url": "https://makitatools.com/products/details/XPH14Z",
+    "sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+  },
+  {
+    "status": 200,
+    "stale": 404,
+    "id": "PUBLIC/makita-xph14z-length",
+    "version": "public-spec-f391ae38d14f12c1",
+    "body": "Makita XPH14Z 的Overall length为 7 in.。",
+    "section": "Specifications / Overall Length",
+    "url": "https://makitatools.com/products/details/XPH14Z",
+    "sha256": "8d1585872bff9161b577c4e85e74027302ecd267d36522a93b8d80d8c6cb7f37"
+  }
+]

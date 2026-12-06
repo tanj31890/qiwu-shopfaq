@@ -1,0 +1,600 @@
+{
+  "products": [
+    {
+      "id": "SKU001",
+      "name": "轻舟65W充电器",
+      "aliases": [
+        "轻舟65W",
+        "轻舟充电头"
+      ],
+      "category": "充电器",
+      "price_cents": 12900,
+      "connector": "USB-C",
+      "features": [
+        "65W输出",
+        "折叠插脚"
+      ],
+      "short_aliases": []
+    },
+    {
+      "id": "SKU002",
+      "name": "星桥100W充电线",
+      "aliases": [
+        "星桥线",
+        "星桥100W"
+      ],
+      "category": "数据线",
+      "price_cents": 3900,
+      "connector": "USB-C",
+      "features": [
+        "1.5米",
+        "100W充电"
+      ],
+      "short_aliases": []
+    },
+    {
+      "id": "SKU003",
+      "name": "青柠有线耳机",
+      "aliases": [
+        "青柠耳机",
+        "青柠入耳式"
+      ],
+      "category": "耳机",
+      "price_cents": 6900,
+      "connector": "3.5mm",
+      "features": [
+        "线控麦克风",
+        "入耳式"
+      ],
+      "short_aliases": []
+    },
+    {
+      "id": "SKU004",
+      "name": "墨竹静音鼠标",
+      "aliases": [
+        "墨竹鼠标",
+        "墨竹静音款"
+      ],
+      "category": "鼠标",
+      "price_cents": 5900,
+      "connector": "USB-A",
+      "features": [
+        "有线连接",
+        "静音按键"
+      ],
+      "short_aliases": []
+    },
+    {
+      "id": "SKU005",
+      "name": "流萤阅读灯",
+      "aliases": [
+        "流萤灯",
+        "流萤台灯"
+      ],
+      "category": "台灯",
+      "price_cents": 8900,
+      "connector": "USB-C",
+      "features": [
+        "三档色温",
+        "夹座"
+      ],
+      "short_aliases": []
+    },
+    {
+      "id": "SKU006",
+      "name": "云阶数字键盘",
+      "aliases": [
+        "云阶小键盘",
+        "云阶键盘"
+      ],
+      "category": "键盘",
+      "price_cents": 7900,
+      "connector": "USB-A",
+      "features": [
+        "有线连接",
+        "19键"
+      ],
+      "short_aliases": []
+    },
+    {
+      "id": "SKU007",
+      "name": "山岚便携音箱",
+      "aliases": [
+        "山岚便携小音箱",
+        "山岚便携款"
+      ],
+      "category": "音箱",
+      "price_cents": 15900,
+      "connector": "USB-C",
+      "features": [
+        "双扬声器",
+        "挂绳"
+      ],
+      "short_aliases": [
+        "便携款",
+        "便携版"
+      ]
+    },
+    {
+      "id": "SKU008",
+      "name": "山岚桌面音箱",
+      "aliases": [
+        "山岚桌面款",
+        "山岚双声道"
+      ],
+      "category": "音箱",
+      "price_cents": 19900,
+      "connector": "3.5mm",
+      "features": [
+        "立体声",
+        "旋钮调音"
+      ],
+      "short_aliases": [
+        "桌面款",
+        "桌面版"
+      ]
+    },
+    {
+      "id": "SKU009",
+      "name": "潮汐四口扩展坞",
+      "aliases": [
+        "潮汐四口",
+        "四口潮汐坞"
+      ],
+      "category": "扩展坞",
+      "price_cents": 9900,
+      "connector": "USB-C",
+      "features": [
+        "四口扩展",
+        "铝合金外壳"
+      ],
+      "short_aliases": [
+        "四口",
+        "四口款"
+      ]
+    },
+    {
+      "id": "SKU010",
+      "name": "潮汐七口扩展坞",
+      "aliases": [
+        "潮汐七口",
+        "七口潮汐坞"
+      ],
+      "category": "扩展坞",
+      "price_cents": 16900,
+      "connector": "USB-C",
+      "features": [
+        "七口扩展",
+        "千兆网口"
+      ],
+      "short_aliases": [
+        "七口",
+        "七口那款"
+      ]
+    },
+    {
+      "id": "SKU011",
+      "name": "远帆标准读卡器",
+      "aliases": [
+        "远帆标准版",
+        "标准远帆"
+      ],
+      "category": "读卡器",
+      "price_cents": 4900,
+      "connector": "USB-A",
+      "features": [
+        "SD卡槽",
+        "单卡读取"
+      ],
+      "short_aliases": [
+        "标准版"
+      ]
+    },
+    {
+      "id": "SKU012",
+      "name": "远帆双槽读卡器",
+      "aliases": [
+        "远帆双槽版",
+        "双槽远帆"
+      ],
+      "category": "读卡器",
+      "price_cents": 7900,
+      "connector": "USB-C",
+      "features": [
+        "SD卡槽",
+        "TF卡槽"
+      ],
+      "short_aliases": [
+        "双槽版"
+      ]
+    },
+    {
+      "id": "SKU013",
+      "name": "白榆触控投影笔",
+      "aliases": [
+        "白榆触控款",
+        "白榆触控"
+      ],
+      "category": "投影笔",
+      "price_cents": 11900,
+      "connector": "USB-A",
+      "features": [
+        "触控翻页",
+        "可收纳接收头"
+      ],
+      "short_aliases": [
+        "触控款"
+      ]
+    },
+    {
+      "id": "SKU014",
+      "name": "白榆数显投影笔",
+      "aliases": [
+        "白榆数显款",
+        "白榆数显"
+      ],
+      "category": "投影笔",
+      "price_cents": 14900,
+      "connector": "USB-C",
+      "features": [
+        "数显计时",
+        "震动提醒"
+      ],
+      "short_aliases": [
+        "数显款"
+      ]
+    }
+  ],
+  "policies": [
+    {
+      "id": "POL-SHIPPING",
+      "version": "v1",
+      "effective_from": "2025-01-01",
+      "title": "发货时效",
+      "body": "所有在售商品适用。发货时效为48小时内发出（按付款时间起算）。",
+      "topic": "shipping",
+      "sku_ids": [],
+      "fields": {
+        "dispatch_hours": 48
+      }
+    },
+    {
+      "id": "POL-SHIPPING",
+      "version": "v2",
+      "effective_from": "2026-10-01",
+      "title": "发货时效",
+      "body": "所有在售商品适用。发货时效为24小时内发出（按付款时间起算）。",
+      "topic": "shipping",
+      "sku_ids": [],
+      "fields": {
+        "dispatch_hours": 24
+      }
+    },
+    {
+      "id": "POL-WARRANTY",
+      "version": "v1",
+      "effective_from": "2025-01-01",
+      "title": "保修期限",
+      "body": "所有在售商品适用。保修期限为12个月（自签收日起算）。",
+      "topic": "warranty",
+      "sku_ids": [],
+      "fields": {
+        "months": 12
+      }
+    },
+    {
+      "id": "POL-WARRANTY",
+      "version": "v2",
+      "effective_from": "2026-10-01",
+      "title": "保修期限",
+      "body": "所有在售商品适用。保修期限为24个月（自签收日起算）。",
+      "topic": "warranty",
+      "sku_ids": [],
+      "fields": {
+        "months": 24
+      }
+    },
+    {
+      "id": "POL-REFUND",
+      "version": "v1",
+      "effective_from": "2025-01-01",
+      "title": "退款到账",
+      "body": "所有在售商品适用。退款到账为5个工作日内原路退回（自退款审核通过后起算）。",
+      "topic": "refund",
+      "sku_ids": [],
+      "fields": {
+        "business_days": 5
+      }
+    },
+    {
+      "id": "POL-REFUND",
+      "version": "v2",
+      "effective_from": "2026-10-01",
+      "title": "退款到账",
+      "body": "所有在售商品适用。退款到账为3个工作日内原路退回（自退款审核通过后起算）。",
+      "topic": "refund",
+      "sku_ids": [],
+      "fields": {
+        "business_days": 3
+      }
+    },
+    {
+      "id": "POL-INVOICE",
+      "version": "v1",
+      "effective_from": "2025-01-01",
+      "title": "电子发票",
+      "body": "所有在售商品支持电子发票。付款后在订单详情页选择“申请发票”，填写抬头后提交。",
+      "topic": "invoice",
+      "sku_ids": [],
+      "fields": {
+        "channel": "订单详情页"
+      }
+    },
+    {
+      "id": "POL-INVOICE",
+      "version": "v2",
+      "effective_from": "2026-10-01",
+      "title": "电子发票",
+      "body": "所有在售商品支持电子发票。付款后在订单详情页选择“申请发票”，填写抬头后提交。",
+      "topic": "invoice",
+      "sku_ids": [],
+      "fields": {
+        "channel": "订单详情页"
+      }
+    },
+    {
+      "id": "POL-RETURN",
+      "version": "v1",
+      "effective_from": "2025-01-01",
+      "title": "无理由退货",
+      "body": "所有在售商品的无理由退货须保持未拆封。北京时间签收当天记为第0天，签收后第7天当天仍可申请，次日起超过期限。按咨询参考日的有效版本判定。",
+      "topic": "return",
+      "sku_ids": [],
+      "fields": {
+        "days": 7,
+        "requires_unopened": true
+      }
+    },
+    {
+      "id": "POL-RETURN",
+      "version": "v2",
+      "effective_from": "2026-10-01",
+      "title": "无理由退货",
+      "body": "所有在售商品的无理由退货须保持未拆封。北京时间签收当天记为第0天，签收后第10天当天仍可申请，次日起超过期限。按咨询参考日的有效版本判定。",
+      "topic": "return",
+      "sku_ids": [],
+      "fields": {
+        "days": 10,
+        "requires_unopened": true
+      }
+    },
+    {
+      "id": "POL-EXCHANGE",
+      "version": "v1",
+      "effective_from": "2025-01-01",
+      "title": "质量问题换货",
+      "body": "所有在售商品经核实存在质量问题，可于签收后15个自然日内申请换货（含截止日）。签收日记为第0天，已拆封也可提交质量核实。",
+      "topic": "exchange",
+      "sku_ids": [],
+      "fields": {
+        "days": 15,
+        "requires_unopened": false
+      }
+    },
+    {
+      "id": "POL-EXCHANGE",
+      "version": "v2",
+      "effective_from": "2026-10-01",
+      "title": "质量问题换货",
+      "body": "所有在售商品经核实存在质量问题，可于签收后15个自然日内申请换货（含截止日）。签收日记为第0天，已拆封也可提交质量核实。",
+      "topic": "exchange",
+      "sku_ids": [],
+      "fields": {
+        "days": 15,
+        "requires_unopened": false
+      }
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD001",
+      "product_id": "SKU001",
+      "status": "已签收",
+      "signed_on": "2026-09-19",
+      "tracking": "SIM00000001",
+      "events": [
+        {
+          "date": "2026-09-17",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-09-18",
+          "status": "运输中",
+          "tracking": "SIM00000001"
+        },
+        {
+          "date": "2026-09-19",
+          "status": "已签收",
+          "tracking": "SIM00000001"
+        }
+      ]
+    },
+    {
+      "id": "ORD002",
+      "product_id": "SKU003",
+      "status": "已签收",
+      "signed_on": "2026-11-12",
+      "tracking": "SIM00000002",
+      "events": [
+        {
+          "date": "2026-11-10",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-11",
+          "status": "运输中",
+          "tracking": "SIM00000002"
+        },
+        {
+          "date": "2026-11-12",
+          "status": "已签收",
+          "tracking": "SIM00000002"
+        }
+      ]
+    },
+    {
+      "id": "ORD003",
+      "product_id": "SKU007",
+      "status": "已签收",
+      "signed_on": "2026-11-19",
+      "tracking": "SIM00000003",
+      "events": [
+        {
+          "date": "2026-11-17",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-18",
+          "status": "运输中",
+          "tracking": "SIM00000003"
+        },
+        {
+          "date": "2026-11-19",
+          "status": "已签收",
+          "tracking": "SIM00000003"
+        }
+      ]
+    },
+    {
+      "id": "ORD004",
+      "product_id": "SKU008",
+      "status": "运输中",
+      "signed_on": null,
+      "tracking": "SIM00000004",
+      "events": [
+        {
+          "date": "2026-11-19",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-20",
+          "status": "运输中",
+          "tracking": "SIM00000004"
+        }
+      ]
+    },
+    {
+      "id": "ORD005",
+      "product_id": "SKU009",
+      "status": "已签收",
+      "signed_on": "2026-11-04",
+      "tracking": "SIM00000005",
+      "events": [
+        {
+          "date": "2026-11-02",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-03",
+          "status": "运输中",
+          "tracking": "SIM00000005"
+        },
+        {
+          "date": "2026-11-04",
+          "status": "已签收",
+          "tracking": "SIM00000005"
+        }
+      ]
+    },
+    {
+      "id": "ORD006",
+      "product_id": "SKU010",
+      "status": "待发货",
+      "signed_on": null,
+      "tracking": null,
+      "events": [
+        {
+          "date": "2026-11-20",
+          "status": "待发货"
+        }
+      ]
+    },
+    {
+      "id": "ORD007",
+      "product_id": "SKU011",
+      "status": "已签收",
+      "signed_on": "2026-11-11",
+      "tracking": "SIM00000007",
+      "events": [
+        {
+          "date": "2026-11-09",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-10",
+          "status": "运输中",
+          "tracking": "SIM00000007"
+        },
+        {
+          "date": "2026-11-11",
+          "status": "已签收",
+          "tracking": "SIM00000007"
+        }
+      ]
+    },
+    {
+      "id": "ORD008",
+      "product_id": "SKU012",
+      "status": "运输中",
+      "signed_on": null,
+      "tracking": "SIM00000008",
+      "events": [
+        {
+          "date": "2026-11-19",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-20",
+          "status": "运输中",
+          "tracking": "SIM00000008"
+        }
+      ]
+    },
+    {
+      "id": "ORD009",
+      "product_id": "SKU013",
+      "status": "已签收",
+      "signed_on": "2026-11-18",
+      "tracking": "SIM00000009",
+      "events": [
+        {
+          "date": "2026-11-16",
+          "status": "待发货"
+        },
+        {
+          "date": "2026-11-17",
+          "status": "运输中",
+          "tracking": "SIM00000009"
+        },
+        {
+          "date": "2026-11-18",
+          "status": "已签收",
+          "tracking": "SIM00000009"
+        }
+      ]
+    },
+    {
+      "id": "ORD010",
+      "product_id": "SKU014",
+      "status": "待发货",
+      "signed_on": null,
+      "tracking": null,
+      "events": [
+        {
+          "date": "2026-11-20",
+          "status": "待发货"
+        }
+      ]
+    }
+  ]
+}

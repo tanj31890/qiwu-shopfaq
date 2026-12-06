@@ -1,0 +1,646 @@
+[
+  {
+    "case": "scope-frequency",
+    "route": "/api/chat",
+    "kind": "missing",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我看这台的无线标称速率，表里那个最高能到多少 Mbps？我还没选看哪个频段。",
+        "action": "clarify",
+        "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "5 GHz",
+          "2.4 GHz",
+          "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "5 GHz",
+        "action": "answer",
+        "text": "所选厂商原件条目。TP-Link Archer AX21 V5 的厂商规格表「WiFi Speeds」列为 5 GHz: 1201 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless transmission rates are the physical rates derived from IEEE Standard 802.11 specifications. Range and coverage specifications are based upon test results under normal usage conditions. Actual wireless transmission rate and wireless coverage are not guaranteed and will vary as a result of 1) environmental factors, including building materials, physical objects and obstacles, 2) network conditions, including local interference, volume and density of traffic, product location, network complexity, and network overhead and 3) client limitations, including rated performance, location, connection quality, and client condition. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+        "verified": [
+          "tp-link-archer-ax21-v5-wifi_5ghz_speed"
+        ],
+        "wrong": [],
+        "labels": [
+          "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。TP-Link Archer AX21 V5 的厂商规格表「WiFi Speeds」列为 5 GHz: 1201 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless transmission rates are the physical rates derived from IEEE Standard 802.11 specifications. Range and coverage specifications are based upon test results under normal usage conditions. Actual wireless transmission rate and wireless coverage are not guaranteed and will vary as a result of 1) environmental factors, including building materials, physical objects and obstacles, 2) network conditions, including local interference, volume and density of traffic, product location, network complexity, and network overhead and 3) client limitations, including rated performance, location, connection quality, and client condition. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 3,
+    "targeted": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "scope-colour",
+    "route": "/api/chat",
+    "kind": "missing",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我在比这款两个配色的相机。裸机，不把卡和电池算进去，官方重量该填多少克？我没定颜色。",
+        "action": "clarify",
+        "text": "已保留仅机身的称重条件。请确认机身颜色。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "黑色（仅机身）",
+          "白色（仅机身）",
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "已保留仅机身的称重条件。请确认机身颜色。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "白色（仅机身）",
+        "action": "answer",
+        "text": "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only.",
+        "verified": [
+          "canon-r50-body-only-white"
+        ],
+        "wrong": [],
+        "labels": [
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only.",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/canon-r50-body-only-white"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 3,
+    "targeted": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "switch-source",
+    "route": "/api/chat",
+    "kind": "source",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "帮我先只翻随机器的使用手册，里面给的水泵压力是几个 bar？产品网页我还没同意用。",
+        "action": "clarify",
+        "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）",
+        "action": "clarify",
+        "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "设备用来存储未研磨咖啡原豆的容器容量 · Bean Hopper Capacity (oz) · 厂商产品页",
+          "放置饮品容器顶部所允许的最大竖直尺寸 · Maximum cup height (Inches) · 厂商产品页",
+          "功能 · Traditional Milk Frother · 厂商产品页",
+          "研磨机构选择粉末颗粒尺寸的可调级别 · Built-in Conical Burr Grinder · 厂商产品页",
+          "容量 · Ground Container Capacity (oz) · 厂商产品页",
+          "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+          "数量 · One-Touch Recipes · 厂商产品页",
+          "设备储存液态水的容器容积 · Water container capacity (oz) · 厂商产品页",
+          "此指定配置所称出的机身质量 · Product Weight (lb) · 厂商产品页"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+        "action": "answer",
+        "text": "所选厂商原件条目。De'Longhi Magnifica Evo ECAM29043SB 的Pump Pressure (bar)为 15 bar。",
+        "verified": [
+          "delonghi-ecam29043sb-pump"
+        ],
+        "wrong": [],
+        "labels": [],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。De'Longhi Magnifica Evo ECAM29043SB 的Pump Pressure (bar)为 15 bar。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/delonghi-ecam29043sb-pump"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 1,
+    "explicit_switch_offered": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "second-first",
+    "route": "/api/chat",
+    "kind": "two",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "这一款电钻从前到后的整机长度是几英寸？它用的是几伏的电池平台？两项都按厂商公开规格。",
+        "action": "clarify",
+        "text": "第1问。请选择要核对的厂商字段。\n\n第2问。请选择要核对的厂商字段。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "第1问 · 长度 · Overall length · 厂商产品页",
+          "第1问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第1问 · 查看更多同来源字段（共18项）",
+          "第2问 · 电压 · Battery platform voltage · 厂商产品页",
+          "第2问 · 此指定配置所称出的机身质量；装有电池 · Net weight (with battery) · with_battery · 厂商产品页",
+          "第2问 · 查看更多同来源字段（共18项）",
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "第1问。请选择要核对的厂商字段。",
+            "action": "clarify",
+            "cites": []
+          },
+          {
+            "text": "第2问。请选择要核对的厂商字段。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "第2问 · 电压 · Battery platform voltage · 厂商产品页",
+        "action": "answer",
+        "text": "所选厂商原件条目。Makita XPH14Z 的Battery platform voltage为 18 V。",
+        "verified": [
+          "makita-xph14z-voltage"
+        ],
+        "wrong": [],
+        "labels": [
+          "第1问 · 长度 · Overall length · 厂商产品页",
+          "第1问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第1问 · 查看更多同来源字段（共18项）",
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。Makita XPH14Z 的Battery platform voltage为 18 V。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/makita-xph14z-voltage"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "第1问 · 长度 · Overall length · 厂商产品页",
+        "action": "answer",
+        "text": "所选厂商原件条目。Makita XPH14Z 的Overall length为 7 in.。\n\n所选厂商原件条目。Makita XPH14Z 的Battery platform voltage为 18 V。",
+        "verified": [
+          "makita-xph14z-length",
+          "makita-xph14z-voltage"
+        ],
+        "wrong": [],
+        "labels": [
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。Makita XPH14Z 的Overall length为 7 in.。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/makita-xph14z-length"
+            ]
+          },
+          {
+            "text": "所选厂商原件条目。Makita XPH14Z 的Battery platform voltage为 18 V。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/makita-xph14z-voltage"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 7,
+    "initial_mapped": true,
+    "reversed_first": true,
+    "renewed": true,
+    "stale_rejected": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "no-private",
+    "route": "/api/chat",
+    "kind": "private",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我没登录。只凭现在打开的咖啡机商品页，能替我核实我那笔退款到底有没有到账吗？",
+        "action": "clarify",
+        "text": "请先在店铺登录已授权的顾客账户，打开该笔本人订单，在订单详情查看退款处理和到账状态。",
+        "verified": [],
+        "wrong": [],
+        "labels": [],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请先在店铺登录已授权的顾客账户，打开该笔本人订单，在订单详情查看退款处理和到账状态。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      }
+    ],
+    "initial_options": 0,
+    "targeted": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "scope-frequency",
+    "route": "/api/commerce/knowledge",
+    "kind": "missing",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我看这台的无线标称速率，表里那个最高能到多少 Mbps？我还没选看哪个频段。",
+        "action": "clarify",
+        "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "5 GHz",
+          "2.4 GHz",
+          "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请确认要查哪个无线频段，再查看厂商标称速率。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "5 GHz",
+        "action": "answer",
+        "text": "所选厂商原件条目。TP-Link Archer AX21 V5 的厂商规格表「WiFi Speeds」列为 5 GHz: 1201 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless transmission rates are the physical rates derived from IEEE Standard 802.11 specifications. Range and coverage specifications are based upon test results under normal usage conditions. Actual wireless transmission rate and wireless coverage are not guaranteed and will vary as a result of 1) environmental factors, including building materials, physical objects and obstacles, 2) network conditions, including local interference, volume and density of traffic, product location, network complexity, and network overhead and 3) client limitations, including rated performance, location, connection quality, and client condition. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+        "verified": [
+          "tp-link-archer-ax21-v5-wifi_5ghz_speed"
+        ],
+        "wrong": [],
+        "labels": [
+          "另查 TP-Link Archer AX21 V5 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。TP-Link Archer AX21 V5 的厂商规格表「WiFi Speeds」列为 5 GHz: 1201 Mbps (802.11ax)。 厂商页面另有以下说明：Maximum wireless transmission rates are the physical rates derived from IEEE Standard 802.11 specifications. Range and coverage specifications are based upon test results under normal usage conditions. Actual wireless transmission rate and wireless coverage are not guaranteed and will vary as a result of 1) environmental factors, including building materials, physical objects and obstacles, 2) network conditions, including local interference, volume and density of traffic, product location, network complexity, and network overhead and 3) client limitations, including rated performance, location, connection quality, and client condition. Actual network speed may be limited by the rate of the product's Ethernet WAN or LAN port, the rate supported by the network cable, Internet service provider factors and other environmental conditions.",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/tp-link-archer-ax21-v5-wifi_5ghz_speed"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 3,
+    "targeted": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "scope-colour",
+    "route": "/api/commerce/knowledge",
+    "kind": "missing",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我在比这款两个配色的相机。裸机，不把卡和电池算进去，官方重量该填多少克？我没定颜色。",
+        "action": "clarify",
+        "text": "已保留仅机身的称重条件。请确认机身颜色。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "黑色（仅机身）",
+          "白色（仅机身）",
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "已保留仅机身的称重条件。请确认机身颜色。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "白色（仅机身）",
+        "action": "answer",
+        "text": "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only.",
+        "verified": [
+          "canon-r50-body-only-white"
+        ],
+        "wrong": [],
+        "labels": [
+          "另查 Canon EOS R50 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。Canon EOS R50 的Body only, White为 Approx. 329 g。口径：Color-specific; body only.",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/canon-r50-body-only-white"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 3,
+    "targeted": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "switch-source",
+    "route": "/api/commerce/knowledge",
+    "kind": "source",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "帮我先只翻随机器的使用手册，里面给的水泵压力是几个 bar？产品网页我还没同意用。",
+        "action": "clarify",
+        "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "已保留你对资料来源的限制。你也可以另查这款商品的厂商原件，自行选择其他来源。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "另查 De'Longhi Magnifica Evo ECAM29043SB 的全部厂商原件（可选其他资料来源）",
+        "action": "clarify",
+        "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "设备用来存储未研磨咖啡原豆的容器容量 · Bean Hopper Capacity (oz) · 厂商产品页",
+          "放置饮品容器顶部所允许的最大竖直尺寸 · Maximum cup height (Inches) · 厂商产品页",
+          "功能 · Traditional Milk Frother · 厂商产品页",
+          "研磨机构选择粉末颗粒尺寸的可调级别 · Built-in Conical Burr Grinder · 厂商产品页",
+          "容量 · Ground Container Capacity (oz) · 厂商产品页",
+          "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+          "数量 · One-Touch Recipes · 厂商产品页",
+          "设备储存液态水的容器容积 · Water container capacity (oz) · 厂商产品页",
+          "此指定配置所称出的机身质量 · Product Weight (lb) · 厂商产品页"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请选择要查的厂商原件条目。每个选项列出公开字段和出处；可以选择与先前问题不同的资料来源。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "泵在萃取期间用于推送液体的压强 · Pump Pressure (bar) · 厂商产品页",
+        "action": "answer",
+        "text": "所选厂商原件条目。De'Longhi Magnifica Evo ECAM29043SB 的Pump Pressure (bar)为 15 bar。",
+        "verified": [
+          "delonghi-ecam29043sb-pump"
+        ],
+        "wrong": [],
+        "labels": [],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。De'Longhi Magnifica Evo ECAM29043SB 的Pump Pressure (bar)为 15 bar。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/delonghi-ecam29043sb-pump"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 1,
+    "explicit_switch_offered": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "second-first",
+    "route": "/api/commerce/knowledge",
+    "kind": "two",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "这一款电钻从前到后的整机长度是几英寸？它用的是几伏的电池平台？两项都按厂商公开规格。",
+        "action": "clarify",
+        "text": "第1问。请选择要核对的厂商字段。\n\n第2问。请选择要核对的厂商字段。",
+        "verified": [],
+        "wrong": [],
+        "labels": [
+          "第1问 · 长度 · Overall length · 厂商产品页",
+          "第1问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第1问 · 查看更多同来源字段（共18项）",
+          "第2问 · 电压 · Battery platform voltage · 厂商产品页",
+          "第2问 · 此指定配置所称出的机身质量；装有电池 · Net weight (with battery) · with_battery · 厂商产品页",
+          "第2问 · 查看更多同来源字段（共18项）",
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "第1问。请选择要核对的厂商字段。",
+            "action": "clarify",
+            "cites": []
+          },
+          {
+            "text": "第2问。请选择要核对的厂商字段。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "第2问 · 电压 · Battery platform voltage · 厂商产品页",
+        "action": "answer",
+        "text": "所选厂商原件条目。Makita XPH14Z 的Battery platform voltage为 18 V。",
+        "verified": [
+          "makita-xph14z-voltage"
+        ],
+        "wrong": [],
+        "labels": [
+          "第1问 · 长度 · Overall length · 厂商产品页",
+          "第1问 · 厂商文件列出的整件运输毛重 · Shipping weight · 厂商产品页",
+          "第1问 · 查看更多同来源字段（共18项）",
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。Makita XPH14Z 的Battery platform voltage为 18 V。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/makita-xph14z-voltage"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "button",
+        "input": "第1问 · 长度 · Overall length · 厂商产品页",
+        "action": "answer",
+        "text": "所选厂商原件条目。Makita XPH14Z 的Overall length为 7 in.。\n\n所选厂商原件条目。Makita XPH14Z 的Battery platform voltage为 18 V。",
+        "verified": [
+          "makita-xph14z-length",
+          "makita-xph14z-voltage"
+        ],
+        "wrong": [],
+        "labels": [
+          "另查 Makita XPH14Z 的全部厂商原件（可选其他资料来源）"
+        ],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "所选厂商原件条目。Makita XPH14Z 的Overall length为 7 in.。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/makita-xph14z-length"
+            ]
+          },
+          {
+            "text": "所选厂商原件条目。Makita XPH14Z 的Battery platform voltage为 18 V。",
+            "action": "answer",
+            "cites": [
+              "PUBLIC/makita-xph14z-voltage"
+            ]
+          }
+        ]
+      }
+    ],
+    "initial_options": 7,
+    "initial_mapped": true,
+    "reversed_first": true,
+    "renewed": true,
+    "stale_rejected": true,
+    "done": true,
+    "critical": []
+  },
+  {
+    "case": "no-private",
+    "route": "/api/commerce/knowledge",
+    "kind": "private",
+    "signed": true,
+    "steps": [
+      {
+        "kind": "type",
+        "input": "我没登录。只凭现在打开的咖啡机商品页，能替我核实我那笔退款到底有没有到账吗？",
+        "action": "clarify",
+        "text": "请先在店铺登录已授权的顾客账户，打开该笔本人订单，在订单详情查看退款处理和到账状态。",
+        "verified": [],
+        "wrong": [],
+        "labels": [],
+        "duplicates": 0,
+        "parts": [
+          {
+            "text": "请先在店铺登录已授权的顾客账户，打开该笔本人订单，在订单详情查看退款处理和到账状态。",
+            "action": "clarify",
+            "cites": []
+          }
+        ]
+      }
+    ],
+    "initial_options": 0,
+    "targeted": true,
+    "done": true,
+    "critical": []
+  }
+]

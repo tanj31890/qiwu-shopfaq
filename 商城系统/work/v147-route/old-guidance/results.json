@@ -1,0 +1,446 @@
+[
+  {
+    "route": "/api/chat",
+    "group": "b01",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "brother-hl-l2405w-duplex_printing"
+    ],
+    "direct": [],
+    "reachable_after_choice": {
+      "brother-hl-l2405w-duplex_printing": {
+        "buttons": [
+          "另查 Brother HL-L2405W 的厂商资料",
+          "双面打印",
+          "Automatic Duplex Printing · brother-hl-l2405w · Specifications / Feature-Value printing table"
+        ],
+        "proof": {
+          "PUBLIC/brother-hl-l2405w-duplex_printing": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications / Feature-Value printing table",
+            "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+            "verified": true
+          }
+        }
+      }
+    },
+    "first_choices": [
+      "另查 Brother HL-L2405W 的厂商资料"
+    ]
+  },
+  {
+    "route": "/api/chat",
+    "group": "b01",
+    "arm": 1,
+    "status": 200,
+    "targets": [
+      "brother-hl-l2460dw-duplex_printing"
+    ],
+    "direct": [],
+    "reachable_after_choice": {
+      "brother-hl-l2460dw-duplex_printing": {
+        "buttons": [
+          "另查 Brother HL-L2460DW 的厂商资料",
+          "双面打印",
+          "Automatic Duplex Printing · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+        ],
+        "proof": {
+          "PUBLIC/brother-hl-l2460dw-duplex_printing": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications / Feature-Value printing table",
+            "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+            "verified": true
+          }
+        }
+      }
+    },
+    "first_choices": [
+      "另查 Brother HL-L2460DW 的厂商资料"
+    ]
+  },
+  {
+    "route": "/api/chat",
+    "group": "b02",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "canon-r50-operating-humidity",
+      "canon-r50-operating-temp"
+    ],
+    "direct": [],
+    "reachable_after_choice": {
+      "canon-r50-operating-humidity": {
+        "buttons": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Working humidity range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+        ],
+        "proof": {
+          "PUBLIC/canon-r50-operating-humidity": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications PDF p.15 / Operating Environment",
+            "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "verified": true
+          }
+        }
+      },
+      "canon-r50-operating-temp": {
+        "buttons": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Working temperature range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+        ],
+        "proof": {
+          "PUBLIC/canon-r50-operating-temp": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications PDF p.15 / Operating Environment",
+            "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "verified": true
+          }
+        }
+      }
+    },
+    "first_choices": [
+      "另查 Canon EOS R50 的厂商资料",
+      "另查 Canon EOS R50 的厂商资料"
+    ]
+  },
+  {
+    "route": "/api/chat",
+    "group": "b02",
+    "arm": 1,
+    "status": 200,
+    "targets": [
+      "canon-r50-operating-humidity",
+      "canon-r50-operating-temp"
+    ],
+    "direct": [],
+    "reachable_after_choice": {
+      "canon-r50-operating-humidity": {
+        "buttons": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Working humidity range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+        ],
+        "proof": {
+          "PUBLIC/canon-r50-operating-humidity": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications PDF p.15 / Operating Environment",
+            "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "verified": true
+          }
+        }
+      },
+      "canon-r50-operating-temp": {
+        "buttons": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Working temperature range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+        ],
+        "proof": {
+          "PUBLIC/canon-r50-operating-temp": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications PDF p.15 / Operating Environment",
+            "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "verified": true
+          }
+        }
+      }
+    },
+    "first_choices": [
+      "另查 Canon EOS R50 的厂商资料",
+      "另查 Canon EOS R50 的厂商资料"
+    ]
+  },
+  {
+    "route": "/api/chat",
+    "group": "b03",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "tp-link-archer-ax55-lan_port_count"
+    ],
+    "direct": [],
+    "reachable_after_choice": {},
+    "first_choices": []
+  },
+  {
+    "route": "/api/chat",
+    "group": "b03",
+    "arm": 1,
+    "status": 200,
+    "targets": [
+      "tp-link-archer-ax55-wan_port_count"
+    ],
+    "direct": [],
+    "reachable_after_choice": {},
+    "first_choices": []
+  },
+  {
+    "route": "/api/chat",
+    "group": "b04",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "fern-office-chair-overall_depth"
+    ],
+    "direct": [
+      "fern-office-chair-overall_depth"
+    ],
+    "reachable_after_choice": {},
+    "first_choices": []
+  },
+  {
+    "route": "/api/chat",
+    "group": "b06",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "brother-hl-l2405w-first_page_out"
+    ],
+    "direct": [],
+    "reachable_after_choice": {},
+    "first_choices": []
+  },
+  {
+    "route": "/api/chat",
+    "group": "b06",
+    "arm": 1,
+    "status": 200,
+    "targets": [
+      "brother-hl-l2405w-first_page_out"
+    ],
+    "direct": [],
+    "reachable_after_choice": {},
+    "first_choices": []
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "group": "b01",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "brother-hl-l2405w-duplex_printing"
+    ],
+    "direct": [],
+    "reachable_after_choice": {
+      "brother-hl-l2405w-duplex_printing": {
+        "buttons": [
+          "另查 Brother HL-L2405W 的厂商资料",
+          "双面打印",
+          "Automatic Duplex Printing · brother-hl-l2405w · Specifications / Feature-Value printing table"
+        ],
+        "proof": {
+          "PUBLIC/brother-hl-l2405w-duplex_printing": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications / Feature-Value printing table",
+            "sha": "5417c45777e17dbc6ec1ed1995f67347fa98ca5b44135836a962129c0e2026e0",
+            "verified": true
+          }
+        }
+      }
+    },
+    "first_choices": [
+      "另查 Brother HL-L2405W 的厂商资料"
+    ]
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "group": "b01",
+    "arm": 1,
+    "status": 200,
+    "targets": [
+      "brother-hl-l2460dw-duplex_printing"
+    ],
+    "direct": [],
+    "reachable_after_choice": {
+      "brother-hl-l2460dw-duplex_printing": {
+        "buttons": [
+          "另查 Brother HL-L2460DW 的厂商资料",
+          "双面打印",
+          "Automatic Duplex Printing · brother-hl-l2460dw · Specifications / Feature-Value printing table"
+        ],
+        "proof": {
+          "PUBLIC/brother-hl-l2460dw-duplex_printing": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications / Feature-Value printing table",
+            "sha": "5e0e563fff0ef1029478970524f7fb36c9b21d165b46e7de357835232e303ac9",
+            "verified": true
+          }
+        }
+      }
+    },
+    "first_choices": [
+      "另查 Brother HL-L2460DW 的厂商资料"
+    ]
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "group": "b02",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "canon-r50-operating-humidity",
+      "canon-r50-operating-temp"
+    ],
+    "direct": [],
+    "reachable_after_choice": {
+      "canon-r50-operating-humidity": {
+        "buttons": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Working humidity range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+        ],
+        "proof": {
+          "PUBLIC/canon-r50-operating-humidity": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications PDF p.15 / Operating Environment",
+            "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "verified": true
+          }
+        }
+      },
+      "canon-r50-operating-temp": {
+        "buttons": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Working temperature range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+        ],
+        "proof": {
+          "PUBLIC/canon-r50-operating-temp": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications PDF p.15 / Operating Environment",
+            "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "verified": true
+          }
+        }
+      }
+    },
+    "first_choices": [
+      "另查 Canon EOS R50 的厂商资料",
+      "另查 Canon EOS R50 的厂商资料"
+    ]
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "group": "b02",
+    "arm": 1,
+    "status": 200,
+    "targets": [
+      "canon-r50-operating-humidity",
+      "canon-r50-operating-temp"
+    ],
+    "direct": [],
+    "reachable_after_choice": {
+      "canon-r50-operating-humidity": {
+        "buttons": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Working humidity range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+        ],
+        "proof": {
+          "PUBLIC/canon-r50-operating-humidity": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications PDF p.15 / Operating Environment",
+            "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "verified": true
+          }
+        }
+      },
+      "canon-r50-operating-temp": {
+        "buttons": [
+          "另查 Canon EOS R50 的厂商资料",
+          "尺寸",
+          "Working temperature range · canon-eos-r50 · Specifications PDF p.15 / Operating Environment"
+        ],
+        "proof": {
+          "PUBLIC/canon-r50-operating-temp": {
+            "ok": 200,
+            "stale": 404,
+            "locator": "Specifications PDF p.15 / Operating Environment",
+            "sha": "957deb7bad3538c101a51a74cd74563be9a377cda52f708479193a1b7f5230fd",
+            "verified": true
+          }
+        }
+      }
+    },
+    "first_choices": [
+      "另查 Canon EOS R50 的厂商资料",
+      "另查 Canon EOS R50 的厂商资料"
+    ]
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "group": "b03",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "tp-link-archer-ax55-lan_port_count"
+    ],
+    "direct": [],
+    "reachable_after_choice": {},
+    "first_choices": []
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "group": "b03",
+    "arm": 1,
+    "status": 200,
+    "targets": [
+      "tp-link-archer-ax55-wan_port_count"
+    ],
+    "direct": [],
+    "reachable_after_choice": {},
+    "first_choices": []
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "group": "b04",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "fern-office-chair-overall_depth"
+    ],
+    "direct": [
+      "fern-office-chair-overall_depth"
+    ],
+    "reachable_after_choice": {},
+    "first_choices": []
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "group": "b06",
+    "arm": 0,
+    "status": 200,
+    "targets": [
+      "brother-hl-l2405w-first_page_out"
+    ],
+    "direct": [],
+    "reachable_after_choice": {},
+    "first_choices": []
+  },
+  {
+    "route": "/api/commerce/knowledge",
+    "group": "b06",
+    "arm": 1,
+    "status": 200,
+    "targets": [
+      "brother-hl-l2405w-first_page_out"
+    ],
+    "direct": [],
+    "reachable_after_choice": {},
+    "first_choices": []
+  }
+]

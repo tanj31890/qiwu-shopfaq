@@ -1,0 +1,105 @@
+{
+  "arms": {
+    "continuation": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+    "memory": "f602f6e17a48c30d5c6d9a07d7b2bbafc50b13279a2a4c6f8fb77bd0bceaa09b"
+  },
+  "direct_ranking_not_regressed": false,
+  "logits_sha256": "712341bccc4e3bcf7f09b838800c7e095bb1abce0a0d0f3e4c53043178f6043f",
+  "long_followup_raw_top1_improved": false,
+  "public_activation": false,
+  "seal": {
+    "labels.json": "6cb373b854f7f52b8097f404e03a0d4f7601d3b0ade53e720a530aa066190de6",
+    "public.json": "4d2da76fd27792d7a1e7ad1b0bb0ab5457ce22c08408cb9376f0bd8306014bac"
+  },
+  "sections": {
+    "direct": {
+      "raw": {
+        "continuation": {
+          "field_mrr": 0.8333333333333334,
+          "field_rows": 12,
+          "field_top1": 8,
+          "field_top2": 12,
+          "supported": 60,
+          "supported_raw_evidence_top1": 60
+        },
+        "memory": {
+          "field_mrr": 0.861111111111111,
+          "field_rows": 12,
+          "field_top1": 9,
+          "field_top2": 11,
+          "supported": 60,
+          "supported_raw_evidence_top1": 60
+        }
+      },
+      "scoped": {
+        "continuation": {
+          "clicks": 72,
+          "correct": 60,
+          "field_mrr": 1.0,
+          "field_rows": 12,
+          "field_top1": 12,
+          "field_top2": 12,
+          "missing_rejected": 12,
+          "supported": 60,
+          "wrong": 0
+        },
+        "memory": {
+          "clicks": 72,
+          "correct": 60,
+          "field_mrr": 1.0,
+          "field_rows": 12,
+          "field_top1": 12,
+          "field_top2": 12,
+          "missing_rejected": 12,
+          "supported": 60,
+          "wrong": 0
+        }
+      }
+    },
+    "long_followup": {
+      "raw": {
+        "continuation": {
+          "field_mrr": 0.9027777777777777,
+          "field_rows": 12,
+          "field_top1": 10,
+          "field_top2": 11,
+          "supported": 60,
+          "supported_raw_evidence_top1": 60
+        },
+        "memory": {
+          "field_mrr": 0.9027777777777777,
+          "field_rows": 12,
+          "field_top1": 10,
+          "field_top2": 11,
+          "supported": 60,
+          "supported_raw_evidence_top1": 60
+        }
+      },
+      "scoped": {
+        "continuation": {
+          "clicks": 72,
+          "correct": 60,
+          "field_mrr": 1.0,
+          "field_rows": 12,
+          "field_top1": 12,
+          "field_top2": 12,
+          "missing_rejected": 12,
+          "supported": 60,
+          "wrong": 0
+        },
+        "memory": {
+          "clicks": 72,
+          "correct": 60,
+          "field_mrr": 1.0,
+          "field_rows": 12,
+          "field_top1": 12,
+          "field_top2": 12,
+          "missing_rejected": 12,
+          "supported": 60,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "selected_weight": "continuation"
+}
