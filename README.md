@@ -12,7 +12,7 @@ cd qiwu-shopfaq
 python -m venv .venv
 ```
 
-Windows PowerShell 执行 `.venv\Scripts\Activate.ps1`，Linux 或 macOS 执行 `source .venv/bin/activate`。随后运行：
+Windows PowerShell 执行 `.\.venv\Scripts\Activate.ps1`，Linux 或 macOS 执行 `source .venv/bin/activate`。随后运行：
 
 ```sh
 python -m pip install -r 商城系统/requirements-model.txt
