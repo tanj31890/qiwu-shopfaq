@@ -36,24 +36,29 @@ NAMED_SPEC_QUESTION = re.compile(r"^(?:(?:可以|能不能|能否|麻烦|请|想
                                  r"(?=的(?:颜色|尺码|色号)|是(?:什么|啥|哪(?:种|款|一?个|一码))|选的是(?:啥|什么|哪))")
 GENERIC_SUBJECT = re.compile(r"^(?:我|刚|之前|本来|已经|原来|曾经|当时|是|的|下单(?:时)?|拍|购买|收到|收|买|想|问|查|看|选)+$")
 
-PROPERTY_REQUEST = re.compile(r"什么|啥|多少|多[重长宽高厚深]|几[斤两克公斤]|哪|查|核对|看一下|[？?]|[吗呢呀啊]$")
+WEIGHT_UNIT = r"(?:公斤|千克|公克|斤|两|克|磅)"
+MASS_UNIT_REQUEST = re.compile(rf"(?:几|多少){WEIGHT_UNIT}(?!拉)")
+PROPERTY_REQUEST = re.compile(rf"什么|啥|多少|多[重长宽高厚深]|几{WEIGHT_UNIT}|哪|查|核对|看一下|[？?]|[吗呢呀啊]$")
 PROPERTY_SERVICE = re.compile(r"退货|换货|退款|发票|付款|赔偿|补发|售后|能否.{0,6}签收|查.{0,4}物流")
 PROPERTY_TYPES = (
-    ("承重上限", r"承重|载重|最大负荷|能承受多重|能撑.{0,3}几[斤公斤]|最多能压.{0,3}多重"),
+    ("承重上限", rf"承重|载重|最大负荷|能承受多重|能撑.{{0,3}}几{WEIGHT_UNIT}|最多能压.{{0,3}}多重|"
+     rf"(?:能|可|可以|最多)(?:承受?|支撑|撑|负担|载).{{0,5}}(?:多重|(?:多少|几){WEIGHT_UNIT})"),
     ("含包装重量", r"毛重|(?:算上|加上|连同|含|带着|带上).{0,4}(?:外?包装|外箱)|(?:包裹|寄出|快递|发货|打包|外包装|包装总)(?:的|有)?(?:重量|多重)"),
     ("净重", r"净重|去掉.{0,5}(?:包装|外箱)|不含(?:外?包装|外箱)"),
-    ("商品自重", r"自重|(?:本身|本体|空着|空(?:盒|瓶|杯|桶|箱)).{0,6}(?:重|几[斤克公斤])"),
-    ("重量", r"重量|多重|够重|几[斤公斤克]|[有是]多少[斤公斤克]|上秤"),
+    ("商品自重", rf"自重|(?:本身|本体|空着|空(?:盒|瓶|杯|桶|箱)).{{0,6}}(?:重|几{WEIGHT_UNIT})"),
+    ("重量", r"重量|多重|够重|上秤"),
     ("内部宽度", r"内宽|(?:里面|内部|内侧).{0,6}(?:多宽|宽度)"),
-    ("宽度", r"多宽|宽度|横向跨度"),
+    ("宽度", r"多宽|宽度|[总外净]宽|横向(?:跨度|.{0,5}(?:几|多少)(?:毫米|厘米|公分))"),
     ("内部深度", r"内深|(?:里面|内部|内侧).{0,6}(?:多深|深度)"),
-    ("深度", r"多深|深度"),
-    ("长度", r"多长|长度"),
-    ("高度", r"多高|高度"),
-    ("厚度", r"多厚|厚度"),
+    ("深度", r"多深|深度|[总外净]深"),
+    ("长度", r"多长|长度|[总内外净]长"),
+    ("高度", r"多高|高度|[总内外净]高"),
+    ("厚度", r"多厚|厚度|[总内外净]厚"),
     ("孔径", r"孔径|网眼大小|网孔.{0,4}多大"),
     ("直径", r"直径|(?:口|内|外)径"),
     ("尺寸", r"尺寸"),
+    ("配料", r"配料表|配料|食品原料"),
+    ("过敏原", r"过敏原|过敏物质|过敏提示"),
     ("材质", r"材质|用材|面料|用什么(?:做|制)的|用啥(?:做|制)的|什么材料"),
     ("容量", r"容量|容积|能装多少|多少(?:毫升|升)"),
     ("净含量", r"净含量"),
@@ -65,12 +70,16 @@ PROPERTY_TYPES = (
 )
 
 
-def requested_property(question):
+def requested_property(question, *, infer_weight_from_unit=True):
     """Recognize a requested specification without inferring its value or availability."""
     text = question.strip().rstrip("。！!")
     if not text or PROPERTY_SERVICE.search(text) or MULTI_ASK.search(text) or NEGATED_ASK.search(text):
         return None
     matches = [name for name, pattern in PROPERTY_TYPES if re.search(pattern, text, re.I)]
+    if "配料" in matches and MASS_UNIT_REQUEST.search(text):
+        matches.remove("配料")
+    if infer_weight_from_unit and not matches and MASS_UNIT_REQUEST.search(text):
+        matches.append("重量")
     if not matches:
         return None
     if not PROPERTY_REQUEST.search(text) and len(text) > 12:

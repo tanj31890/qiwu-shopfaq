@@ -39,12 +39,19 @@ SUPPORT_REFERENCE = re.compile(r"(?<![0-9A-Z])[0-9A-F]{8}(?:-[0-9A-F]{4}){3}-[0-
 ITEM_REFERENCE = re.compile(r"(?<![A-Z0-9_-])(?:RETAIL-[A-Z0-9-]+-[0-9]+|SHOP-\d+-\d+-\d+|"
                             r"SIM-PLUS-\d+|SKU\d+|L\d+)(?![A-Z0-9_-])", re.I)
 LEGACY_CLAIM = re.compile(r"(?<![0-9A-Z-])[0-9A-F]{32}(?![0-9A-Z-])", re.I)
-OPENED = r"(?:拆封|开封|拆开|打开(?:包装|外盒|盒子)|包装(?:已|被)?拆(?:掉|开))"
+OPENED = r"(?:拆封|开封|拆开|(?:拆|打开)(?:了|过)?(?:包装|外盒|盒子)|包装(?:已|被)?拆(?:掉|开|了))"
 UNOPENED = re.compile(rf"(?:未|没有|没)[\s曾]*{OPENED}")
 OPENED_FOLLOWUP = re.compile(rf"(?:那(?:我)?|如果|假如)?(?:已经|已|刚|还没|没有|没|未)?{OPENED}"
                              r"(?:了|过|以后|之后|后)?(?:呢|还行吗|可以吗|怎么办)")
 REFUND_BASIS_FOLLOWUP = re.compile(r"(?:那(?:么)?|所以)?(?P<basis>预估|预计|估算|实际|到账|已退|入账)"
                                   r"(?:的|金额|数额|那笔)?(?:呢|是多少|有多少|多少)?")
+RECAP_ITEMS = re.compile(r"(?:请|麻烦)?(?:把|将)?(?:刚才(?:的)?|前面(?:的)?|这|那|前)"
+                         r"([两二三四2-4])(?:个问题|项|条|轮)(?:的(?:答案|结果))?"
+                         r"(?:请|能不能)?(?:一起|都|再)(?:给我|帮我)?(?:说|列|查|答|讲)(?:给我)?(?:一下|一遍|出来)?[呢吗吧啊]?")
+SPEC_PREDICATE = r"(?:分别|各自|各)(?:是|为|有)?(?:多少|多[高长宽厚深重]|多久)"
+BOTTLE_PART = r"(?:瓶身|壶身|杯身|瓶盖|壶盖|杯盖|盖子)"
+CHARGE_TIME = re.compile(r"充(?:好|满|至满电).{0,6}(?:要|需要|得|花)?(?:多久|多长|几小时|时长)|多久.{0,5}充(?:好|满)")
+MEASUREMENT_PROPERTIES = {"尺寸", "宽度", "内部宽度", "长度", "高度", "深度", "内部深度", "厚度", "孔径", "直径"}
 FOLDED_THICKNESS = re.compile(r"(?:请问|帮我(?:查|看)(?:一下)?)?(?:(?:这|那)(?:个|件|款|把|台)?(?P<subject>[\u4e00-\u9fff]{0,10}?))?"
                               r"(?:折叠|折起来|折起|折好|收拢|收起)(?:以后|之后|后|状态下)?(?:的)?"
                               r"(?:整个|整体|外部|外廓)?(?:有)?(?:多厚|(?:外厚(?:度)?|厚度)(?:是|有)?多少)[呢啊呀]?")
@@ -102,6 +109,14 @@ def title_terms(name):
     return {term.casefold() for term in terms if term}
 
 
+def mentions_other_product(active, name, other):
+    title = re.split(r"[（(]", other, maxsplit=1)[0].strip()
+    ending = re.search(r"[\u3400-\u9fff]{3}$", title)
+    shorthand = ending[0].casefold() if ending else ""
+    return (any(term in active for term in title_terms(other) - title_terms(name) if term not in name.casefold())
+            or shorthand and shorthand not in name.casefold() and re.search(rf"{re.escape(shorthand)}的", active))
+
+
 def other_order_variant(question, line, siblings, labels):
     if not siblings:
         return False
@@ -156,10 +171,9 @@ def refs_error(order, line, text, labels):
     # In a correction, only the affirmative subject selects the product.
     active = re.sub(r"(?:^|[，,])(?:我|先)?(?:不是(?:问|说)?|不(?:看|查|问)|别(?:看|问))[^，,。？?]{1,45}[，,]"
                     r"(?=[^，,。？?])", "", q).casefold()
-    titles = title_terms(name)
     others = [row for row in order["lines"] if row["sku"] != sku]
     if any(value.casefold() not in selected for value in ITEM_REFERENCE.findall(q)) or any(
-            any(term in active for term in title_terms(other["name"]) - titles if term not in name.casefold())
+            mentions_other_product(active, name, other["name"])
             for other in others if other["name"] != name):
         return "问题里提到了另一件商品。请先选择对应商品规格。"
     if other_order_variant(active, line, [row for row in others if row["name"] == name], labels):
@@ -179,16 +193,24 @@ def specs_reply(line, topics, labels):
     name, attrs = line["name"], purchase_specs(line, labels)
     if topics and set(topics) <= {"颜色", "尺码"}:
         facts = []
+        missing = 0
         for topic in topics:
             field = known_field(attrs, topic, "")
             axes = [field] if field else [key for key in attrs if (
                 re.search(r"颜色|配色|色号|花色|饰面|外观|表面处理", key) if topic == "颜色"
                 else re.search(r"尺码|鞋码|大小号", key))]
+            if topic == "尺码" and not axes:
+                edition = attrs.get("版本", "")
+                if re.fullmatch(r"(?:[0-9]{1,3}(?:\.[05])?|[零一二三四五六七八九十]{1,4}|[SMLX]{1,4})\s*码", edition, re.I):
+                    facts.append(f"成交规格记为 {edition}")
+                    continue
             if axes:
                 facts.extend(f"{key}为 {attrs[key]}" for key in axes)
             else:
                 facts.append(f"成交记录未单列{topic}")
-        return answer(f"关于「{name}」，" + "，".join(facts) + "。", ORDER_RECORD)
+                missing += 1
+        method = "missing" if missing == len(topics) else "partial" if missing else "facts"
+        return answer(f"关于「{name}」，" + "，".join(facts) + "。", ORDER_RECORD, method=method)
     specs = "，".join(f"{key} {value}" for key, value in attrs.items())
     text = f"你买的是「{name}」"
     if specs:
@@ -442,8 +464,11 @@ def reverse_shipment(order, line, question, direction, label, named=()):
 def bill_reply(order, line, question, scope=None):
     if scope == "支付流水" or re.search(r"银行|支付宝|微信|第三方|流水", question):
         return answer("这笔商城订单没有银行或支付平台的流水号。可核对订单内记录的成交金额。", ORDER_RECORD)
+    unit_purchase = re.search(r"(?:买|拍|订)(?:了)?一[件套盒双瓶份]", question)
+    explicit_order = ORDER_COST.search(question) or ORDER_TOTAL.search(question)
     line_scope = not ORDER_TOTAL.search(question) and (
-        scope == "商品行账单" or ITEM_COST.search(question) or LINE_COST.search(question) and not ORDER_COST.search(question))
+        scope == "商品行账单" or ITEM_COST.search(question)
+        or (LINE_COST.search(question) or unit_purchase) and not explicit_order)
     if line_scope:
         if line["subtotal_cents"] is None:
             return answer("这件商品的成交记录未列金额。", ORDER_RECORD)
@@ -453,7 +478,9 @@ def bill_reply(order, line, question, scope=None):
         if order["total_cents"] is None:
             return answer(f"订单 {order['id']} 未记录可核对的整单金额。", ORDER_RECORD)
         text = f"订单 {order['id']} 的商城成交合计为 {money(order['total_cents'])}。"
-        if re.search(r"明细|分项|分别|每[件行款]", question):
+        if not explicit_order and not scope and line["subtotal_cents"] is not None:
+            text = f"这件商品所在行实付 {money(line['subtotal_cents'])}。"+text
+        elif re.search(r"明细|分项|分别|每[件行款]", question):
             amounts = [f"{row['name']} × {row['quantity']} " +
                        ("金额未列" if row["subtotal_cents"] is None else money(row["subtotal_cents"]))
                        for row in order["lines"] if row["quantity"] > 0]
@@ -498,9 +525,8 @@ def policy_reply(policy, unit, kind, question):
     if policy["signed_on"]:
         parts.append(f"这件商品记录的签收日期为 {policy['signed_on']}。")
     if policy["deadline"]:
-        if WHEN.search(question):
-            timing = "仍在" if policy["as_of"] <= policy["deadline"] else "已超出"
-            parts.insert(0,f"按商城业务日期 {policy['as_of']} 核对，这件商品{timing}{label}期限。")
+        timing = "仍在" if policy["as_of"] <= policy["deadline"] else "已超出"
+        parts.insert(0,f"按商城业务日期 {policy['as_of']} 核对，这件商品{timing}{label}期限。")
         parts.append(f"本单{label}截止日为 {policy['deadline']}（含当天）。")
     if policy["requires_unopened"]:
         parts.append("本条款要求商品保持未拆封。")
@@ -838,6 +864,11 @@ def guide_reply(guide, question, lane, *, overview, search):
     sections = guide["sections"]
     allowed = not GUIDE_CONSTRAINT.search(question)
     chosen = [key for key, pattern in GUIDE_CUES.items() if allowed and key in sections and pattern.search(question)]
+    if allowed and CHARGE_TIME.search(question) and "充电接法" in sections:
+        if "电池续航" in chosen and not re.search(r"续航|(?:用|亮|点亮|撑)多久", question):
+            chosen.remove("电池续航")
+        if "充电接法" not in chosen:
+            chosen.append("充电接法")
     if "电池续航" in chosen and "充电接法" in chosen and not re.search(
             r"怎么充|如何充|接法|哪里插|什么线|充电.{0,5}(?:多久|多长|几小时)", question):
         chosen.remove("充电接法")
@@ -891,13 +922,42 @@ def instruction_field(question, fields):
     return None
 
 
+def measurement_offer(question, prop, fields, name, category, source, url=None):
+    if prop not in MEASUREMENT_PROPERTIES:
+        return None
+    roles = {key: role_definition(key, datum, name, {}, category) for key, datum in fields.items()}
+    possible = [key for key, datum in fields.items()
+                if (datum.get("unit") in {"mm", "cm", "m", "in"}
+                    or re.search(r"长度|宽度|高度|深度|厚度|直径|间距|[长宽高深厚径]$", key))
+                and compatible_scope(question, key, roles)]
+    if possible:
+        return field_offer(f"这件商品记录了以下尺寸。请选择你想核对的{prop}项目。", possible, source, url)
+    return None
+
+
 def document_reply(line, document, group, guide, lane, question, *, manual=False, summary=False, purchase=None):
     question = re.sub(r"^还有(?=这|它|想问|想了解)", "", question)
     question = re.sub(r"^(?:(?:请|再|帮我|麻烦)?(?:核对|告诉我|确认一下|查一下))\s*", "", question) or question
     name = line["name"]
     prop = requested_property(question + "？")
+    semantic_missing = None
     product_url = group.get("source_url") if group else None
     fields = document["fields"] if document else {}
+    recorded_fields = measurement_fields(document, purchase)
+    ingredients_requested = prop == "配料"
+    if (not document or document.get("category") != "药品标签") and not summary:
+        field = direct_label(question, recorded_fields)
+        if field:
+            source = "成交商品资料" if purchase else document["title"]
+            return field_values([field], recorded_fields, source, product_url)
+        # An explicitly requested label can be missing independently of the
+        # other nutrition, storage or packaging information in the record.
+        if ingredients_requested:
+            names = [key for key in recorded_fields if re.search(r"配料|原料", key)]
+            if names:
+                source = "成交商品资料" if purchase else document["title"]
+                return field_values(names, recorded_fields, source, product_url)
+            return [answer(f"「{name}」的同规格资料未列明配料表，可查看实物包装上的配料栏。", method="missing")]
     if (re.search(r"(?:标称|标示|标的|标注|标明|最高).{0,8}(?:传输速度|传输速率)|"
                   r"(?:传输速度|传输速率).{0,6}(?:标称|标示|最高|上限)", question)
             and not re.search(r"实测|实际|保证|持续|读取|写入|拷贝|复制", question)):
@@ -930,19 +990,40 @@ def document_reply(line, document, group, guide, lane, question, *, manual=False
             return [answer("这件商品的成交资料未列明电池续航时长，无法核实一组电池能连续使用几小时。",
                            "成交商品资料", method="missing")]
         result = product_reply(catalog,purchased,question)
-        if (match := result.get("product_answer")) and match.get("field") != "咨询范围":
+        match = result.get("product_answer")
+        if match and match.get("field") != "咨询范围":
+            if match.get("field") == "相关成交规格":
+                return [field_offer(match["text"], result["product_fields"], "成交商品资料", listed=True)]
             method = "missing" if match["method"] == "clarify" else "model" if match["method"] == "model" else "facts"
             if method == "missing":
+                if re.search(r"续航|续用时长", question):
+                    duration = [key for key in snapshot if re.search(r"续航|连续使用(?:时间|时长)", key)]
+                    if len(duration) == 1:
+                        return field_values(duration, snapshot, "成交商品资料")
+                    if not duration:
+                        return [answer(f"「{name}」的同规格资料未列明电池续航时长。", method="missing")]
                 purchased_fields = (purchased.get("purchase") or {}).get("fields", {})
                 if field := instruction_field(question, purchased_fields):
                     return [answer(f"「{name}」的{field}为 {field_text(purchased_fields[field])}。", "成交商品资料")]
-                if match.get("field") in {"核对字段", "测量位置"}:
+                if match.get("requested_property"):
+                    semantic_missing = match["requested_property"]
+                elif match.get("field") == prop and (offer := measurement_offer(
+                        question, prop, purchased_fields, name, (document or {}).get("category"), "成交商品资料")):
+                    return [offer]
+                elif match.get("field") in {"核对字段", "测量位置"}:
                     available = [key for key in purchased_fields if key != "商品用途"]
                     offered = ([key for key in available if "宽" in key] if match["field"] == "测量位置"
                                else [key for key in available if key in question] or available)
+                    if prop:
+                        roles = {key: role_definition(key, purchased_fields[key], name, {},
+                                                       (document or {}).get("category")) for key in offered}
+                        offered = [key for key in offered if compatible_scope(question, key, roles)]
+                        if not offered or (len(offered) == 1 and prop in MEASUREMENT_PROPERTIES):
+                            return [answer(missing_property_message(question + "？", name), method="missing")]
                     if offered:
                         return [field_offer("请指定想核对的规格或测量部位。", offered, "成交商品资料")]
-            return [answer(match["text"], "成交商品资料" if match.get("evidence") else None, method=method)]
+            if not semantic_missing:
+                return [answer(match["text"], "成交商品资料" if match.get("evidence") else None, method=method)]
     if document and document.get("category") != "药品标签":
         roles = {key: role_definition(key, datum, name, {}, document.get("category")) for key, datum in fields.items()}
         compatible = [key for key in fields if not prop or compatible_scope(question, key, roles)]
@@ -1002,9 +1083,20 @@ def document_reply(line, document, group, guide, lane, question, *, manual=False
             r"每[盒套]|一[盒套]|包装内|包装清单|配件|内含|盒[子内里]", question) and not re.search(
                 r"另|额外|赠|重量|尺寸|型号|材质|颜色|兼容", question):
         return [answer(intro, "品牌商品介绍", url=product_url, title="内含物品")]
+    if semantic_missing:
+        return [answer(f"「{name}」的成交资料里未查到可确认的{semantic_missing}信息。可查看商品标签或说明书核对。",
+                       "成交商品资料", method="missing")]
+    category = (document or {}).get("category")
+    if purchase and not category:
+        category = (purchase[1].get("purchase") or {}).get("category")
+    if (document or purchase) and category != "药品标签":
+        source = "成交商品资料" if purchase else document["title"]
+        if offer := measurement_offer(question, prop, recorded_fields, name, category, source, product_url):
+            return [offer]
     text = missing_property_message(question + "？", name, "可核对资料")
     if not text:
         specific = next((label for pattern, label in (
+            (r"配料表|配料", "配料表"),
             (r"防水|淋雨|泡水", "防水条件"), (r"流明|色温|显色|多少瓦", "你问的光学参数"), (r"亮度|调光|明暗", "调光设置"),
             (r"续航|亮.{0,3}多久|电池.{0,5}多久", "电池续航"),
             (r"充电|插口|电源", "充电条件"), (r"保修|质保", "保修条款"),
@@ -1025,16 +1117,60 @@ def measurement_fields(document, purchase):
     return document["fields"] if document and document.get("category") != "药品标签" else {}
 
 
+def direct_label(question, fields):
+    text = re.sub(r"^(?:请问|这件(?:商品)?的?|商品的|资料里的|规格栏中的|标签上(?:的)?|标签里的)", "", question)
+    text = re.sub(r"(?:是|为|有)?(?:什么|啥|多少|几|多大|几毫米|多少毫米|几厘米|多少厘米|多久|多长)(?:呢)?$|呢$", "", text)
+    text = text.strip(" 的")
+    if text in fields:
+        return text
+    if not re.fullmatch(r"[\u3400-\u9fff]{2,9}", text):
+        return None
+    aliases = {"配料表": "配料", "成分表": "成分", "过敏原信息": "过敏原"}
+    name = aliases.get(text, text)
+    matches = [label for label in fields if label.removeprefix("标签") == name
+               or label.endswith(name) and re.fullmatch(r"(?:总|外|内|净|有效|下盘|整板).{1,5}", name)]
+    if not matches and re.search(r"多少(?:毫米|厘米|米)|几(?:毫米|厘米|米)", question):
+        matches = [label for label in fields if label.startswith(name) and re.search(r"长|宽|高|厚|深|径", label)]
+    return matches[0] if len(matches) == 1 else None
+
+
+def expand_spec_clause(clause, fields):
+    """Separate requested attributes sharing a predicate while retaining their order."""
+    match = re.fullmatch(r"(.+?)(" + SPEC_PREDICATE + r")[呢呀啊]?", clause)
+    if not match:
+        return [clause]
+    subjects = re.split(r"以及|和|与|、", match[1])
+    if not 2 <= len(subjects) <= 4:
+        return [clause]
+    terms = [direct_label(subject, fields) for subject in subjects]
+    if not any(terms) or not all(term or re.fullmatch(r"[\u3400-\u9fff]{2,12}", subject.strip())
+                               and (requested_property(subject+"是多少？") or any(cue.search(subject) for cue in GUIDE_CUES.values()))
+                               for term, subject in zip(terms, subjects)):
+        return [clause]
+    return [f"规格栏中的{term}是多少" if term else f"{subject.strip()}是多少"
+            for term, subject in zip(terms, subjects)]
+
+
+def care_continuation(clause, previous):
+    part = re.fullmatch(r"(?:那|还有)?(?:原装|原配)?(" + BOTTLE_PART + r")(?:本身|单独)?(?:呢|也可以吗|也行吗)", clause)
+    if part and previous and re.search(BOTTLE_PART, previous):
+        if "洗碗机" in previous or "机洗" in previous:
+            return part[1] + "可以放洗碗机吗"
+        if re.search(r"怎么洗|怎样洗|如何洗|清洗|手洗", previous):
+            return part[1] + "怎么清洗"
+    return clause
+
+
 FIELD_REVIEW = "逐项核对商品资料："
 
 
-def field_offer(explanation, names, source, url=None):
+def field_offer(explanation, names, source, url=None, *, listed=False):
     offered = []
     for name in names:
         if len(offered) < 6 and len(name) <= 48 and "｜" not in name and len(FIELD_REVIEW + "｜".join([*offered, name])) <= 140:
             offered.append(name)
-    menu = (" 可核对" + "、".join(offered) + "。你可以选其中一项，或说“都显示”。") if offered else ""
-    part = answer(explanation + menu, source, url=url, method="missing")
+    menu = (" 可核对" + "、".join(offered) + "。你可以选其中一项，或说“都显示”。") if offered and not listed else ""
+    part = answer(explanation + menu, source, url=url, method="partial" if listed else "missing")
     if offered:
         part["followup"] = {"kind": "purchase_fields" if source == "成交商品资料" else "document_fields", "fields": offered}
     return part
@@ -1243,7 +1379,8 @@ def resolve(order, line, question, document, group, guide, lane, labels, purchas
         resolution = [answer(recorded + "实收颜色需对照实物吊牌或包装色号。发现与下单规格不一致，可登记收货问题。",
                              ORDER_RECORD)]
     elif route == "specs" or topics and set(topics) <= {"颜色", "尺码"}:
-        resolution = [specs_reply(line, topics if route != "specs" else (), labels)]
+        axes = tuple(topic for topic in topics if topic in {"颜色", "尺码"})
+        resolution = [specs_reply(line, axes, labels)]
     elif topics and topics[0] in {"品牌创立资料", "产品设计背景", "商品背景"}:
         field = known_field(document["fields"], topics[0], question) if document else None
         resolution = [answer(f"「{name}」的{field}为 {field_text(document['fields'][field])}。", document["title"])
@@ -1442,6 +1579,23 @@ def recall_turn(question, window, previous, selector, order, line, fields, label
     return selected, replay, None
 
 
+def recent_items(question, window, previous, order, line, labels):
+    if not (request := RECAP_ITEMS.fullmatch(question)):
+        return None, None
+    count = turn_number(request[1])
+    parts = history_contexts(previous) if previous else []
+    if len(parts) == count:
+        return "？".join(parts), None
+    if len(parts) <= 1:
+        contexts = [permitted_history_context(entry, order, line, labels) for entry in window.entries[-count:]]
+        if len(contexts) == count and all(contexts) and len(set(contexts)) == count:
+            parts = [history_contexts(context) for context in contexts]
+            combined = "？".join(items[0] for items in parts if len(items) == 1)
+            if all(len(items) == 1 for items in parts) and len(combined) <= 140:
+                return combined, None
+    return None, f"目前不能确定你指的是哪 {count} 项。可以说要核对的字段，或指定前面哪几轮。"
+
+
 def order_reply(order, line, question, document, lane, *, group=None, guide=None, labels=None,
                 previous=None, purchase=None, history=None, history_start=None):
     risk = safety_reason([question])
@@ -1479,12 +1633,23 @@ def order_reply(order, line, question, document, lane, *, group=None, guide=None
                 return answer("当前商品在本页还没有可回看的客服回复。", method="missing")
             return {**answer("请查看本页上一轮客服原答。", method="model"), "recall": "previous_answer"}
 
-    selector = history_selector(clean_turn(normalize("NFKC", question)))
-    if selector and ORIGINAL_WORDING.search(clean_turn(question)):
+    wording = clean_turn(normalize("NFKC", question))
+    selector = history_selector(wording)
+    # Identify the speaker before a relative reference is resolved as a new
+    # request about the earlier product topic.
+    if selector in {None, ("relative", 1)} and not rule_route(wording):
+        if quote := model_quote_answer(wording):
+            return quote
+    if selector and ORIGINAL_WORDING.search(wording):
         if quote := original_question_reply(question, window, selector, order, line, labels, fields):
             if selector[0] == "topic" and not quote.get("source") and not history_topics(question, fields):
                 return model_quote_previous(question) or model_quote_answer(question) or quote
             return quote
+    items, error = recent_items(wording, window, previous, order, line, labels)
+    if error:
+        return answer(error, method="missing")
+    if items:
+        question, selector = items, None
     menu_focus = None
     command = menu_command(clean_turn(question), fields)
     if command and (document or {}).get("category") != "药品标签":
@@ -1599,7 +1764,7 @@ def order_reply(order, line, question, document, lane, *, group=None, guide=None
             resolved = f"{base} {q}" if not WHEN.search(base) and len(base) + len(q) < 140 else base
         else:
             return answer("你指的是哪一项的时间？可以直接说要查申请期限、物流时间或使用时长。", method="missing")
-    clauses = split_questions(resolved)
+    clauses = [piece for clause in split_questions(resolved) for piece in expand_spec_clause(clause, fields)]
     # An application named once may qualify two separate questions about its
     # recorded details. A new ordinal, date, kind or explicit ID sets a new scope.
     references = claim_references(resolved)
@@ -1615,6 +1780,7 @@ def order_reply(order, line, question, document, lane, *, group=None, guide=None
         topics = {SOURCE_TOPICS[topic] for topic in re.split(r"[和与及]", recap["topics"])}
     parts, cited_clauses, scoped_clauses = [], [], []
     for clause in clauses[:4]:
+        clause = care_continuation(clause, scoped_clauses[-1] if scoped_clauses else previous)
         typed_issue = any(pattern.search(clause) for pattern in ISSUE_KINDS.values())
         issue_followup = issue_fields(clause) or re.search(r"[这那]条.{0,6}(?:进度|状态|进展|怎么样|如何)", clause)
         if (issue_scope and issue_followup and not typed_issue and not issue_references(clause)
@@ -1668,7 +1834,7 @@ def order_reply(order, line, question, document, lane, *, group=None, guide=None
         return quote
     if len(clauses) > 4 and not topics:
         parts.append(answer("这次先核对了前四项。其余问题可以分开问，我会继续查本单。", method="partial"))
-    if not focus_context and not topics and len(clauses) <= 4 and scoped_clauses != clauses:
+    if not focus_context and not topics and len(clauses) <= 4 and scoped_clauses != split_questions(resolved):
         scoped_query = "？".join(scoped_clauses)
         if len(scoped_query) <= 140:
             resolved = scoped_query

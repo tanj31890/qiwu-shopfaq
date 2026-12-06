@@ -1,6 +1,7 @@
 """Read-only product answers for the selected example-order line."""
 import re
 from unicodedata import normalize
+from consultation_topics import MASS_UNIT_REQUEST, requested_property
 
 # Usage descriptions authored for the fictional products in the example orders.
 # Measurements and label statements come separately from the purchased edition.
@@ -99,17 +100,17 @@ PHYSICAL_QUESTION = re.compile(
     r"我(?:已经|刚才|刚)?量(?:出来|到的是|的是|过)?(?:手上|收到的|实物|这件|它)"
 )
 DIMENSION = re.compile(r"尺寸|多[大长宽高深重厚远]|[长宽高深厚]度|最[宽长厚薄]|[间孔]距|直径|孔[位心径]|净重|净含量|毫升")
-LABEL = re.compile(r"适龄|岁|年纪|年龄|电池|细小部件|小零件|过敏|敏感.{0,10}(?:留意|提示|注意)|配料|原料|食材|保存|保鲜|冷藏|冷冻|常温|室温|净含量|净重|几包|几袋|小[袋包]|几颗|几枚|几节|几号")
+LABEL = re.compile(r"适龄|岁|年纪|年龄|电池|细小部件|小零件|过敏|敏感.{0,10}(?:留意|提示|注意)|配料|原料|食材|保存|保鲜|冷藏|冷冻|常温|室温|净含量|净重|(?:几|多少)[包袋]|小[袋包]|几颗|几枚|几节|几号")
 SPECIFICATION = re.compile(r"材质|材料|什么做的|用料|表面|磨砂|加工|扣上|拼|接起来|组装|胶水|衣襟|怎么穿|套[头进]|从头套|几孔|纸[张孔]|螺栓|螺丝|容量|能装多少|加热|怎么吃")
 MODEL_TOPIC = (DIMENSION, LABEL, SPECIFICATION, PURPOSE)
 DIMENSION_AXES = {
-    "长": re.compile(r"(?:多长|长度|长短|纵向(?:尺寸|距离))"),
-    "宽": re.compile(r"(?:多宽|宽度|最宽|横向(?:尺寸|跨度|.{0,5}(?:几|多少)(?:毫米|厘米|公分)))"),
-    "高": re.compile(r"(?:多高|高度|离地.{0,3}(?:多远|多少))"),
-    "深厚": re.compile(r"(?:多深|多厚|深度|厚度|厚薄)"),
+    "长": re.compile(r"(?:多长|长度|[总内外净]长|长短|纵向(?:尺寸|距离))"),
+    "宽": re.compile(r"(?:多宽|宽度|[总内外净最]宽|横向(?:尺寸|跨度|.{0,5}(?:几|多少)(?:毫米|厘米|公分)))"),
+    "高": re.compile(r"(?:多高|高度|[总内外净]高|离地.{0,3}(?:多远|多少))"),
+    "深厚": re.compile(r"(?:多深|多厚|深度|厚度|[总内外净][深厚]|厚薄)"),
     "直径": re.compile(r"直径|口径|内径|外径"),
     "孔径": re.compile(r"(?:孔径|网眼尺寸|孔(?:口|洞)?(?:的)?(?:最大|最小)?直径|(?:筛孔|网孔|网眼|螺孔).{0,6}(?:多大|直径))"),
-    "重": re.compile(r"(?:多重|重量|净重|毛重|自重|几[斤公斤克]|多少[斤公斤克])"),
+    "重": re.compile(r"(?:多重|重量|净重|毛重|自重)"),
     "围": re.compile(r"(?:周长|围度|胸围|腰围|绕.{0,6}一整?圈)"),
 }
 FIELD_AXES = {
@@ -185,9 +186,11 @@ BOUNDARY_MARKERS = (
 OBJECT_SUFFIX = re.compile(r"(?:整体|总|有效|可用|最大|最小|净|内|外)?(?:长度|宽度|厚度|高度|深度|直径|口径|间距|容量|长|宽|厚|高|深)$")
 
 
-def measurement_axes(query):
+def measurement_axes(query, *, infer_weight_from_unit=True):
     """Identify dimension concepts shared by question and source metadata."""
     axes = {axis for axis, pattern in DIMENSION_AXES.items() if pattern.search(query)}
+    if not axes and infer_weight_from_unit and MASS_UNIT_REQUEST.search(query):
+        axes.add("重")
     if inner_distance_request(query):
         axes.add("深厚")
         axes.add("高")
@@ -234,9 +237,8 @@ def role_definition(field, details, product, catalogue_roles, category=None):
     return (str(component or product), description or field, "，".join(qualifiers))
 
 
-def compatible_scope(question, field, roles):
+def compatible_scope(question, field, roles, *, infer_weight_from_unit=True):
     """Reject observable dimension, operating-state and boundary conflicts."""
-    from consultation_topics import requested_property
 
     # A shipping weight, net weight and load limit are different quantities.
     weight_lanes = {
@@ -246,13 +248,15 @@ def compatible_scope(question, field, roles):
         "重量": r"重量|自重|净重|质量",
         "承重上限": r"承重|载重|最大负荷|荷载",
     }
-    subject = requested_property(question)
+    subject = requested_property(question, infer_weight_from_unit=infer_weight_from_unit)
     if subject in weight_lanes:
         if not re.search(weight_lanes[subject], field):
             return False
         if subject == "重量" and any(re.search(weight_lanes[key], field) for key in ("含包装重量", "承重上限")):
             return False
     evidence_labels = {
+        "配料": r"配料|食品原料|标签原料",
+        "过敏原": r"过敏原|过敏提示|过敏物质",
         "材质": r"材质|面料|用材|材料|成分|用料|纤维标示",
         "容量": r"容积|容量|净含量(?:体积)?|注水量",
         "净含量": r"净含量|净重",
@@ -264,7 +268,7 @@ def compatible_scope(question, field, roles):
     }
     if subject in evidence_labels and not re.search(evidence_labels[subject], field):
         return False
-    requested_axes = measurement_axes(question)
+    requested_axes = measurement_axes(question, infer_weight_from_unit=infer_weight_from_unit)
     if inner_distance_request(question) and not interior_depth_matches(question, field, roles[field][0]):
         return False
     field_axes = {axis for axis, pattern in FIELD_AXES.items() if pattern.search(field)}
@@ -386,6 +390,8 @@ def product_reply(catalog, line, question):
         return result
     ranked = existing.get("field") if existing.get("method") in {"model", "direct"} else None
     field, text, method = resolve_quantity(catalog, line, frame, question=query, ranked_field=ranked)
+    if (existing.get("field") == "相关成交规格" or existing.get("requested_property")) and method == "clarify":
+        return result
     if existing.get("method") in {"direct", "model"}:
         if ranked == field or (not precise and method == "clarify"):
             return result
@@ -571,34 +577,77 @@ def field_reply(catalog, line, question):
         widths = [field for field in facts if "宽" in field]
         if len(widths) > 1:
             return reply("测量位置", f"想看{'还是'.join(widths)}？", "clarify")
-    if not selected and 1 <= len(query) <= 140 and len(facts) >= 2:
+    offered = [field for field in facts if field != "商品用途"]
+    grounded_options = []
+    rejected = None
+    if not selected and 1 <= len(query) <= 140 and facts:
         import field_suggestions
         from field_ranking_cache import shared_model
+        from semantic_scope import read_scope
 
         category = purchase.get("category") or product.get("category")
         roles = {field: role_definition(field, purchased_fields.get(field, {}), name, field_suggestions.ROLES, category)
                  for field in facts}
-        doc = dict(id=line["product_id"], source="purchase", product=name, condition=edition,
-                   status="active", fields=facts, roles=roles)
         field_query = DISMISSED_CONTEXT.sub("", query).strip() or query
+        compatible = {key: value for key, value in facts.items() if compatible_scope(field_query, key, roles)}
+        offered = [field for field in offered if field in compatible]
+        # Rank the applicable fields together. With a single applicable field,
+        # retain the original alternatives so the model still has a comparison.
+        candidates = compatible if len(compatible) >= 2 else facts
+        doc = dict(id=line["product_id"], source="purchase", product=name, condition=edition,
+                   status="active", fields=candidates, roles=roles)
         result = shared_model.suggest([doc], dict(product=name, condition=edition, question=field_query),
                                       acceptance=(-2.5, 2.5), verify_relevance=True)
         if result.get("model_preparing"):
             return {"product_model_preparing": True, **choices}
         if result["mode"] == "model" and (not topic or topic == result["fields"][0]):
             candidate = result["fields"][0]
-            if compatible_scope(field_query, candidate, roles):
+            if candidate in compatible:
                 selected, method = candidate, "model"
             else:
-                return reply("核对字段", f"这笔订单列出了“{candidate}”，但无法确认它对应你问的规格。可以从成交规格里选一项核对。", "clarify")
+                rejected = candidate
+        weight_from_unit = (requested_property(field_query) == "重量"
+                            and requested_property(field_query, infer_weight_from_unit=False) is None)
+        if not topic and (not selected or weight_from_unit):
+            state = field_suggestions.status()
+            if state.get("enabled") and not state.get("adapter_ablated") and purchased_fields:
+                scoped = read_scope(field_query, {field: roles[field] for field in purchased_fields})
+                if scoped:
+                    candidate, requested = scoped
+                    if (candidate in purchased_fields
+                            and compatible_scope(field_query, candidate, roles, infer_weight_from_unit=False)
+                            and compatible_scope(requested, candidate, roles, infer_weight_from_unit=False)):
+                        selected, method = candidate, "model"
+                    elif candidate is None:
+                        missing = unpublished(requested)
+                        missing["product_answer"]["requested_property"] = requested
+                        missing.pop("product_fields", None)
+                        return missing
+        if not selected and not topic:
+            related = result.get("related_field")
+            if related in offered and related in purchased_fields:
+                grounded_options = [related]
+            elif measurement_axes(field_query) and len(offered) > 1:
+                grounded_options = [field for field in offered if field in purchased_fields][:3]
     if not selected and topic:
         selected = topic
+    if not selected and rejected and not grounded_options:
+        return reply("核对字段", f"这笔订单列出了“{rejected}”，但无法确认它对应你问的规格。可以从成交规格里选一项核对。", "clarify")
+    if not selected and grounded_options:
+        details = "；".join(f"{field}是{facts[field]}" for field in grounded_options)
+        check = "你问的是这个项目吗？" if len(grounded_options) == 1 else "你想核对其中哪个测量位置？"
+        return {"product_answer": {"field": "相关成交规格", "method": "clarify",
+                                   "text": f"「{name}」的成交资料记载：{details}。{check}",
+                                   "evidence": "当前订单所选规格"}, "product_fields": grounded_options}
     if not selected:
         if relevant and (any(pattern.search(query) for pattern in MODEL_TOPIC)
                          or re.search(r"(?:吗|多少|什么|怎么|怎样|[哪几].{0,2})", query)):
-            fields = "、".join(field for field in facts if field != "商品用途")
+            fields = "、".join(offered)
             followup = f"目前可核对{fields}。想查其中哪项？" if fields else "可以对照实物标签或说明书。"
-            return reply("核对字段", "当前成交资料无法确认你问的是哪项规格。" + followup, "clarify")
+            clarification = reply("核对字段", "当前成交资料无法确认你问的是哪项规格。" + followup, "clarify")
+            if choices:
+                clarification["product_fields"] = offered
+            return clarification
         return choices
     if selected == "商品用途":
         text = f"{name}可以{purpose}。"

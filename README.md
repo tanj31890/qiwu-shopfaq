@@ -22,6 +22,18 @@ python 商城系统/start.py --demo-login
 
 打开 **[本机商城](http://127.0.0.1:8761/)**。首次准备模型需要下载约 2.37 GB，两份权重来自固定版本的 Hugging Face 仓库，之后可以离线使用。首页右上角选择「顾客一」，从「我的订单与售后」打开一笔已购订单，选中商品后即可咨询。管理员入口可更新物流、处理退换，顾客能在订单里看到处理进度。
 
+手机和电脑共用同一商城。部署后，手机浏览器访问商城地址即可使用商品浏览、订单和售后咨询，页面会按屏幕宽度调整布局。
+
+### 启用复杂口语理解
+
+解压适合本机系统的 llama.cpp，下载约 2.5 GB 的本地口语理解权重。 [llama.cpp 下载](https://github.com/ggml-org/llama.cpp/releases) · [模型权重](https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/blob/a06e946bb6b655725eafa393f4a9745d460374c9/Qwen3-4B-Instruct-2507-Q4_K_M.gguf)
+
+```text
+python 商城系统/start.py --demo-login --scope-runner <llama-server路径> --scope-model <GGUF文件路径>
+```
+
+商城启动本地模型服务。排序模型拿不准时，口语理解模型核对用户请求的部件、边界和计量基准，只选择可回答的商品字段，或指出缺少的具体属性。系统从当前订单的资料中读取数值。物流、退款和售后仍使用订单记录。
+
 ## 模型怎样参与回答
 
 ```mermaid

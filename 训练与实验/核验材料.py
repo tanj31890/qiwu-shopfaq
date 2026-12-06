@@ -59,9 +59,9 @@ def main():
     head = read(dialogue / "intent.json")
     pinned(dialogue, head["encoder_sha256"])
     categories = Counter({label: len(rows) for label, rows in head["training_rows"].items()})
-    if categories != Counter(recent=104, older=21, assistant=49, recheck=29, business=61):
+    if categories != Counter(recent=122, older=21, assistant=67, recheck=29, business=65):
         raise ValueError(f"现行意图分类训练条数不符，得到 {dict(categories)}。")
-    print("运行适配器、两个离线基座及 264 条对话意图样本通过。")
+    print("运行适配器、两个离线基座及 304 条对话意图样本通过。")
 
 
 if __name__ == "__main__":

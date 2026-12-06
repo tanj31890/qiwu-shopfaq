@@ -3155,6 +3155,8 @@ function saveDemoConsultations() {
   }
 }
 
+window.addEventListener("pagehide",saveDemoConsultations);
+
 function consultServiceRecordMenu(line, records, exchange) {
   const disclosure = demoNode("details","","demo-consult-records");
   disclosure.id = exchange ? "demo-consult-exchange-records" : "demo-consult-return-records";
@@ -3289,6 +3291,16 @@ function demoConsultSection(order, returnsBySku, exchangesBySku) {
     previousTurn.setAttribute("aria-controls",history.id);
     const historyActions = demoNode("div","","demo-consult-actions");
     historyActions.append(previousTurn);
+    const replyActions = demoNode("div","","demo-consult-reply-actions");
+    const continueQuestion = demoButton("继续提问",() => {
+      question.focus({preventScroll:true});
+      question.scrollIntoView({block:"center"});
+    });
+    const changeProduct = demoButton("回到商品选择",() => {
+      select.focus({preventScroll:true});
+      select.scrollIntoView({block:"center"});
+    });
+    replyActions.append(continueQuestion,changeProduct);
     const errorNotice = demoNode("p","","demo-consult-error");
     const progressNotice = demoNode("p","","demo-consult-progress");
     let displayedReply = null;
@@ -3297,9 +3309,13 @@ function demoConsultSection(order, returnsBySku, exchangesBySku) {
     followupActions.setAttribute("role","group");
     followupActions.setAttribute("aria-label","继续核对");
     followupActions.hidden = true;
+    const prompts = demoNode("details","","demo-consult-prompts");
+    const promptLabel = demoNode("summary","常见问法");
     const examples = demoNode("div","","demo-consult-examples");
+    prompts.append(promptLabel,examples);
     const sync = () => {
       submit.disabled = !question.value.trim() || Boolean(turn.pending);
+      submit.textContent = turn.pending ? "正在查询" : "咨询客服";
       for (const group of [examples,followupActions]) {
         for (const action of group.querySelectorAll("button")) action.disabled = Boolean(turn.pending);
       }
@@ -3314,6 +3330,7 @@ function demoConsultSection(order, returnsBySku, exchangesBySku) {
       container.append(asked,response);
       for (const part of reply.parts || [reply]) {
         const item = demoNode("div","","demo-consult-part");
+        if (part.method === "missing" && !reply.recall) item.classList.add("demo-consult-part-missing");
         if (reply.parts?.length > 1 && part.title) item.append(demoNode("strong",part.title));
         item.append(demoNode("p",part.text));
         if (part.source) {
@@ -3374,6 +3391,8 @@ function demoConsultSection(order, returnsBySku, exchangesBySku) {
       }
       history.hidden = turn.history.length < 2;
       const reply = latest?.reply;
+      replyActions.hidden = !reply;
+      changeProduct.hidden = reply?.method !== "scope" || lines.length < 2;
       historyActions.hidden = history.hidden || !(reply?.method === "missing" ||
         (reply?.parts?.length && reply.parts.every(part => part.method === "missing")));
       historyList.start = turn.firstRound || 1;
@@ -3409,6 +3428,12 @@ function demoConsultSection(order, returnsBySku, exchangesBySku) {
       }
     };
     question.oninput = sync;
+    question.onchange = saveDemoConsultations;
+    question.onkeydown = event => {
+      if (event.key !== "Enter" || (!event.ctrlKey && !event.metaKey) || event.isComposing) return;
+      event.preventDefault();
+      if (!submit.disabled) form.requestSubmit();
+    };
     const ask = async value => {
       if (turn.pending || !token) return;
       const credential = token;
@@ -3473,21 +3498,26 @@ function demoConsultSection(order, returnsBySku, exchangesBySku) {
     };
     const askSuggestedQuestion = value => {
       question.value = value;
+      prompts.open = false;
       sync();
       void ask(value);
     };
     actions.append(submit);
-    examples.append(demoNode("span","常见问法"));
     for (const example of ["核对成交规格","什么时候不能退货？","还能退换几件？","结合订单总结商品说明"]) {
       examples.append(demoButton(example,() => askSuggestedQuestion(example)));
     }
-    form.append(questionLabel,actions,output,historyActions,followupActions,examples,history);
+    const controls = demoNode("div","","demo-consult-controls");
+    controls.append(prompts,actions);
+    form.append(questionLabel,controls,output,followupActions,replyActions,historyActions,history);
     panel.append(selection,...recordMenus,form);
     if (services.childElementCount) panel.append(services);
     sync();
     renderReply();
   };
-  select.onchange = paintLine;
+  select.onchange = () => {
+    paintLine();
+    saveDemoConsultations();
+  };
   paintLine();
   return section;
 }

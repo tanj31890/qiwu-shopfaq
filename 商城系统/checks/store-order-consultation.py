@@ -54,7 +54,7 @@ def combined_checks(origin, auth, order):
          ("确认收货时间", "原配拱形提环盖", "手洗")),
         (auth, order, TEA, "我的订单是不是已经收货了且这杯按说明要怎么冲成冰饮？", ("确认收货时间", "1:1", "冰块")),
         (auth, order, store.KIT, "我买了几套以及包装里面有几个绘图轮？", ("成交数量为 1 件", "11 个绘图齿轮")),
-        (auth, order, store.SHIRT, "这件衬衫下单时选了什么尺码跟洗护要怎么做？", ("尺码 4", "未查到清洗或洗护要求")),
+        (auth, order, store.SHIRT, "这件衬衫下单时选了什么尺码跟洗护要怎么做？", ("尺码为 4", "未查到清洗或洗护要求")),
         (auth, {"id":"CO-1101"}, "L2", "这包裹的单号以及折起来有多厚？", ("DEMO-O1101-2", "78毫米")),
         (auth, {"id":"CO-1101"}, "L3", "本单花了多少和说明书里这件怎么穿？", ("¥231.80", "前开襟按扣")),
         (auth, {"id":"CO-1105"}, "L1", "我买了几套和每套有几枚螺栓？", ("成交数量为 1 套", "每套螺栓数是4件")),
@@ -75,6 +75,37 @@ def combined_checks(origin, auth, order):
     assert "发货时间" in indirect["text"] and "触控环" in indirect["text"]
     assert any(part["method"] == "model" for part in indirect["parts"]), indirect
     print(f"Joined checkout evidence with documented or specifically missing facts for {len(cases)} products", flush=True)
+
+    multi = [
+        (auth, {"id":"CO-1101"}, "L1", "这盒成交单价多少，里面有多少包，标签上过敏原是什么？",
+         ("¥23.90", "6袋", "含乳"), (), 3),
+        (auth, {"id":"CO-1101"}, "L2", "折叠外厚和总高各是多少，实付多少？",
+         ("78毫米", "111厘米", "¥119.00"), (), 3),
+        (auth, {"id":"CO-1101"}, "L3", "当时买的是哪一号，怎么穿，选的颜色呢？",
+         ("M码", "按扣", "颜色"), (), 3),
+        (auth, {"id":"CO-1103"}, "L1", "买了多少盒，每盒有几个筛具，尺寸有没有标清楚？",
+         ("2盒", "5件", "尺寸"), (), 3),
+        (auth, {"id":"CO-1103"}, "L2", "船体外宽和电池续航分别是多少？",
+         ("18厘米", "未列明电池续航"), (), 2),
+        (other, {"id":"CO-1106"}, "L2", "这单买的什么码，鞋垫多少毫米，商品重量多少？",
+         ("四一码", "253毫米", "未查到可确认的", "重量"), (), 3),
+        (other, {"id":"CO-1102"}, "L3", "这瓶实际什么时候收货，配料表里有些什么，开封后怎么保存？",
+         ("签收日期", "未列明配料表", "冷藏"), (), 3),
+        (auth, order, LAMP, "选的灯罩什么颜色，怎么调光，充满大概需要多久？",
+         ("陶土色", "触控环", "8小时"), ("160小时",), 3),
+        (auth, order, BOTTLE, "水壶瓶身可以放洗碗机吗？杯盖呢？",
+         ("瓶身", "原配拱形提环盖", "手洗"), (), 2),
+        (auth, order, store.KIT, "一个套装里有几个绘图齿轮，买一套一共多少钱？",
+         ("11个绘图齿轮", "成交单价"), ("商城成交合计",), 2),
+    ]
+    for account, selected, sku, question, facts, excluded, count in multi:
+        reply = ask(origin, account, selected, sku, question)
+        text = "".join(reply["text"].split())
+        assert len(reply["parts"]) == count and all(value in text for value in facts), (question, reply)
+        assert not any(value in text for value in excluded), (question, reply)
+    scope = ask(origin, auth, {"id":"CO-1103"}, "L1", "模型船的船体外宽是多少？")
+    assert scope["method"] == "scope" and "18厘米" not in "".join(scope["text"].split()), scope
+    print("11 natural-language checks covering multi-part, adjacent product and missing-field requests passed", flush=True)
 
 
 def scoped_dialogue_checks(origin):
@@ -364,6 +395,18 @@ def api_checks(origin):
     assert not failures, failures
     print(f"{len(cases)} factual and missing-evidence checks across five categories", flush=True)
     combined_checks(origin, auth, order)
+    prepaid = {"id": "CO-1105"}
+    width = ask(origin, auth, prepaid, "L2", "猫走的那片镂空面只算能踩到的部分，横向实际有几公分？")
+    assert "28厘米" in width["text"], width
+    if width["method"] == "model":
+        assert "34厘米" not in width["text"], width
+    else:
+        assert any(part.get("followup", {}).get("fields") == ["上网有效宽", "整板外宽"]
+                   for part in width["parts"]), width
+    sleeve = ask(origin, auth, {"id": "CO-1101"}, "L3", "这件雨披袖子从肩头直到袖口的长度是多少？")
+    assert "长度" in sleeve["text"] and "62厘米" not in sleeve["text"], sleeve
+    external = ask(origin, auth, prepaid, "L3", "量车内横着的空隙，托盘外壳左到右的总宽有多少？")
+    assert "宽" in external["text"] and "280毫米" not in external["text"], external
 
     questions = [
         ("这个东西我当时把哪些配置拍下来了", "胡桃木"),
@@ -430,6 +473,7 @@ def browser_checks(origin, engine, width):
         switch.select_option(LAMP)
         box = region.get_by_label("咨询这件商品")
         reply = region.locator(".demo-consult-reply")
+        region.get_by_text("常见问法", exact=True).click()
         region.get_by_role("button", name="什么时候不能退货？", exact=True).click()
         expect(reply).to_contain_text("固定的退货截止日")
         for question, phrase in (

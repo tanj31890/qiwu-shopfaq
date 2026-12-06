@@ -72,15 +72,19 @@ class FieldRankingCache:
         ranked = result.get("mode") == "model" and set(result) == {"mode", "fields"}
         unresolved = (result.get("mode") == "directory" and result.get("field_scope_unresolved") is True
                       and set(result) == {"mode", "fields", "field_scope_unresolved"})
-        if not (ranked or unresolved):
+        related = result.get("related_field")
+        tentative = (result.get("mode") == "directory" and isinstance(related, str)
+                     and set(result) == {"mode", "fields", "related_field"})
+        if not (ranked or unresolved or tentative):
             return
         key, expected = inputs
         fields = result["fields"]
-        if not isinstance(fields, list) or not all(isinstance(name, str) for name in fields) or sorted(fields) != expected:
+        if (not isinstance(fields, list) or not all(isinstance(name, str) for name in fields)
+                or sorted(fields) != expected or tentative and related not in fields):
             return
         with self.lock:
             if self._synchronize() == generation:
-                self.entries[key] = (unresolved, tuple(fields))
+                self.entries[key] = (unresolved, related, tuple(fields))
                 if len(self.entries) > self.capacity:
                     self.entries.popitem(last=False)
 
@@ -97,7 +101,7 @@ class FieldRankingCache:
             # For lazy initialization the first actual inference can load the
             # scorer. Only then is there an initialized model to associate with it.
             result = evaluate()
-            if result.get("mode") == "model" or result.get("field_scope_unresolved") is True:
+            if result.get("mode") == "model" or result.get("field_scope_unresolved") is True or result.get("related_field"):
                 inputs = self._inputs(catalogue, body, history, acceptance, verify_relevance, scoped_field)
                 self._remember(result, inputs, self._loaded_model())
             return result
@@ -113,9 +117,11 @@ class FieldRankingCache:
                     break
                 if key in self.entries:
                     self.entries.move_to_end(key)
-                    unresolved, fields = self.entries[key]
+                    unresolved, related, fields = self.entries[key]
                     if unresolved:
                         return {"mode": "directory", "fields": list(fields), "field_scope_unresolved": True}
+                    if related:
+                        return {"mode": "directory", "fields": list(fields), "related_field": related}
                     return {"mode": "model", "fields": list(fields)}
                 waiting = self.pending.get(flight)
                 if waiting is None:

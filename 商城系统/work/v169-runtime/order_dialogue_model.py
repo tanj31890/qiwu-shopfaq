@@ -56,4 +56,4 @@ def asks_for_previous_question(question):
 
 def asks_for_previous_answer(question):
     label, confidence, margin = _prediction(question)
-    return label == "assistant" and confidence >= .55 and margin >= .18
+    return label == "assistant" and confidence >= .53 and margin >= .17

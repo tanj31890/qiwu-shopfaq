@@ -83,6 +83,24 @@ def verify(origin):
     ask("先前说的收货日期再说一遍。", h, ("哪一轮",), ("111厘米", "119.00"))
     ask("上上轮那条再查一次。", [], ("没有",), ("111厘米",))
 
+    # Natural requests can group three distinct facts or return to earlier answers.
+    h = []
+    thick = "不用时折起来，占多厚的地方？"
+    ask(thick, h, ("78毫米",))
+    ask("折好后有多高？", h, ("111厘米",))
+    ask("那两项一起说给我", h, ("78毫米", "111厘米"), remember=False)
+    ask("再上一条我问的是啥", h, ("「" + thick + "」",), remember=False)
+    role = ask("你上一轮给我的回复呢？", h, remember=False)
+    assert role.get("recall") == "previous_answer", role
+    role = ask("你刚才的原话是什么？", h, remember=False)
+    assert role.get("recall") == "previous_answer", role
+    combined = "这件成交价多少，折叠外厚和折叠总高各是多少？"
+    ask(combined, h, ("119.00", "78毫米", "111厘米"))
+    ask("第三项的依据呢？", h, ("111厘米",), ("119.00", "78毫米"), remember=False)
+    ask("是否还来得及办退货", [], ("商城业务日期", "退货期限", "截止日"), purchase="CO-1105", sku="L2")
+    ask("如果已经拆了包装还能退吗", [], ("无法通过这项自助退货申请",), purchase="CO-1105", sku="L2")
+    ask("这东西多重", [], ("未查到", "重量"), ("下盘容量", "整板外宽"), purchase="CO-1105", sku="L2")
+
     bad = turn("CO-1104 的资料和金额？", second["context_question"])
     poisoned = turn("这一行成交单价是多少？", "查 CO-1104 的金额")
     for unsafe in (bad, poisoned, turn("另一个问题", ""), turn("", "")):

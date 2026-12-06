@@ -8,6 +8,7 @@ from io import StringIO
 import json
 import os
 from pathlib import Path
+from time import monotonic, sleep
 from urllib.error import HTTPError
 from urllib.parse import urlparse
 
@@ -80,6 +81,12 @@ def main():
     ]
 
     status_before, _ = shared.call(origin, shared.STATUS_ENDPOINT)
+    expires = monotonic() + 180
+    while status_before["enabled"] and not status_before["ready"]:
+        if monotonic() >= expires:
+            raise RuntimeError("The purchased-item model is still loading.")
+        sleep(1)
+        status_before, _ = shared.call(origin, shared.STATUS_ENDPOINT)
     context = "/api/commerce/after-sales/order-context/"
     tokens = {}
     snapshot = {}
@@ -118,9 +125,14 @@ def main():
                        multiple=True, line_navigation=True, plan_queries=True, cross_orders=True,
                        explain=True, product_answers=True)
         response, elapsed = shared.call(origin, shared.PRODUCT_ENDPOINT, payload, tokens[case["account"]])
+        if response.get("product_model_preparing"):
+            raise RuntimeError("The model was unavailable during evaluation.")
         rows.append(dict(case=case, response=response, ms=elapsed, verdict=judge(case, response)))
         args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf8")
-    result.update(complete=True, model_status_after=shared.call(origin, shared.STATUS_ENDPOINT)[0],
+    status_after, _ = shared.call(origin, shared.STATUS_ENDPOINT)
+    if status_after != status_before:
+        raise RuntimeError("The model mode changed during evaluation.")
+    result.update(complete=True, model_status_after=status_after,
                   summary=shared.summarize(rows),
                   summary_by_account={
                       account: shared.summarize([r for r in rows if r["case"]["account"] == account])

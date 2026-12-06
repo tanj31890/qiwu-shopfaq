@@ -102,6 +102,37 @@ def retain_source_focus(page, order_id):
     expect(source).to_be_focused()
 
 
+def consult_composer(page):
+    dialog = open_consultation(page, "CO-1101", "售后与咨询")
+    dialog.get_by_label("选择本单商品").select_option("L2")
+    prompts = dialog.locator(".demo-consult-prompts")
+    expect(prompts.get_by_role("button", name="核对成交规格")).not_to_be_visible()
+    prompts.locator("summary").press("Enter")
+    expect(prompts.get_by_role("button", name="核对成交规格")).to_be_visible()
+    prompts.locator("summary").press("Enter")
+    composer = dialog.get_by_label("咨询这件商品")
+    question = "这件成交价多少，折叠外厚和折叠总高各是多少？"
+    composer.fill(question)
+    page.reload(wait_until="networkidle")
+    expect(composer).to_have_value(question)
+    composer.press("Control+Enter")
+    answered(dialog, question, timeout=35000)
+    parts = dialog.locator(".demo-consult-reply .demo-consult-part")
+    expect(parts).to_have_count(3)
+    for i, value in enumerate(("119.00", "78 毫米", "111 厘米")):
+        expect(parts.nth(i)).to_contain_text(value)
+    expect(composer).to_have_value("")
+    dialog.get_by_role("button", name="继续提问", exact=True).click()
+    expect(composer).to_be_focused()
+    asked = "筛沙用的这一盒有几把小铲子？请查 CO-1103"
+    ask(dialog, asked)
+    answered(dialog, asked)
+    dialog.get_by_role("button", name="回到商品选择", exact=True).click()
+    expect(dialog.get_by_label("选择本单商品")).to_be_focused()
+    assert dialog.locator("#demo-detail-content").evaluate("el => el.scrollWidth <= el.clientWidth")
+    page.keyboard.press("Escape")
+
+
 def recall_last_question(page, order_id):
     dialog = open_consultation(page, order_id, "订单咨询")
     reply = dialog.locator(".demo-consult-reply .demo-consult-response")
@@ -314,6 +345,12 @@ def main():
                     fresh.goto(origin + "/after-sales", wait_until="networkidle")
                     fresh.get_by_role("button", name="登录顾客一", exact=True).click()
                     recall_last_question(fresh, lamp_order)
+                with browser.new_context(viewport={"width": width, "height": height}) as context:
+                    fresh = context.new_page()
+                    fresh.on("pageerror", lambda error: errors.append(str(error)))
+                    fresh.goto(origin + "/after-sales", wait_until="networkidle")
+                    fresh.get_by_role("button", name="登录顾客一", exact=True).click()
+                    consult_composer(fresh)
                 assert not errors, errors
                 print(f"{engine.name} {width}×{height}: offered fields, upgraded history, verbatim recall, refresh and model-based last question passed",
                       flush=True)

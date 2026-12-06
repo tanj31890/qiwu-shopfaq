@@ -7,9 +7,12 @@ import os
 from pathlib import Path
 import re
 import secrets
+import socket
 import subprocess
 import sys
 from tempfile import NamedTemporaryFile
+from time import monotonic, sleep
+from urllib.request import urlopen
 
 
 def operator_key_path(state):
@@ -52,6 +55,52 @@ def load_operator_key(path):
     return key
 
 
+def start_scope_reader(executable, model, env):
+    with socket.socket() as reserved:
+        reserved.bind(("127.0.0.1", 0))
+        port = reserved.getsockname()[1]
+    key = secrets.token_urlsafe(32)
+    command = [str(executable), "-m", str(model), "--host", "127.0.0.1", "--port", str(port),
+               "--alias", "shopfaq-scope-reader", "-ngl", "0", "-c", "1536", "--parallel", "1",
+               "-t", str(min(6, os.cpu_count() or 1)), "--no-webui", "--no-slots", "--log-disable"]
+    try:
+        process = subprocess.Popen(command, env={**os.environ, "LLAMA_API_KEY": key},
+                                   stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                                   creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+    except OSError:
+        print("语义理解模型无法启动，商城继续使用商品排序模型。", flush=True)
+        return None
+    ready = False
+    deadline = monotonic() + 35
+    try:
+        while process.poll() is None and monotonic() < deadline:
+            try:
+                with urlopen(f"http://127.0.0.1:{port}/health", timeout=1):
+                    pass
+            except OSError:
+                sleep(.25)
+            else:
+                env.update(SHOPFAQ_SCOPE_READER_PORT=str(port), SHOPFAQ_SCOPE_READER_KEY=key)
+                print("商品咨询语义理解模型已就绪。", flush=True)
+                ready = True
+                return process
+    finally:
+        if not ready:
+            stop_scope_reader(process)
+    print("语义理解模型未就绪，商城继续使用商品排序模型。", flush=True)
+    return None
+
+
+def stop_scope_reader(process):
+    if process and process.poll() is None:
+        process.terminate()
+        try:
+            process.wait(timeout=3)
+        except subprocess.TimeoutExpired:
+            process.kill()
+            process.wait()
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port',type=int,default=8761)
@@ -63,6 +112,8 @@ def main():
     model_mode.add_argument('--ablate-adapter',action='store_true',
                             help='Evaluate the original bundled field ranker with the same relevance check')
     parser.add_argument('--trained-adapter',type=Path)
+    parser.add_argument('--scope-model',type=Path,help='Optional local GGUF model for unresolved product questions')
+    parser.add_argument('--scope-runner',type=Path,help='Path to the local llama-server executable')
     parser.add_argument('--operator-ui',action='store_true')
     parser.add_argument('--operator-key-path',action='store_true',
                         help='Show the location of the local administrator key for the selected state')
@@ -79,6 +130,12 @@ def main():
     if args.operator_key_path:
         print(key_path)
         return 0
+    if bool(args.scope_model) != bool(args.scope_runner):
+        parser.error('请同时提供 --scope-model 和 --scope-runner。')
+    if args.scope_model and (args.catalogue_only or args.ablate_adapter):
+        parser.error('商城模型对照模式不使用语义理解模型。')
+    if args.scope_model and not (args.scope_model.is_file() and args.scope_runner.is_file()):
+        parser.error('请检查模型权重和 llama-server 的路径。')
     base=args.model_base
     packaged_base=project/'models'/'bge-reranker-v2-m3'
     if base is None and not args.catalogue_only and packaged_base.is_dir():
@@ -106,6 +163,8 @@ def main():
          '--commerce-db',str(state/'commerce.sqlite3'),'--commerce-access-db',str(state/'access.sqlite3')]
     env=dict(os.environ,HF_HUB_OFFLINE='1',CUDA_VISIBLE_DEVICES='-1')
     env.pop('SHOPFAQ_ABLATE_FIELD_ADAPTER',None)
+    env.pop('SHOPFAQ_SCOPE_READER_PORT', None)
+    env.pop('SHOPFAQ_SCOPE_READER_KEY', None)
     if args.ablate_adapter:
         env['SHOPFAQ_ABLATE_FIELD_ADAPTER']='1'
     env.pop('SHOPFAQ_DEMO_ACCESS_DB', None)
@@ -134,7 +193,13 @@ def main():
             env.update(binding(work,state,base,args.trained_adapter))
         except (OSError,ValueError) as err:
             parser.error(str(err))
-    return subprocess.call(cmd,cwd=site,env=env)
+    reader = None
+    try:
+        if args.scope_model and base:
+            reader = start_scope_reader(args.scope_runner.resolve(), args.scope_model.resolve(), env)
+        return subprocess.call(cmd,cwd=site,env=env)
+    finally:
+        stop_scope_reader(reader)
 
 if __name__=='__main__':
     try:

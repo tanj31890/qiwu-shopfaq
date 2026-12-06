@@ -56,6 +56,7 @@ MANUAL = re.compile(r"使用说明|说明书|操作说明|商品说明|商品介
                     r"电池.{0,8}(?:多久|能用|撑)|(?:能|可)(?:用|亮|撑|点亮)多久|调节.{0,6}高度|怎么.{0,3}调高|包装清单|盒里都|每[盒套].{0,6}(?:有|装|带|配|含)|"
                     r"说明.{0,12}(?:怎么|如何|用法|要点)|开封后怎么保存|上手|操作步骤|怎么弄|(?:充|补).{0,4}(?:几|多少|多长).{0,4}(?:分|小时)|充满")
 SPEC = re.compile(r"成交规格|下单规格|核对规格|买的.{0,4}(?:啥|什么|哪[个种款])规格|选的什么配置|选[了的].{0,7}(?:规格|哪[个款种]|颜色|尺码|木头|型号|饰面)|"
+                  r"(?:买|选|拍)(?:了|的|的是)?(?:哪一?|哪个|什么|啥)(?:号|码)|"
                   r"选的是哪|当时.{0,7}(?:选|拍|下单).{0,8}(?:哪|什么|啥)|订单.{0,4}规格|"
                   r"(?:买的|拍的)(?:是)?哪(?:款|种|个|一款)|(?:选的|买的).{0,7}(?:木头|颜色|尺码|饰面|型号)")
 FOLLOWUP = re.compile(r"(?:那(?:么)?|所以|然后)?(?:请)?(?:再(?:查|核对|说|确认)一下|说详细点|再说一遍|"
@@ -126,7 +127,7 @@ CONDITION = re.compile(r"条件|要求|资格|规则|限制|什么(?:时候|情�
                        r"能.{0,7}(?:退|换)|可以.{0,7}(?:退|换)|退.{0,7}(?:吗|么|行不行|行吗)|是否.{0,5}(?:退|换)|"
                        r"不想要|不合适|退得了|退不掉|不让|不给")
 RETURN_GUIDE = re.compile(r"怎么|如何|怎样|步骤|流程|在哪|入口|去哪|寄到哪|往哪|从哪")
-COST = re.compile(r"多少钱|多少[钱元块]|什么价|金额|价[格钱]|[账帐]单|付过|付了|花[了费]|花多|扣了|实付|单价|费用")
+COST = re.compile(r"多少钱|多少[钱元块]|什么价|金额|价[格钱]|[账帐]单|付过|付了|花[了费]|花多|扣了|实付|成交价|单价|费用")
 SHIPPING_FEE = re.compile(r"运费(?!险)|邮费|邮资|快递费|配送费|寄件费|包邮|免邮")
 PARCEL_NUMBER = re.compile(r"运单|(?:物流|快递|包裹|查件|追踪|跟踪)(?:单|编)?号|(?:包裹|查件|快递).{0,5}号码|哪一?票快递")
 PARCEL_CARRIER = re.compile(r"承运(?:商|方)|快递公司|(?:哪[一个]?家|哪个|什么)(?:快递|物流|公司)|"
@@ -146,15 +147,17 @@ ORDER_TOTAL = re.compile(r"(?:整|全|本|这|那)(?:张|笔|个)?(?:订单|单|
                          r"(?:总[额价]|总金额|总共|一共|合计|总计)(?:实际|实付|支付|付|花|了|是|为|多少钱?|几块钱?|多少元|呢|啊|呀)*$")
 ITEM_COST = re.compile(r"单价|单[件份个套只盒袋包瓶支双盏台](?:的)?(?=多少钱|几块|[售价]|成交|实付)|"
                        r"商品行|本行|这一行|这行|(?:只|光)(?:买|算)(?:这件|商品|产品)|(?:只|光)(?:看|算|计)[它这该]|"
-                       r"(?:单独|单拎出来)(?:来|拿出来)?(?:算|计|付)|(?:它|这件|这款)(?:自己|本身)")
+                       r"(?:单独|单拎出来)(?:来|拿出来)?(?:算|计|付)|单买(?:它|这件|这款)|(?:它|这件|这款)(?:自己|本身)")
 TIME_FOLLOWUP = re.compile(r"(?:那(?:么)?|所以|还有)?(?:最[晚迟](?:呢|是几号|什么时候)?|还有多久|还剩几天|"
                           r"(?:要|得|能|需要)?多久|(?:是)?哪(?:一)?天|大概几天|几天呢|什么时间|什么时候|截止到哪天)"
                           r"[吗呢呀啊]?")
-COORDINATOR = re.compile(r"(?<=[？?。；;！!])\s*|[\n；;]+|[，,]\s*再(?=帮|查|看|问|核对|确认|告诉|总结)|"
-                         r"[，,、]?\s*(?:另外(?!买的|买来|配的|购买的)|还有就是|还有一个问题|顺便|再帮我|并(?:且)?(?=帮我|告诉我|查|总结|核对|说明))\s*")
-JOINER = re.compile(r"[，,、]\s*(?:并且|而且|以及)?|以及|并且|而且|且|和|跟|与|还(?:要|想|有)")
+ADDEND = r"另外(?!买的|买来|配的|购买的)|还有就是|还有一个问题|顺便|再帮我|并(?:且)?(?=帮我|告诉我|查|总结|核对|说明)"
+COORDINATOR = re.compile(rf"(?<=[？?。；;！!])\s*|[\n；;]+|[，,、]\s*(?:再(?=帮|查|看|问|核对|确认|告诉|总结)|{ADDEND})\s*")
+JOINER = re.compile(rf"[，,、]\s*(?:并且|而且|以及)?|{ADDEND}|以及|并且|而且|且|和|跟|与|还(?:要|想|有)")
 QUERY_CUE = re.compile(r"怎么|如何|怎样|哪|几|多少|多久|何时|什么|能否|是否|是不是|有没有|能不能|可不可以|"
                        r"多(?:高|长|宽|厚|重|深)|了没")
+ASK_CUE = re.compile(r"多少|多久|多[高长宽厚重深大]|(?:什么|啥)|(?:几|哪)(?:[个件只包盒套瓶次小时袋号款码色]|种)|"
+                     r"怎么|如何|能否|能不能|可不可以|有没有|是不是|(?:有|能|行|可以)[^，,、]{0,8}[吗么]$")
 ORDER_FIELD = re.compile(r"单号|运单号|承运商|收货日期|(?:成交|下单)(?:金额|时间)$")
 QUANTIFIED = re.compile(r"[？?。；;！!\s]+$")
 DEFERRED = re.compile(r"^(?:我|先|这次|暂时)*(?:不是(?:想|要|在)?(?:问|查|看)|不(?:想|用|要|必|需要|再)?(?:问|查|看)|别(?:再)?(?:问|查|看|管))")
@@ -209,14 +212,20 @@ def split_questions(question):
         for match in JOINER.finditer(chunk):
             first = clean_turn(chunk[start:match.start()])
             rest = clean_turn(chunk[match.end():])
-            separated = match[0].startswith(("，", ",")) or match[0].startswith("还")
-            asks_after = has_subject(rest) or not match[0].startswith("、") and QUERY_CUE.search(rest)
+            separated = match[0].startswith(("，", ",", "、")) or match[0].startswith("还")
+            asks_after = (has_subject(rest) or QUERY_CUE.search(rest)
+                          or separated and any(has_subject(item) or ASK_CUE.search(item) or item.endswith("呢")
+                                               for item in re.split(r"[，,、]", rest)[:2]))
             if CLAIM_CONTEXT.search(first) and CLAIM_LIST.search(first) and CLAIM_PREDICATE.search(rest):
                 continue
             if not QUERY_CUE.search(first) and re.search(r"(?:寄回|退回|交回|交寄|申请)(?:时|的时候)$", first):
                 continue
             asks_before = has_subject(first) and (separated or QUERY_CUE.search(first) or
                                                   first.endswith(("吗", "呢", "么")) or ORDER_FIELD.search(first))
+            if separated and ASK_CUE.search(first):
+                # A comma can separate independent questions, even when a
+                # subject is expressed using a pronoun or a shortened label.
+                asks_before = asks_before or not re.search(r"^(?:如果|假如|要是|我不知道|我不确定)", first)
             deferred = DEFERRED.match(LEAD_IN.sub("", first))
             if first and rest and (deferred and separated or asks_after and asks_before):
                 if not deferred:
@@ -260,7 +269,9 @@ SHOW_OFFERED = re.compile(r"(?:那|好|好的|行|可以|麻烦|请|帮我|把|�
 GENERAL_SIZE = re.compile(r"(?:(?:你好|请问|我想问|能告诉我|帮我看看)[，, ]*)?"
                           r"(?:(?:这|那)(?:个|件|款|套|只|本|块)?(?:东西|商品|产品|实物)?|它|本体|整件商品)?"
                           r"(?:的|本身|整体|实物|成品|本体|外形|实际|大概|大约|差不多|到底|约|有|是)*"
-                          r"(?:多大(?:尺寸)?|尺寸(?:大概|大约|约|有|是)*(?:多少|多大)|长宽高(?:各|分别)?(?:是|有)?多少)[呢啊呀]?")
+                          r"(?:多大(?:尺寸)?|尺寸(?:大概|大约|约|有|是)*(?:多少|多大)|"
+                          r"尺寸(?:有没有|是否|有无)(?:写|标|列|注明|记录)(?:明|出|清楚|说明)?|"
+                          r"长宽高(?:各|分别)?(?:是|有)?多少)[呢啊呀吗]?")
 MENU_REFERENT = re.compile(r"^(?:(?:麻烦|请|把|回到|就|看下|我想看|选|从|在|你)*\s*)"
                            r"(?:(?:当前|最近|保留的|现有|这些)(?:的|保留的|这段)?(?:记录|窗口)(?:里|内|中|的)*)?"
                            r"(?P<ref>(?:倒数)?第[零一二三四五六七八九十百千两\d]+轮|"
@@ -331,6 +342,8 @@ def history_selector(question):
         return "absolute", 1
     if successive := re.search(r"(上{2,4})(?:一|个)?(?:轮|条|次|问|问题)", question):
         return "relative", len(successive[1])
+    if re.search(r"再上一(?:轮|条|次|问|个问题)", question):
+        return "relative", 2
     if IMMEDIATE_RECALL.fullmatch(question):
         return "active", 1
     if re.search(r"上一(?:轮|条咨询|次提问)|(?:刚刚|刚才|上一条).{0,5}问(?:了|的)?(?:什么|啥)", question):

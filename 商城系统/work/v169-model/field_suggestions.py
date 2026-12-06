@@ -266,14 +266,20 @@ def suggest(catalogue, body, *, history=(), acceptance=None, verify_relevance=Fa
             _disable_ranker(error)
             return directory
     ranking = sorted(zip(scores, fields), key=lambda row: (-row[0], row[1]))
+    support = getattr(ranker, "support", None) if verify_relevance else None
     if acceptance:
         minimum_score, minimum_gap = acceptance
         first_score, first_field = ranking[0]
         gap = first_score - ranking[1][0]
         scoped_match = first_field == scoped_field and first_score >= -5.0 and gap >= .65
         if (first_score < minimum_score or gap < minimum_gap) and not scoped_match:
+            # A clear ordering can guide a clarification without asserting
+            # that the top field is the one the customer asked about.
+            if support and gap >= minimum_gap and all(doc.get('source') == 'purchase' for doc in catalogue):
+                vector = field_support.features(question, ranking, definitions)
+                if field_support.confidence(support['parameters'], vector) >= support['threshold']:
+                    return {**directory, 'related_field': first_field}
             return directory
-    support = getattr(ranker, "support", None) if verify_relevance else None
     if support:
         vector = field_support.features(question,ranking,definitions)
         if field_support.confidence(support["parameters"],vector) < support["threshold"]:

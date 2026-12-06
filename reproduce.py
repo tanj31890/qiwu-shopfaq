@@ -36,7 +36,7 @@ def main():
     output = (args.out or ROOT / 'runs' / names[args.task]).resolve()
     output.parent.mkdir(parents=True, exist_ok=True)
     if args.task == 'dialogue':
-        code = run(EXPERIMENTS / '对话意图/续训意图分类.py', output)
+        code = run(EXPERIMENTS / '对话意图/训练角色区分.py', output)
         if not code:
             published = ROOT / '商城系统/models/bge-small-zh-dialogue/intent.json'
             print('与商城权重逐字节一致' if output.read_bytes() == published.read_bytes() else '重建的权重文件与商城文件存在差异')
