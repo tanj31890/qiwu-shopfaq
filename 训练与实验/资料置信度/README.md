@@ -2,6 +2,8 @@
 
 候选资料总能排出第一名，但首位字段未必包含顾客要核实的信息。报告方法图在字段排序之后设置了证据核对环节。本目录为该环节拟合参数：输入包括首位分、领先分差以及文本覆盖特征，输出用于判断能否采用该字段。
 
+图 2 中，候选排第一后还要判断该字段能否支持回答。阅读 `field-support-training.json` 对应的训练材料时可关注两个相邻候选都很相似的情况；随后对照 `field_support.py` 看哪些证据进入核验。
+
 `field-support-training.json` 保存训练问题及候选资料；`fit_field_support.py` 按商品族分为五折，在留出的一折产生预测，用汇总分数选择阈值，最后用全部训练样本拟合参数。`field_support.json` 保存部署参数，`field_support.py` 提供推理逻辑。
 
 在本目录执行 `python fit_field_support.py field-support-training.json <排序权重路径> field-support-local.json`。最后一个参数指定本机输出。与随附参数比较时，可分别读取 `threshold` 和 `parameters`，从而区分通过门槛与各项特征的作用。

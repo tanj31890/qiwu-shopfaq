@@ -2,6 +2,8 @@
 
 本目录对应报告中的两个比较：在 461 道题上，四种方法选对字段的次数如何随题源和对话轮数变化；对其中 22 道长对话题，同一模型能从前文多找回哪些正确字段。前一项读取保存的预测，后一项实际运行模型。
 
+若要解释长对话结果，可先用 `stratify.py` 从 `field-ranks.json` 得到表 7 与表 9，再用 `rescore_context.py` 对 `context-input.json` 中的同一批问题改变上下文，得到表 8。前一项比较模型，后一项固定模型并改变输入。
+
 以下命令均在仓库根目录执行。商城和 CPU 模型推理使用 `商城系统/requirements-model.txt`，A100 排序训练使用 `requirements-training.txt`。训练指南记录训练设置和数据划分。
 
 ## 启动商城并查看资料出处
@@ -88,4 +90,4 @@ python 商城系统/checks/account-admin-workflow.py http://127.0.0.1:18849 --ke
 | `field-ranks.json` | 461 道题中各模型给出的字段名次，供分层汇总。 |
 | `rescore_context.py` | 在全部四轮及以上的字段排序题上移除前文，使用同一课程模型重评分。 |
 | `stratified-reference.json` | 四种方法的汇总参考结果，与 stratify.py 的输出对读。 |
-| `stratify.py` | 复算同题排序的对话分层与逐来源剔除分析。输入为图7逐题排名。 |
+| `stratify.py` | 复算同题排序的对话分层与逐来源剔除分析。输入为正文图 6 所用的逐题排名。 |

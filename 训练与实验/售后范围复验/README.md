@@ -2,6 +2,8 @@
 
 顾客在售后页既可能问商品规格，也可能问当前订单能否退换。两种回答所需的证据范围不同。本实验固定编码器、训练材料和独立盲测题，考查系统能否选对取证范围。它补充了报告中的商城接口实验，可用于解释回答流程中的分流环节。
 
+选一条售后问法时，先确认它涉及当前订单、已选商品还是其他订单。再结合 `reference-report.json` 阅读同类样本的结果。`environment.json` 记录运行环境，`after_scope_reproduce.py` 是重新计算的入口。
+
 `modules/问答模型/` 提供训练程序、语料和分类参数；`encoder.json` 指定中文编码器，`environment.json` 给出参考 CPU 环境及依赖。`reference-report.json` 保存参考成绩，`file-manifest.json` 由复现程序读取。
 
 先在仓库根目录运行 `python prepare_models.py`。按 `environment.json` 准备 Python 3.12 CPU 环境，在本目录运行：
