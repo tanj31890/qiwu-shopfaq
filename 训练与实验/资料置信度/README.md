@@ -9,7 +9,7 @@
 | `field-support-training.json` | 同一问句在正确字段可用和缺失时的候选分数与标注。 |
 | `fit_field_support.py` | 根据训练记录拟合特征权重和判定阈值。 |
 | `field_support.json`、`field_support.py` | 拟合完成的参数及推理时的特征计算和支持度判定。 |
-| `README.md` | 本目录说明：判断首选资料能否支持回答。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 ### 如何阅读负的阈值
 
@@ -17,7 +17,7 @@
 
 ## 训练记录与字段分数
 
-候选排第一后还要判断该字段能否支持回答。阅读 `field-support-training.json` 对应的训练材料时可关注两个相邻候选都很相似的情况；随后对照 `field_support.py` 看哪些证据进入核验。
+候选排第一后还要判断该字段能否支持回答。阅读 `field-support-training.json` 对应的训练材料时可关注两个相邻候选都很相似的情况；随后对照 `field_support.py` 看首位分差和文本覆盖怎样影响回答。
 
 `field-support-training.json` 保存训练问题及候选资料；`fit_field_support.py` 按商品族分为五折，在留出的一折产生预测，用汇总分数选择阈值，最后用全部训练样本拟合参数。`field_support.json` 保存部署参数，`field_support.py` 提供推理逻辑。
 
@@ -44,5 +44,24 @@ python 训练与实验/资料置信度/fit_field_support.py 训练与实验/资�
 ## 从训练例到参数文件
 
 先在 `field-support-training.json` 找一条含 `full` 和 `missing` 的问法，观察移除正确字段后哪些候选还在。再读 `fit_field_support.py` 的 `views`、`fit`、`select`，分别追踪样本组织、拟合和参数选择。部署侧在 `field_support.py` 读取拟合产物。
+
+## 正确字段缺失时，第一名还代表什么？
+
+在仓库根目录运行下例。它从训练材料中取出一条问衣长的记录，将两个候选集合的第一名并排显示。
+
+```python
+import json
+from pathlib import Path
+
+path = Path("训练与实验/资料置信度/field-support-training.json")
+rows = json.loads(path.read_bytes())["train"]
+item = next(row for row in rows if row["question"] == "校服外面罩起来，后领那条线到下缘隔多少？")
+for key in ("full", "missing"):
+    scores = item[key]
+    first = max(scores, key=scores.get)
+    print(key, first, round(scores[first], 2))
+```
+
+完整候选中的首位是“衣身后中长”（4.75）。移除该字段后，“穿戴方式”（−5.94）排到首位，但它无法提供从后领到下摆的长度。这组配对说明了为什么排序之后还要结合分差和文本覆盖决定是否采用该项资料。
 
 上一级：[如何从训练材料读到报告结论](../README.md)。

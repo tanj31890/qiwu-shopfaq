@@ -9,7 +9,7 @@
 | `config.json`、`MODEL-CARD.md` | 编码器结构配置与公开基座说明。 |
 | `tokenizer.json`、`tokenizer_config.json`、`special_tokens_map.json`、`vocab.txt` | 分词器、分词配置、特殊词元和词表。 |
 | `intent.json` | 课程意图头的类别、中心、权重与偏置，供商城判断对话操作。 |
-| `README.md` | 本目录说明：对话意图分类头。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 首次运行根目录的 `prepare_models.py` 后，本目录还会生成 `model.safetensors`，供商城加载中文编码器权重。
 

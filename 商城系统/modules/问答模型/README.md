@@ -13,7 +13,7 @@
 | `evidence-verified-scope/`、`grounded-answers/`、`grounded-generalization/`、`fallback-state-http/`、`public-fallback/` | 取证范围、有据回复和资料不足时的处理。 |
 | `logistics-rank/`、`logistics-state-http/`、`workflow-sim-flow/`、`simulation-sim-combined/`、`simulation-sim-e2e/` | 物流查询与状态、业务流程及端到端场景材料。 |
 | `order-blind.jsonl` | 逐行保存的订单盲测题。 |
-| `README.md` | 本目录说明：从提问到可核对的回答。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 ### 候选排名与实际回复怎样配对
 

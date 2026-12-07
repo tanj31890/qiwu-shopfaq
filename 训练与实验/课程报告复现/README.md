@@ -8,7 +8,7 @@
 | --- | --- |
 | `field-ranks.json`、`stratify.py`、`stratified-reference.json` | 依次为逐题排名、分层统计程序、按轮数和题源汇总的参考结果。 |
 | `context-input.json`、`rescore_context.py`、`context-reference.json` | 依次为长对话题面与候选、两种输入条件的重评分程序、逐题字段顺序。 |
-| `README.md` | 本目录说明：课程报告实验复现。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 本页操作入口　[复算逐题排名](#461-题对话轮数分层与逐题源剔除)　·　[改变对话输入](#22-题长对话前文消融)　·　[重建排序参数](#a100-训练与断点恢复)
 

@@ -8,7 +8,7 @@
 | --- | --- |
 | `checks/` | 训练材料、数量意图标注、两种训练入口，以及已购包装咨询的接口回放和题面。 |
 | `modules/` | 问答模型侧的包装处理材料，与 checks 的训练及回放程序配套。 |
-| `README.md` | 本目录说明：每包装多少与订单买了多少。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 ### 怎样定位解析发生变化的问法
 
@@ -49,5 +49,24 @@ python 训练与实验/包装问法/checks/train-package-understanding.py --base
 ## 从开发问法转到成交商品
 
 开发结果的一行记录了问句期待的类型、对象和单位，已购回放还会给出账号与订单行。阅读“附赠卡扣”这样的案例时，先判断它问的是随附关系，再查该成交规格的清单。这样能分别说明模型是否理解问法，以及现有资料能否支持回答。
+
+## 把短问和长问的结果分别算出来
+
+在仓库根目录执行下面的 Python 片段，读取开发题上实际产生的预测。每次计数都要求对象、单位和关系同时匹配。
+
+```python
+import json
+from pathlib import Path
+
+path = Path("训练与实验/报告图表/包装语义全开发集.json")
+rows = json.loads(path.read_bytes())["rows"]
+for split in ("short_dev", "long_dev"):
+    group = [row for row in rows if row["split"] == split]
+    rules = sum(row["syntax"]["exact"] for row in group)
+    combined = sum(row["released"]["exact"] for row in group)
+    print(split, len(group), rules, combined)
+```
+
+每行依次是题组、问法数、规则解析命中数和联合解析命中数。短问输出 `553 322 344`，长问输出 `560 308 321`；两组分别多识别了 22 条和 13 条问法。
 
 上一级：[如何从训练材料读到报告结论](../README.md)。

@@ -10,7 +10,7 @@
 | `encoder.json`、`environment.json` | 分别指定编码器和复现实验的软件环境。 |
 | `after_scope_reproduce.py`、`reference-report.json` | 训练与盲测入口，以及可逐题对读的参考预测和汇总。 |
 | `file-manifest.json` | 复现程序读取的材料清单。 |
-| `README.md` | 本目录说明：售后咨询的证据范围。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 ### 范围分类和售后办理的输出
 
@@ -30,7 +30,7 @@
 python after_scope_reproduce.py run --encoder ../../商城系统/models/bge-small-zh-dialogue
 ```
 
-程序离线训练并评估 160 条盲测题。查看 `reproduction-result.json` 中的 `metrics_match` 可比对本机指标；逐项参考值在 `reference-report.json`。
+程序离线训练并评估 160 条盲测题。查看 `reproduction-result.json` 中的 `metrics_match` 可了解两次运行是否得到相同指标；逐题类别和范围分数在 `reference-report.json`。
 
 读 `reference-report.json` 时先看 `count` 确认题数，再从 `cases` 选一道有代表性的题。汇总中的 `baseline` 和 `model` 给出两种设置，`scope_threshold` 和 `type_thresholds` 分别记录范围判断及类别判断的阈值。这样能把一次取证选择和整组结果联系起来。
 

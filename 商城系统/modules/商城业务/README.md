@@ -12,7 +12,7 @@
 | `measurement-choices/`、`measurement-physical/`、`measurement-runtime/` | 区分所选尺寸、实物测量及尺寸查询的运行逻辑。 |
 | `refund/`、`refund-choice/`、`refund-runtime/` | 处理退款问法、业务选项及退款流程。 |
 | `delivery/`、`simulation-sim-runtime/` | 物流场景用例与商城场景运行程序。 |
-| `README.md` | 本目录说明：从购物问题找到业务记录。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 ### 查退款进度与查退货条件
 
@@ -33,5 +33,7 @@
 ## 沿一次尺码更正阅读实现
 
 在 `inventory-corrections/stock_correction.py` 找到 `active_stock_question`，对照原问句与更正后的库存问法。阅读时保留商品，分别标出被顾客否定的尺码和最后确认的尺码，这样可以区分理解规格与查询库存两个步骤。
+
+**保留问句里的库存条件。** 在 `inventory-corrections/stock_correction.py` 中，尺码更正只在问句涉及库存时生效。处理“说错了，改查……”时沿用原问句里的库存和时间表述，替换顾客最后确认的尺码。这让下游查询仍能区分顾客问的是现货还是其他库存条件。
 
 上一级：[商城问答的实现](../README.md)。

@@ -9,7 +9,7 @@
 | `bge-reranker-v2-m3/` | 排序基座的本地位置，配套分词配置与模型配置决定如何编码问题和候选资料。 |
 | [bge-small-zh-dialogue/](bge-small-zh-dialogue/README.md) | 中文对话编码器与课程意图分类参数。 |
 | `BGE-LICENSE.txt`、`BGE-MODEL-CARD.md` | 基座的许可文本与模型说明。 |
-| `README.md` | 本目录说明：商城使用的两个编码器。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 ### 更换模型时先确定比较对象
 

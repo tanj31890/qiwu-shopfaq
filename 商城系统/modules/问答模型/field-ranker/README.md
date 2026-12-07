@@ -9,7 +9,7 @@
 | `bge.json`、`field_suggestions.py` | 基座配置和候选字段评分实现。 |
 | `field_support.py`、`field_support.json` | 计算证据支持度的程序及已拟合参数。 |
 | `field-support-training.json`、`fit_field_support.py` | 支持度训练样本及重新拟合参数的程序。 |
-| `README.md` | 本目录说明：同一商品下，怎样选出顾客所问的字段。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 ### 读一次字段评分
 

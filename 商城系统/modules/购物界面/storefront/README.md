@@ -15,7 +15,7 @@
 | `*.json` | 商品资料、中文文案、选项翻译与已购问答参考结果。 |
 | `*.js`、`shop-brand.css`、`store-basket.css`、`store-browse.css`、`store.css` | 商城交互及样式，涵盖账号、浏览、咨询、图片、动画与规格选择。 |
 | `*.py` | 商品目录、业务工作台、初始订单与物流、回放及检查程序。 |
-| `README.md` | 本目录说明：顾客端与手机模拟窗口。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 <details>
 <summary>按用途展开具体文件名</summary>
@@ -65,5 +65,9 @@
 ## 从顾客点击追到问答实现
 
 先在 `mobile.html` 或桌面页面找到操作入口，再读 `store_order_consult.py`。同一订单上，退款进度可从 `progress_reply` 追踪，说明书内容可从 `document_reply` 追踪，回看此前发言可从 `recall_turn` 追踪。按问题选函数，比沿整个页面脚本逐行查找更直接。
+
+## 列表图、规格图和库存来自哪里
+
+在 `retail-products.json` 中，商品级的 `image` 与 `images` 描述整款商品。`variants` 给出各规格自己的 `sku`、`attributes`、`image`、`stock` 和 `available`。读者可以先按商品 `id` 定位目录条目，再沿同一个规格对象读取颜色、尺码、配图与可选状态。这样能解释同一商品名下，为什么某个颜色有图片却无法按所选尺码购买。
 
 上一级：[购物界面与咨询入口](../README.md)。

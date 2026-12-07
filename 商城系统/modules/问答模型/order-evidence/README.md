@@ -15,7 +15,7 @@
 | `assortment-catalogue.txt`、`envelope-catalogue.txt`、`everyday-catalogue.txt`、`installation-catalogue.txt`、`*specs.json`、`preparation-guides.json`、`bottle-care.json`、`travel-bundle-contents.json` | 各商品资料、规格、使用说明与随附物品清单。 |
 | `*.py` | 按业务或类目组织的咨询实现、拟合和评估程序。 |
 | `*.json` | 其余商品资料、参数、实验题面及参考输出。 |
-| `README.md` | 本目录说明：读取已购商品的证据。 |
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 <details>
 <summary>按用途展开具体文件名</summary>
@@ -56,7 +56,7 @@
 
 ## 按商品行读取资料
 
-先确定顾客选中的订单行，再核对问句需要的是商品属性、包装还是成交数量。相同商品可以有多个成交规格，复核回复时应把字段名、字段值与所选规格放在一起读。
+先确定顾客选中的订单行，再核对问句需要的是商品属性、包装还是成交数量。相同商品可以有多个成交规格，读回复时可以对照字段名、取值与所选规格。
 
 从 `purchased_answers.py` 阅读已购商品回答的实现。包装问题可继续看 `package_understanding.py`、`purchase_quantity.py` 和 `quantity_language.py`，分别关注包装关系与数量表达。目录中的题组与配套参数支撑这些处理过程；评估最后的顾客答复时，使用上层商城的订单状态和商品资料。
 

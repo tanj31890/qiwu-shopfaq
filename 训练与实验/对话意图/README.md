@@ -9,11 +9,7 @@
 | `初轮意图头.json`、`角色训练起点.json` | 意图与说话角色两类拟合使用的起始参数。 |
 | `训练意图分类.py`、`续训意图分类.py`、`训练角色区分.py` | 意图分类拟合、继续拟合和角色对照的训练入口。 |
 | `实验/` | 带标注问句的逐题分类结果与商城连续问答回放。 |
-| `README.md` | 本目录说明：区分回看对话与继续咨询。 |
-
-### 在五轮回放中追踪“第二项”
-
-`实验/conversation-memory-live.json` 的第一轮同时问折叠总高和外厚。中途话题转到成交单价，随后顾客要求“最开始那条问题的第二项再说一次”。这一轮的回复只读取外厚 78 毫米。把 `question`、`reply.parts` 与 `reply.source` 放在一起看，可以同时核对轮次、子问题和证据来源。
+| `README.md` | 本页，说明目录内容、使用入口与示例。 |
 
 ## 从带标注的问法到意图分类头
 
@@ -28,5 +24,19 @@
 ## 两种输出怎样配合阅读
 
 在 `实验/calibration-results.json` 中，`recent` 与 `business` 的竞争表示系统在考虑读上一轮顾客发言，还是处理当前业务咨询。`实验/conversation-memory-live.json` 记录运行时的问句与回复。前一份适合定位类别边界，后一份适合查看该决定在商城里产生了什么答复。
+
+## 用说话人和轮次定位回复
+
+在 `conversation-memory-live.json` 的一轮回放中，“最开始那条问题的第二项再说一次”含有两个指代：“最开始”选定先前的提问，“第二项”从那次提问中的两个尺寸里选出折叠外厚。可以逐轮打印问句、答复和来源，观察价格话题插入后，这两个指代怎样仍落回商品资料。以下路径相对于仓库根目录。
+
+```python
+import json
+from pathlib import Path
+
+path = Path("训练与实验/对话意图/实验/conversation-memory-live.json")
+for turn, row in enumerate(json.loads(path.read_bytes()), start=1):
+    reply = row["reply"]
+    print(turn, row["question"], reply["source"], reply["text"], sep=" | ")
+```
 
 上一级：[如何从训练材料读到报告结论](../README.md)。
