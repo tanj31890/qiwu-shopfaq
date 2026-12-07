@@ -13,3 +13,5 @@ python after_scope_reproduce.py run --encoder ../../商城系统/models/bge-smal
 ```
 
 程序离线训练并评估 160 条盲测题。查看 `reproduction-result.json` 中的 `metrics_match` 可比对本机指标；逐项参考值在 `reference-report.json`。
+
+读 `reference-report.json` 时先看 `count` 确认题数，再从 `cases` 选一道有代表性的题。汇总中的 `baseline` 和 `model` 给出两种设置，`scope_threshold` 和 `type_thresholds` 分别记录范围判断及类别判断的阈值。这样能把一次取证选择和整组结果联系起来。
