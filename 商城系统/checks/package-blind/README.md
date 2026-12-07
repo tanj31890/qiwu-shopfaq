@@ -6,6 +6,8 @@
 
 逐题响应保存在 `baseline.json`。
 
+## 用同一组问题回放商城
+
 在本目录运行以下命令。将端口改为使用 `--demo-login` 和独立状态目录启动的候选实例端口，等待模型就绪后执行。
 
 ```powershell
@@ -15,9 +17,14 @@ python -B -X utf8 evaluate.py --compare baseline.json candidate.json --output co
 
 首条命令在终端只输出汇总。对照命令会检查题集、问题顺序、成交快照和评测附件文件指纹。`comparison.json` 包含逐题回执。
 
-
 ## 题目与结果怎样对应
 
 报告的包装解析实验按问法检查类型、对象和单位；本目录把包装问题放回已购商品，用 `panel.tsv` 固定问题，从商城接口读取实际回答。`evaluate.py` 负责执行和比较，配套的 `purchased-model-coverage.py` 提供已购商品评测逻辑。阅读 `baseline.json` 和本机结果时，应逐题核对同一顾客与同一成交规格。
 
 要定位两次回放的差别，可先读结果的 `summary` 找到变化的题组，再到 `rows` 查看实际答复。`model_status_before` 和 `model_status_after` 记录回放前后的模型状态，便于把运行配置与这批答复联系起来。
+
+## 把一次正确回复追到成交规格
+
+在 `baseline.json` 的 `rows` 中找 `KB01`。题目问订单 CO-1101 的饼干盒里有多少小袋，`case.field` 指定“每盒独立袋数”。回复的 `response.scope` 定位到商品行 L1，`product_answer` 位于 `response` 中，给出“6袋”及对应规格的资料出处。这样能分清单盒袋数与订单购买盒数。
+
+上一级：[从模型预测到顾客操作](../README.md)。

@@ -6,6 +6,8 @@
 
 `modules/问答模型/` 提供训练程序、语料和分类参数；`encoder.json` 指定中文编码器，`environment.json` 给出参考 CPU 环境及依赖。`reference-report.json` 保存参考成绩，`file-manifest.json` 由复现程序读取。
 
+## 配置编码器并运行盲测
+
 先在仓库根目录运行 `python prepare_models.py`。按 `environment.json` 准备 Python 3.12 CPU 环境，在本目录运行：
 
 ```sh
@@ -15,3 +17,9 @@ python after_scope_reproduce.py run --encoder ../../商城系统/models/bge-smal
 程序离线训练并评估 160 条盲测题。查看 `reproduction-result.json` 中的 `metrics_match` 可比对本机指标；逐项参考值在 `reference-report.json`。
 
 读 `reference-report.json` 时先看 `count` 确认题数，再从 `cases` 选一道有代表性的题。汇总中的 `baseline` 和 `model` 给出两种设置，`scope_threshold` 和 `type_thresholds` 分别记录范围判断及类别判断的阈值。这样能把一次取证选择和整组结果联系起来。
+
+## 读一条退货资格预测
+
+参考结果里，“拆封试了两分钟的降噪耳机还能走七天退吗”标注为 `eligibility`。在这条记录中，`scope_score` 约为 0.975，`model` 也选择了资格判断。该实验测量的是问题应进入哪个处理范围；具体商品能否退，还要结合当前订单与适用条件。
+
+上一级：[如何从训练材料读到报告结论](../README.md)。

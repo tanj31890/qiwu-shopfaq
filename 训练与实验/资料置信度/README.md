@@ -6,6 +6,8 @@
 
 `field-support-training.json` 保存训练问题及候选资料；`fit_field_support.py` 按商品族分为五折，在留出的一折产生预测，用汇总分数选择阈值，最后用全部训练样本拟合参数。`field_support.json` 保存部署参数，`field_support.py` 提供推理逻辑。
 
+## 用自己的输出文件拟合阈值
+
 在本目录执行 `python fit_field_support.py field-support-training.json <排序权重路径> field-support-local.json`。最后一个参数指定本机输出。与随附参数比较时，可分别读取 `threshold` 和 `parameters`，从而区分通过门槛与各项特征的作用。
 
 ### 从仓库根目录复现课程参数
@@ -19,3 +21,9 @@ python 训练与实验/资料置信度/fit_field_support.py 训练与实验/资�
 训练输入的 `train` 含 118 条记录。用相同输入拟合时，输出 `threshold` 约为 −0.674501，`parameters` 可与随附文件逐项比较。这个数值是对模型评分和覆盖特征进行组合之后的判定阈值；正确字段是否排在第一位由另一项排序指标衡量。
 
 用 `field_support.py` 阅读一次判断时，可顺着三个函数看。`overlaps` 计算问题中连续两个或四个字符能在字段描述中找到的比例，`features` 把首位分、领先分差和文本覆盖组合起来，`confidence` 用训练得到的均值、尺度和权重计算最后的分数。
+
+## 同一件雨衣，缺少正确字段时会发生什么
+
+训练材料中有一道问题“后领那条线到下缘隔多少”。完整候选里，“衣身后中长”对应从后领中点量到下摆；移除该项后还剩胸围和穿戴方式。对照这条记录的 `full` 与 `missing`，可以看到其余字段仍然有模型分数。置信度判断决定此时能否据此回答。
+
+上一级：[如何从训练材料读到报告结论](../README.md)。
