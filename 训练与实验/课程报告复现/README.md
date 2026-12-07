@@ -19,7 +19,7 @@ python reproduce.py ranking
 python reproduce.py dialogue
 ```
 
-- `ranking` 从目标排序题组读取 `cuda-decisions.json`、`public.json`、`labels.json`，计算两种训练设置的字段命中与证据选择，生成 `runs/ranking-comparison.json`。课程复算文件的 SHA-256 为 `69142ff2aaebfd0302755e52926372d5a83f0cca778d8419438da3273573b9ff`。
+- `ranking` 从目标排序题组读取 `cuda-decisions.json`、`public.json`、`labels.json`，计算两种训练设置的字段命中与证据选择，生成 `runs/ranking-comparison.json`。
 - `dialogue` 冻结中文 BGE 编码器，根据带标注问法与起始参数重拟合五类意图分类头，将参数写入 `runs/dialogue-intent.json`，并与商城参数逐字节比较。先准备模型并安装商城依赖。
 
 两个入口均排他创建输出。复跑可使用 `--out runs/ranking-repeat.json` 或其他尚未使用的路径。

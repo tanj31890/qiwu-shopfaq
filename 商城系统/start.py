@@ -102,6 +102,10 @@ def stop_scope_reader(process):
 
 
 def main():
+    layout_script = Path(__file__).resolve().parents[1] / "prepare_layout.py"
+    if layout_script.is_file():
+        from runpy import run_path
+        run_path(str(layout_script))["prepare"]()
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port',type=int,default=8761)
     parser.add_argument('--state-dir',type=Path)

@@ -4,6 +4,9 @@ import hashlib
 import json
 import os
 from pathlib import Path
+from runpy import run_path
+run_path(str(Path(__file__).resolve().parents[2] / "prepare_layout.py"))["prepare"]()
+
 import sys
 
 folder = Path(__file__).resolve().parent

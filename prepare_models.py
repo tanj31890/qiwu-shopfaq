@@ -35,6 +35,8 @@ def prepare(destination, repo, revision, digest, endpoint):
 
 
 def main():
+    from prepare_layout import prepare
+    prepare()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--endpoint", default="https://huggingface.co", help="Hugging Face 下载站或兼容镜像")
     args = parser.parse_args()

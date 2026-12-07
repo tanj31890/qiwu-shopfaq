@@ -9,3 +9,15 @@ __pycache__/
 /runs/
 /商城系统/models/*/model.safetensors
 *.partial
+
+/商城系统/work/
+/训练与实验/包装问法/work/
+/训练与实验/售后范围复验/work/
+/训练与实验/深度排序/work/
+/商城系统/SHA256.json
+/训练与实验/售后范围复验/SHA256.json
+/训练与实验/深度排序/107字段别名对照/INPUTS.sha256
+/训练与实验/深度排序/107定向对照/INPUTS.sha256
+/训练与实验/深度排序/107续训增量/INPUTS.sha256
+/训练与实验/深度排序/107续训对照/INPUTS.sha256
+/训练与实验/深度排序/SHA256.json

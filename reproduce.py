@@ -19,6 +19,8 @@ def run(script, *args):
 
 
 def main():
+    from prepare_layout import prepare
+    prepare()
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('task', choices=['dialogue', 'ranking', 'resume-demo', 'train'])
     parser.add_argument('--out', type=Path, help='Output file for an experiment or directory for training')

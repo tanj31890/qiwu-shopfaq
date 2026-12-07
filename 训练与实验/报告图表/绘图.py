@@ -11,6 +11,8 @@ from 方法图 import draw_method
 import sys
 
 O=Path(__file__).resolve().parent
+from runpy import run_path
+run_path(str(O.parents[1] / "prepare_layout.py"))["prepare"]()
 R=O.parents[1]/'训练与实验'
 D=json.loads((R/'验收证据/模型/purchased-model-results.json').read_text('utf8'))
 font_manager.fontManager.addfont('C:/Windows/Fonts/msyh.ttc')
