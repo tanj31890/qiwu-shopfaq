@@ -282,6 +282,7 @@ def install():
                                for asset in HERE.glob('store-mist-*.webp')})
         compare_assets.update({f'/store-thumbs/{asset.name}':(asset.read_bytes(),'image/webp')
                                for asset in (HERE/'store-thumbs').glob('*.webp')})
+        compare_assets['/mobile']=((HERE/'mobile.html').read_bytes(),'text/html; charset=utf-8')
         store_page=(HERE/'store.html').read_bytes()
         store_script=(HERE/'store.js').read_bytes()
         store_style=(HERE/'store.css').read_bytes()

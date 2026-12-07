@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>手机预览 · 绮物集</title>
+<style>
+* { box-sizing: border-box; }
+:root { color-scheme: light; color: #352e42; font: 16px/1.5 system-ui, sans-serif; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at top left,#e1d8eb,transparent 64%),linear-gradient(120deg,#f6f4f1,#d8e1ea); }
+main { display: grid; justify-items: center; gap: 14px; padding: 16px 8px; }
+header { width: min(100%, 450px); display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+h1 { margin: 0; font: 600 1.35rem/1.4 "Songti SC",SimSun,serif; }
+a { color: #534367; text-underline-offset: .23em; }
+fieldset { display: flex; align-items: center; gap: 4px; margin: 0; padding: 0; border: 0; }
+legend { float: left; margin-right: 10px; }
+label { position: relative; cursor: pointer; }
+input { position: absolute; opacity: 0; }
+label span { display: block; padding: 4px 9px; border: 1px solid transparent; border-radius: 5px; }
+input:checked + span { background: #534367; color: white; }
+input:focus-visible + span { outline: 2px solid #695187; outline-offset: 2px; }
+.device { width: min(100%, 404px); padding: 6px; border: 1px solid #81788e; border-radius: 18px; background: #51495c; box-shadow: 0 10px 35px #44385829; }
+main:has(#compact:checked) .device { width: min(100%,334px); }
+main:has(#wide:checked) .device { width: min(100%,444px); }
+iframe { display: block; border: 0; width: 100%; height: min(844px, calc(100dvh - 132px)); min-height: 230px; background: white; border-radius: 11px; }
+</style>
+</head>
+<body><main>
+<header><h1>绮物集 · 手机预览</h1><a id="desktop" href="/">返回电脑版</a></header>
+<fieldset><legend>屏幕宽度</legend>
+<label><input id="compact" type="radio" name="width"><span>320 px</span></label>
+<label><input type="radio" name="width" checked><span>390 px</span></label>
+<label><input id="wide" type="radio" name="width"><span>430 px</span></label>
+</fieldset>
+<div class="device"><iframe title="手机版商城" src="/"></iframe></div>
+</main>
+<script>
+const shop = document.querySelector('iframe');
+document.querySelector('#desktop').addEventListener('click', function () {
+  const page = shop.contentWindow.location;
+  if (page.origin === location.origin) this.href = page.pathname + page.search + page.hash;
+});
+</script>
+</body></html>

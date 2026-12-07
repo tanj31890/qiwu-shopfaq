@@ -66,11 +66,12 @@ python "训练与实验/课程报告复现/rescore_context.py" --out context-loc
 python 商城系统/start.py --demo-login --port 18849 --state-dir runs/browser-store
 ```
 
-另开 PowerShell，使用同一 Python 环境。第一组覆盖报价、数量追问、库存和规格切换；第二组会创建订单、办理退货并核对管理员与顾客的状态。每次完整回放可使用一个新的状态目录，以下两处状态目录须相同。
+另开 PowerShell，使用同一 Python 环境。手机窗口用例切换三种屏幕宽度，并从窗口内登录、查看订单和返回桌面布局。报价用例覆盖数量追问、库存和规格切换。售后用例创建订单、办理退货并核对两端状态。每次完整回放可使用一个新的状态目录，以下两处状态目录须相同。
 
 ```powershell
 python -m pip install playwright==1.57.0
 python -m playwright install chromium firefox webkit
+python 商城系统/checks/mobile-preview.py http://127.0.0.1:18849
 python 商城系统/checks/quote-mobile.py http://127.0.0.1:18849
 $keyFile = python 商城系统/start.py --demo-login --state-dir runs/browser-store --operator-key-path
 python 商城系统/checks/account-admin-workflow.py http://127.0.0.1:18849 --key-file $keyFile
