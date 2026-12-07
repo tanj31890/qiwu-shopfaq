@@ -5,3 +5,13 @@
 `field-support-training.json` 保存训练问题及候选资料；`fit_field_support.py` 按商品族分为五折，在留出的一折产生预测，用汇总分数选择阈值，最后用全部训练样本拟合参数。`field_support.json` 保存部署参数，`field_support.py` 提供推理逻辑。
 
 在本目录执行 `python fit_field_support.py field-support-training.json <排序权重路径> field-support-local.json`。最后一个参数指定本机输出。与随附参数比较时，可分别读取 `threshold` 和 `parameters`，从而区分通过门槛与各项特征的作用。
+
+### 从仓库根目录复现课程参数
+
+拟合使用标准库。从仓库根目录运行下面的命令，输入与报告相同的训练材料和排序权重；最后一个路径接收本次输出。
+
+```sh
+python 训练与实验/资料置信度/fit_field_support.py 训练与实验/资料置信度/field-support-training.json 商城系统/modules/实验评估/field-selection/selected.pt field-support-local.json
+```
+
+训练输入的 `train` 含 118 条记录。用相同输入拟合时，输出 `threshold` 约为 −0.674501，`parameters` 可与随附文件逐项比较。这个数值是对模型评分和覆盖特征进行组合之后的判定阈值；正确字段是否排在第一位由另一项排序指标衡量。

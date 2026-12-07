@@ -31,3 +31,9 @@ print(cards[target], descriptions[target], sep="\n")
 `modules/训练语料与学习/` 保存样本构建和训练程序，`modules/实验评估/` 保存按任务组织的评估材料，其余对照目录保留相应输入与评分脚本。统一训练入口为仓库根目录的 `reproduce.py`。在 Linux 上安装 `requirements-training.txt`，准备公开模型后，执行 `python reproduce.py train --out runs/ranker`。参考配置为单张 A100 80 GB、BF16、有效批量 24、学习率 0.00001。
 
 训练程序从开发集选择 `selected.pt`。报告中的 461 道同题比较另用固定候选与标注评估这项能力：课程模型首位命中 406 道，冻结交叉编码器命中 370 道。若只想核对这两个数字，可直接在“课程报告复现”目录复算已有预测。
+
+## 选择初始化方式
+
+仓库根目录的训练入口默认使用 `训练与实验/排序训练/起始权重.pt`。若已有与基座配套的起始适配器，可以运行 `python reproduce.py train --initial-adapter <适配器路径> --out runs/custom-ranker`；从公开基座新建 LoRA 则使用 `--from-base` 和另一个输出目录。首次初始化的选择会影响复现结果。
+
+继续中断的同一次训练时，使用原来的输出目录、初始化方式和 `--resume`。本实验每 25 次更新保存断点，每 2,360 次更新评估，评估微批量为 4；最终用于商城推理的参数为 `selected.pt`。若只想先验证环境能恢复参数，可在准备好 CPU 模型依赖后执行 `python reproduce.py resume-demo`，它会在小样本上比较恢复训练与连续训练的参数。
