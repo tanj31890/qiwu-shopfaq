@@ -35,7 +35,7 @@ def prepare():
     def populate(source, target):
         target.mkdir(parents=True, exist_ok=True)
         for item in source.iterdir():
-            if item.name == "__pycache__" or item.suffix == ".pyc":
+            if item.name in {"README.md", "__pycache__"} or item.suffix == ".pyc":
                 continue
             name = aliases.get(item.relative_to(ROOT).as_posix(), item.name)
             destination = target / name

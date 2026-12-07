@@ -25,3 +25,18 @@
 | 电脑版入口与手机窗口 | [商城首页](modules/购物界面/storefront/store.html) · [手机预览](modules/购物界面/storefront/mobile.html) |
 | 商品咨询怎样选择资料字段 | [字段排序](modules/问答模型/field-ranker/field_suggestions.py) · [成交商品回答](modules/问答模型/order-evidence/purchased_answers.py) |
 | 顾客如何查看自己的售后记录 | [售后界面](modules/购物界面/after-sales-interface/after-sales.html) |
+
+## 本目录结构
+
+| 文件或目录 | 用途 |
+| --- | --- |
+| `checks/` | 按购物操作组织的测试。浏览器测试覆盖实际点击过程，接口题组核对具体订单行和资料字段。 |
+| `models/` | 字段排序模型负责找资料，对话编码器负责区分追问意图。两套模型在 CPU 上即可推理。 |
+| `modules/` | 功能模块。按商品资料、商城业务、实验评估等内容分目录查看。 |
+| `file-manifest.json` | 运行材料清单，用于核对分发文件的完整性。 |
+| `requirements-model.txt` | 依赖模型的文本资料。 |
+| `start.py` | 启动本机商城，配置端口、顾客登录和订单存储目录。 |
+
+## 配置与使用
+
+在仓库根目录运行 `python -m pip install -r 商城系统/requirements-model.txt`，首次运行 `python prepare_models.py`，然后执行 `python 商城系统/start.py --demo-login`。打开本机 8761 端口进入商城；同一服务的 /mobile 路径可在电脑上体验手机界面。

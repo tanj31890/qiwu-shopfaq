@@ -76,3 +76,14 @@ python 商城系统/checks/quote-mobile.py http://127.0.0.1:18849
 $keyFile = python 商城系统/start.py --demo-login --state-dir runs/browser-store --operator-key-path
 python 商城系统/checks/account-admin-workflow.py http://127.0.0.1:18849 --key-file $keyFile
 ```
+
+## 本目录结构
+
+| 文件或目录 | 用途 |
+| --- | --- |
+| `context-input.json` | 22 道多轮问题的前文、当前问句、正确字段及候选资料。 |
+| `context-reference.json` | 两种上下文设置下的逐题候选顺序，用来比对本地推理。 |
+| `field-ranks.json` | 461 道题中各模型给出的字段名次，供分层汇总。 |
+| `rescore_context.py` | 在全部四轮及以上的字段排序题上移除前文，使用同一课程模型重评分。 |
+| `stratified-reference.json` | 四种方法的汇总参考结果，与 stratify.py 的输出对读。 |
+| `stratify.py` | 复算同题排序的对话分层与逐来源剔除分析。输入为图7逐题排名。 |
