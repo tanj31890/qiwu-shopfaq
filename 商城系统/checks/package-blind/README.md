@@ -11,9 +11,9 @@
 | `purchased-model-coverage.py`、`purchased-model-impact.py` | 已购商品覆盖与模型影响评估的配套逻辑。 |
 | `README.md` | 本目录说明：包装问答独立盲测。 |
 
-## 题面与参考回复
+### 读懂题面中的一行
 
-先在 `panel.tsv` 中读一句问法，区分包装对象和计量单位，再对照 `evaluate.py` 的判定与 `baseline.json`。包装解析实验使用开发集；本目录提供另一组盲测输入，两处结果各用自己的分母。
+`panel.tsv` 的六列依次是题组、订单号、商品行、问句、目标字段和回答所需词语。以 KB01 为例，目标字段是“每盒独立袋数”，所需词语是“6袋”。在回执中把 `case.field` 与 `response.product_answer.field` 对读，就能解释为什么这个数回答的是包装而非购买数量。
 
 ## 用同一组问题回放商城
 

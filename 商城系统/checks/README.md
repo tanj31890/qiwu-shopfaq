@@ -44,6 +44,10 @@
 
 </details>
 
+### 选好用例后怎样读结果
+
+浏览器用例适合回答“切换页面后还选着同一件商品吗”；接口用例适合回答“回复是否来自这件商品”。对订单咨询，先从界面确认当前行，再看接口回执中的 `response.scope.order_id` 与 `line_id`。二者对齐后才有必要比较回答文字。
+
 ## 按操作选用例
 
 检查一次顾客操作时，可按场景选脚本。账号与管理员操作从 `account-admin-workflow.py` 开始，取回客服先前的答复看 `after-sales-answer-recall.py`，恢复未提交的售后申请看 `after-sales-draft-recovery.py`。操作回放可以单独定位咨询记录、草稿或账号状态。

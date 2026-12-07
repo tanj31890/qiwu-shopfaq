@@ -12,6 +12,24 @@
 
 本页操作入口　[复算逐题排名](#461-题对话轮数分层与逐题源剔除)　·　[改变对话输入](#22-题长对话前文消融)　·　[重建排序参数](#a100-训练与断点恢复)
 
+### 从题面找到同一道题的两次预测
+
+在仓库根目录运行下面的 Python 片段，只需标准库。题面与预测通过 `id` 对齐，因此两个文件的记录顺序可以不同。
+
+```python
+from pathlib import Path
+import json
+
+folder = Path("训练与实验/课程报告复现")
+items = json.loads((folder / "context-input.json").read_bytes())["rows"]
+results = json.loads((folder / "context-reference.json").read_bytes())
+item = next(row for row in items if row["gold"] == "两卡扣中点距")
+result = next(row for row in results if row["id"] == item["id"])
+print(result["turns"], result["current"][0], result["full"][0])
+```
+
+输出为 `8 伸出墙面长度 两卡扣中点距`，依次表示轮数、只读末句的首位字段、加入前文的首位字段。
+
 ## 输入文件与运行环境
 
 若要解释长对话结果，可先用 `stratify.py` 从 `field-ranks.json` 得到轮数与题源分层统计，再用 `rescore_context.py` 对 `context-input.json` 中的同一批问题改变上下文，得到两种输入下的逐题排名。前一项比较模型，后一项固定模型并改变输入。
