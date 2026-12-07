@@ -12,4 +12,8 @@
 
 要查看某次误判，可在 `实验/calibration-results.json` 按 `question` 找原句。`label` 是标注意图，`prediction` 是模型选择，`scores` 给出各类得分。对照真值与得分最高的类别，再到商城回放同一句，可以区分意图选错与消息取错。
 
+## 两种输出怎样配合阅读
+
+在 `实验/calibration-results.json` 中，`recent` 与 `business` 的竞争表示系统在考虑读上一轮顾客发言，还是处理当前业务咨询。`实验/conversation-memory-live.json` 记录运行时的问句与回复。前一份适合定位类别边界，后一份适合查看该决定在商城里产生了什么答复。
+
 上一级：[如何从训练材料读到报告结论](../README.md)。

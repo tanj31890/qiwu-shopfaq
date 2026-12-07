@@ -22,4 +22,8 @@ python after_scope_reproduce.py run --encoder ../../商城系统/models/bge-smal
 
 参考结果里，“拆封试了两分钟的降噪耳机还能走七天退吗”标注为 `eligibility`。在这条记录中，`scope_score` 约为 0.975，`model` 也选择了资格判断。该实验测量的是问题应进入哪个处理范围；具体商品能否退，还要结合当前订单与适用条件。
 
+## 换环境时保留哪份输入
+
+在 `environment.json` 中查看参考 CPU 软件环境，在 `encoder.json` 中查看编码器配置；运行命令的 `--encoder` 应指向本地相应模型目录。运行结束后，可以用参考结果中同一句售后问法，对读范围分数、预测类别和标签。
+
 上一级：[如何从训练材料读到报告结论](../README.md)。

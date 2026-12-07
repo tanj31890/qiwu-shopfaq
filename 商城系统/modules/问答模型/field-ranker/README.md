@@ -18,4 +18,8 @@ python 训练与实验/课程报告复现/rescore_context.py --threads 6 --out c
 
 输出中每道题都有两个字段列表。`current` 使用最后一句提问，`full` 加入此前对话，`gold` 是标注的正确字段。比较两个列表的第一项，就能看出前文是否改变了模型对同一商品的判断。
 
+## 阅读模型加载与预测代码
+
+在 `field_suggestions.py` 中，`verify_base` 对应基座文件，`attach_adapter` 对应课程适配器，`suggest` 是阅读字段建议的入口。再转到 `field_support.py` 查看首位候选如何经过支持度判断，可以把一次推理拆成排序和采纳两个决定。
+
 上一级：[从提问到可核对的回答](../README.md)。

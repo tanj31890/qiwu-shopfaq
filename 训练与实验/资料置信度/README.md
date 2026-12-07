@@ -26,4 +26,8 @@ python 训练与实验/资料置信度/fit_field_support.py 训练与实验/资�
 
 训练材料中有一道问题“后领那条线到下缘隔多少”。完整候选里，“衣身后中长”对应从后领中点量到下摆；移除该项后还剩胸围和穿戴方式。对照这条记录的 `full` 与 `missing`，可以看到其余字段仍然有模型分数。置信度判断决定此时能否据此回答。
 
+## 从训练例到参数文件
+
+先在 `field-support-training.json` 找一条含 `full` 和 `missing` 的问法，观察移除正确字段后哪些候选还在。再读 `fit_field_support.py` 的 `views`、`fit`、`select`，分别追踪样本组织、拟合和参数选择。部署侧在 `field_support.py` 读取拟合产物。
+
 上一级：[如何从训练材料读到报告结论](../README.md)。

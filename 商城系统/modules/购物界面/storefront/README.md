@@ -18,4 +18,8 @@
 
 调整页面后，可保留终端里的商城服务，在另一个终端从仓库根目录运行 `python 商城系统/checks/mobile-preview.py http://127.0.0.1:8761`。先按商城操作测试说明安装 Playwright 及浏览器。使用自定义端口时，把命令中的地址换成当前服务地址。
 
+## 从顾客点击追到问答实现
+
+先在 `mobile.html` 或桌面页面找到操作入口，再读 `store_order_consult.py`。同一订单上，退款进度可从 `progress_reply` 追踪，说明书内容可从 `document_reply` 追踪，回看此前发言可从 `recall_turn` 追踪。按问题选函数，比沿整个页面脚本逐行查找更直接。
+
 上一级：[购物界面与咨询入口](../README.md)。

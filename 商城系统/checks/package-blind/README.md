@@ -27,4 +27,8 @@ python -B -X utf8 evaluate.py --compare baseline.json candidate.json --output co
 
 在 `baseline.json` 的 `rows` 中找 `KB01`。题目问订单 CO-1101 的饼干盒里有多少小袋，`case.field` 指定“每盒独立袋数”。回复的 `response.scope` 定位到商品行 L1，`product_answer` 位于 `response` 中，给出“6袋”及对应规格的资料出处。这样能分清单盒袋数与订单购买盒数。
 
+## 题面、回复和比较文件
+
+`panel.tsv` 固定要问的问题。`evaluate.py` 中的 `grade` 判定单条答复，`summarize` 汇总同一轮，`compare` 对齐两轮结果。若某道题的汇总发生变化，先回到同一题号的原始回复，再看是商品行、字段、数量还是单位改变。
+
 上一级：[从模型预测到顾客操作](../README.md)。
