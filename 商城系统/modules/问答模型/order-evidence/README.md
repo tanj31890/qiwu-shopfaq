@@ -2,9 +2,53 @@
 
 报告方法图最后一步是从选中的订单行读取资料。本目录衔接字段选择与实际回复：知道顾客问的是颜色之后，还要找到成交规格的颜色；回看上一轮时，则要从当前商品的对话中区分顾客原话与客服答复。
 
-## 文档结构
+## 目录结构
 
-本文沿一行成交商品展开。先看商品属性、订单数量与历史发言各自从哪里读取，再用饼干订单核对回复；需要查实现时，末节分别给出普通字段、数量和尺寸的函数入口。
+| 文件或子目录 | 作用 |
+| --- | --- |
+| `order-line-service/`、`purchased_answers.py`、`purchase_quantity.py`、`quantity_language.py` | 订单行服务、已购商品回复及数量表达的读取入口。 |
+| `after-*`、`claim-*`、`receipt_observation.py`、`receipt_progress.py` | 售后取证与意图题组、申请记录评估和收货处理。 |
+| `service*`、`fit_service*`、`verify_service*` | 售后服务意图、计划、修订及省略问法的训练与评估。 |
+| `cross*`、`fit_cross_order.py`、`verify_cross_order.py`、`purchase-scope*`、`purchase_scope.py`、`fit_purchase_scope.py` | 跨订单与当前购买范围的识别、训练和验证。 |
+| `pack*`、`quantity_intent.pt`、`retail_box_count.py`、`quote_pack_scope.py` | 包装关系、数量分类参数、箱盒件数和按包装报价。 |
+| `field_policy.py`、`field_proof.py`、`field_ranking_cache.py`、`anchor-report.json`、`anchor-review-report.json`、`anchor_ranker.py`、`boundary-report.json`、`boundary_intent.py`、`boundary_model.py`、`compat-intent-calibrated-weights.json`、`compat-intent-confirmation-report.json`、`compat_intent.py`、`source_intent.py`、`fit_variant_routing.py`、`variant-routing-data.json`、`variant-routing-model.json` | 字段证据、排序锚点、边界意图和业务路由的模型、参数与结果。 |
+| `assortment-catalogue.txt`、`envelope-catalogue.txt`、`everyday-catalogue.txt`、`installation-catalogue.txt`、`*specs.json`、`preparation-guides.json`、`bottle-care.json`、`travel-bundle-contents.json` | 各商品资料、规格、使用说明与随附物品清单。 |
+| `*.py` | 按业务或类目组织的咨询实现、拟合和评估程序。 |
+| `*.json` | 其余商品资料、参数、实验题面及参考输出。 |
+| `README.md` | 本目录说明：读取已购商品的证据。 |
+
+<details>
+<summary>按用途展开具体文件名</summary>
+
+**售后取证与意图题组、申请记录评估和收货处理**
+
+`after-evidence-blind.jsonl`、`after-evidence-report.json`、`after-evidence-train.jsonl`、`after-intent-blind.jsonl`、`after-intent-report.json`、`after-intent-train.jsonl`、`after-scope-blind.jsonl`、`after-scope-train.jsonl`、`claim-current-report.json`、`claim-issue-report.json`、`claim-language-release-report.json`、`claim-normal-report.json`、`claim-observed-report.json`、`claim-semantic-confirmation-report.json`、`claim-semantic-final-report.json`、`claim-semantic-report.json`、`receipt_observation.py`、`receipt_progress.py`。
+
+**售后服务意图、计划、修订及省略问法的训练与评估**
+
+`service-coordination-acceptance.jsonl`、`service-coordination-data.json`、`service-ellipsis-baseline.json`、`service-ellipsis-data.json`、`service-ellipsis-holdout.jsonl`、`service-guide-composition.jsonl`、`service-guide-confirmation.jsonl`、`service-guide-release-panel.jsonl`、`service-intent-coordination.json`、`service-intent-ellipsis.json`、`service-intent-model.json`、`service-intent-revision.json`、`service-plan-baseline.json`、`service-plan-context-challenge.json`、`service-plan-data.json`、`service-plan-fragment-eval.jsonl`、`service-plan-holdout.jsonl`、`service-plan-weights.json`、`service-revision-acceptance.json`、`service-revision-data.json`、`service_coordination.py`、`service_ellipsis.py`、`service_guide.py`、`service_help.py`、`service_intent.py`、`service_intent_model.py`、`service_plan.py`、`service_revision.py`、`fit_service_coordination.py`、`fit_service_ellipsis.py`、`fit_service_intent_model.py`、`fit_service_plan.py`、`fit_service_revision.py`、`verify_service_coordination.py`、`verify_service_ellipsis.py`、`verify_service_guide.py`、`verify_service_plan.py`、`verify_service_revision.py`。
+
+**跨订单与当前购买范围的识别、训练和验证**
+
+`cross-order-before.json`、`cross-order-fragment-eval.jsonl`、`cross-order-holdout.jsonl`、`cross-order-intent-weights.json`、`cross-order-training.json`、`cross_order.py`、`fit_cross_order.py`、`verify_cross_order.py`、`purchase-scope-baseline.json`、`purchase-scope-context-regression.json`、`purchase-scope-data.json`、`purchase-scope-holdout.jsonl`、`purchase-scope-weights.json`、`purchase_scope.py`、`fit_purchase_scope.py`。
+
+**包装关系、数量分类参数、箱盒件数和按包装报价**
+
+`pack-intent-confirmation-report.json`、`pack-intent-release-report.json`、`pack-intent-report.json`、`pack-intent-weights.json`、`pack_intent.py`、`package_evidence.py`、`package_understanding.pt`、`package_understanding.py`、`quantity_intent.pt`、`retail_box_count.py`、`quote_pack_scope.py`。
+
+**各商品资料、规格、使用说明与随附物品清单**
+
+`assortment-catalogue.txt`、`envelope-catalogue.txt`、`everyday-catalogue.txt`、`installation-catalogue.txt`、`art-supply-specs.json`、`bottle-specs.json`、`peripheral-specs.json`、`travel-organizer-specs.json`、`wall-light-specs.json`、`writing-supply-specs.json`、`preparation-guides.json`、`bottle-care.json`、`travel-bundle-contents.json`。
+
+**按业务或类目组织的咨询实现、拟合和评估程序**
+
+`art_consult.py`、`bind_checkpoint.py`、`bottle_guidance.py`、`bundle_consult.py`、`catalogue_measure_answer.py`、`consultation_semantics.py`、`consultation_topics.py`、`customer_portal_web.py`、`drink_preparation.py`、`fit_route.py`、`garment_guidance.py`、`home_guidance.py`、`infant_fit.py`、`interface_catalogue.py`、`interface_compat.py`、`mat_guidance.py`、`net_measure_price.py`、`parcel_context.py`、`pendant_guidance.py`、`peripheral_guidance.py`、`preparation_ranking.py`、`product_console.py`、`purchase_catalogue.py`、`request_safety.py`、`retail_document_scope.py`、`retail_fixture_facts.py`、`retail_restatement.py`、`semantic_scope.py`、`shopper_budget.py`、`shopper_quote.py`、`stationery_followup.py`、`stock_options.py`、`travel_consult.py`、`variant_document_scope.py`、`variant_features.py`、`variant_frames.py`、`verify_manual_reviews.py`、`verify_market_purchases.py`、`verify_purchase_scope.py`、`verify_scoped_claim_reads.py`、`wall_light_guidance.py`、`writing_consult.py`。
+
+**其余商品资料、参数、实验题面及参考输出**
+
+`fit-route-confirmation-report.json`、`fit-route-report.json`、`fit-route-scoped-weights.json`、`product-source-status.json`、`source-act-report.json`。
+
+</details>
 
 ## 按商品行读取资料
 

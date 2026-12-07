@@ -2,9 +2,47 @@
 
 报告中的商城接口实验按顾客实际收到的回答计分。这里的用例还检查界面是否把正确的商品、规格和账号交给接口。读者可以沿着一笔订单依次检查三件事。
 
-## 文档结构
+## 目录结构
 
-要跑一次界面测试，先按操作选用例，再按手机窗口一节启动服务和浏览器。已有回放结果时，从后两节判断该比较订单状态、字段回执还是页面操作。
+| 文件或子目录 | 作用 |
+| --- | --- |
+| [package-blind/](package-blind/README.md)、`consult-release/`、`scope-audit/`、`scope-transfer/` | 分别保存包装盲测、咨询回放、范围检查和跨场景范围测试材料。 |
+| `after-sales-answer-recall.py`、`after-sales-dialogue.py`、`after-sales-draft-recovery.py`、`after-sales-history-reading.py`、`receipt-*`、`order-*`、`order_fixtures.py`、`operator-*`、`store-order-*`、`delivery-advance-recovery.py`、`delivery-dispatch-race.py`、`shipment-timeline-history.py` | 订单与售后、收货问题、物流推进、管理员操作和顾客状态同步。 |
+| `purchased-*`、`package-evidence-properties.py`、`package-training-materials.json`、`train-package-understanding.py`、`train-quantity-intent.py`、`quantity-intent-supervision.json` | 已购商品模型对照、包装与数量理解的题面、训练和评测。 |
+| `compare-browser-suite.cjs`、`compare-consult-prices.py`、`compare-slot-replacement.py`、`compare-unit-prices.py`、`stock-*`、`budget-*`、`cross-category-quotes.py`、`quote-mobile.py`、`quote-pack-scope.py`、`shopper-quote.py`、`basket-pricing.py`、`variant-document-browser.py`、`variant-document-cases.json`、`variant-document.py`、`variant-picker.py` | 价格与预算、库存、规格选择、报价及商品比较。 |
+| `retail-*`、`catalogue-*`、`compound-*` | 目录资料、跨商品范围与复合问句的测试和配套题面。 |
+| `mobile-preview.py`、`line-service-browser.py`、`store-browser-suite.cjs`、`*.cjs`、`store-approval-sync.py`、`store-conversation-resume.py`、`store-journey.py`、`store-surface-hierarchy.py` | 手机模拟窗口、浏览器操作以及商城交互回放。 |
+| `*.py` | 按商品或购物任务组织的专项用例、测试输入及参考材料。 |
+| `README.md` | 本目录说明：从模型预测到顾客操作。 |
+
+<details>
+<summary>按用途展开具体文件名</summary>
+
+**订单与售后、收货问题、物流推进、管理员操作和顾客状态同步**
+
+`after-sales-answer-recall.py`、`after-sales-dialogue.py`、`after-sales-draft-recovery.py`、`after-sales-history-reading.py`、`receipt-issue-draft.py`、`receipt-issue-shopping.py`、`receipt-language.py`、`receipt-operator-state.py`、`receipt-packing-list.py`、`receipt-progress-language.py`、`receipt-progress-shopping.py`、`receipt-scope-followup.py`、`receipt-withdraw-language.py`、`receipt-withdraw-shopping.py`、`receipt-withdraw-state.py`、`order-colour-stock.py`、`order-fixtures.cjs`、`order-lookup-recovery.py`、`order-product-search.py`、`order-service-conflicts.py`、`order-service-retry.py`、`order-transaction-reload.py`、`order_fixtures.py`、`operator-catalog.py`、`operator-product-details.py`、`operator-receipt-shopping.py`、`operator-shipping-recovery.py`、`operator-transition-retry.py`、`operator-workflow-queue.py`、`store-order-brand-evidence.py`、`store-order-claim-details.py`、`store-order-claim-history.py`、`store-order-consultation.py`、`store-order-dialogue-history.py`、`store-order-issue-evidence.py`、`store-order-line-references.py`、`store-order-measurements.py`、`store-order-offered-fields.py`、`store-order-parcel-evidence.py`、`store-order-service.py`、`delivery-advance-recovery.py`、`delivery-dispatch-race.py`、`shipment-timeline-history.py`。
+
+**已购商品模型对照、包装与数量理解的题面、训练和评测**
+
+`purchased-deadline-view.py`、`purchased-model-comparison.py`、`purchased-model-coverage-panel.tsv`、`purchased-model-coverage.py`、`purchased-model-generalization-panel.tsv`、`purchased-model-generalization.py`、`purchased-model-impact-panel.tsv`、`purchased-model-impact.py`、`purchased-model-transfer-panel.tsv`、`purchased-model-transfer.py`、`purchased-model-validation-panel.tsv`、`purchased-model-validation.py`、`purchased-package-eval.py`、`purchased-package-panel.tsv`、`purchased-report-view.py`、`purchased-response-coverage.py`、`purchased-semantic-scope.py`、`purchased-service-routing.py`、`package-evidence-properties.py`、`package-training-materials.json`、`train-package-understanding.py`、`train-quantity-intent.py`、`quantity-intent-supervision.json`。
+
+**价格与预算、库存、规格选择、报价及商品比较**
+
+`compare-browser-suite.cjs`、`compare-consult-prices.py`、`compare-slot-replacement.py`、`compare-unit-prices.py`、`stock-budget-comparison.py`、`stock-budget-followup.py`、`stock-combined-quote.py`、`stock-option-prices.py`、`stock-options.py`、`stock-quote-comparison.py`、`budget-catalogue.py`、`budget-consult.py`、`budget-followup.py`、`budget-shopping.py`、`budget-thread-shopping.py`、`cross-category-quotes.py`、`quote-mobile.py`、`quote-pack-scope.py`、`shopper-quote.py`、`basket-pricing.py`、`variant-document-browser.py`、`variant-document-cases.json`、`variant-document.py`、`variant-picker.py`。
+
+**目录资料、跨商品范围与复合问句的测试和配套题面**
+
+`retail-box-count.py`、`retail-field-categories.py`、`retail-measurement-labels.py`、`retail-peripheral-scope-transfer.json`、`retail-restatement-browser.py`、`retail-restatement-cases.json`、`retail-restatement-transfer.json`、`retail-restatement.py`、`retail-scope-browser.py`、`retail-scope-panel.json`、`retail-scope-panel.py`、`retail-scope-transfer.json`、`retail-scoped-guard.py`、`retail-scoped-language-cases.json`、`retail-source-question.py`、`catalogue-filter-recovery.py`、`catalogue-history.py`、`catalogue-measure-answer.py`、`catalogue-price-coverage.py`、`catalogue-revalidation.py`、`catalogue-source-followup.py`、`compound-followup-browser.py`、`compound-followup-cases.json`、`compound-followup.py`、`compound-shopper-browser.py`、`compound-shopper-cases.json`、`compound-shopper.py`。
+
+**手机模拟窗口、浏览器操作以及商城交互回放**
+
+`mobile-preview.py`、`line-service-browser.py`、`store-browser-suite.cjs`、`apparel-colour-photos.cjs`、`drinkware-search.cjs`、`infant-shopping.cjs`、`partial-cancel-suite.cjs`、`pendant-shopping.cjs`、`peripheral-shopping.cjs`、`shop-exchange-progress.cjs`、`store-option-translations.cjs`、`straw-pack-shopping.cjs`、`travel-shopping.cjs`、`wall-light-shopping.cjs`、`store-approval-sync.py`、`store-conversation-resume.py`、`store-journey.py`、`store-surface-hierarchy.py`。
+
+**按商品或购物任务组织的专项用例、测试输入及参考材料**
+
+`account-admin-workflow.py`、`art-consult-acceptance.py`、`art-gallery.py`、`art-method-consult.py`、`art-shopping.py`、`art-water-consult.py`、`bottle-consult.py`、`bundle-purchase-acceptance.py`、`bundle-purchase-consult.py`、`bundle-shopping-consult.py`、`bundled-launch.py`、`charging-field-scopes.py`、`checkout-navigation.py`、`consult-continuity.py`、`consult-model-startup.py`、`consult-warm-resume.py`、`cross-day-unreturned-claim.py`、`customer-account-navigation.py`、`customer-shopping-consultation.py`、`detail-selection-stock.py`、`drink-ingredients.py`、`drink-pack-consult.py`、`drink-pack-shopping.py`、`drink-preparation-shopping.py`、`drink-preparation.py`、`example-after-sales-answers.py`、`field-ranking-cache.py`、`food-drink-field-scopes.py`、`garment-scope.py`、`home-product-consult.py`、`initial-order-logistics.py`、`label-comparison.py`、`legacy-product-consult.py`、`lighting-field-scopes.py`、`line-service.py`、`listed-price-confirmation.py`、`manufacturer-code-scope.py`、`mat-clearance-shopping.py`、`multipart-proof.py`、`net-measure-price.py`、`parallel-service-workbench.py`、`part-number-shopping.py`、`partial-service-workbench.py`、`preparation-model.py`、`product-guide-shopping.py`、`received-order-issues.py`、`reserved-budget-shopping.py`、`reserved-budget.py`、`retired-source-shopping.py`、`return-queue-navigation.py`、`scoped-consultation-facts.py`、`selected-catalogue-reference.py`、`selection-compare-return.py`、`selection-remove-undo.py`、`shop-detail-keyboard.py`、`shopping-exchange-correction.py`、`shopping-inspection-custody.py`、`shopping-journey-final.py`、`shopping-waybill-ownership.py`、`stationery-followup.py`、`stationery-mobile.py`、`storage-load-scopes.py`、`synchronized-shop-service.py`、`tabletop-field-scopes.py`、`travel-basket.py`、`travel-organizer-consult.py`、`travel-scene-questions.py`、`travel-sku-evidence.py`、`travel-tensile-scope.py`、`unified-store-orders.py`、`unit-price-compare.py`、`usage-and-shopping.py`、`wall-light-consult.py`、`writing-consult.py`、`writing-field-scopes.py`、`writing-shopping.py`。
+
+</details>
 
 ## 按操作选用例
 

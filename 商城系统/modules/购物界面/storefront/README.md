@@ -2,9 +2,45 @@
 
 本目录实现顾客实际发起咨询的页面。报告把回答绑定到一件已购商品；在顾客端，这个条件由所选规格和订单行确定。购物页上的候选商品与“我的订单与售后”中的成交商品有不同的资料来源，测试时应先确认入口。
 
-## 文档结构
+## 目录结构
 
-前半页把页面模板、交互脚本、商品图片和咨询处理对应到文件。后半页从顾客点击的入口定位处理函数，分别追踪进度查询、说明书查询和历史消息读取。
+| 文件或子目录 | 作用 |
+| --- | --- |
+| `catalogue-images/`、`catalogue-details/`、`sample-images/`、`store-thumbs/` | 商品列表图、详情图、样本图片与缩略图。 |
+| `store.html`、`mobile.html`、`compare.html`、`host.py` | 桌面、手机模拟窗口和商品比较模板，以及服务入口。 |
+| `collect-retail*.py`、`cache-catalogue-images.py`、`generate-sample-images.py`、`generate-scene-previews.py` | 采集各类商品、缓存目录图片、生成样图及场景预览。 |
+| `store-mist-*.webp`、`store-wardrobe-*.webp`、`*.webp` | 类目场景、分层服饰素材、背景与商城角色图。 |
+| `operator-catalog.css`、`operator-catalog.js`、`operator-desk.css`、`compare-shop.js`、`compare.js`、`compare-page.css` | 管理员工作台和商品比较的交互或样式。 |
+| `store_order_consult.py`、`store_order_semantics.py`、`order_dialogue_model.py`、`receipt_issues.py`、`store_waybills.py` | 处理已购商品咨询、订单对话、收货问题与运单。 |
+| `*.json` | 商品资料、中文文案、选项翻译与已购问答参考结果。 |
+| `*.js`、`shop-brand.css`、`store-basket.css`、`store-browse.css`、`store.css` | 商城交互及样式，涵盖账号、浏览、咨询、图片、动画与规格选择。 |
+| `*.py` | 商品目录、业务工作台、初始订单与物流、回放及检查程序。 |
+| `README.md` | 本目录说明：顾客端与手机模拟窗口。 |
+
+<details>
+<summary>按用途展开具体文件名</summary>
+
+**采集各类商品、缓存目录图片、生成样图及场景预览**
+
+`collect-retail-accessories.py`、`collect-retail-depth.py`、`collect-retail-extra.py`、`collect-retail-home.py`、`collect-retail-living.py`、`collect-retail-pets.py`、`collect-retail-socks.py`、`collect-retail-storage.py`、`collect-retail-travel-family.py`、`collect-retail-wear.py`、`collect-retail.py`、`cache-catalogue-images.py`、`generate-sample-images.py`、`generate-scene-previews.py`。
+
+**类目场景、分层服饰素材、背景与商城角色图**
+
+`store-mist-aquatics.webp`、`store-mist-baby-booties.webp`、`store-mist-baby-clothing.webp`、`store-mist-baby-feeding.webp`、`store-mist-backpacks.webp`、`store-mist-bakery.webp`、`store-mist-bath-curtain.webp`、`store-mist-bath-mats.webp`、`store-mist-bath-textiles.webp`、`store-mist-black-tea.webp`、`store-mist-bookmarks.webp`、`store-mist-bracelets.webp`、`store-mist-bud-vases.webp`、`store-mist-candles.webp`、`store-mist-cat-activity.webp`、`store-mist-cat-bed.webp`、`store-mist-chai.webp`、`store-mist-charging-desk.webp`、`store-mist-cold-brew.webp`、`store-mist-cold-drinks.webp`、`store-mist-concentrate.webp`、`store-mist-condiments.webp`、`store-mist-cooking.webp`、`store-mist-cycling.webp`、`store-mist-daily.webp`、`store-mist-desk.webp`、`store-mist-discovery.webp`、`store-mist-drink-powder.webp`、`store-mist-drinkware.webp`、`store-mist-entry-mat.webp`、`store-mist-family.webp`、`store-mist-footwear.webp`、`store-mist-frozen-food.webp`、`store-mist-garden.webp`、`store-mist-green-tea.webp`、`store-mist-grooming.webp`、`store-mist-handcraft.webp`、`store-mist-hardware.webp`、`store-mist-hats.webp`、`store-mist-herbal.webp`、`store-mist-jewelry.webp`、`store-mist-kitchen-storage.webp`、`store-mist-labels.webp`、`store-mist-lighting.webp`、`store-mist-linen.webp`、`store-mist-luggage.webp`、`store-mist-matcha.webp`、`store-mist-oolong.webp`、`store-mist-outdoor.webp`、`store-mist-pantry.webp`、`store-mist-pendants.webp`、`store-mist-peppercorns.webp`、`store-mist-peripherals.webp`、`store-mist-pet-feeding.webp`、`store-mist-pet-toys.webp`、`store-mist-pet-wear.webp`、`store-mist-pets.webp`、`store-mist-plates.webp`、`store-mist-puer.webp`、`store-mist-puzzle.webp`、`store-mist-rain-boots.webp`、`store-mist-reusable-straws.webp`、`store-mist-shelf.webp`、`store-mist-socks.webp`、`store-mist-splash-sandals.webp`、`store-mist-stationery-desk.webp`、`store-mist-studio.webp`、`store-mist-tea.webp`、`store-mist-tech.webp`、`store-mist-teething.webp`、`store-mist-travel-organizers.webp`、`store-mist-travel-rest.webp`、`store-mist-wall-light.webp`、`store-mist-wardrobe.webp`、`store-mist-white-tea.webp`、`store-mist-writing.webp`、`store-wardrobe-cardigan.webp`、`store-wardrobe-curtain.webp`、`store-wardrobe-dress.webp`、`store-wardrobe-linen.webp`、`store-wardrobe-shirt.webp`、`store-wardrobe-skirt.webp`、`store-wardrobe-voile.webp`、`store-wardrobe-window.webp`、`shopfaq-mascot.webp`、`store-autumn.webp`、`store-bluebells.webp`、`store-daybook.webp`、`store-sprig.webp`。
+
+**商品资料、中文文案、选项翻译与已购问答参考结果**
+
+`purchased-model-results.json`、`purchased-package-results.json`、`retail-copy-zh.json`、`retail-products.json`、`retail-zh.json`、`store-option-translations.json`、`store-product-guides.json`。
+
+**商城交互及样式**
+
+`field-help.js`、`store-account.js`、`store-compare-state.js`、`store-consult-check.js`、`store-image-choices.js`、`store-local-photos.js`、`store-locale.js`、`store-market-scenes.js`、`store-media.js`、`store-motion.js`、`store-saved.js`、`store-scene-previews.js`、`store-source-links.js`、`store-taxonomy.js`、`store.js`、`shop-brand.css`、`store-basket.css`、`store-browse.css`、`store.css`。
+
+**商品目录、业务工作台、初始订单与物流、回放及检查程序**
+
+`check.py`、`demo_exchange.py`、`demo_orders.py`、`initial_logistics.py`、`initial_store_orders.py`、`purchased_model_report.py`、`store_catalogue.py`、`store_field_roles.py`、`store_workbench.py`。
+
+</details>
 
 ## 页面、商品图片和咨询处理
 

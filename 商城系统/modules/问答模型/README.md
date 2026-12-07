@@ -2,9 +2,18 @@
 
 对“你刚才说的是什么”，需要先确定顾客要回看哪一方的发言；对“这盒里有几袋”，则需要在当前规格的候选资料中找到包装件数。这里的模型与读取程序分别处理请求类型、候选字段和最终答复。
 
-## 文档结构
+## 目录结构
 
-先读咖啡机的“几种”和“哪些”，理解为什么相同商品会选中不同字段。随后从字段排序进入已购资料读取，最后看怎样分别验证选中的字段和实际回答。
+| 文件或子目录 | 作用 |
+| --- | --- |
+| [field-ranker/](field-ranker/README.md)、[order-evidence/](order-evidence/README.md) | 前者选择可能回答问题的字段，后者在所选订单行读取事实并组织答复。 |
+| `catalogue-conditional-clarification/`、`catalogue-native-http/`、`catalogue-native-request-profile/`、`selection-catalogue-selection/` | 目录问法、条件澄清、请求信息与选定商品的处理。 |
+| `context-routing/`、`context-state-http/`、`dialogue-state/`、`conversation-after-sales/` | 跟踪当前上下文、对话状态与售后会话。 |
+| `intent-routing/`、`routing-semantic/`、`language-api/`、`spans-model-http/` | 意图与语义路由、语言接口和片段模型的接口材料。 |
+| `evidence-verified-scope/`、`grounded-answers/`、`grounded-generalization/`、`fallback-state-http/`、`public-fallback/` | 取证范围、有据回复和资料不足时的处理。 |
+| `logistics-rank/`、`logistics-state-http/`、`workflow-sim-flow/`、`simulation-sim-combined/`、`simulation-sim-e2e/` | 物流查询与状态、业务流程及端到端场景材料。 |
+| `order-blind.jsonl` | 逐行保存的订单盲测题。 |
+| `README.md` | 本目录说明：从提问到可核对的回答。 |
 
 ## 从候选名次到成交资料
 

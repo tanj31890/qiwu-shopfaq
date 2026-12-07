@@ -2,9 +2,17 @@
 
 “这款有货吗”和“我这单退到哪了”都可能出现在商品页。前者要确定所选规格，后者需要进入当前账号的订单。这里保存商城对商品范围、规格选择和订单查询的处理程序。把业务对象确定下来，问答模块才能在正确的范围内找字段。
 
-## 文档结构
+## 目录结构
 
-开头的索引按库存、退款和商品比较给出代码位置。中段说明如何在顾客与管理员两端观察同一笔订单，末段用一次尺码更正示范怎样追到处理函数。
+| 文件或子目录 | 作用 |
+| --- | --- |
+| `authority-runtime/`、`scope-runtime/`、`commerce-context/` | 处理账号权限、查询范围和当前业务上下文。 |
+| `catalogue-runtime/`、`directory-runtime/`、`comparison-runtime/` | 商品目录、目录查询与商品比较的运行实现。 |
+| `choice-route/`、`option-selection/`、`inventory-corrections/` | 选项路由、规格选择和库存查询中的尺码更正。 |
+| `measurement-choices/`、`measurement-physical/`、`measurement-runtime/` | 区分所选尺寸、实物测量及尺寸查询的运行逻辑。 |
+| `refund/`、`refund-choice/`、`refund-runtime/` | 处理退款问法、业务选项及退款流程。 |
+| `delivery/`、`simulation-sim-runtime/` | 物流场景用例与商城场景运行程序。 |
+| `README.md` | 本目录说明：从购物问题找到业务记录。 |
 
 ## 目录与业务问题
 
