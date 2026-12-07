@@ -1,0 +1,59 @@
+# 课程报告实验复现
+
+以下命令均在仓库根目录执行。商城和 CPU 模型推理使用 [商城依赖](../../商城系统/requirements-model.txt)，A100 排序训练使用 [独立训练环境](../../requirements-training.txt)。[训练指南](../../训练指南.md)记录训练设置和数据划分。
+
+## 启动商城并查看资料出处
+
+```sh
+python -m pip install -r 商城系统/requirements-model.txt
+python prepare_models.py
+python 商城系统/start.py --demo-login
+```
+
+准备脚本按固定修订下载公开基座和中文编码器，可复用已经下载的权重。在浏览器打开 http://127.0.0.1:8761/，选择“顾客一”，从“我的订单与售后”打开订单，选中商品并提问。可以核对答复所指的商品、使用的字段和资料出处。
+
+## 保存预测的排序复算与对话意图重训
+
+```sh
+python reproduce.py ranking
+python reproduce.py dialogue
+```
+
+- `ranking` 从目标排序题组读取 `cuda-decisions.json`、`public.json`、`labels.json`，计算两种训练设置的字段命中与证据选择，生成 `runs/ranking-comparison.json`。课程复算文件的 SHA-256 为 `69142ff2aaebfd0302755e52926372d5a83f0cca778d8419438da3273573b9ff`。
+- `dialogue` 冻结中文 BGE 编码器，根据带标注问法与起始参数重拟合五类意图分类头，将参数写入 `runs/dialogue-intent.json`，并与商城参数逐字节比较。先准备模型并安装商城依赖。
+
+两个入口均排他创建输出。复跑可使用 `--out runs/ranking-repeat.json` 或其他尚未使用的路径。
+
+## A100 训练与断点恢复
+
+在配备单张 A100 80 GB 的 Linux 环境中执行，示例路径需替换成实际持久目录。
+
+```sh
+python -m pip install -r requirements-training.txt
+python prepare_models.py
+python reproduce.py train --out /path/to/persistent/ranker
+```
+
+训练从课程起始 LoRA 适配器继续，适配器和数据路径由 `reproduce.py` 指定。`selected.pt` 是开发集选中的推理参数，`training.json` 记录训练步数、开发表现、吞吐和显存。`latest.pt` 等检查点保存模型、优化器、随机状态和数据位置。恢复时使用相同的环境、参数和输出目录，并追加 `--resume`。如需从公开基座初始化，使用单独输出目录并添加 `--from-base`。恢复该次训练时保留该参数。
+
+CPU 短程恢复可执行 `python reproduce.py resume-demo`。该入口构造小模型和四组样本，从第 2 步中断并继续到第 4 步，与连续训练权重逐张量比较，完成后清理临时文件。
+
+## 461 题对话轮数分层与逐题源剔除
+
+```sh
+python "训练与实验/课程报告复现/stratify.py" --out stratified-local.json
+```
+
+使用 Python 标准库从 [461 道题的逐题名次](field-ranks.json) 复算，与 [保存的结果](stratified-reference.json) 比较。每行提供题号、题源、轮数和四个模型设置下金标准字段的名次。按单轮、两轮、三轮和四轮及以上统计首位命中。逐题源剔除依次去掉一个题源，在其余题上重算部署模型相对冻结排序器的首位命中变化。九次变化介于 6.38 和 8.82 个百分点。
+
+面板来自课程自编的带证据题组，包含已有标定题和回归用例。原始排序合并时要求金标准字段有证据、候选字段不少于两个且具备候选角色，排除源内训练子集、重复末轮问句和字段标签组，以及与训练问句或训练目标重复或近似的末轮问句。近似判定适用于规范化后至少 10 字的问句，使用长度比 0.88、字符二元组重合比例 0.72 和 `SequenceMatcher` 相似度 0.92。四种设置共享同一题目和候选字段文本。这里复算固定面板的预测统计，题源切分用于检查敏感性。
+
+## 22 题长对话前文消融
+
+准备商城依赖和模型后，在本地 CPU 重新推理。
+
+```sh
+python "训练与实验/课程报告复现/rescore_context.py" --out context-local.json
+```
+
+[输入](context-input.json) 为同一面板的全部 22 道四轮及以上题，包括完整查询、候选字段文本、金标准及完整输入的参考字段顺序。脚本校验部署适配器和公开基座，在 256 token 上限下用同一交叉编码器和适配器分别评分。两次输入共享候选字段，一次使用完整查询，另一次从前文标记处截去前文（含近期来话）。[参考输出](context-reference.json) 保存两种设置的逐题字段顺序。完整输入有 17/22 道首位命中，只保留当前子问有 14/22 道，完整输入使 6 道由错转对、3 道由对转错。
