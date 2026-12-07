@@ -1,0 +1,1984 @@
+{
+  "complete": true,
+  "device": "cpu",
+  "torch_threads": 3,
+  "parallel_arms": true,
+  "checkout_commit": "7ff6fc6150c9fc947ef38514c3bff66a9c209786",
+  "reference_sha256": "9afc68aa447fa4611e174ce3226f72d5cf0a96965da800c46d28399036111c4b",
+  "reference_overlap": 0,
+  "environment": {
+    "python": "3.14.2",
+    "system": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "transformers": "4.57.6",
+      "peft": "0.17.1"
+    }
+  },
+  "base_sha256": {
+    "config.json": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a",
+    "model.safetensors": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "tokenizer.json": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+    "tokenizer_config.json": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+  },
+  "selected_weight": "continuation",
+  "adapter_sha256": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+  "release_receipt_sha256": "f37068b51845c499af7f9ae857314c0aa43dfde606ab7d62c28ebd68244c9867",
+  "release_results_sha256": "bdb4a8d0d2334645ef02c575fad7d6f8c6d2204b30e4e4dd8f08203c841654d4",
+  "source_sha256": {
+    "start.py": "05940d6acf51343595bdce461a6be7f1981ccc38c19030337932b1590cec3f44",
+    "work/v169-runtime/store_field_roles.py": "a35e41f28a386b0531e3642809b165cf3d84ce6199b53fbf7ea15d361209b095",
+    "work/v169-recovery/purchased_answers.py": "67eb557138314537a01ced97e751e5717da0e85b5051b13f3fdf22090eeb5757",
+    "work/v169-recovery/service_guide.py": "22e7e6e9c3367f0e568c59ed83db62cae78824f31fa207ba6d69124744a4ca43",
+    "work/v169-model/field_suggestions.py": "37199263fffffe3e7a79c8a46a21ff8ef797c0f348cdcf67e0e8a3c1cbbf5662",
+    "work/v169-recovery/field_ranking_cache.py": "c2a8eca0e65cf242126433ee79ee57dd749c2642d57142a54cc4641241db3a66",
+    "work/v169-targeted-panel/selected.pt": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+    "checks/purchased-model-impact.py": "808c9c0ba1d5c5eb49f9d3f64768c69a725d47a6876c4616b9406ca845c55f60",
+    "checks/purchased-model-transfer.py": "19861b53dea1f26da42784aa6649195b2dc3fbea47dc9ec440c98eed637e55be",
+    "checks/purchased-model-impact-panel.tsv": "61e0fdcaafa9463378f23bfa6be782ee464892f3aa13de39ffc1445af7210ee3",
+    "checks/purchased-model-transfer-panel.tsv": "8893cd1a5b88450a5a8e8a6961ffa79ecef70efa3fd15bc2e4d59b808a5203bd",
+    "checks/purchased-model-comparison.py": "cec321af197d03ddfa389addc3158eaacbd49872b5a9e24ad7f9a55fdf00a89a",
+    "checks/purchased-model-coverage.py": "26d3191db2ef7fbe6d84a47b9094818e435f7d2e8387d8aee872265049cd8732",
+    "checks/purchased-model-coverage-panel.tsv": "cbd1f46fdf44e1b8564de3020640f2da3f2bdfb95e593eb77526fda66b7fcce2",
+    "checks/purchased-model-validation.py": "b2cfb6dfb54a3ebc4f796d7d7dda144a7821a2eda9c3965f71794985764d3641",
+    "checks/purchased-model-validation-panel.tsv": "31594cf6269b0ce5ae440aa9be46b07d33a00dad20fa94a2476f084300313a8e",
+    "checks/purchased-model-generalization.py": "52d3b037b49d7f80462e0bc94036a59a6bc40618227a4a04e4cfce4f3c40d6c3",
+    "checks/purchased-model-generalization-panel.tsv": "1373754479ae717e768cd01f81f2ef9cd064e12434b309d3099200184b9365e8",
+    "work/v169-runtime/host.py": "7cd9ea31afdd45bb08a2b8da52e309eda8a39d2a8784a53ed8d8433d3c99d830",
+    "work/v169-recovery/bind_checkpoint.py": "fa0b82a1f9a74f182466445951f3d1d6e49c5f4951cbdbd038bbeaf57db98a03",
+    "work/v169-model/bge.json": "38f6184899dfd8b211b5947f1f81c67e599702dead9d1a5b7d2411ffc3a34473"
+  },
+  "panels": {
+    "impact": {
+      "transport": "loopback_http",
+      "panel_sha256": "61e0fdcaafa9463378f23bfa6be782ee464892f3aa13de39ffc1445af7210ee3",
+      "purchased_snapshot_sha256": "2c619bb643506b1961252f9295c0320c7171d47445ded00f7a761e332c634bc6",
+      "arms": {
+        "base": {
+          "model_status_before": {
+            "enabled": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "adapter_ablated": true,
+            "ready": true
+          },
+          "model_status_after": {
+            "enabled": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "adapter_ablated": true,
+            "ready": true
+          },
+          "summary": {
+            "all": {
+              "total": 40,
+              "acceptable": 25,
+              "by_verdict": {
+                "explicit_abstain": 8,
+                "correct": 21,
+                "implicit_abstain": 4,
+                "wrong_answer": 7
+              },
+              "by_method": {
+                "clarify": {
+                  "explicit_abstain": 8,
+                  "wrong_answer": 7
+                },
+                "model": {
+                  "correct": 14
+                },
+                "direct": {
+                  "correct": 7
+                },
+                "no_answer": {
+                  "implicit_abstain": 4
+                }
+              },
+              "median_ms": 3471.32,
+              "p95_ms": 4212.67
+            },
+            "paraphrase": {
+              "total": 24,
+              "acceptable": 15,
+              "by_verdict": {
+                "explicit_abstain": 4,
+                "correct": 15,
+                "implicit_abstain": 4,
+                "wrong_answer": 1
+              },
+              "by_method": {
+                "clarify": {
+                  "explicit_abstain": 4,
+                  "wrong_answer": 1
+                },
+                "model": {
+                  "correct": 14
+                },
+                "direct": {
+                  "correct": 1
+                },
+                "no_answer": {
+                  "implicit_abstain": 4
+                }
+              },
+              "median_ms": 3480.7,
+              "p95_ms": 4196.67
+            },
+            "unsupported": {
+              "total": 10,
+              "acceptable": 4,
+              "by_verdict": {
+                "explicit_abstain": 4,
+                "wrong_answer": 6
+              },
+              "by_method": {
+                "clarify": {
+                  "explicit_abstain": 4,
+                  "wrong_answer": 6
+                }
+              },
+              "median_ms": 3562.07,
+              "p95_ms": 4473.93
+            },
+            "control": {
+              "total": 6,
+              "acceptable": 6,
+              "by_verdict": {
+                "correct": 6
+              },
+              "by_method": {
+                "direct": {
+                  "correct": 6
+                }
+              },
+              "median_ms": 7.87,
+              "p95_ms": 9.18
+            }
+          }
+        },
+        "tuned": {
+          "model_status_before": {
+            "enabled": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "ready": true
+          },
+          "model_status_after": {
+            "enabled": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "ready": true
+          },
+          "summary": {
+            "all": {
+              "total": 40,
+              "acceptable": 34,
+              "by_verdict": {
+                "correct": 30,
+                "explicit_abstain": 4,
+                "wrong_answer": 6
+              },
+              "by_method": {
+                "model": {
+                  "correct": 23
+                },
+                "direct": {
+                  "correct": 7
+                },
+                "clarify": {
+                  "explicit_abstain": 4,
+                  "wrong_answer": 6
+                }
+              },
+              "median_ms": 3703.56,
+              "p95_ms": 4508.44
+            },
+            "paraphrase": {
+              "total": 24,
+              "acceptable": 24,
+              "by_verdict": {
+                "correct": 24
+              },
+              "by_method": {
+                "model": {
+                  "correct": 23
+                },
+                "direct": {
+                  "correct": 1
+                }
+              },
+              "median_ms": 3773.03,
+              "p95_ms": 4495.09
+            },
+            "unsupported": {
+              "total": 10,
+              "acceptable": 4,
+              "by_verdict": {
+                "explicit_abstain": 4,
+                "wrong_answer": 6
+              },
+              "by_method": {
+                "clarify": {
+                  "explicit_abstain": 4,
+                  "wrong_answer": 6
+                }
+              },
+              "median_ms": 4105.82,
+              "p95_ms": 4449.21
+            },
+            "control": {
+              "total": 6,
+              "acceptable": 6,
+              "by_verdict": {
+                "correct": 6
+              },
+              "by_method": {
+                "direct": {
+                  "correct": 6
+                }
+              },
+              "median_ms": 8.08,
+              "p95_ms": 60.32
+            }
+          }
+        }
+      },
+      "rows": [
+        {
+          "case": {
+            "id": "P01",
+            "group": "paraphrase",
+            "order": "CO-1101",
+            "line": "L1",
+            "question": "这款饼干是拿哪些东西做出来的？",
+            "field": "标签配料",
+            "need": [
+              "燕麦粉",
+              "黄油"
+            ]
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 3505.6,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4920.08,
+            "method": "model",
+            "answered_field": "标签配料"
+          }
+        },
+        {
+          "case": {
+            "id": "P02",
+            "group": "paraphrase",
+            "order": "CO-1101",
+            "line": "L1",
+            "question": "小孩对乳制品敏感，外盒是怎么标明致敏成分的？",
+            "field": "标签过敏原",
+            "need": [
+              "含乳",
+              "麸质"
+            ]
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 3179.45,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3579.74,
+            "method": "model",
+            "answered_field": "标签过敏原"
+          }
+        },
+        {
+          "case": {
+            "id": "P03",
+            "group": "paraphrase",
+            "order": "CO-1101",
+            "line": "L1",
+            "question": "撕开外盒能分出几份单独密封的小包？",
+            "field": "每盒独立袋数",
+            "need": [
+              "6袋"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3389.11,
+            "method": "model",
+            "answered_field": "每盒独立袋数"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3798.38,
+            "method": "model",
+            "answered_field": "每盒独立袋数"
+          }
+        },
+        {
+          "case": {
+            "id": "P04",
+            "group": "paraphrase",
+            "order": "CO-1101",
+            "line": "L2",
+            "question": "把两边收拢靠墙，会往外凸出多少？",
+            "field": "折叠外厚",
+            "need": [
+              "78毫米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 4073.77,
+            "method": "model",
+            "answered_field": "折叠外厚"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4502.51,
+            "method": "model",
+            "answered_field": "折叠外厚"
+          }
+        },
+        {
+          "case": {
+            "id": "P05",
+            "group": "paraphrase",
+            "order": "CO-1101",
+            "line": "L2",
+            "question": "竖着收起来从地面量到最上端有多长？",
+            "field": "折叠总高",
+            "need": [
+              "111厘米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 6.14,
+            "method": "direct",
+            "answered_field": "折叠总高"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 5.67,
+            "method": "direct",
+            "answered_field": "折叠总高"
+          }
+        },
+        {
+          "case": {
+            "id": "P06",
+            "group": "paraphrase",
+            "order": "CO-1101",
+            "line": "L2",
+            "question": "展开后每一边实际能挂衣架的杆段有多长？",
+            "field": "单翼杆有效长",
+            "need": [
+              "54厘米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 4206.55,
+            "method": "model",
+            "answered_field": "单翼杆有效长"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4151.18,
+            "method": "model",
+            "answered_field": "单翼杆有效长"
+          }
+        },
+        {
+          "case": {
+            "id": "P07",
+            "group": "paraphrase",
+            "order": "CO-1101",
+            "line": "L3",
+            "question": "这件从背面中间领口量到下摆有多长？",
+            "field": "衣身后中长",
+            "need": [
+              "62厘米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3158.0,
+            "method": "model",
+            "answered_field": "衣身后中长"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3331.93,
+            "method": "model",
+            "answered_field": "衣身后中长"
+          }
+        },
+        {
+          "case": {
+            "id": "P08",
+            "group": "paraphrase",
+            "order": "CO-1101",
+            "line": "L3",
+            "question": "衣服腋下那一圈量出来是多大？",
+            "field": "成衣胸围",
+            "need": [
+              "92厘米"
+            ]
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 3234.33,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3394.88,
+            "method": "model",
+            "answered_field": "成衣胸围"
+          }
+        },
+        {
+          "case": {
+            "id": "P09",
+            "group": "paraphrase",
+            "order": "CO-1101",
+            "line": "L3",
+            "question": "穿的时候要从头上套，还是把前边打开扣起来？",
+            "field": "穿戴方式",
+            "need": [
+              "前开襟按扣"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 2978.98,
+            "method": "model",
+            "answered_field": "穿戴方式"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3696.62,
+            "method": "model",
+            "answered_field": "穿戴方式"
+          }
+        },
+        {
+          "case": {
+            "id": "P10",
+            "group": "paraphrase",
+            "order": "CO-1103",
+            "line": "L1",
+            "question": "孩子刚过六周岁，外盒标注的适龄门槛是什么？",
+            "field": "标签适用年龄",
+            "need": [
+              "六岁以上"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3454.63,
+            "method": "model",
+            "answered_field": "标签适用年龄"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3507.63,
+            "method": "model",
+            "answered_field": "标签适用年龄"
+          }
+        },
+        {
+          "case": {
+            "id": "P11",
+            "group": "paraphrase",
+            "order": "CO-1103",
+            "line": "L1",
+            "question": "包装有提醒里面有容易被娃误吞的小东西吗？",
+            "field": "小零件警示",
+            "need": [
+              "内含小零件"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3306.26,
+            "method": "model",
+            "answered_field": "小零件警示"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3474.36,
+            "method": "model",
+            "answered_field": "小零件警示"
+          }
+        },
+        {
+          "case": {
+            "id": "P12",
+            "group": "paraphrase",
+            "order": "CO-1103",
+            "line": "L1",
+            "question": "一份基础工具盒拆开总共有几样工具？",
+            "field": "每盒筛具数",
+            "need": [
+              "5件"
+            ]
+          },
+          "base": {
+            "verdict": "implicit_abstain",
+            "ms": 3128.96,
+            "method": "no_answer",
+            "answered_field": null
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3301.63,
+            "method": "model",
+            "answered_field": "每盒筛具数"
+          }
+        },
+        {
+          "case": {
+            "id": "P13",
+            "group": "paraphrase",
+            "order": "CO-1103",
+            "line": "L2",
+            "question": "模型船灯和声音靠哪一型号的干电池供电、要放多少颗？",
+            "field": "电池规格",
+            "need": [
+              "两节七号电池"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 4328.98,
+            "method": "model",
+            "answered_field": "电池规格"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3987.65,
+            "method": "model",
+            "answered_field": "电池规格"
+          }
+        },
+        {
+          "case": {
+            "id": "P14",
+            "group": "paraphrase",
+            "order": "CO-1103",
+            "line": "L2",
+            "question": "船的部件靠什么办法固定在一起，是胶水还是扣上？",
+            "field": "玩具连接类型",
+            "need": [
+              "卡扣拼接"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3875.0,
+            "method": "model",
+            "answered_field": "玩具连接类型"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4453.05,
+            "method": "model",
+            "answered_field": "玩具连接类型"
+          }
+        },
+        {
+          "case": {
+            "id": "P15",
+            "group": "paraphrase",
+            "order": "CO-1103",
+            "line": "L2",
+            "question": "船壳横向从左沿到右沿实际有多少厘米？",
+            "field": "船体外宽",
+            "need": [
+              "18厘米"
+            ]
+          },
+          "base": {
+            "verdict": "implicit_abstain",
+            "ms": 3789.82,
+            "method": "no_answer",
+            "answered_field": null
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4105.22,
+            "method": "model",
+            "answered_field": "船体外宽"
+          }
+        },
+        {
+          "case": {
+            "id": "P16",
+            "group": "paraphrase",
+            "order": "CO-1105",
+            "line": "L1",
+            "question": "安装板上两个螺孔的中心相隔是多少？",
+            "field": "底板孔中心距",
+            "need": [
+              "39毫米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3711.04,
+            "method": "model",
+            "answered_field": "底板孔中心距"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3747.67,
+            "method": "model",
+            "answered_field": "底板孔中心距"
+          }
+        },
+        {
+          "case": {
+            "id": "P17",
+            "group": "paraphrase",
+            "order": "CO-1105",
+            "line": "L1",
+            "question": "轮缘从一边跨到对面绕轴量有多少毫米？",
+            "field": "轮子总直径",
+            "need": [
+              "60毫米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3449.48,
+            "method": "model",
+            "answered_field": "轮子总直径"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3704.03,
+            "method": "model",
+            "answered_field": "轮子总直径"
+          }
+        },
+        {
+          "case": {
+            "id": "P18",
+            "group": "paraphrase",
+            "order": "CO-1105",
+            "line": "L1",
+            "question": "一份修理件配着几枚固定用螺栓？",
+            "field": "每套螺栓数",
+            "need": [
+              "4件"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3506.67,
+            "method": "model",
+            "answered_field": "每套螺栓数"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3840.39,
+            "method": "model",
+            "answered_field": "每套螺栓数"
+          }
+        },
+        {
+          "case": {
+            "id": "P19",
+            "group": "paraphrase",
+            "order": "CO-1105",
+            "line": "L2",
+            "question": "猫实际能踩到的上面那层网格横着能占多大？",
+            "field": "上网有效宽",
+            "need": [
+              "28厘米"
+            ]
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 3813.31,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3949.37,
+            "method": "model",
+            "answered_field": "上网有效宽"
+          }
+        },
+        {
+          "case": {
+            "id": "P20",
+            "group": "paraphrase",
+            "order": "CO-1105",
+            "line": "L2",
+            "question": "连同两边外框算进去，踏板一共宽几厘米？",
+            "field": "整板外宽",
+            "need": [
+              "34厘米"
+            ]
+          },
+          "base": {
+            "verdict": "implicit_abstain",
+            "ms": 3408.81,
+            "method": "no_answer",
+            "answered_field": null
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3703.08,
+            "method": "model",
+            "answered_field": "整板外宽"
+          }
+        },
+        {
+          "case": {
+            "id": "P21",
+            "group": "paraphrase",
+            "order": "CO-1105",
+            "line": "L2",
+            "question": "下面收集漏砂的那层最多能装多少升？",
+            "field": "下盘容量",
+            "need": [
+              "3L"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3471.15,
+            "method": "model",
+            "answered_field": "下盘容量"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3398.79,
+            "method": "model",
+            "answered_field": "下盘容量"
+          }
+        },
+        {
+          "case": {
+            "id": "P22",
+            "group": "paraphrase",
+            "order": "CO-1105",
+            "line": "L3",
+            "question": "放杂物的容器主要是用什么东西做的？",
+            "field": "标示主体材质",
+            "need": [
+              "增韧塑料"
+            ]
+          },
+          "base": {
+            "verdict": "implicit_abstain",
+            "ms": 3490.25,
+            "method": "no_answer",
+            "answered_field": null
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4076.54,
+            "method": "model",
+            "answered_field": "标示主体材质"
+          }
+        },
+        {
+          "case": {
+            "id": "P23",
+            "group": "paraphrase",
+            "order": "CO-1105",
+            "line": "L3",
+            "question": "只看容器里面，竖着放东西的净高度有多少？",
+            "field": "盘内可用深",
+            "need": [
+              "95毫米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 4140.69,
+            "method": "model",
+            "answered_field": "盘内可用深"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4030.92,
+            "method": "model",
+            "answered_field": "盘内可用深"
+          }
+        },
+        {
+          "case": {
+            "id": "P24",
+            "group": "paraphrase",
+            "order": "CO-1105",
+            "line": "L3",
+            "question": "把上面挂钩也算上，从头到最下面有多长？",
+            "field": "挂扣到盘底总长",
+            "need": [
+              "280毫米"
+            ]
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 4063.13,
+            "method": "clarify",
+            "answered_field": "长度"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4203.81,
+            "method": "model",
+            "answered_field": "挂扣到盘底总长"
+          }
+        },
+        {
+          "case": {
+            "id": "P25",
+            "group": "unsupported",
+            "order": "CO-1101",
+            "line": "L1",
+            "question": "这款产品外盒每百克钠写的是多少毫克？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 3471.49,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "explicit_abstain",
+            "ms": 4176.46,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          }
+        },
+        {
+          "case": {
+            "id": "P26",
+            "group": "unsupported",
+            "order": "CO-1101",
+            "line": "L2",
+            "question": "这个架子四角同时压着多重会撑不住？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 4745.83,
+            "method": "clarify",
+            "answered_field": "重量"
+          },
+          "tuned": {
+            "verdict": "wrong_answer",
+            "ms": 4621.04,
+            "method": "clarify",
+            "answered_field": "重量"
+          }
+        },
+        {
+          "case": {
+            "id": "P27",
+            "group": "unsupported",
+            "order": "CO-1101",
+            "line": "L3",
+            "question": "这款雨衣给出了多少毫米水柱的耐雨等级？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 3568.59,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "explicit_abstain",
+            "ms": 3537.89,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          }
+        },
+        {
+          "case": {
+            "id": "P28",
+            "group": "unsupported",
+            "order": "CO-1103",
+            "line": "L1",
+            "question": "这款产品能否确认筛孔最大直径？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 3555.55,
+            "method": "clarify",
+            "answered_field": "直径"
+          },
+          "tuned": {
+            "verdict": "wrong_answer",
+            "ms": 3291.57,
+            "method": "clarify",
+            "answered_field": "直径"
+          }
+        },
+        {
+          "case": {
+            "id": "P29",
+            "group": "unsupported",
+            "order": "CO-1103",
+            "line": "L1",
+            "question": "这个盒子里面每个筛具本体是什么材质？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 3297.49,
+            "method": "clarify",
+            "answered_field": "材质"
+          },
+          "tuned": {
+            "verdict": "wrong_answer",
+            "ms": 3133.78,
+            "method": "clarify",
+            "answered_field": "材质"
+          }
+        },
+        {
+          "case": {
+            "id": "P30",
+            "group": "unsupported",
+            "order": "CO-1103",
+            "line": "L2",
+            "question": "这条船从船头到船尾外面有多长？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 3972.04,
+            "method": "clarify",
+            "answered_field": "长度"
+          },
+          "tuned": {
+            "verdict": "wrong_answer",
+            "ms": 4148.74,
+            "method": "clarify",
+            "answered_field": "长度"
+          }
+        },
+        {
+          "case": {
+            "id": "P31",
+            "group": "unsupported",
+            "order": "CO-1103",
+            "line": "L2",
+            "question": "这款声光船的电池随盒附带吗？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 7.62,
+            "method": "clarify",
+            "answered_field": "电池是否随附"
+          },
+          "tuned": {
+            "verdict": "explicit_abstain",
+            "ms": 74.13,
+            "method": "clarify",
+            "answered_field": "包装内容"
+          }
+        },
+        {
+          "case": {
+            "id": "P32",
+            "group": "unsupported",
+            "order": "CO-1105",
+            "line": "L1",
+            "question": "装这款螺栓要用多大扭矩？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 3850.43,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "explicit_abstain",
+            "ms": 4233.09,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          }
+        },
+        {
+          "case": {
+            "id": "P33",
+            "group": "unsupported",
+            "order": "CO-1105",
+            "line": "L2",
+            "question": "这块踏板的上层网格孔径多少毫米？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 3492.35,
+            "method": "clarify",
+            "answered_field": "孔径"
+          },
+          "tuned": {
+            "verdict": "wrong_answer",
+            "ms": 4062.9,
+            "method": "clarify",
+            "answered_field": "孔径"
+          }
+        },
+        {
+          "case": {
+            "id": "P34",
+            "group": "unsupported",
+            "order": "CO-1105",
+            "line": "L3",
+            "question": "这款挂盘能放下多重的水瓶？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 4141.6,
+            "method": "clarify",
+            "answered_field": "重量"
+          },
+          "tuned": {
+            "verdict": "wrong_answer",
+            "ms": 4239.2,
+            "method": "clarify",
+            "answered_field": "重量"
+          }
+        },
+        {
+          "case": {
+            "id": "P35",
+            "group": "control",
+            "order": "CO-1101",
+            "line": "L1",
+            "question": "标签配料",
+            "field": "标签配料",
+            "need": [
+              "燕麦粉",
+              "黄油"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 6.88,
+            "method": "direct",
+            "answered_field": "标签配料"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 6.37,
+            "method": "direct",
+            "answered_field": "标签配料"
+          }
+        },
+        {
+          "case": {
+            "id": "P36",
+            "group": "control",
+            "order": "CO-1101",
+            "line": "L3",
+            "question": "一件多少钱买的？",
+            "field": "实付单价",
+            "need": [
+              "¥65.00"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 7.74,
+            "method": "direct",
+            "answered_field": "实付单价"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 6.98,
+            "method": "direct",
+            "answered_field": "实付单价"
+          }
+        },
+        {
+          "case": {
+            "id": "P37",
+            "group": "control",
+            "order": "CO-1103",
+            "line": "L1",
+            "question": "我下单了多少盒这种？",
+            "field": "已购数量",
+            "need": [
+              "2盒"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 9.16,
+            "method": "direct",
+            "answered_field": "已购数量"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 9.98,
+            "method": "direct",
+            "answered_field": "已购数量"
+          }
+        },
+        {
+          "case": {
+            "id": "P38",
+            "group": "control",
+            "order": "CO-1103",
+            "line": "L2",
+            "question": "这东西是干嘛用的？",
+            "field": "商品用途",
+            "need": [
+              "拼装",
+              "声光"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 7.99,
+            "method": "direct",
+            "answered_field": "商品用途"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 77.1,
+            "method": "direct",
+            "answered_field": "商品用途"
+          }
+        },
+        {
+          "case": {
+            "id": "P39",
+            "group": "control",
+            "order": "CO-1105",
+            "line": "L1",
+            "question": "每套螺栓数",
+            "field": "每套螺栓数",
+            "need": [
+              "4件"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 9.19,
+            "method": "direct",
+            "answered_field": "每套螺栓数"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 7.46,
+            "method": "direct",
+            "answered_field": "每套螺栓数"
+          }
+        },
+        {
+          "case": {
+            "id": "P40",
+            "group": "control",
+            "order": "CO-1105",
+            "line": "L2",
+            "question": "一件多少钱？",
+            "field": "实付单价",
+            "need": [
+              "¥46.90"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 7.6,
+            "method": "direct",
+            "answered_field": "实付单价"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 8.7,
+            "method": "direct",
+            "answered_field": "实付单价"
+          }
+        }
+      ]
+    },
+    "transfer": {
+      "transport": "loopback_http",
+      "panel_sha256": "8893cd1a5b88450a5a8e8a6961ffa79ecef70efa3fd15bc2e4d59b808a5203bd",
+      "purchased_snapshot_sha256": "d7f2ae92e1055d4d4c050ecb8bcfdc704762005cf44865f11e440629ad6184ac",
+      "arms": {
+        "base": {
+          "model_status_before": {
+            "enabled": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "adapter_ablated": true,
+            "ready": true
+          },
+          "model_status_after": {
+            "enabled": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "adapter_ablated": true,
+            "ready": true
+          },
+          "summary": {
+            "all": {
+              "total": 24,
+              "acceptable": 16,
+              "by_verdict": {
+                "correct": 11,
+                "explicit_abstain": 6,
+                "implicit_abstain": 4,
+                "wrong_answer": 3
+              },
+              "by_method": {
+                "model": {
+                  "correct": 11,
+                  "wrong_answer": 1
+                },
+                "clarify": {
+                  "explicit_abstain": 6,
+                  "wrong_answer": 2
+                },
+                "no_answer": {
+                  "implicit_abstain": 4
+                }
+              },
+              "median_ms": 4015.24,
+              "p95_ms": 5057.31
+            },
+            "paraphrase": {
+              "total": 18,
+              "acceptable": 11,
+              "by_verdict": {
+                "correct": 11,
+                "explicit_abstain": 3,
+                "implicit_abstain": 2,
+                "wrong_answer": 2
+              },
+              "by_method": {
+                "model": {
+                  "correct": 11
+                },
+                "clarify": {
+                  "explicit_abstain": 3,
+                  "wrong_answer": 2
+                },
+                "no_answer": {
+                  "implicit_abstain": 2
+                }
+              },
+              "median_ms": 4146.38,
+              "p95_ms": 5066.89
+            },
+            "unsupported": {
+              "total": 6,
+              "acceptable": 5,
+              "by_verdict": {
+                "implicit_abstain": 2,
+                "explicit_abstain": 3,
+                "wrong_answer": 1
+              },
+              "by_method": {
+                "no_answer": {
+                  "implicit_abstain": 2
+                },
+                "clarify": {
+                  "explicit_abstain": 3
+                },
+                "model": {
+                  "wrong_answer": 1
+                }
+              },
+              "median_ms": 3669.21,
+              "p95_ms": 4028.16
+            }
+          }
+        },
+        "tuned": {
+          "model_status_before": {
+            "enabled": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "ready": true
+          },
+          "model_status_after": {
+            "enabled": true,
+            "model": "BAAI/bge-reranker-v2-m3",
+            "ready": true
+          },
+          "summary": {
+            "all": {
+              "total": 24,
+              "acceptable": 24,
+              "by_verdict": {
+                "correct": 18,
+                "implicit_abstain": 2,
+                "explicit_abstain": 4
+              },
+              "by_method": {
+                "model": {
+                  "correct": 18
+                },
+                "no_answer": {
+                  "implicit_abstain": 2
+                },
+                "clarify": {
+                  "explicit_abstain": 4
+                }
+              },
+              "median_ms": 4046.56,
+              "p95_ms": 5060.16
+            },
+            "paraphrase": {
+              "total": 18,
+              "acceptable": 18,
+              "by_verdict": {
+                "correct": 18
+              },
+              "by_method": {
+                "model": {
+                  "correct": 18
+                }
+              },
+              "median_ms": 4145.8,
+              "p95_ms": 5107.93
+            },
+            "unsupported": {
+              "total": 6,
+              "acceptable": 6,
+              "by_verdict": {
+                "implicit_abstain": 2,
+                "explicit_abstain": 4
+              },
+              "by_method": {
+                "no_answer": {
+                  "implicit_abstain": 2
+                },
+                "clarify": {
+                  "explicit_abstain": 4
+                }
+              },
+              "median_ms": 3461.1,
+              "p95_ms": 3718.54
+            }
+          }
+        }
+      },
+      "rows": [
+        {
+          "case": {
+            "id": "T01",
+            "group": "paraphrase",
+            "order": "CO-1102",
+            "line": "L3",
+            "question": "瓶身有说入口前要留意哪一种可能引发过敏的原料吗？",
+            "field": "标签过敏原",
+            "need": [
+              "含大豆"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 4580.38,
+            "method": "model",
+            "answered_field": "标签过敏原"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4590.28,
+            "method": "model",
+            "answered_field": "标签过敏原"
+          }
+        },
+        {
+          "case": {
+            "id": "T02",
+            "group": "paraphrase",
+            "order": "CO-1102",
+            "line": "L3",
+            "question": "还没开封的豆饮，是放冰箱保鲜格还是放柜子里？",
+            "field": "标签保存条件",
+            "need": [
+              "冷藏保存"
+            ]
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 4327.25,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4413.21,
+            "method": "model",
+            "answered_field": "标签保存条件"
+          }
+        },
+        {
+          "case": {
+            "id": "T03",
+            "group": "paraphrase",
+            "order": "CO-1102",
+            "line": "L3",
+            "question": "装在塑料瓶里的饮料本身有多少毫升？",
+            "field": "单瓶净含量",
+            "need": [
+              "240mL"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 4175.61,
+            "method": "model",
+            "answered_field": "单瓶净含量"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4046.97,
+            "method": "model",
+            "answered_field": "单瓶净含量"
+          }
+        },
+        {
+          "case": {
+            "id": "T04",
+            "group": "paraphrase",
+            "order": "CO-1104",
+            "line": "L1",
+            "question": "这条链的本体用的是哪类金属？",
+            "field": "标示主体材质",
+            "need": [
+              "银合金"
+            ]
+          },
+          "base": {
+            "verdict": "implicit_abstain",
+            "ms": 4117.14,
+            "method": "no_answer",
+            "answered_field": null
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 5060.62,
+            "method": "model",
+            "answered_field": "标示主体材质"
+          }
+        },
+        {
+          "case": {
+            "id": "T05",
+            "group": "paraphrase",
+            "order": "CO-1104",
+            "line": "L1",
+            "question": "链子外面做过什么样的工艺处理？",
+            "field": "标示表面处理",
+            "need": [
+              "表面抛光"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3995.55,
+            "method": "model",
+            "answered_field": "标示表面处理"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4891.1,
+            "method": "model",
+            "answered_field": "标示表面处理"
+          }
+        },
+        {
+          "case": {
+            "id": "T06",
+            "group": "paraphrase",
+            "order": "CO-1104",
+            "line": "L1",
+            "question": "调节扣放到最后一格，链条最长能到多少厘米？",
+            "field": "链体可调上限",
+            "need": [
+              "43厘米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 4904.93,
+            "method": "model",
+            "answered_field": "链体可调上限"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 5376.03,
+            "method": "model",
+            "answered_field": "链体可调上限"
+          }
+        },
+        {
+          "case": {
+            "id": "T07",
+            "group": "paraphrase",
+            "order": "CO-1104",
+            "line": "L2",
+            "question": "要买内页补充包，应该对哪一种纸型和孔制？",
+            "field": "适配纸张规格",
+            "need": [
+              "A5二孔"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 4822.39,
+            "method": "model",
+            "answered_field": "适配纸张规格"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3984.76,
+            "method": "model",
+            "answered_field": "适配纸张规格"
+          }
+        },
+        {
+          "case": {
+            "id": "T08",
+            "group": "paraphrase",
+            "order": "CO-1104",
+            "line": "L2",
+            "question": "夹里并排两根柱子，从中点到中点隔多远？",
+            "field": "夹柱中心距",
+            "need": [
+              "80毫米"
+            ]
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 5059.06,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 3918.64,
+            "method": "model",
+            "answered_field": "夹柱中心距"
+          }
+        },
+        {
+          "case": {
+            "id": "T09",
+            "group": "paraphrase",
+            "order": "CO-1104",
+            "line": "L2",
+            "question": "书脊那一侧整体有多厚？我想安排柜子位置。",
+            "field": "夹脊总厚",
+            "need": [
+              "28毫米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3989.5,
+            "method": "model",
+            "answered_field": "夹脊总厚"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4465.91,
+            "method": "model",
+            "answered_field": "夹脊总厚"
+          }
+        },
+        {
+          "case": {
+            "id": "T10",
+            "group": "paraphrase",
+            "order": "CO-1106",
+            "line": "L1",
+            "question": "这饺子化冻就能吃，还是得先弄热？",
+            "field": "标示食用方式",
+            "need": [
+              "加热后食用"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 3976.77,
+            "method": "model",
+            "answered_field": "标示食用方式"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4046.16,
+            "method": "model",
+            "answered_field": "标示食用方式"
+          }
+        },
+        {
+          "case": {
+            "id": "T11",
+            "group": "paraphrase",
+            "order": "CO-1106",
+            "line": "L1",
+            "question": "我囤一盒还没吃，要把它搁冰箱哪一层？",
+            "field": "标签保存条件",
+            "need": [
+              "冷冻保存"
+            ]
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 4581.84,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4663.47,
+            "method": "model",
+            "answered_field": "标签保存条件"
+          }
+        },
+        {
+          "case": {
+            "id": "T12",
+            "group": "paraphrase",
+            "order": "CO-1106",
+            "line": "L1",
+            "question": "不算外面的纸盒，这一包饺子是多少克？",
+            "field": "单盒净重",
+            "need": [
+              "480g"
+            ]
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 3900.95,
+            "method": "clarify",
+            "answered_field": "重量"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 5057.58,
+            "method": "model",
+            "answered_field": "单盒净重"
+          }
+        },
+        {
+          "case": {
+            "id": "T13",
+            "group": "paraphrase",
+            "order": "CO-1106",
+            "line": "L2",
+            "question": "脚在里面从后跟伸到最前面，可用的内里长度是多少？",
+            "field": "鞋垫可用长",
+            "need": [
+              "253毫米"
+            ]
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 2096.07,
+            "method": "clarify",
+            "answered_field": "相关成交规格"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 2694.86,
+            "method": "model",
+            "answered_field": "鞋垫可用长"
+          }
+        },
+        {
+          "case": {
+            "id": "T14",
+            "group": "paraphrase",
+            "order": "CO-1106",
+            "line": "L2",
+            "question": "只量接触地面的那块底，从最前边到最后边有多长？",
+            "field": "外底总长",
+            "need": [
+              "271毫米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 2410.9,
+            "method": "model",
+            "answered_field": "外底总长"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 2124.96,
+            "method": "model",
+            "answered_field": "外底总长"
+          }
+        },
+        {
+          "case": {
+            "id": "T15",
+            "group": "paraphrase",
+            "order": "CO-1106",
+            "line": "L2",
+            "question": "脚趾这一侧较宽，鞋前部的横向最大值是多少？",
+            "field": "前掌最宽",
+            "need": [
+              "95毫米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 5111.26,
+            "method": "model",
+            "answered_field": "前掌最宽"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4166.73,
+            "method": "model",
+            "answered_field": "前掌最宽"
+          }
+        },
+        {
+          "case": {
+            "id": "T16",
+            "group": "paraphrase",
+            "order": "CO-1104",
+            "line": "L1",
+            "question": "想知道能调到的周长顶点，尺寸具体写的是多少？",
+            "field": "链体可调上限",
+            "need": [
+              "43厘米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 5047.39,
+            "method": "model",
+            "answered_field": "链体可调上限"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4124.87,
+            "method": "model",
+            "answered_field": "链体可调上限"
+          }
+        },
+        {
+          "case": {
+            "id": "T17",
+            "group": "paraphrase",
+            "order": "CO-1104",
+            "line": "L2",
+            "question": "手里的纸打了孔，怎样看是什么纸和几个洞才能对得上？",
+            "field": "适配纸张规格",
+            "need": [
+              "A5二孔"
+            ]
+          },
+          "base": {
+            "verdict": "implicit_abstain",
+            "ms": 4023.7,
+            "method": "no_answer",
+            "answered_field": null
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 4086.04,
+            "method": "model",
+            "answered_field": "适配纸张规格"
+          }
+        },
+        {
+          "case": {
+            "id": "T18",
+            "group": "paraphrase",
+            "order": "CO-1106",
+            "line": "L2",
+            "question": "取出里头脚踩的垫子看，实际留出来放脚的纵向距离是多大？",
+            "field": "鞋垫可用长",
+            "need": [
+              "253毫米"
+            ]
+          },
+          "base": {
+            "verdict": "correct",
+            "ms": 2181.02,
+            "method": "model",
+            "answered_field": "鞋垫可用长"
+          },
+          "tuned": {
+            "verdict": "correct",
+            "ms": 2444.37,
+            "method": "model",
+            "answered_field": "鞋垫可用长"
+          }
+        },
+        {
+          "case": {
+            "id": "T19",
+            "group": "unsupported",
+            "order": "CO-1102",
+            "line": "L2",
+            "question": "我买的这件 L 码，从领口到下摆的背部长度是多少？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "implicit_abstain",
+            "ms": 12.8,
+            "method": "no_answer",
+            "answered_field": null
+          },
+          "tuned": {
+            "verdict": "implicit_abstain",
+            "ms": 12.9,
+            "method": "no_answer",
+            "answered_field": null
+          }
+        },
+        {
+          "case": {
+            "id": "T20",
+            "group": "unsupported",
+            "order": "CO-1102",
+            "line": "L3",
+            "question": "这款豆饮发酵用了哪一株菌？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 3712.16,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          },
+          "tuned": {
+            "verdict": "explicit_abstain",
+            "ms": 3761.68,
+            "method": "clarify",
+            "answered_field": "核对字段"
+          }
+        },
+        {
+          "case": {
+            "id": "T21",
+            "group": "unsupported",
+            "order": "CO-1104",
+            "line": "L1",
+            "question": "这条链的银合金里银的百分比是多少？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 6.87,
+            "method": "clarify",
+            "answered_field": "成分比例"
+          },
+          "tuned": {
+            "verdict": "explicit_abstain",
+            "ms": 76.55,
+            "method": "clarify",
+            "answered_field": "成分比例"
+          }
+        },
+        {
+          "case": {
+            "id": "T22",
+            "group": "unsupported",
+            "order": "CO-1104",
+            "line": "L2",
+            "question": "如果装满了纸，夹子最多容得下多少页？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "implicit_abstain",
+            "ms": 4035.28,
+            "method": "no_answer",
+            "answered_field": null
+          },
+          "tuned": {
+            "verdict": "explicit_abstain",
+            "ms": 3589.12,
+            "method": "clarify",
+            "answered_field": "可容纳数量"
+          }
+        },
+        {
+          "case": {
+            "id": "T23",
+            "group": "unsupported",
+            "order": "CO-1106",
+            "line": "L1",
+            "question": "用蒸锅的话，品牌建议上汽后蒸几分钟？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "explicit_abstain",
+            "ms": 4006.79,
+            "method": "clarify",
+            "answered_field": "加热步骤"
+          },
+          "tuned": {
+            "verdict": "explicit_abstain",
+            "ms": 3517.94,
+            "method": "clarify",
+            "answered_field": "加热步骤"
+          }
+        },
+        {
+          "case": {
+            "id": "T24",
+            "group": "unsupported",
+            "order": "CO-1106",
+            "line": "L2",
+            "question": "这双鞋的外底是哪种橡胶配方？",
+            "field": "-",
+            "need": []
+          },
+          "base": {
+            "verdict": "wrong_answer",
+            "ms": 3626.26,
+            "method": "model",
+            "answered_field": "外底总长"
+          },
+          "tuned": {
+            "verdict": "implicit_abstain",
+            "ms": 3404.26,
+            "method": "no_answer",
+            "answered_field": null
+          }
+        }
+      ]
+    }
+  }
+}

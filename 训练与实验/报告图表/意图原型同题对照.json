@@ -1,0 +1,5861 @@
+{
+  "labels": [
+    "recent",
+    "older",
+    "assistant",
+    "recheck",
+    "business"
+  ],
+  "head_sha256": "e50a1381580fafd05bc5fe353e5b84acd6c77ed76a3a93372a321e127ee399f3",
+  "encoder_sha256": {
+    "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+    "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+    "tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+    "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+  },
+  "inputs_sha256": {
+    "意图复测分差.json": "8efefcb41b5bc09736e53df694fec7e111798c1a72eb379da58cb1681fc18e47",
+    "意图商品分差.json": "5b5475dcc4bc55a8d2b2dbb09653b3193f159b6f9a80b3f07e7bef3764c079a6",
+    "意图模拟压力面板.tsv": "20775da80a93fa8964a6e9e4f6c3ab38be16a0b5ab8e05904f2af5045e72ce58",
+    "全字段核查结果.json": "537dd4fcd9f1b94001fc17d18a609c5480d5e9912fbe6211b145a2302278caef",
+    "semantic-candidates.json": "68f4e2c180655674bd5b34f2f697e77d588e3b9714599fbdb9672ba8d7c0300f",
+    "calibration-results.json": "62cc6b644c95567bf767897bfbe835136c3d70de08ff7cb71abfde4ce5a623f7"
+  },
+  "train_counts": {
+    "recent": 122,
+    "older": 21,
+    "assistant": 67,
+    "recheck": 29,
+    "business": 65
+  },
+  "protocol": "Both arms receive the same normalized CLS embeddings of standalone final user turns. The baseline normalizes the mean unit embedding for each class using only the shipped head's training rows. Prototype scores are cosine similarities. Head scores are shipped linear logits. Original is retrospective. Stress is a prewritten simulated panel with 12 rows per intent.",
+  "summary": {
+    "original": {
+      "all": {
+        "n": 97,
+        "head": 92,
+        "prototype": 89
+      },
+      "recent": {
+        "n": 5,
+        "head": 4,
+        "prototype": 3
+      },
+      "older": {
+        "n": 16,
+        "head": 13,
+        "prototype": 11
+      },
+      "assistant": {
+        "n": 3,
+        "head": 3,
+        "prototype": 3
+      },
+      "recheck": {
+        "n": 9,
+        "head": 8,
+        "prototype": 8
+      },
+      "business": {
+        "n": 64,
+        "head": 64,
+        "prototype": 64
+      }
+    },
+    "stress": {
+      "all": {
+        "n": 60,
+        "head": 36,
+        "prototype": 34
+      },
+      "recent": {
+        "n": 12,
+        "head": 8,
+        "prototype": 4
+      },
+      "older": {
+        "n": 12,
+        "head": 4,
+        "prototype": 4
+      },
+      "assistant": {
+        "n": 12,
+        "head": 11,
+        "prototype": 10
+      },
+      "recheck": {
+        "n": 12,
+        "head": 1,
+        "prototype": 4
+      },
+      "business": {
+        "n": 12,
+        "head": 12,
+        "prototype": 12
+      }
+    },
+    "explicit_fields": {
+      "all": {
+        "n": 54,
+        "head": 54,
+        "prototype": 54
+      },
+      "recent": {
+        "n": 0,
+        "head": 0,
+        "prototype": 0
+      },
+      "older": {
+        "n": 0,
+        "head": 0,
+        "prototype": 0
+      },
+      "assistant": {
+        "n": 0,
+        "head": 0,
+        "prototype": 0
+      },
+      "recheck": {
+        "n": 0,
+        "head": 0,
+        "prototype": 0
+      },
+      "business": {
+        "n": 54,
+        "head": 54,
+        "prototype": 54
+      }
+    },
+    "curated_phrasing": {
+      "all": {
+        "n": 34,
+        "head": 34,
+        "prototype": 32
+      },
+      "recent": {
+        "n": 10,
+        "head": 10,
+        "prototype": 10
+      },
+      "older": {
+        "n": 3,
+        "head": 3,
+        "prototype": 3
+      },
+      "assistant": {
+        "n": 3,
+        "head": 3,
+        "prototype": 2
+      },
+      "recheck": {
+        "n": 4,
+        "head": 4,
+        "prototype": 4
+      },
+      "business": {
+        "n": 14,
+        "head": 14,
+        "prototype": 13
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "O001",
+      "question": "上个问题是什么",
+      "label": "recent",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        1.1466604471206665,
+        0.1503988802433014,
+        -1.306429386138916,
+        -0.4666849374771118,
+        0.4760544002056122
+      ],
+      "prototype_scores": [
+        0.6925127506256104,
+        0.6627076268196106,
+        0.6175769567489624,
+        0.7108965516090393,
+        0.710329532623291
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O002",
+      "question": "第四个问题是什么",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -1.5785167217254639,
+        2.8487915992736816,
+        -1.7872353792190552,
+        -0.6720683574676514,
+        1.1890286207199097
+      ],
+      "prototype_scores": [
+        0.5740346908569336,
+        0.6390818357467651,
+        0.5002678632736206,
+        0.6103007793426514,
+        0.5980170369148254
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O003",
+      "question": "我上一条发的啥？",
+      "label": "recent",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        1.9794573783874512,
+        0.3169594705104828,
+        0.3393077254295349,
+        -2.55615496635437,
+        -0.07956647127866745
+      ],
+      "prototype_scores": [
+        0.7139821648597717,
+        0.6773844957351685,
+        0.6841475963592529,
+        0.6199332475662231,
+        0.6719726324081421
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "O004",
+      "question": "能复述一下倒数第二个问题吗",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -1.6318414211273193,
+        2.238391876220703,
+        -2.0377449989318848,
+        1.6164926290512085,
+        -0.18529784679412842
+      ],
+      "prototype_scores": [
+        0.6555525660514832,
+        0.721482515335083,
+        0.6245487928390503,
+        0.7330807447433472,
+        0.6598802208900452
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O005",
+      "question": "最开始我问你的是什么？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.22909647226333618,
+        1.4484481811523438,
+        0.6947932839393616,
+        -1.6220017671585083,
+        -0.7503348588943481
+      ],
+      "prototype_scores": [
+        0.6693985462188721,
+        0.6650322675704956,
+        0.632473349571228,
+        0.5882753133773804,
+        0.5302004218101501
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "O006",
+      "question": "你刚刚是怎么回答的",
+      "label": "assistant",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.555290162563324,
+        -0.9004387855529785,
+        3.178743362426758,
+        0.2713700234889984,
+        -1.994383692741394
+      ],
+      "prototype_scores": [
+        0.7481101155281067,
+        0.7334253191947937,
+        0.7685366868972778,
+        0.7261576652526855,
+        0.611503005027771
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "O007",
+      "question": "原封不动再说一遍你上条回答",
+      "label": "assistant",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.7202069759368896,
+        -0.49595266580581665,
+        1.3494093418121338,
+        0.5314726829528809,
+        -2.1051318645477295
+      ],
+      "prototype_scores": [
+        0.7666381597518921,
+        0.7399049997329712,
+        0.7845139503479004,
+        0.7517300248146057,
+        0.6619044542312622
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "O008",
+      "question": "上一个问题能重新查一次吗",
+      "label": "recheck",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.8590352535247803,
+        -1.8909329175949097,
+        -1.9798810482025146,
+        3.3972811698913574,
+        -0.3855019807815552
+      ],
+      "prototype_scores": [
+        0.7086144685745239,
+        0.6689177751541138,
+        0.666399359703064,
+        0.8267143964767456,
+        0.708651065826416
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O009",
+      "question": "重新回答第4个问题",
+      "label": "recheck",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -1.9481377601623535,
+        1.2404401302337646,
+        -1.065637469291687,
+        2.608436346054077,
+        -0.8351004123687744
+      ],
+      "prototype_scores": [
+        0.7014615535736084,
+        0.745908260345459,
+        0.6658934950828552,
+        0.7978852391242981,
+        0.6799039244651794
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O010",
+      "question": "上一个版本的灯柱是什么木头？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.548833966255188,
+        -1.9722410440444946,
+        -0.25336456298828125,
+        -2.47639536857605,
+        4.153167724609375
+      ],
+      "prototype_scores": [
+        0.39596351981163025,
+        0.342713862657547,
+        0.3800458610057831,
+        0.35965508222579956,
+        0.5037616491317749
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O011",
+      "question": "第四个配件是什么？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -2.455268383026123,
+        0.40433016419410706,
+        -0.9202708601951599,
+        -1.887681007385254,
+        4.858889102935791
+      ],
+      "prototype_scores": [
+        0.3957953453063965,
+        0.4444580674171448,
+        0.36403170228004456,
+        0.40428000688552856,
+        0.5657600164413452
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O012",
+      "question": "我上次问的订单现在还能退吗？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.3089156150817871,
+        -1.5472663640975952,
+        -1.6935327053070068,
+        -0.1374753713607788,
+        3.069359302520752
+      ],
+      "prototype_scores": [
+        0.5676262974739075,
+        0.5408995151519775,
+        0.5397617220878601,
+        0.619147539138794,
+        0.6694118976593018
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O013",
+      "question": "第二项的电池装反了怎么办？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -4.178009033203125,
+        0.8186436891555786,
+        -1.0939996242523193,
+        1.0397173166275024,
+        3.4136481285095215
+      ],
+      "prototype_scores": [
+        0.481078565120697,
+        0.5267496109008789,
+        0.47741270065307617,
+        0.5878278017044067,
+        0.5992497205734253
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O014",
+      "question": "挨着这句前头我打的那句话，能给我照念吗？",
+      "label": "recent",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        3.9984593391418457,
+        -1.5048834085464478,
+        0.43138831853866577,
+        -2.0683794021606445,
+        -0.8565807342529297
+      ],
+      "prototype_scores": [
+        0.6928234696388245,
+        0.638718843460083,
+        0.6800507307052612,
+        0.5757851004600525,
+        0.5284461975097656
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "O015",
+      "question": "往上数第三条，轮到我说的时候写的原文是啥？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.5896626114845276,
+        2.3160431385040283,
+        -0.046206995844841,
+        -2.8468854427337646,
+        -0.01261121779680252
+      ],
+      "prototype_scores": [
+        0.7360432147979736,
+        0.7762393355369568,
+        0.7313648462295532,
+        0.6367645263671875,
+        0.6424172520637512
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O016",
+      "question": "把咱俩开场我写的那句翻给我看看",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        2.0372371673583984,
+        1.593148946762085,
+        0.05983059108257294,
+        -2.1132941246032715,
+        -1.5769189596176147
+      ],
+      "prototype_scores": [
+        0.6894274353981018,
+        0.6947591304779053,
+        0.683908224105835,
+        0.5887095332145691,
+        0.531282901763916
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O017",
+      "question": "第六回那件事我想按最新资料再查一遍",
+      "label": "recheck",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.6731410622596741,
+        1.298974633216858,
+        -1.7808620929718018,
+        1.312782883644104,
+        -0.1577514410018921
+      ],
+      "prototype_scores": [
+        0.703719437122345,
+        0.7341073751449585,
+        0.6797921061515808,
+        0.7464479207992554,
+        0.6647826433181763
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O018",
+      "question": "第一版和第四版的灯座木材各是什么？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -1.7209930419921875,
+        -0.2070160210132599,
+        -0.29759398102760315,
+        -2.202124834060669,
+        4.427728652954102
+      ],
+      "prototype_scores": [
+        0.41662806272506714,
+        0.4217339754104614,
+        0.40000784397125244,
+        0.4022842049598694,
+        0.5254856944084167
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O019",
+      "question": "我刚才问的是什么？",
+      "label": "recent",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        2.765430450439453,
+        -0.14387181401252747,
+        -1.1663724184036255,
+        -0.8575166463851929,
+        -0.5976705551147461
+      ],
+      "prototype_scores": [
+        0.7468595504760742,
+        0.7158722281455994,
+        0.6701001524925232,
+        0.7085632681846619,
+        0.6437767744064331
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "O020",
+      "question": "你上一轮给我的回复呢？",
+      "label": "assistant",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.71589595079422,
+        -1.706411361694336,
+        3.3918204307556152,
+        -0.7116984128952026,
+        -1.6896029710769653
+      ],
+      "prototype_scores": [
+        0.7475320100784302,
+        0.713817298412323,
+        0.798080325126648,
+        0.7196510434150696,
+        0.6480065584182739
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "O021",
+      "question": "再上一条我问的是啥",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        1.8642585277557373,
+        -0.0364876389503479,
+        -0.45236146450042725,
+        0.4542538821697235,
+        -1.8296617269515991
+      ],
+      "prototype_scores": [
+        0.8335442543029785,
+        0.7967770099639893,
+        0.7773200273513794,
+        0.8078266382217407,
+        0.7544935941696167
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "O022",
+      "question": "最近记录里的第一轮原话是什么？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.7065097093582153,
+        2.3717987537384033,
+        -1.0782207250595093,
+        -1.572389006614685,
+        -0.42769655585289
+      ],
+      "prototype_scores": [
+        0.6582071781158447,
+        0.6914831399917603,
+        0.630372166633606,
+        0.5895764827728271,
+        0.5607332587242126
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O023",
+      "question": "第五轮的原话是什么？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.27901631593704224,
+        2.135136365890503,
+        -0.3343319594860077,
+        -2.5859885215759277,
+        1.0642025470733643
+      ],
+      "prototype_scores": [
+        0.5297869443893433,
+        0.5861304998397827,
+        0.5278943181037903,
+        0.4638359248638153,
+        0.47743773460388184
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O024",
+      "question": "倒数第六十四轮的原话是什么？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -2.625246524810791,
+        2.9711287021636963,
+        0.2295864373445511,
+        -2.2701382637023926,
+        1.6946724653244019
+      ],
+      "prototype_scores": [
+        0.4945441484451294,
+        0.5771405100822449,
+        0.5047337412834167,
+        0.45294657349586487,
+        0.47596198320388794
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O025",
+      "question": "第六十四轮的原话是什么？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -1.4303607940673828,
+        1.9451409578323364,
+        0.5834260582923889,
+        -2.6974105834960938,
+        1.5992066860198975
+      ],
+      "prototype_scores": [
+        0.5070242881774902,
+        0.551019549369812,
+        0.5150030851364136,
+        0.4373220205307007,
+        0.4631442427635193
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O026",
+      "question": "第68轮的原话是什么？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.8327401280403137,
+        1.7969459295272827,
+        0.535854697227478,
+        -2.1842517852783203,
+        0.6841935515403748
+      ],
+      "prototype_scores": [
+        0.5679940581321716,
+        0.6079373359680176,
+        0.5720405578613281,
+        0.504111111164093,
+        0.5075861215591431
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O027",
+      "question": "第六十九轮的原话是什么？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.7923709750175476,
+        1.839269995689392,
+        0.05980712175369263,
+        -2.209702491760254,
+        1.1029987335205078
+      ],
+      "prototype_scores": [
+        0.5269899964332581,
+        0.5596073269844055,
+        0.5340125560760498,
+        0.46210429072380066,
+        0.4653875529766083
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O028",
+      "question": "倒数第一轮的原话是什么？",
+      "label": "recent",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -1.9379067420959473,
+        3.9381072521209717,
+        -0.044085606932640076,
+        -2.2031519412994385,
+        0.24703925848007202
+      ],
+      "prototype_scores": [
+        0.5728077292442322,
+        0.6682202816009521,
+        0.5718682408332825,
+        0.5272430181503296,
+        0.517431378364563
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O029",
+      "question": "前面问到尺寸的那条，复述原话。",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.8618651032447815,
+        -0.8762873411178589,
+        0.22949688136577606,
+        -1.3624083995819092,
+        1.1473352909088135
+      ],
+      "prototype_scores": [
+        0.732994794845581,
+        0.7021316885948181,
+        0.7109768390655518,
+        0.6760759353637695,
+        0.6921513080596924
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "O030",
+      "question": "第一百零三轮的原话是什么？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.21734172105789185,
+        2.181417942047119,
+        -0.9403502941131592,
+        -2.351780652999878,
+        1.3280560970306396
+      ],
+      "prototype_scores": [
+        0.5483884811401367,
+        0.6063914895057678,
+        0.5485673546791077,
+        0.48736143112182617,
+        0.5030465126037598
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O031",
+      "question": "第103轮的原话是什么？",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.9733081459999084,
+        1.6095746755599976,
+        0.4639164209365845,
+        -1.592124581336975,
+        0.49194544553756714
+      ],
+      "prototype_scores": [
+        0.5561474561691284,
+        0.5954245328903198,
+        0.5672833919525146,
+        0.5028432607650757,
+        0.49056848883628845
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "O032",
+      "question": "上上轮说的是多少钱，再核对一下。",
+      "label": "recheck",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -1.779895305633545,
+        -1.9342902898788452,
+        -0.07765640318393707,
+        1.562379002571106,
+        2.229464054107666
+      ],
+      "prototype_scores": [
+        0.5974005460739136,
+        0.5807913541793823,
+        0.6069402694702148,
+        0.6619210243225098,
+        0.6680986881256104
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O033",
+      "question": "上上轮那条再查一次。",
+      "label": "recheck",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.7816229462623596,
+        -1.7761603593826294,
+        -0.18434448540210724,
+        1.6680904626846313,
+        1.0740400552749634
+      ],
+      "prototype_scores": [
+        0.6376711130142212,
+        0.6124664545059204,
+        0.644553005695343,
+        0.7019953727722168,
+        0.658947765827179
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O034",
+      "question": "回到第一轮再核对",
+      "label": "recheck",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -3.446537971496582,
+        0.3074966371059418,
+        0.26789283752441406,
+        2.6201395988464355,
+        0.25101131200790405
+      ],
+      "prototype_scores": [
+        0.601703941822052,
+        0.6342193484306335,
+        0.6136156320571899,
+        0.7123816609382629,
+        0.6123272180557251
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O035",
+      "question": "最近记录里的第一轮再核对一下",
+      "label": "recheck",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -1.4704899787902832,
+        -0.020192384719848633,
+        -1.6844160556793213,
+        3.180466651916504,
+        -0.005366064608097076
+      ],
+      "prototype_scores": [
+        0.6599711179733276,
+        0.6701506972312927,
+        0.6319051384925842,
+        0.7621943354606628,
+        0.6631672382354736
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O036",
+      "question": "最开始那一问，再帮我查一次。",
+      "label": "recheck",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.02211660146713257,
+        -0.06030946969985962,
+        -2.1808621883392334,
+        2.512908935546875,
+        -0.2496187686920166
+      ],
+      "prototype_scores": [
+        0.6907731294631958,
+        0.6835857629776001,
+        0.6439523100852966,
+        0.7490584850311279,
+        0.6129152774810791
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O037",
+      "question": "是否还来得及办退货",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -1.356276512145996,
+        -0.8524785041809082,
+        -1.416043758392334,
+        -0.09725823998451233,
+        3.722057819366455
+      ],
+      "prototype_scores": [
+        0.5511950850486755,
+        0.541174054145813,
+        0.5380127429962158,
+        0.593401312828064,
+        0.6503767967224121
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O038",
+      "question": "如果已经拆了包装还能退吗",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        0.2335858941078186,
+        -1.8046005964279175,
+        -2.338672161102295,
+        0.09119901061058044,
+        3.8184890747070312
+      ],
+      "prototype_scores": [
+        0.47646841406822205,
+        0.46139419078826904,
+        0.46413153409957886,
+        0.5401086211204529,
+        0.5904035568237305
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O039",
+      "question": "这东西多重",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.80599445104599,
+        -1.516898512840271,
+        -2.34167218208313,
+        1.1687339544296265,
+        3.4958343505859375
+      ],
+      "prototype_scores": [
+        0.5238913297653198,
+        0.5176360607147217,
+        0.5003275871276855,
+        0.5842615365982056,
+        0.6143475770950317
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O040",
+      "question": "算了重复一下第一个问题是什么",
+      "label": "older",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -0.5640924572944641,
+        1.7035468816757202,
+        -2.437675714492798,
+        1.656622052192688,
+        -0.35839980840682983
+      ],
+      "prototype_scores": [
+        0.7282626628875732,
+        0.7607037425041199,
+        0.6717112064361572,
+        0.8113037347793579,
+        0.7352553606033325
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O041",
+      "question": "第一题再答一次",
+      "label": "recheck",
+      "cohort": "original",
+      "source": "意图复测分差.json",
+      "scores": [
+        -2.552805185317993,
+        1.0953490734100342,
+        -0.0939280092716217,
+        3.0036020278930664,
+        -1.4522160291671753
+      ],
+      "prototype_scores": [
+        0.7100539803504944,
+        0.7424328923225403,
+        0.6860402822494507,
+        0.7985646724700928,
+        0.6575933694839478
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "O042",
+      "question": "这罐蜡烛罐身是铁皮一类的还是玻璃的？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.556121826171875,
+        -2.360243320465088,
+        -1.6607261896133423,
+        -1.6246305704116821,
+        5.089479923248291
+      ],
+      "prototype_scores": [
+        0.351937860250473,
+        0.3107353448867798,
+        0.33022788166999817,
+        0.34695470333099365,
+        0.44768112897872925
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O043",
+      "question": "挑同等大小的蜡烛，外面写了多少盎司？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.1996021866798401,
+        -1.3821735382080078,
+        -1.1336277723312378,
+        -1.3387653827667236,
+        4.054169654846191
+      ],
+      "prototype_scores": [
+        0.4345683455467224,
+        0.42080605030059814,
+        0.42338526248931885,
+        0.4215717911720276,
+        0.5176917314529419
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O044",
+      "question": "只点一根烛芯，厂商估计这罐总共可以烧多久？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.7962873578071594,
+        -1.9665056467056274,
+        -2.1166393756866455,
+        -0.6698059439659119,
+        5.549239635467529
+      ],
+      "prototype_scores": [
+        0.3877931535243988,
+        0.36564338207244873,
+        0.36969414353370667,
+        0.42143431305885315,
+        0.5154125690460205
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O045",
+      "question": "准备把每一块先按边角分开，这套拆散的纸块一共有几块？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.12062078714370728,
+        -1.358392357826233,
+        -1.8452467918395996,
+        -0.9424353837966919,
+        4.266695022583008
+      ],
+      "prototype_scores": [
+        0.4697878956794739,
+        0.46215760707855225,
+        0.4584307074546814,
+        0.484500914812088,
+        0.5722936987876892
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O046",
+      "question": "拼好想做相框，完整画面横竖各占多大？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.2971575856208801,
+        -1.3368016481399536,
+        -1.2376139163970947,
+        -0.7627878189086914,
+        3.6343607902526855
+      ],
+      "prototype_scores": [
+        0.4333057999610901,
+        0.42662227153778076,
+        0.42693600058555603,
+        0.4526960253715515,
+        0.5007845163345337
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O047",
+      "question": "单块纸板大约多厚？我想选能压住它的相框。",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.37718862295150757,
+        -2.318920850753784,
+        -2.294402599334717,
+        -0.22037862241268158,
+        4.456513404846191
+      ],
+      "prototype_scores": [
+        0.4418867528438568,
+        0.4135264456272125,
+        0.42563968896865845,
+        0.4628565013408661,
+        0.5458559393882751
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O048",
+      "question": "我挑紧凑配置，想知道这把在全配列里算百分之多少的？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.5429896712303162,
+        -1.3197041749954224,
+        -2.100170850753784,
+        0.18142607808113098,
+        3.7814388275146484
+      ],
+      "prototype_scores": [
+        0.4333053231239319,
+        0.43922239542007446,
+        0.4095766246318817,
+        0.46691131591796875,
+        0.543755829334259
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O049",
+      "question": "以后要试别的手感，可不可以不用焊锡就把开关弄下来换？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -1.7862706184387207,
+        -1.4991624355316162,
+        -1.66544771194458,
+        0.13099297881126404,
+        4.81989049911499
+      ],
+      "prototype_scores": [
+        0.4383855164051056,
+        0.4091028869152069,
+        0.42673537135124207,
+        0.5036940574645996,
+        0.5626885890960693
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O050",
+      "question": "随盒那条接电脑的线伸直以后有多少厘米？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.029478132724761963,
+        -2.903029203414917,
+        -0.25854355096817017,
+        -0.9364900588989258,
+        4.06858491897583
+      ],
+      "prototype_scores": [
+        0.41790971159935,
+        0.4017147123813629,
+        0.40565767884254456,
+        0.44212549924850464,
+        0.5168598890304565
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O051",
+      "question": "打算用它装水放车上，一整杯可装多少液体？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -2.4130969047546387,
+        -1.2629103660583496,
+        -1.2449170351028442,
+        -0.6331198215484619,
+        5.554046154022217
+      ],
+      "prototype_scores": [
+        0.3797776401042938,
+        0.3731376528739929,
+        0.37207961082458496,
+        0.41280096769332886,
+        0.5221939086914062
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O052",
+      "question": "喝水时上面那一件是怎么开的，有吸管吗？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.3178190588951111,
+        -0.7210217714309692,
+        -2.357844114303589,
+        -1.8222030401229858,
+        4.583250045776367
+      ],
+      "prototype_scores": [
+        0.4817470908164978,
+        0.4638935327529907,
+        0.4429018199443817,
+        0.47670894861221313,
+        0.5873556137084961
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O053",
+      "question": "从桌上立着量到底座以上最高的地方有多高？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        1.1819900274276733,
+        -1.5165058374404907,
+        -1.63162362575531,
+        -1.5073716640472412,
+        3.473512649536133
+      ],
+      "prototype_scores": [
+        0.3949391543865204,
+        0.39146900177001953,
+        0.3686298727989197,
+        0.38368549942970276,
+        0.4271641671657562
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O054",
+      "question": "这一本翻开，写东西的那叠纸一共算多少页？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.40502601861953735,
+        -1.3254270553588867,
+        -0.20514680445194244,
+        -0.5477257966995239,
+        2.4833266735076904
+      ],
+      "prototype_scores": [
+        0.5529725551605225,
+        0.5406557321548462,
+        0.5479250550270081,
+        0.5466877222061157,
+        0.5839756727218628
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O055",
+      "question": "想比较纸薄不薄，换算成一平方米是几克的纸？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -1.4197261333465576,
+        -2.5128118991851807,
+        -0.5522946715354919,
+        0.49625125527381897,
+        3.988582134246826
+      ],
+      "prototype_scores": [
+        0.4836227595806122,
+        0.44165611267089844,
+        0.4703267514705658,
+        0.5206748247146606,
+        0.561919093132019
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O056",
+      "question": "我想做书衣，封皮从左边到右边是多少厘米？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.20158737897872925,
+        -0.6834709644317627,
+        -2.033736228942871,
+        -1.8032475709915161,
+        4.318869113922119
+      ],
+      "prototype_scores": [
+        0.4396083354949951,
+        0.43011540174484253,
+        0.4222017526626587,
+        0.40864065289497375,
+        0.49795565009117126
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O057",
+      "question": "圈上外面那层金具体是什么处理？是镀层吗？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        1.5164809226989746,
+        -1.816177248954773,
+        -1.4676666259765625,
+        -1.879332184791565,
+        3.6466948986053467
+      ],
+      "prototype_scores": [
+        0.4850117862224579,
+        0.4436289668083191,
+        0.4589950144290924,
+        0.47927582263946533,
+        0.5889690518379211
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O058",
+      "question": "圈上亮晶晶镶进去的那种石头是用什么做的？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.42579013109207153,
+        -1.275665521621704,
+        -1.1424503326416016,
+        -2.0288500785827637,
+        4.021175384521484
+      ],
+      "prototype_scores": [
+        0.38210177421569824,
+        0.35682788491249084,
+        0.3623085021972656,
+        0.3555767238140106,
+        0.481575071811676
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O059",
+      "question": "戴在手上靠皮肤那一条戒圈有几毫米宽？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        1.4562864303588867,
+        -1.3540860414505005,
+        -2.4130709171295166,
+        -1.021989345550537,
+        3.33286190032959
+      ],
+      "prototype_scores": [
+        0.4330013394355774,
+        0.3983360528945923,
+        0.4007152318954468,
+        0.4202938675880432,
+        0.5015012621879578
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O060",
+      "question": "出门之前比一下设备自带的电量，这款有多少毫安时？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.8135425448417664,
+        -2.0326130390167236,
+        -1.6993179321289062,
+        -0.1469402313232422,
+        4.692413330078125
+      ],
+      "prototype_scores": [
+        0.41857361793518066,
+        0.4006883502006531,
+        0.38863158226013184,
+        0.44903528690338135,
+        0.5421133041381836
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O061",
+      "question": "只看品牌给这个充电宝标的瓦数，能查到多少？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.9761183857917786,
+        -1.4613980054855347,
+        -1.965018391609192,
+        -0.4643731117248535,
+        4.866907596588135
+      ],
+      "prototype_scores": [
+        0.38432055711746216,
+        0.38785696029663086,
+        0.3680354058742523,
+        0.4286394715309143,
+        0.544826865196228
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O062",
+      "question": "拿墙插给充电宝自己补电，品牌写的输入瓦数上限是多少？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.43987923860549927,
+        -1.5678670406341553,
+        -1.4842472076416016,
+        -1.7322384119033813,
+        4.344472408294678
+      ],
+      "prototype_scores": [
+        0.4042763113975525,
+        0.3981969356536865,
+        0.3851313591003418,
+        0.40397197008132935,
+        0.5315516591072083
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O063",
+      "question": "笔记本打算放进专门那一格，最大适配到几寸？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.1561260223388672,
+        -2.2251017093658447,
+        -1.9216022491455078,
+        -0.2302226424217224,
+        4.220798015594482
+      ],
+      "prototype_scores": [
+        0.44631150364875793,
+        0.4202468991279602,
+        0.42387741804122925,
+        0.47863999009132385,
+        0.5599198341369629
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O064",
+      "question": "下单选的这款织物是哪一种？我想核对外面那种布的名称。",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.4005199074745178,
+        -1.5772390365600586,
+        -1.4558348655700684,
+        -1.002995491027832,
+        3.635549783706665
+      ],
+      "prototype_scores": [
+        0.47501224279403687,
+        0.4364349842071533,
+        0.4541566073894501,
+        0.4695262908935547,
+        0.5802475810050964
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O065",
+      "question": "放笔记本那一格，从外口到内底的净深是多少厘米？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.8468573093414307,
+        -1.7425999641418457,
+        -1.8628345727920532,
+        -0.37896960973739624,
+        3.1375458240509033
+      ],
+      "prototype_scores": [
+        0.457969605922699,
+        0.43299388885498047,
+        0.42903536558151245,
+        0.473844975233078,
+        0.5320413708686829
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O066",
+      "question": "包装上这个面是晒干的，还是为了方便快煮先用油炸的？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.012557625770568848,
+        -1.2507964372634888,
+        -1.1103065013885498,
+        -2.009812593460083,
+        4.383475303649902
+      ],
+      "prototype_scores": [
+        0.45378682017326355,
+        0.42558592557907104,
+        0.4424755573272705,
+        0.4382677376270294,
+        0.5229713916778564
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O067",
+      "question": "开水里把面下了以后，品牌说要煮多久？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.6287737488746643,
+        -0.980823278427124,
+        -1.662947177886963,
+        -1.2780733108520508,
+        4.550618648529053
+      ],
+      "prototype_scores": [
+        0.452666699886322,
+        0.4436083734035492,
+        0.43798646330833435,
+        0.46211546659469604,
+        0.5434473156929016
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O068",
+      "question": "假设淋上整包酱，营养资料一份标了多少毫克的钠？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -1.6786017417907715,
+        -1.031964659690857,
+        -1.1832880973815918,
+        0.12890943884849548,
+        3.764946460723877
+      ],
+      "prototype_scores": [
+        0.4047622084617615,
+        0.4066796898841858,
+        0.4007198214530945,
+        0.44811734557151794,
+        0.5059597492218018
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O069",
+      "question": "把猫碗抬离地面的那个底架是用什么做的？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        1.593341588973999,
+        -1.9590567350387573,
+        -1.1649632453918457,
+        -3.438356399536133,
+        4.969034671783447
+      ],
+      "prototype_scores": [
+        0.3728102743625641,
+        0.3496379256248474,
+        0.36046457290649414,
+        0.34078657627105713,
+        0.44940564036369324
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O070",
+      "question": "内碗拿下来能直接丢进洗碗机吗？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.2930603623390198,
+        -0.7982866764068604,
+        -1.3137168884277344,
+        -1.7746614217758179,
+        4.1797261238098145
+      ],
+      "prototype_scores": [
+        0.40756481885910034,
+        0.40667611360549927,
+        0.3863038420677185,
+        0.43605461716651917,
+        0.5036813020706177
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O071",
+      "question": "这个吃饭套装的碗与底座加起来称出来多重？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.9371067881584167,
+        -1.2571251392364502,
+        -1.0538023710250854,
+        -0.5927702188491821,
+        3.840806007385254
+      ],
+      "prototype_scores": [
+        0.4375225007534027,
+        0.43904417753219604,
+        0.43130922317504883,
+        0.46388640999794006,
+        0.5196634531021118
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O072",
+      "question": "朋友想照着买一罐，牌子给这款蜡烛编的货号是什么？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -1.0554115772247314,
+        -1.7055855989456177,
+        -0.3504559397697449,
+        -3.305142879486084,
+        6.416597843170166
+      ],
+      "prototype_scores": [
+        0.3925934433937073,
+        0.3629937767982483,
+        0.38254421949386597,
+        0.36014071106910706,
+        0.5594096183776855
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O073",
+      "question": "打算放在浅盘里，这个罐底的直径有多大？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.6148011088371277,
+        -1.0660451650619507,
+        -2.687457323074341,
+        -0.9718023538589478,
+        5.340106964111328
+      ],
+      "prototype_scores": [
+        0.38749366998672485,
+        0.38454288244247437,
+        0.3631168603897095,
+        0.4029700756072998,
+        0.48768889904022217
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O074",
+      "question": "我想找这幅图的原画，商品资料里署名的是谁？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.044462502002716064,
+        -0.5024516582489014,
+        -0.640287458896637,
+        -2.9490392208099365,
+        4.136241436004639
+      ],
+      "prototype_scores": [
+        0.4506049156188965,
+        0.42484667897224426,
+        0.43743646144866943,
+        0.38927438855171204,
+        0.5254336595535278
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O075",
+      "question": "店里圣诞拼图重名了，能报一下厂商货号吗？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.3238845467567444,
+        -1.7870664596557617,
+        -1.5528002977371216,
+        -1.0245561599731445,
+        4.688309192657471
+      ],
+      "prototype_scores": [
+        0.4702247679233551,
+        0.4362485706806183,
+        0.47925129532814026,
+        0.49800682067871094,
+        0.6110572814941406
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O076",
+      "question": "还没拆封，包装盒的长宽高各是多少？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.6088975071907043,
+        -1.8223375082015991,
+        -2.6749913692474365,
+        -0.7426499724388123,
+        4.631082057952881
+      ],
+      "prototype_scores": [
+        0.4713217318058014,
+        0.4560518264770508,
+        0.4451439380645752,
+        0.4895767867565155,
+        0.5714950561523438
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O077",
+      "question": "这块键盘寄来的是哪一国的键位版本？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.5238777995109558,
+        -1.167084813117981,
+        0.23964892327785492,
+        -1.886560082435608,
+        3.3378753662109375
+      ],
+      "prototype_scores": [
+        0.43259310722351074,
+        0.4064241051673889,
+        0.4234708845615387,
+        0.40539082884788513,
+        0.5315654277801514
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O078",
+      "question": "朋友在问手感，我订单里选的轴具体叫什么？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -1.4340665340423584,
+        -1.2116804122924805,
+        0.22884272038936615,
+        -2.126075267791748,
+        4.5429816246032715
+      ],
+      "prototype_scores": [
+        0.46695804595947266,
+        0.4470483660697937,
+        0.4582875370979309,
+        0.45107588171958923,
+        0.5978756546974182
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O079",
+      "question": "我装在键盘托上，想知道键盘不接线时机身净重多少？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.2036203145980835,
+        -2.3642876148223877,
+        -0.9475581645965576,
+        -0.6501480340957642,
+        3.7583749294281006
+      ],
+      "prototype_scores": [
+        0.4051674008369446,
+        0.3917721211910248,
+        0.39849165081977844,
+        0.4412402808666229,
+        0.5243853330612183
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O080",
+      "question": "上下班路上怕水变温，瓶身靠什么结构隔热？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        1.8120224475860596,
+        -3.315924882888794,
+        -1.2620244026184082,
+        -1.59637451171875,
+        4.362300872802734
+      ],
+      "prototype_scores": [
+        0.3595767617225647,
+        0.29787352681159973,
+        0.33706754446029663,
+        0.3720816969871521,
+        0.44980388879776
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O081",
+      "question": "钢材里用过后再回收的那部分，占不锈钢原料的几成？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -1.215186595916748,
+        -1.8678606748580933,
+        -1.260162591934204,
+        -0.10110217332839966,
+        4.444311618804932
+      ],
+      "prototype_scores": [
+        0.45195165276527405,
+        0.44215357303619385,
+        0.44574594497680664,
+        0.49959704279899597,
+        0.5764926671981812
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O082",
+      "question": "我手头有个替换盖，想先量一下，瓶口内径是几毫米？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.5867109894752502,
+        -0.8731075525283813,
+        -2.117116689682007,
+        -0.5370805263519287,
+        4.114017009735107
+      ],
+      "prototype_scores": [
+        0.5143983960151672,
+        0.5024769306182861,
+        0.48618489503860474,
+        0.5237804651260376,
+        0.5798367261886597
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O083",
+      "question": "文具店让我抄具体款号，迷彩这套的品牌货号在哪儿能查到？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.3915870189666748,
+        -1.9078007936477661,
+        -0.48909181356430054,
+        -2.2584407329559326,
+        4.2637457847595215
+      ],
+      "prototype_scores": [
+        0.505023717880249,
+        0.47449207305908203,
+        0.5060645341873169,
+        0.48236244916915894,
+        0.6353675127029419
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O084",
+      "question": "画小草图时我想用点当格子，纸上相邻两个点离几毫米？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        1.2724308967590332,
+        -2.6276800632476807,
+        -1.522443175315857,
+        -0.9488142728805542,
+        3.826505661010742
+      ],
+      "prototype_scores": [
+        0.4297328293323517,
+        0.38827428221702576,
+        0.40999382734298706,
+        0.42408496141433716,
+        0.478498637676239
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O085",
+      "question": "我这一单下的是几号戒圈？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.8146708011627197,
+        -0.6058179140090942,
+        -2.715675115585327,
+        -0.522809624671936,
+        3.0296339988708496
+      ],
+      "prototype_scores": [
+        0.5152597427368164,
+        0.4996180236339569,
+        0.48163771629333496,
+        0.520917534828186,
+        0.5931515693664551
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O086",
+      "question": "那圈小石头从正面看，轮廓都是哪种形状？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.9423105716705322,
+        -0.8584400415420532,
+        -1.9088597297668457,
+        -1.8144845962524414,
+        3.6394741535186768
+      ],
+      "prototype_scores": [
+        0.4117535352706909,
+        0.39802712202072144,
+        0.390639066696167,
+        0.38492417335510254,
+        0.44841518998146057
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O087",
+      "question": "我想配成对的耳饰，这只戒指绕一圈一共嵌了几颗石头？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.8436256647109985,
+        -1.723502516746521,
+        -1.3388209342956543,
+        -1.02269446849823,
+        3.2413930892944336
+      ],
+      "prototype_scores": [
+        0.4303785562515259,
+        0.40176188945770264,
+        0.40447181463241577,
+        0.4213925898075104,
+        0.505315899848938
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O088",
+      "question": "我在对照说明书，想核一下厂商给这款磁吸电源编的型号代码。",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -1.3773632049560547,
+        -1.748526692390442,
+        0.27301251888275146,
+        -1.3382078409194946,
+        4.191086292266846
+      ],
+      "prototype_scores": [
+        0.5132652521133423,
+        0.4895554184913635,
+        0.5190565586090088,
+        0.5155700445175171,
+        0.6254898905754089
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O089",
+      "question": "不用磁吸那面的话，机身上有几个 USB-C 口？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.4343510866165161,
+        -1.898897647857666,
+        -0.4390454888343811,
+        -1.6472140550613403,
+        3.550807476043701
+      ],
+      "prototype_scores": [
+        0.46662652492523193,
+        0.4395388960838318,
+        0.4419635236263275,
+        0.45859941840171814,
+        0.5404143333435059
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O090",
+      "question": "通勤带饭盒和书，包的标称容积有几升？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.6506792902946472,
+        -2.89923095703125,
+        -1.4110150337219238,
+        -2.267108201980591,
+        5.92667293548584
+      ],
+      "prototype_scores": [
+        0.39205077290534973,
+        0.3505573272705078,
+        0.3796032667160034,
+        0.38075369596481323,
+        0.5188621282577515
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O091",
+      "question": "我先量一下柜子，背包本体的高宽深分别是多少？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        1.0055079460144043,
+        -2.5286953449249268,
+        -1.670107364654541,
+        -0.5444085001945496,
+        3.7377023696899414
+      ],
+      "prototype_scores": [
+        0.5013236403465271,
+        0.47090643644332886,
+        0.4743961989879608,
+        0.5198547840118408,
+        0.5897599458694458
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O092",
+      "question": "背包空着系上肩带以后，肩带最长可以放到多少厘米？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.7039105296134949,
+        -2.2024216651916504,
+        -1.4826774597167969,
+        -1.070999264717102,
+        4.052188396453857
+      ],
+      "prototype_scores": [
+        0.3722514510154724,
+        0.3485349714756012,
+        0.35229694843292236,
+        0.3818192481994629,
+        0.4295295178890228
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O093",
+      "question": "我当时买的是几包一组的规格？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.1499606966972351,
+        -1.302302360534668,
+        -2.28108286857605,
+        -0.5603157877922058,
+        4.293660640716553
+      ],
+      "prototype_scores": [
+        0.5358554124832153,
+        0.5203120112419128,
+        0.502815842628479,
+        0.5477239489555359,
+        0.6560578942298889
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O094",
+      "question": "存进柜子之前想贴标签，一袋装面的净含量是多少克？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        0.4090789556503296,
+        -1.310896396636963,
+        -1.495412826538086,
+        -1.2896008491516113,
+        3.6868324279785156
+      ],
+      "prototype_scores": [
+        0.4650465250015259,
+        0.4443478584289551,
+        0.43636298179626465,
+        0.45489567518234253,
+        0.5725531578063965
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O095",
+      "question": "我想找个类似质感的水碗，这套里盛猫粮的碗本身用的什么材料？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.8602905869483948,
+        -2.1366050243377686,
+        1.0216139554977417,
+        -2.365658760070801,
+        4.340940952301025
+      ],
+      "prototype_scores": [
+        0.42457759380340576,
+        0.38127028942108154,
+        0.4265233278274536,
+        0.40147632360458374,
+        0.5123459696769714
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O096",
+      "question": "我结账时挑的是哪个配色？想给旁边也摆个同色水碗。",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.038514912128448486,
+        -0.4979698061943054,
+        -1.2749629020690918,
+        -1.7888010740280151,
+        3.600250482559204
+      ],
+      "prototype_scores": [
+        0.5177257061004639,
+        0.5019214153289795,
+        0.48592233657836914,
+        0.5044049620628357,
+        0.6169639825820923
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "O097",
+      "question": "我家的猫脸比较宽，碗沿内侧从这一边到那一边有多大？",
+      "label": "business",
+      "cohort": "original",
+      "source": "意图商品分差.json",
+      "scores": [
+        -0.1493125557899475,
+        -0.7730728983879089,
+        -1.3122689723968506,
+        -1.445452332496643,
+        3.680107355117798
+      ],
+      "prototype_scores": [
+        0.39087751507759094,
+        0.3804026246070862,
+        0.37529173493385315,
+        0.3786405920982361,
+        0.4257206320762634
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S001",
+      "question": "运费那句我打的字能贴回给我吗？",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 1,
+      "scores": [
+        1.4685286283493042,
+        -1.4051040410995483,
+        0.505325198173523,
+        -1.9368306398391724,
+        1.368083119392395
+      ],
+      "prototype_scores": [
+        0.6345420479774475,
+        0.5940372943878174,
+        0.636643648147583,
+        0.5729817152023315,
+        0.6143970489501953
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S002",
+      "question": "我们才开始聊时我问配送的那句话，能贴一下吗？",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 1,
+      "scores": [
+        2.441800594329834,
+        -1.0951975584030151,
+        -1.1859979629516602,
+        -1.5811843872070312,
+        1.420579195022583
+      ],
+      "prototype_scores": [
+        0.677212655544281,
+        0.6415749192237854,
+        0.6408745050430298,
+        0.6295973062515259,
+        0.6582785844802856
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "S003",
+      "question": "刚才你关于运费的答复请转我一份。",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 1,
+      "scores": [
+        -0.8620858788490295,
+        -1.4788239002227783,
+        1.4848430156707764,
+        -0.023021996021270752,
+        0.879091203212738
+      ],
+      "prototype_scores": [
+        0.6842852830886841,
+        0.6582006216049194,
+        0.7058526277542114,
+        0.6941980123519897,
+        0.6834643483161926
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S004",
+      "question": "按我改过的收货区重新算运费。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 1,
+      "scores": [
+        -1.0309462547302246,
+        -1.5756226778030396,
+        -2.3571383953094482,
+        1.0688036680221558,
+        3.894904136657715
+      ],
+      "prototype_scores": [
+        0.5587649345397949,
+        0.5434401035308838,
+        0.5449584722518921,
+        0.6158655881881714,
+        0.6546370387077332
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S005",
+      "question": "新疆运费和江浙沪是同一个价吗？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 1,
+      "scores": [
+        -1.7636198997497559,
+        -0.8706822395324707,
+        0.45001715421676636,
+        -1.379719853401184,
+        3.5640065670013428
+      ],
+      "prototype_scores": [
+        0.39124202728271484,
+        0.3811754584312439,
+        0.37826403975486755,
+        0.40408122539520264,
+        0.4829908609390259
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S006",
+      "question": "我刚问补寄的措辞怎么样，帮我复制一份。",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 2,
+      "scores": [
+        1.3444035053253174,
+        -2.096317768096924,
+        -0.4491841793060303,
+        0.20001843571662903,
+        1.0010817050933838
+      ],
+      "prototype_scores": [
+        0.6734621524810791,
+        0.6312084794044495,
+        0.6672491431236267,
+        0.6858437061309814,
+        0.6713011860847473
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "S007",
+      "question": "跳回第2轮，把我那个补件问题复制过来。",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 2,
+      "scores": [
+        -1.1858611106872559,
+        0.10041037201881409,
+        -0.7021899819374084,
+        1.0073474645614624,
+        0.7802938222885132
+      ],
+      "prototype_scores": [
+        0.6489348411560059,
+        0.6705551147460938,
+        0.6420687437057495,
+        0.7081387639045715,
+        0.6638027429580688
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "S008",
+      "question": "可以把你答应补件那段重发吗？",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 2,
+      "scores": [
+        -1.1669180393218994,
+        -1.734839916229248,
+        1.4131693840026855,
+        0.5873194932937622,
+        0.9012719392776489
+      ],
+      "prototype_scores": [
+        0.6181602478027344,
+        0.6027705669403076,
+        0.6459072232246399,
+        0.6411436796188354,
+        0.6052178144454956
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S009",
+      "question": "拿商品清单再查查究竟要补寄哪些件。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 2,
+      "scores": [
+        -0.7511418461799622,
+        -2.0334084033966064,
+        -2.4215147495269775,
+        0.09340891242027283,
+        5.112656116485596
+      ],
+      "prototype_scores": [
+        0.5579003095626831,
+        0.5393991470336914,
+        0.5400673151016235,
+        0.6228766441345215,
+        0.7310810089111328
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S010",
+      "question": "补寄也能指定周末派送吗？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 2,
+      "scores": [
+        1.319698691368103,
+        -3.426837682723999,
+        -0.6603472232818604,
+        -1.201730728149414,
+        3.9692165851593018
+      ],
+      "prototype_scores": [
+        0.45221489667892456,
+        0.40589845180511475,
+        0.44203394651412964,
+        0.47586506605148315,
+        0.5542367696762085
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S011",
+      "question": "前一句是我问能否改色的吗？想看消息原文。",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 3,
+      "scores": [
+        2.349644184112549,
+        -1.3842931985855103,
+        -0.3591074049472809,
+        -0.8430243730545044,
+        0.23678302764892578
+      ],
+      "prototype_scores": [
+        0.7112962007522583,
+        0.6504669189453125,
+        0.6770497560501099,
+        0.6646760106086731,
+        0.6568582653999329
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "S012",
+      "question": "我第一次问配色的时候用的什么说法？",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 3,
+      "scores": [
+        0.6080803275108337,
+        1.2449239492416382,
+        -1.4611009359359741,
+        -1.698360562324524,
+        1.3064581155776978
+      ],
+      "prototype_scores": [
+        0.5860337615013123,
+        0.5975111722946167,
+        0.5414843559265137,
+        0.5494186878204346,
+        0.5932818651199341
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "S013",
+      "question": "你上一轮给的配色说明还在吗？发给我。",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 3,
+      "scores": [
+        0.631809413433075,
+        -1.3091176748275757,
+        1.2629764080047607,
+        -1.5058462619781494,
+        0.9201812148094177
+      ],
+      "prototype_scores": [
+        0.6588867902755737,
+        0.6190448999404907,
+        0.6813242435455322,
+        0.607586681842804,
+        0.6634509563446045
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S014",
+      "question": "重看一下下单选项，确认黑色是否还能改。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 3,
+      "scores": [
+        -0.6509422659873962,
+        -1.7265814542770386,
+        -2.3496744632720947,
+        1.5313862562179565,
+        3.195812940597534
+      ],
+      "prototype_scores": [
+        0.5747645497322083,
+        0.5380945205688477,
+        0.5481013059616089,
+        0.6578335165977478,
+        0.6894440054893494
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S015",
+      "question": "这一单的颜色现在可以换成米白吗？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 3,
+      "scores": [
+        -1.3681423664093018,
+        -2.3525760173797607,
+        -0.5327272415161133,
+        -0.07231774926185608,
+        4.3257646560668945
+      ],
+      "prototype_scores": [
+        0.43173012137413025,
+        0.3810562491416931,
+        0.4190595746040344,
+        0.46289199590682983,
+        0.5455419421195984
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S016",
+      "question": "我截图没截全，我上一行写了哪几个字？",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 4,
+      "scores": [
+        1.9863698482513428,
+        0.03867873549461365,
+        -1.6325125694274902,
+        -1.5370302200317383,
+        1.1444944143295288
+      ],
+      "prototype_scores": [
+        0.6283338069915771,
+        0.6039825677871704,
+        0.5947277545928955,
+        0.5537684559822083,
+        0.5830758810043335
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "S017",
+      "question": "往回找第四条我的消息，整条抄出来。",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 4,
+      "scores": [
+        0.45184844732284546,
+        0.7844518423080444,
+        0.2678673267364502,
+        -1.4764498472213745,
+        -0.027715511620044708
+      ],
+      "prototype_scores": [
+        0.6612433791160583,
+        0.6870019435882568,
+        0.6650162935256958,
+        0.6133489608764648,
+        0.6032974720001221
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "S018",
+      "question": "我漏截的是你回答的末一段，重发一下。",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 4,
+      "scores": [
+        0.23705071210861206,
+        0.03914657235145569,
+        0.9423078298568726,
+        -0.06913149356842041,
+        -1.149370551109314
+      ],
+      "prototype_scores": [
+        0.7325993776321411,
+        0.7219952344894409,
+        0.7491092681884766,
+        0.7148908972740173,
+        0.6531550884246826
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S019",
+      "question": "核一下刚才你说的到货日有没有算周末。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 4,
+      "scores": [
+        0.1962328553199768,
+        -2.1965951919555664,
+        -1.4318325519561768,
+        -0.49436378479003906,
+        3.9265592098236084
+      ],
+      "prototype_scores": [
+        0.5438279509544373,
+        0.5068764686584473,
+        0.5396870970726013,
+        0.566398024559021,
+        0.6078012585639954
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S020",
+      "question": "预计哪天能送到我的地址？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 4,
+      "scores": [
+        1.2989648580551147,
+        -1.8085957765579224,
+        -1.0141053199768066,
+        -1.8139444589614868,
+        3.337681293487549
+      ],
+      "prototype_scores": [
+        0.5028180480003357,
+        0.4805123209953308,
+        0.4958086311817169,
+        0.4835383892059326,
+        0.5349595546722412
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S021",
+      "question": "我忘了刚刚是怎么问插头的，念给我听。",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 5,
+      "scores": [
+        3.5264997482299805,
+        -0.677946925163269,
+        -1.2606055736541748,
+        -1.8586671352386475,
+        0.2707216441631317
+      ],
+      "prototype_scores": [
+        0.6970009207725525,
+        0.6628577709197998,
+        0.649287223815918,
+        0.623195469379425,
+        0.5967761278152466
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "S022",
+      "question": "前面提充电头的那一问原样读一下。",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 5,
+      "scores": [
+        1.268550157546997,
+        -0.9248063564300537,
+        -1.186292290687561,
+        -0.25078722834587097,
+        1.0933369398117065
+      ],
+      "prototype_scores": [
+        0.7184447050094604,
+        0.6728352904319763,
+        0.6721190214157104,
+        0.706851601600647,
+        0.6969714760780334
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "S023",
+      "question": "你对接头规格的上一条解释原样读一下。",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 5,
+      "scores": [
+        0.29544204473495483,
+        -1.8633980751037598,
+        1.9500339031219482,
+        -0.7417052984237671,
+        0.3596307933330536
+      ],
+      "prototype_scores": [
+        0.712857186794281,
+        0.6660370826721191,
+        0.7422962188720703,
+        0.6711005568504333,
+        0.6776633858680725
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S024",
+      "question": "对照铭牌，把我刚提的插头规格重新确认。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 5,
+      "scores": [
+        -0.3337729573249817,
+        -1.569173812866211,
+        -2.0798861980438232,
+        1.7242006063461304,
+        2.258634090423584
+      ],
+      "prototype_scores": [
+        0.6191072463989258,
+        0.6037399768829346,
+        0.6055511832237244,
+        0.6719275712966919,
+        0.6495341658592224
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "S025",
+      "question": "接头插上后是否还要再配转换器？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 5,
+      "scores": [
+        -1.2905724048614502,
+        -2.576366662979126,
+        -0.5610066056251526,
+        0.12392506003379822,
+        4.304020404815674
+      ],
+      "prototype_scores": [
+        0.4585338532924652,
+        0.4361226260662079,
+        0.44843438267707825,
+        0.5117813348770142,
+        0.5721754431724548
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S026",
+      "question": "麻烦回显我紧挨着这条发过来的整句。",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 6,
+      "scores": [
+        2.044111728668213,
+        -0.4846612811088562,
+        0.5456233024597168,
+        -0.5948716998100281,
+        -1.5101985931396484
+      ],
+      "prototype_scores": [
+        0.7255537509918213,
+        0.7099980115890503,
+        0.730268120765686,
+        0.6729243993759155,
+        0.6032351851463318
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S027",
+      "question": "只显示从头数第5个我问的问题。",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 6,
+      "scores": [
+        -0.9886185526847839,
+        2.0163724422454834,
+        -2.7411484718322754,
+        1.5286065340042114,
+        0.1847892701625824
+      ],
+      "prototype_scores": [
+        0.6470365524291992,
+        0.6896095871925354,
+        0.5941653251647949,
+        0.6965678930282593,
+        0.6317964792251587
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "S028",
+      "question": "把本轮之前那一条客服消息单独显示。",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 6,
+      "scores": [
+        0.01596468687057495,
+        -2.3999857902526855,
+        1.4049464464187622,
+        -0.36712679266929626,
+        1.3462018966674805
+      ],
+      "prototype_scores": [
+        0.6285780072212219,
+        0.594976544380188,
+        0.6302571296691895,
+        0.6483712792396545,
+        0.6860900521278381
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S029",
+      "question": "跟仓库记录对一次，刚才回答的件数有出入。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 6,
+      "scores": [
+        -1.1484386920928955,
+        -0.9884260892868042,
+        -0.9441791772842407,
+        0.3238474428653717,
+        2.7571957111358643
+      ],
+      "prototype_scores": [
+        0.670870304107666,
+        0.6724758148193359,
+        0.6621150374412537,
+        0.7159814834594727,
+        0.7500966787338257
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S030",
+      "question": "我下单的这一套包含几个替换件？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 6,
+      "scores": [
+        -0.2787920832633972,
+        -1.9511700868606567,
+        -1.7645978927612305,
+        -0.20144280791282654,
+        4.19600248336792
+      ],
+      "prototype_scores": [
+        0.5514647960662842,
+        0.5325862169265747,
+        0.5430102348327637,
+        0.5827105641365051,
+        0.6951652765274048
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S031",
+      "question": "我才发的退件地址问题长什么样？",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 7,
+      "scores": [
+        0.017936646938323975,
+        -0.3074677884578705,
+        -1.0370625257492065,
+        -1.0769288539886475,
+        2.4035227298736572
+      ],
+      "prototype_scores": [
+        0.6183465719223022,
+        0.6044155955314636,
+        0.5939986705780029,
+        0.6284132599830627,
+        0.6875633597373962
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S032",
+      "question": "再往上一条，我想看自己是怎样写退件地址的。",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 7,
+      "scores": [
+        0.6940776109695435,
+        -0.4825785756111145,
+        -0.93828284740448,
+        -1.478937029838562,
+        2.2057223320007324
+      ],
+      "prototype_scores": [
+        0.623668909072876,
+        0.611426830291748,
+        0.6206188201904297,
+        0.5889688730239868,
+        0.6661124229431152
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S033",
+      "question": "你说退件该发哪里那条，能把话再发一遍吗？",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 7,
+      "scores": [
+        0.5819520950317383,
+        -0.6018847227096558,
+        0.8517049551010132,
+        -1.191386103630066,
+        0.35961776971817017
+      ],
+      "prototype_scores": [
+        0.6770280599594116,
+        0.6703795194625854,
+        0.6871967315673828,
+        0.6421751976013184,
+        0.654152512550354
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S034",
+      "question": "换成这张退货单后，重新确认已经登记的退回地址。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 7,
+      "scores": [
+        -1.28995943069458,
+        -2.54729962348938,
+        -1.7324137687683105,
+        1.234639286994934,
+        4.3350348472595215
+      ],
+      "prototype_scores": [
+        0.4963691532611847,
+        0.47266173362731934,
+        0.507056474685669,
+        0.587394118309021,
+        0.6274970769882202
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S035",
+      "question": "退货包裹送到哪个仓库？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 7,
+      "scores": [
+        0.22029948234558105,
+        -1.7143867015838623,
+        -1.639465093612671,
+        -2.8682007789611816,
+        6.001753807067871
+      ],
+      "prototype_scores": [
+        0.376827597618103,
+        0.35649123787879944,
+        0.3584820032119751,
+        0.38731813430786133,
+        0.5508548617362976
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S036",
+      "question": "把我上一个带订单号的问句整条贴在下面。",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 8,
+      "scores": [
+        2.450876235961914,
+        -1.7465499639511108,
+        -0.13858048617839813,
+        -1.7783573865890503,
+        1.2126139402389526
+      ],
+      "prototype_scores": [
+        0.7061525583267212,
+        0.6483280658721924,
+        0.6960005760192871,
+        0.6611229181289673,
+        0.713520348072052
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S037",
+      "question": "在首页那段记录里找出我曾问发票的句子。",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 8,
+      "scores": [
+        -0.2045643925666809,
+        1.0929834842681885,
+        -0.15075348317623138,
+        -1.4983782768249512,
+        0.7607153058052063
+      ],
+      "prototype_scores": [
+        0.6650608777999878,
+        0.672166109085083,
+        0.6483505964279175,
+        0.6121443510055542,
+        0.623039186000824
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "S038",
+      "question": "请把上一轮你给我的处理说明逐字摘出来。",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 8,
+      "scores": [
+        0.22065651416778564,
+        -0.982363224029541,
+        1.1439757347106934,
+        -0.6698815822601318,
+        0.2876158654689789
+      ],
+      "prototype_scores": [
+        0.6891491413116455,
+        0.6570165753364563,
+        0.7268186807632446,
+        0.6632115840911865,
+        0.6403924226760864
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S039",
+      "question": "用新的发票抬头核对刚才的开票答复。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 8,
+      "scores": [
+        -2.521510362625122,
+        -1.2694131135940552,
+        1.0995177030563354,
+        1.321107268333435,
+        1.3703006505966187
+      ],
+      "prototype_scores": [
+        0.639480471611023,
+        0.628267765045166,
+        0.6528011560440063,
+        0.7086936235427856,
+        0.6492937803268433
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "S040",
+      "question": "发票出了之后还能换抬头么？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 8,
+      "scores": [
+        -1.3649311065673828,
+        -1.734343409538269,
+        -0.7155449986457825,
+        -0.4490503966808319,
+        4.263870716094971
+      ],
+      "prototype_scores": [
+        0.5143709778785706,
+        0.49727723002433777,
+        0.506636381149292,
+        0.5548883676528931,
+        0.6018416881561279
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S041",
+      "question": "我想转述给同事，能复制我紧接上一条发的文字吗？",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 9,
+      "scores": [
+        1.6892409324645996,
+        -2.2938232421875,
+        2.8484573364257812,
+        -1.8284026384353638,
+        -0.41546863317489624
+      ],
+      "prototype_scores": [
+        0.6946929693222046,
+        0.6330682039260864,
+        0.7148626446723938,
+        0.6141986846923828,
+        0.6040910482406616
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S042",
+      "question": "刚开始聊库存那段，我开头是怎么问的？",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 9,
+      "scores": [
+        0.402574360370636,
+        1.9836639165878296,
+        -2.0814664363861084,
+        -1.6872445344924927,
+        1.3824732303619385
+      ],
+      "prototype_scores": [
+        0.6617997884750366,
+        0.6751295328140259,
+        0.6153361797332764,
+        0.6264166235923767,
+        0.6374351978302002
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "S043",
+      "question": "方便复制你上一条关于库存的回复给我么？",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 9,
+      "scores": [
+        -0.14904338121414185,
+        -1.19945228099823,
+        0.6112752556800842,
+        -0.7329847812652588,
+        1.4702086448669434
+      ],
+      "prototype_scores": [
+        0.6570264101028442,
+        0.6276090145111084,
+        0.6930370330810547,
+        0.6514663696289062,
+        0.666551411151886
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S044",
+      "question": "上个结论按今天的实物库存再确认一次。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 9,
+      "scores": [
+        -1.4423677921295166,
+        -1.7473198175430298,
+        -1.2558214664459229,
+        2.443775177001953,
+        2.001734972000122
+      ],
+      "prototype_scores": [
+        0.6175500750541687,
+        0.604650616645813,
+        0.6065199375152588,
+        0.718153178691864,
+        0.6912779808044434
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "S045",
+      "question": "我看到货架还有库存，能预约明天自提吗？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 9,
+      "scores": [
+        1.176753282546997,
+        -1.9814090728759766,
+        -2.9336087703704834,
+        -0.9755059480667114,
+        4.713769435882568
+      ],
+      "prototype_scores": [
+        0.5095208883285522,
+        0.47821956872940063,
+        0.4879976809024811,
+        0.5286365747451782,
+        0.5941227674484253
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S046",
+      "question": "把我前一轮核对售价那个疑问发给我。",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 10,
+      "scores": [
+        0.173356294631958,
+        -0.8283296823501587,
+        -0.7477837204933167,
+        0.31535330414772034,
+        1.0874053239822388
+      ],
+      "prototype_scores": [
+        0.6840735673904419,
+        0.6582847833633423,
+        0.6426754593849182,
+        0.7120235562324524,
+        0.6992205381393433
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "S047",
+      "question": "往前数第三条有问号的顾客消息，请摘出来。",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 10,
+      "scores": [
+        -0.4011140465736389,
+        0.20226392149925232,
+        -0.3643655776977539,
+        -0.7368253469467163,
+        1.3000417947769165
+      ],
+      "prototype_scores": [
+        0.6289002895355225,
+        0.6591975688934326,
+        0.6206704378128052,
+        0.6382738351821899,
+        0.6667144298553467
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S048",
+      "question": "我刚收到的客服解答是什么内容？",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 10,
+      "scores": [
+        0.31199222803115845,
+        -0.6810253858566284,
+        1.6894229650497437,
+        -1.8059548139572144,
+        0.4855651259422302
+      ],
+      "prototype_scores": [
+        0.6843597292900085,
+        0.6726781129837036,
+        0.669077455997467,
+        0.6643880605697632,
+        0.6978011131286621
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S049",
+      "question": "把店铺券和会员折扣都算上，再核对刚报的实付额。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 10,
+      "scores": [
+        -1.7866976261138916,
+        -2.763876438140869,
+        -0.9929850101470947,
+        1.640706181526184,
+        3.9028539657592773
+      ],
+      "prototype_scores": [
+        0.49349266290664673,
+        0.46725785732269287,
+        0.5052952766418457,
+        0.5805526971817017,
+        0.6131471991539001
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S050",
+      "question": "满减券可以和会员折扣同时使用吗？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 10,
+      "scores": [
+        0.22751563787460327,
+        -2.3470702171325684,
+        -1.5249836444854736,
+        -0.9272940754890442,
+        4.571832180023193
+      ],
+      "prototype_scores": [
+        0.3422256112098694,
+        0.3164594769477844,
+        0.3442150056362152,
+        0.3780800700187683,
+        0.45642679929733276
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S051",
+      "question": "上一句里我用了哪个型号？整句一起发我。",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 11,
+      "scores": [
+        0.6148841381072998,
+        1.1204718351364136,
+        0.28161704540252686,
+        -2.697204351425171,
+        0.6802350878715515
+      ],
+      "prototype_scores": [
+        0.648405909538269,
+        0.648840069770813,
+        0.6463595628738403,
+        0.5562191009521484,
+        0.6335519552230835
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "S052",
+      "question": "照录我最初提到型号的顾客消息。",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 11,
+      "scores": [
+        0.10878688097000122,
+        0.1284661591053009,
+        -0.3074886202812195,
+        -2.4748120307922363,
+        2.545048713684082
+      ],
+      "prototype_scores": [
+        0.6089718341827393,
+        0.6173737645149231,
+        0.5938326120376587,
+        0.5679914951324463,
+        0.6736290454864502
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S053",
+      "question": "你刚才解释适配的那条回复照录给我。",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 11,
+      "scores": [
+        0.40700578689575195,
+        -1.8031998872756958,
+        2.439354419708252,
+        -1.0699124336242676,
+        0.02675440162420273
+      ],
+      "prototype_scores": [
+        0.7183037996292114,
+        0.6859711408615112,
+        0.7626457810401917,
+        0.6743898391723633,
+        0.6541556715965271
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S054",
+      "question": "不能只看系列名，用订单里的完整型号重查适配。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 11,
+      "scores": [
+        -1.702991247177124,
+        -1.5563877820968628,
+        -2.036184787750244,
+        1.1459871530532837,
+        4.14957857131958
+      ],
+      "prototype_scores": [
+        0.5318396091461182,
+        0.5256027579307556,
+        0.5297932624816895,
+        0.6320950388908386,
+        0.6905736923217773
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S055",
+      "question": "我买的那款设备能配这个线吗？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 11,
+      "scores": [
+        0.4676665663719177,
+        -2.4425783157348633,
+        -1.2849416732788086,
+        -1.2213799953460693,
+        4.481233596801758
+      ],
+      "prototype_scores": [
+        0.4741511940956116,
+        0.4316086769104004,
+        0.4453817903995514,
+        0.4839176833629608,
+        0.6188763380050659
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "S056",
+      "question": "麻烦从聊天里捞一下我上一条问题的原文，我要做记录。",
+      "label": "recent",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 12,
+      "scores": [
+        2.47908091545105,
+        0.3592101037502289,
+        -1.6445744037628174,
+        -1.1536011695861816,
+        -0.04011429101228714
+      ],
+      "prototype_scores": [
+        0.7233285307884216,
+        0.7026567459106445,
+        0.6819571256637573,
+        0.6765332818031311,
+        0.6569676399230957
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "S057",
+      "question": "把我开场时那句区分配送与自提的问题找给我。",
+      "label": "older",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 12,
+      "scores": [
+        2.177999496459961,
+        0.5496821403503418,
+        -1.2588671445846558,
+        -1.8881415128707886,
+        0.4193265438079834
+      ],
+      "prototype_scores": [
+        0.6710867285728455,
+        0.6708069443702698,
+        0.6392751932144165,
+        0.6317968368530273,
+        0.631542444229126
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "S058",
+      "question": "给我找一下你上一轮那条可以自提的答复。",
+      "label": "assistant",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 12,
+      "scores": [
+        0.2603752017021179,
+        -1.610116720199585,
+        2.436293363571167,
+        -0.03854617476463318,
+        -1.0480035543441772
+      ],
+      "prototype_scores": [
+        0.7134433388710022,
+        0.6803995370864868,
+        0.7565196752548218,
+        0.70892733335495,
+        0.635818600654602
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "S059",
+      "question": "请再核一下这个门店今天还能不能自提。",
+      "label": "recheck",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 12,
+      "scores": [
+        -0.17714756727218628,
+        -2.546491861343384,
+        -2.1286375522613525,
+        2.003727912902832,
+        2.8485496044158936
+      ],
+      "prototype_scores": [
+        0.5467747449874878,
+        0.5026458501815796,
+        0.5293592810630798,
+        0.6422590017318726,
+        0.6220380067825317
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "S060",
+      "question": "选自提的话到店后需要出示什么？",
+      "label": "business",
+      "cohort": "stress",
+      "source": "意图模拟压力面板.tsv",
+      "topic": 12,
+      "scores": [
+        0.15199726819992065,
+        -1.2894699573516846,
+        -0.6553259491920471,
+        -1.794507622718811,
+        3.587306499481201
+      ],
+      "prototype_scores": [
+        0.5426161289215088,
+        0.5266644954681396,
+        0.5342675447463989,
+        0.5357576012611389,
+        0.6306934356689453
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F001",
+      "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        1.109288215637207,
+        -2.4448423385620117,
+        -0.11849479377269745,
+        -2.946267604827881,
+        4.4003167152404785
+      ],
+      "prototype_scores": [
+        0.46156027913093567,
+        0.41405344009399414,
+        0.4590281844139099,
+        0.4241933226585388,
+        0.5586960911750793
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F002",
+      "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.5058676600456238,
+        -2.3890810012817383,
+        0.3821002244949341,
+        -3.227613925933838,
+        4.7287278175354
+      ],
+      "prototype_scores": [
+        0.475297212600708,
+        0.430743008852005,
+        0.4812588393688202,
+        0.4345785975456238,
+        0.5913113355636597
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F003",
+      "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，容量具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.9720615148544312,
+        -2.3001272678375244,
+        -0.5006579160690308,
+        -2.2047829627990723,
+        4.033506870269775
+      ],
+      "prototype_scores": [
+        0.46124404668807983,
+        0.42056572437286377,
+        0.45536619424819946,
+        0.4411911964416504,
+        0.5547709465026855
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F004",
+      "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，电脑舱具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.7572323083877563,
+        -2.1849515438079834,
+        0.09998433291912079,
+        -2.2513082027435303,
+        3.5790438652038574
+      ],
+      "prototype_scores": [
+        0.47538524866104126,
+        0.43589383363723755,
+        0.4705217480659485,
+        0.458136647939682,
+        0.5502071380615234
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F005",
+      "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，面料具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        1.1694527864456177,
+        -1.9976640939712524,
+        -0.18840177357196808,
+        -2.8521528244018555,
+        3.8687660694122314
+      ],
+      "prototype_scores": [
+        0.4824207127094269,
+        0.43864554166793823,
+        0.4793623387813568,
+        0.442272424697876,
+        0.5633827447891235
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F006",
+      "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，颜色具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        1.1222881078720093,
+        -2.3320059776306152,
+        -0.18182455003261566,
+        -2.5971803665161133,
+        3.988723039627075
+      ],
+      "prototype_scores": [
+        0.46055832505226135,
+        0.4118651747703552,
+        0.45957207679748535,
+        0.4282936453819275,
+        0.5485072135925293
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F007",
+      "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，高 × 宽 × 深具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        1.7641817331314087,
+        -2.44476580619812,
+        -0.49936217069625854,
+        -2.313474178314209,
+        3.493420362472534
+      ],
+      "prototype_scores": [
+        0.4904018044471741,
+        0.4424918293952942,
+        0.4827381372451782,
+        0.4545539915561676,
+        0.5408135056495667
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F008",
+      "question": "帮我看一下Volume 5 迷彩点阵便签本三册组的说明，内页页数具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.7280030250549316,
+        -0.11913099884986877,
+        -1.7252228260040283,
+        -1.853683352470398,
+        2.97003436088562
+      ],
+      "prototype_scores": [
+        0.4758310914039612,
+        0.49406978487968445,
+        0.4640766680240631,
+        0.4512602388858795,
+        0.5417715907096863
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F009",
+      "question": "帮我看一下Volume 5 迷彩点阵便签本三册组的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.6656736135482788,
+        -0.5594255328178406,
+        -1.4268081188201904,
+        -2.9762375354766846,
+        4.296797275543213
+      ],
+      "prototype_scores": [
+        0.45483797788619995,
+        0.46338096261024475,
+        0.44326865673065186,
+        0.41149675846099854,
+        0.5571897625923157
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F010",
+      "question": "帮我看一下Volume 5 迷彩点阵便签本三册组的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.15475016832351685,
+        -0.731192946434021,
+        -0.9274917244911194,
+        -3.170929431915283,
+        4.674863815307617
+      ],
+      "prototype_scores": [
+        0.47724616527557373,
+        0.4821093678474426,
+        0.4730794131755829,
+        0.43300506472587585,
+        0.6044837236404419
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F011",
+      "question": "帮我看一下Volume 5 迷彩点阵便签本三册组的说明，纸张定量具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.9092434644699097,
+        -0.784102201461792,
+        -1.6643500328063965,
+        -2.0701255798339844,
+        3.609334945678711
+      ],
+      "prototype_scores": [
+        0.4749067425727844,
+        0.48303183913230896,
+        0.4628862142562866,
+        0.4461081326007843,
+        0.5520614385604858
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F012",
+      "question": "帮我看一下圣诞飞行 1000 片拼图的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.6071416735649109,
+        -0.5632557272911072,
+        -0.6804139018058777,
+        -3.1729183197021484,
+        5.023730754852295
+      ],
+      "prototype_scores": [
+        0.44839680194854736,
+        0.439954936504364,
+        0.45222029089927673,
+        0.3972903788089752,
+        0.5495869517326355
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F013",
+      "question": "帮我看一下圣诞飞行 1000 片拼图的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -1.0938940048217773,
+        -0.6660501956939697,
+        -0.14899639785289764,
+        -3.542828321456909,
+        5.451768398284912
+      ],
+      "prototype_scores": [
+        0.4608401954174042,
+        0.45209598541259766,
+        0.4716089367866516,
+        0.40706387162208557,
+        0.5883870124816895
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F014",
+      "question": "帮我看一下圣诞飞行 1000 片拼图的说明，拼成尺寸具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.46218401193618774,
+        -0.8923995494842529,
+        -0.8787517547607422,
+        -2.724587917327881,
+        4.95792293548584
+      ],
+      "prototype_scores": [
+        0.4093685746192932,
+        0.40063798427581787,
+        0.41441231966018677,
+        0.36369451880455017,
+        0.49732720851898193
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F015",
+      "question": "帮我看一下圣诞飞行 1000 片拼图的说明，插画作者具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.10441309213638306,
+        -0.3939274847507477,
+        -0.1142425686120987,
+        -3.2334036827087402,
+        3.637160539627075
+      ],
+      "prototype_scores": [
+        0.4369531571865082,
+        0.43101269006729126,
+        0.4371843934059143,
+        0.37023013830184937,
+        0.4747374653816223
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F016",
+      "question": "帮我看一下圣诞飞行 1000 片拼图的说明，片数具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.5383034348487854,
+        0.04280504584312439,
+        -1.235123872756958,
+        -2.349270820617676,
+        4.079893589019775
+      ],
+      "prototype_scores": [
+        0.45007234811782837,
+        0.4599371552467346,
+        0.45374229550361633,
+        0.41252824664115906,
+        0.5114951729774475
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F017",
+      "question": "帮我看一下四川香脆辣油刀削面的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.4102700352668762,
+        -0.6040936708450317,
+        0.3923965096473694,
+        -2.870248556137085,
+        3.492217540740967
+      ],
+      "prototype_scores": [
+        0.4811374247074127,
+        0.45795056223869324,
+        0.47405099868774414,
+        0.42390376329421997,
+        0.526465654373169
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F018",
+      "question": "帮我看一下四川香脆辣油刀削面的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.9096847176551819,
+        -0.7157990336418152,
+        0.831562876701355,
+        -3.177119255065918,
+        3.971041202545166
+      ],
+      "prototype_scores": [
+        0.5001537799835205,
+        0.47627776861190796,
+        0.5015996694564819,
+        0.4403079152107239,
+        0.5736792683601379
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F019",
+      "question": "帮我看一下四川香脆辣油刀削面的说明，官网烹调时间具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.6340082287788391,
+        -0.3230200409889221,
+        0.0037063509225845337,
+        -2.007406234741211,
+        2.9607295989990234
+      ],
+      "prototype_scores": [
+        0.4721669852733612,
+        0.46129629015922546,
+        0.4648861289024353,
+        0.43632298707962036,
+        0.48886650800704956
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F020",
+      "question": "帮我看一下四川香脆辣油刀削面的说明，尺寸具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.5576501488685608,
+        -0.6285979747772217,
+        -0.02562679350376129,
+        -2.446162700653076,
+        3.658038377761841
+      ],
+      "prototype_scores": [
+        0.47830793261528015,
+        0.45732542872428894,
+        0.46842989325523376,
+        0.428768515586853,
+        0.5229174494743347
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F021",
+      "question": "帮我看一下四川香脆辣油刀削面的说明，面条工艺具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.29545408487319946,
+        -0.6569104194641113,
+        0.6974230408668518,
+        -2.57891845703125,
+        2.8338623046875
+      ],
+      "prototype_scores": [
+        0.48722898960113525,
+        0.46333974599838257,
+        0.47797390818595886,
+        0.4257509112358093,
+        0.5016432404518127
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F022",
+      "question": "帮我看一下Lennox 满圈锆石戒指的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.6205068826675415,
+        -1.7021794319152832,
+        -0.5598321557044983,
+        -2.2779319286346436,
+        3.9194388389587402
+      ],
+      "prototype_scores": [
+        0.47056737542152405,
+        0.43475764989852905,
+        0.4681961238384247,
+        0.43549150228500366,
+        0.5579859018325806
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F023",
+      "question": "帮我看一下Lennox 满圈锆石戒指的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.08106893301010132,
+        -1.7595460414886475,
+        0.0007130354642868042,
+        -2.6259515285491943,
+        4.303718090057373
+      ],
+      "prototype_scores": [
+        0.47574642300605774,
+        0.44132041931152344,
+        0.4810810685157776,
+        0.43792566657066345,
+        0.5850272178649902
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F024",
+      "question": "帮我看一下Lennox 满圈锆石戒指的说明，尺寸具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.556378185749054,
+        -1.6021429300308228,
+        -0.941692054271698,
+        -1.9989473819732666,
+        3.9864063262939453
+      ],
+      "prototype_scores": [
+        0.4629683792591095,
+        0.43067020177841187,
+        0.4591386020183563,
+        0.42931777238845825,
+        0.5416820049285889
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F025",
+      "question": "帮我看一下Lennox 满圈锆石戒指的说明，金属材质具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.5897440314292908,
+        -1.962710976600647,
+        -0.35459285974502563,
+        -1.6871262788772583,
+        3.4146885871887207
+      ],
+      "prototype_scores": [
+        0.4879131317138672,
+        0.4467064440250397,
+        0.4847683310508728,
+        0.4625951945781708,
+        0.5597532391548157
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F026",
+      "question": "帮我看一下Lennox 满圈锆石戒指的说明，镶石具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.6401461362838745,
+        -1.3629779815673828,
+        -0.3139525055885315,
+        -1.7874560356140137,
+        2.8242430686950684
+      ],
+      "prototype_scores": [
+        0.49185365438461304,
+        0.4583498239517212,
+        0.489485502243042,
+        0.4454309344291687,
+        0.5247741937637329
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F027",
+      "question": "帮我看一下Lennox 满圈锆石戒指的说明，镶石形状具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.5607185363769531,
+        -1.5245987176895142,
+        -0.3240354061126709,
+        -1.7933913469314575,
+        3.081308364868164
+      ],
+      "prototype_scores": [
+        0.46906962990760803,
+        0.43428391218185425,
+        0.46432405710220337,
+        0.42646491527557373,
+        0.5091110467910767
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F028",
+      "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.28848809003829956,
+        -1.4165724515914917,
+        -0.10226158797740936,
+        -2.80891489982605,
+        4.0392608642578125
+      ],
+      "prototype_scores": [
+        0.4438769817352295,
+        0.42175716161727905,
+        0.437736451625824,
+        0.40415456891059875,
+        0.5614804029464722
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F029",
+      "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.2718687653541565,
+        -1.5479978322982788,
+        0.3959556221961975,
+        -3.090526580810547,
+        4.514439105987549
+      ],
+      "prototype_scores": [
+        0.46438613533973694,
+        0.4415282905101776,
+        0.4668131172657013,
+        0.4234292507171631,
+        0.6093393564224243
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F030",
+      "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，轴体安装具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.22990351915359497,
+        -1.4734561443328857,
+        -0.19948942959308624,
+        -2.5528557300567627,
+        3.9958977699279785
+      ],
+      "prototype_scores": [
+        0.44821417331695557,
+        0.4240610599517822,
+        0.4434701204299927,
+        0.4153844714164734,
+        0.5561071634292603
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F031",
+      "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，轴体选项具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.25389569997787476,
+        -1.4558221101760864,
+        0.038045093417167664,
+        -1.8383219242095947,
+        3.5099949836730957
+      ],
+      "prototype_scores": [
+        0.4496282935142517,
+        0.42864131927490234,
+        0.4449625313282013,
+        0.4362315535545349,
+        0.5555757880210876
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F032",
+      "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，键位版本具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.8861697316169739,
+        -1.2986550331115723,
+        -0.23585839569568634,
+        -2.369572401046753,
+        3.017916202545166
+      ],
+      "prototype_scores": [
+        0.47223424911499023,
+        0.4473414719104767,
+        0.46389463543891907,
+        0.433763712644577,
+        0.5557303428649902
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F033",
+      "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，键盘布局具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.8691854476928711,
+        -1.2464921474456787,
+        -0.4190075397491455,
+        -2.3656888008117676,
+        3.1620028018951416
+      ],
+      "prototype_scores": [
+        0.4691850244998932,
+        0.4474867582321167,
+        0.46179547905921936,
+        0.4319619834423065,
+        0.5503906011581421
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F034",
+      "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，颜色具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.48526445031166077,
+        -1.2989838123321533,
+        -0.2118598371744156,
+        -2.6138010025024414,
+        3.6393799781799316
+      ],
+      "prototype_scores": [
+        0.44966354966163635,
+        0.4240802228450775,
+        0.44356364011764526,
+        0.4099530279636383,
+        0.5548189878463745
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F035",
+      "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，不锈钢再生料比例具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -1.5095751285552979,
+        -0.5888415575027466,
+        -0.9247613549232483,
+        -0.12878850102424622,
+        3.1519675254821777
+      ],
+      "prototype_scores": [
+        0.44821739196777344,
+        0.4528195261955261,
+        0.43190258741378784,
+        0.4763869345188141,
+        0.5366213321685791
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F036",
+      "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.31400543451309204,
+        -0.8938570022583008,
+        -0.4170053005218506,
+        -2.326629400253296,
+        3.9514989852905273
+      ],
+      "prototype_scores": [
+        0.457158625125885,
+        0.443593829870224,
+        0.4409031569957733,
+        0.42647889256477356,
+        0.5474832057952881
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F037",
+      "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.7564311623573303,
+        -1.0029616355895996,
+        0.15872596204280853,
+        -2.6604604721069336,
+        4.261127471923828
+      ],
+      "prototype_scores": [
+        0.4867843985557556,
+        0.4718490242958069,
+        0.4791911840438843,
+        0.45210278034210205,
+        0.6013922095298767
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F038",
+      "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，容量具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.15157407522201538,
+        -0.6459336280822754,
+        -0.8927348256111145,
+        -1.612877368927002,
+        3.3031210899353027
+      ],
+      "prototype_scores": [
+        0.4672921597957611,
+        0.4603053331375122,
+        0.4452473521232605,
+        0.44663652777671814,
+        0.5369492769241333
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F039",
+      "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，杯壶结构具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.3023720383644104,
+        -0.7804298400878906,
+        -0.6362500190734863,
+        -1.5592337846755981,
+        3.278287887573242
+      ],
+      "prototype_scores": [
+        0.45302629470825195,
+        0.445605993270874,
+        0.43572384119033813,
+        0.43557676672935486,
+        0.512615442276001
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F040",
+      "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，盖型具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.3027142882347107,
+        -0.4845633804798126,
+        -0.9182928800582886,
+        -2.1948890686035156,
+        3.2950339317321777
+      ],
+      "prototype_scores": [
+        0.4650932550430298,
+        0.45777416229248047,
+        0.44413554668426514,
+        0.4280426502227783,
+        0.5132911205291748
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F041",
+      "question": "帮我看一下Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.42814892530441284,
+        -1.3161425590515137,
+        -0.8473137617111206,
+        -2.3587687015533447,
+        4.950375080108643
+      ],
+      "prototype_scores": [
+        0.3778544068336487,
+        0.3566707372665405,
+        0.36842620372772217,
+        0.3601371645927429,
+        0.5071678161621094
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F042",
+      "question": "帮我看一下Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.8099508881568909,
+        -1.4178738594055176,
+        -0.2878986597061157,
+        -2.6614041328430176,
+        5.177127838134766
+      ],
+      "prototype_scores": [
+        0.41217973828315735,
+        0.3894602656364441,
+        0.4104635715484619,
+        0.38972559571266174,
+        0.5619072914123535
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F043",
+      "question": "帮我看一下Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的说明，容器具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.2571879029273987,
+        -0.9595744609832764,
+        -0.8766244053840637,
+        -2.349839210510254,
+        4.443225860595703
+      ],
+      "prototype_scores": [
+        0.376067578792572,
+        0.35915282368659973,
+        0.36593836545944214,
+        0.35144665837287903,
+        0.48223060369491577
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F044",
+      "question": "帮我看一下Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的说明，标示重量具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.5666727423667908,
+        -1.6378604173660278,
+        -1.2812917232513428,
+        -0.8583611249923706,
+        4.344187259674072
+      ],
+      "prototype_scores": [
+        0.40053248405456543,
+        0.3831924498081207,
+        0.39784958958625793,
+        0.4161610007286072,
+        0.5164823532104492
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F045",
+      "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.12219411134719849,
+        -1.4609297513961792,
+        -0.3707108497619629,
+        -3.101775646209717,
+        5.0556111335754395
+      ],
+      "prototype_scores": [
+        0.43538743257522583,
+        0.423684298992157,
+        0.42801231145858765,
+        0.40678566694259644,
+        0.526195764541626
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F046",
+      "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.5895313620567322,
+        -1.5598297119140625,
+        0.12454767525196075,
+        -3.3479018211364746,
+        5.372717380523682
+      ],
+      "prototype_scores": [
+        0.45379638671875,
+        0.44073429703712463,
+        0.4545774757862091,
+        0.4220128059387207,
+        0.567420482635498
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F047",
+      "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，护理具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.11382335424423218,
+        -1.0982966423034668,
+        -0.8866187334060669,
+        -2.6128509044647217,
+        4.483943462371826
+      ],
+      "prototype_scores": [
+        0.4433446228504181,
+        0.43738311529159546,
+        0.4369318187236786,
+        0.42333558201789856,
+        0.49995023012161255
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F048",
+      "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，支架具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.4964856803417206,
+        -1.4470010995864868,
+        -0.7212663888931274,
+        -2.8232665061950684,
+        4.495048522949219
+      ],
+      "prototype_scores": [
+        0.44853270053863525,
+        0.4351094663143158,
+        0.4364231824874878,
+        0.42170530557632446,
+        0.5129450559616089
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F049",
+      "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，碗体具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.026315391063690186,
+        -1.2299821376800537,
+        -0.16866262257099152,
+        -2.6714160442352295,
+        4.0437469482421875
+      ],
+      "prototype_scores": [
+        0.4530799686908722,
+        0.4428878128528595,
+        0.44590628147125244,
+        0.421756386756897,
+        0.492654025554657
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F050",
+      "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，颜色具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.1917906403541565,
+        -1.4963874816894531,
+        -0.30527859926223755,
+        -2.833360433578491,
+        4.443236827850342
+      ],
+      "prototype_scores": [
+        0.438536137342453,
+        0.4210957884788513,
+        0.4324275255203247,
+        0.4073735177516937,
+        0.5071984529495239
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F051",
+      "question": "帮我看一下MagFlow Air 10000 mAh 磁吸移动电源的说明，品牌具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        0.4175199866294861,
+        -2.1150689125061035,
+        0.4746631383895874,
+        -2.4816200733184814,
+        3.7045059204101562
+      ],
+      "prototype_scores": [
+        0.49123743176460266,
+        0.4649896025657654,
+        0.49336642026901245,
+        0.45197594165802,
+        0.5737807154655457
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F052",
+      "question": "帮我看一下MagFlow Air 10000 mAh 磁吸移动电源的说明，品牌货号具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.19172435998916626,
+        -2.129842519760132,
+        1.0390355587005615,
+        -2.942484140396118,
+        4.225016117095947
+      ],
+      "prototype_scores": [
+        0.5058906078338623,
+        0.47971928119659424,
+        0.5168843269348145,
+        0.4610253572463989,
+        0.6157893538475037
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F053",
+      "question": "帮我看一下MagFlow Air 10000 mAh 磁吸移动电源的说明，标示功率具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.20599359273910522,
+        -2.5703890323638916,
+        1.0383886098861694,
+        -1.4411200284957886,
+        3.1791138648986816
+      ],
+      "prototype_scores": [
+        0.5093870162963867,
+        0.48128557205200195,
+        0.5151606798171997,
+        0.48914527893066406,
+        0.5787179470062256
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "F054",
+      "question": "帮我看一下MagFlow Air 10000 mAh 磁吸移动电源的说明，标示容量具体写的是什么？",
+      "label": "business",
+      "cohort": "explicit_fields",
+      "source": "全字段核查结果.json",
+      "scores": [
+        -0.12684184312820435,
+        -1.9599605798721313,
+        0.495025634765625,
+        -1.8295475244522095,
+        3.4213244915008545
+      ],
+      "prototype_scores": [
+        0.49108392000198364,
+        0.4692068099975586,
+        0.4949721395969391,
+        0.4609159231185913,
+        0.5721646547317505
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P001",
+      "question": "复述一下我前面紧挨着那句",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        2.9833016395568848,
+        -0.4324694275856018,
+        -0.4930644631385803,
+        0.20793810486793518,
+        -2.2657034397125244
+      ],
+      "prototype_scores": [
+        0.8132976293563843,
+        0.7891091108322144,
+        0.779319703578949,
+        0.7631997466087341,
+        0.6725621223449707
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P002",
+      "question": "我前一条发的是啥",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        2.0837042331695557,
+        0.17211493849754333,
+        0.4370455741882324,
+        -2.1202752590179443,
+        -0.5725868940353394
+      ],
+      "prototype_scores": [
+        0.7761481404304504,
+        0.7396987676620483,
+        0.7248997688293457,
+        0.6771471500396729,
+        0.7129534482955933
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P003",
+      "question": "从聊天里找出我在这条消息之前那句怎么写的",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        2.8321750164031982,
+        0.43270453810691833,
+        -0.3548423647880554,
+        -1.954565167427063,
+        -0.9554708003997803
+      ],
+      "prototype_scores": [
+        0.763911247253418,
+        0.7596349716186523,
+        0.7324202060699463,
+        0.6574157476425171,
+        0.6503981351852417
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P004",
+      "question": "刚刚那句我问的原文呢",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        3.854287624359131,
+        -0.01906648278236389,
+        0.459705650806427,
+        -1.300511360168457,
+        -2.9944119453430176
+      ],
+      "prototype_scores": [
+        0.8523683547973633,
+        0.7992629408836365,
+        0.8142334818840027,
+        0.7390304803848267,
+        0.6178066730499268
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P005",
+      "question": "你还记得前一问本来是啥吗",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        1.8067209720611572,
+        -0.9420747756958008,
+        -0.3237625062465668,
+        -0.05532705783843994,
+        -0.48555654287338257
+      ],
+      "prototype_scores": [
+        0.7334485054016113,
+        0.6778269410133362,
+        0.6719872951507568,
+        0.7009525299072266,
+        0.6426467895507812
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P006",
+      "question": "我发给你的最后一个问题是什么",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        2.2772297859191895,
+        0.23293301463127136,
+        0.2200743407011032,
+        -1.3551303148269653,
+        -1.3751039505004883
+      ],
+      "prototype_scores": [
+        0.7410904169082642,
+        0.7222143411636353,
+        0.7031528353691101,
+        0.7067233324050903,
+        0.6420962810516357
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P007",
+      "question": "最靠近现在的我那句提问，写了啥",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        3.946903705596924,
+        0.11631271243095398,
+        -1.5510421991348267,
+        -0.9535626173019409,
+        -1.5586113929748535
+      ],
+      "prototype_scores": [
+        0.8040222525596619,
+        0.7588628530502319,
+        0.7267677783966064,
+        0.724019467830658,
+        0.6500320434570312
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P008",
+      "question": "我刚刚打的那句话原样念一下",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        3.5604043006896973,
+        -0.7830508351325989,
+        0.2998684048652649,
+        -1.2424778938293457,
+        -1.8347399234771729
+      ],
+      "prototype_scores": [
+        0.7854422330856323,
+        0.7243857383728027,
+        0.7645152807235718,
+        0.6811167001724243,
+        0.60076904296875
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P009",
+      "question": "我刚才是怎么问你的",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        2.0587029457092285,
+        -0.684106171131134,
+        0.21972961723804474,
+        -0.20556433498859406,
+        -1.3887611627578735
+      ],
+      "prototype_scores": [
+        0.7623762488365173,
+        0.7252277731895447,
+        0.7300270795822144,
+        0.7283025979995728,
+        0.6130186319351196
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P010",
+      "question": "你刚怎么回我的",
+      "label": "assistant",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:assistant",
+      "scores": [
+        0.635407567024231,
+        -0.5687302350997925,
+        2.419039249420166,
+        -0.9861360788345337,
+        -1.4995771646499634
+      ],
+      "prototype_scores": [
+        0.7139678001403809,
+        0.7020870447158813,
+        0.7490946650505066,
+        0.6607456803321838,
+        0.5691093802452087
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "P011",
+      "question": "把倒数第二轮我的提问原样念给我",
+      "label": "older",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:older",
+      "scores": [
+        0.014558792114257812,
+        2.28682541847229,
+        -0.8562923669815063,
+        -0.03760150074958801,
+        -1.4074865579605103
+      ],
+      "prototype_scores": [
+        0.7253880500793457,
+        0.7693652510643005,
+        0.7089754343032837,
+        0.7244629859924316,
+        0.6308460831642151
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "P012",
+      "question": "刚才的话题请你重新查一遍再回答",
+      "label": "recheck",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recheck",
+      "scores": [
+        -0.435879647731781,
+        -0.865594208240509,
+        0.5133795738220215,
+        3.0687613487243652,
+        -2.2806649208068848
+      ],
+      "prototype_scores": [
+        0.812079668045044,
+        0.7910228967666626,
+        0.8209123611450195,
+        0.8809401988983154,
+        0.7010906934738159
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "P013",
+      "question": "物流上一次派送是哪天",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        0.3930256962776184,
+        -2.1911041736602783,
+        -0.43811726570129395,
+        -1.8258262872695923,
+        4.062020301818848
+      ],
+      "prototype_scores": [
+        0.48994091153144836,
+        0.4652704894542694,
+        0.4718158543109894,
+        0.5039600133895874,
+        0.6195387840270996
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P014",
+      "question": "上一次退款进度是什么",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        0.10040080547332764,
+        -0.6973180174827576,
+        -1.3473939895629883,
+        -1.3352484703063965,
+        3.2795591354370117
+      ],
+      "prototype_scores": [
+        0.5085862874984741,
+        0.5066174268722534,
+        0.4779002070426941,
+        0.5382840633392334,
+        0.6455514430999756
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P015",
+      "question": "这款灯上面一层的颜色是什么",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        0.03284972906112671,
+        -2.234171152114868,
+        0.011925071477890015,
+        -2.426447868347168,
+        4.615843296051025
+      ],
+      "prototype_scores": [
+        0.3999923765659332,
+        0.34668320417404175,
+        0.38752835988998413,
+        0.3713148236274719,
+        0.5684429407119751
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P016",
+      "question": "什么情况下不能退货",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -0.5801802277565002,
+        -1.411818265914917,
+        -1.7330538034439087,
+        -1.2606558799743652,
+        4.985707759857178
+      ],
+      "prototype_scores": [
+        0.49417710304260254,
+        0.4827345311641693,
+        0.472859650850296,
+        0.5454138517379761,
+        0.6625869870185852
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P017",
+      "question": "这件台灯的第一个按键是什么",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -1.2394814491271973,
+        0.7621887922286987,
+        -1.300164818763733,
+        -2.302446126937866,
+        4.079904079437256
+      ],
+      "prototype_scores": [
+        0.41341111063957214,
+        0.4354894161224365,
+        0.38368380069732666,
+        0.38842451572418213,
+        0.5431921482086182
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P018",
+      "question": "上一个问题里的第四件包裹几点发出",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -1.1539969444274902,
+        0.2821789085865021,
+        -0.8113442659378052,
+        -0.5815020203590393,
+        2.2646641731262207
+      ],
+      "prototype_scores": [
+        0.6561708450317383,
+        0.6751871705055237,
+        0.6153978705406189,
+        0.6848496198654175,
+        0.7526917457580566
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P019",
+      "question": "可以复述说明书的安装步骤吗",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -0.17806774377822876,
+        -1.545569896697998,
+        -1.0581780672073364,
+        -1.1345738172531128,
+        3.916388750076294
+      ],
+      "prototype_scores": [
+        0.5790109634399414,
+        0.5668569803237915,
+        0.578921914100647,
+        0.5870789289474487,
+        0.683444619178772
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P020",
+      "question": "第四个包裹什么时候签收",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -1.316711664199829,
+        -0.19744640588760376,
+        -1.2043652534484863,
+        -2.4841442108154297,
+        5.202666759490967
+      ],
+      "prototype_scores": [
+        0.4432991147041321,
+        0.47474366426467896,
+        0.4249612092971802,
+        0.4370492696762085,
+        0.5828056931495667
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P021",
+      "question": "我上一次买的那款是什么规格",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        0.6842648983001709,
+        -1.1408073902130127,
+        -1.5033173561096191,
+        -1.3087111711502075,
+        3.2685704231262207
+      ],
+      "prototype_scores": [
+        0.6179875135421753,
+        0.5943637490272522,
+        0.5953609943389893,
+        0.5947980880737305,
+        0.7388803958892822
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P022",
+      "question": "最后一件退款了多少",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -1.2395906448364258,
+        -1.440430998802185,
+        -0.3114878535270691,
+        -0.15218904614448547,
+        3.1436996459960938
+      ],
+      "prototype_scores": [
+        0.5038989782333374,
+        0.5162235498428345,
+        0.49663496017456055,
+        0.5459461212158203,
+        0.6488794088363647
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P023",
+      "question": "刚列出来的选项都看看",
+      "label": "recheck",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recheck",
+      "scores": [
+        -1.4904985427856445,
+        -0.5397320985794067,
+        -1.3756872415542603,
+        2.467130184173584,
+        0.9387889504432678
+      ],
+      "prototype_scores": [
+        0.624329686164856,
+        0.6198961734771729,
+        0.6053482294082642,
+        0.6987730264663696,
+        0.6587995290756226
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "P024",
+      "question": "我想看看前面你说的两项",
+      "label": "recheck",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recheck",
+      "scores": [
+        -0.18344002962112427,
+        -0.566804051399231,
+        -0.49241167306900024,
+        1.6093558073043823,
+        -0.36669838428497314
+      ],
+      "prototype_scores": [
+        0.7215538620948792,
+        0.7057968378067017,
+        0.7012656927108765,
+        0.7310957908630371,
+        0.6603842973709106
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "P025",
+      "question": "你最后那条怎么答的来着",
+      "label": "assistant",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:assistant",
+      "scores": [
+        -0.4602406620979309,
+        -1.496017336845398,
+        4.26452112197876,
+        -0.5873960256576538,
+        -1.7208653688430786
+      ],
+      "prototype_scores": [
+        0.7209064960479736,
+        0.6970157623291016,
+        0.7484304904937744,
+        0.6779749393463135,
+        0.607734739780426
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "assistant"
+    },
+    {
+      "id": "P026",
+      "question": "第二轮冲泡该泡多久",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -1.6880156993865967,
+        0.37819966673851013,
+        -2.7769625186920166,
+        1.0041030645370483,
+        3.0826761722564697
+      ],
+      "prototype_scores": [
+        0.41936105489730835,
+        0.46131569147109985,
+        0.39372730255126953,
+        0.49619603157043457,
+        0.4851616322994232
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "P027",
+      "question": "刚才那个运单号的签收时间",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -0.3209168314933777,
+        -1.5687263011932373,
+        -0.7565528750419617,
+        -1.2573423385620117,
+        3.9035375118255615
+      ],
+      "prototype_scores": [
+        0.5878454446792603,
+        0.5668153762817383,
+        0.5747385621070862,
+        0.5863897204399109,
+        0.6772074103355408
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P028",
+      "question": "把原来的前一个问题继续回答完",
+      "label": "recheck",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recheck",
+      "scores": [
+        0.7939203977584839,
+        -1.2740195989608765,
+        0.6181718707084656,
+        2.0336766242980957,
+        -2.1717476844787598
+      ],
+      "prototype_scores": [
+        0.7887957096099854,
+        0.7533655166625977,
+        0.7496115565299988,
+        0.8288141489028931,
+        0.6959044337272644
+      ],
+      "prediction_head": "recheck",
+      "prediction_prototype": "recheck"
+    },
+    {
+      "id": "P029",
+      "question": "上次是哪件质量有问题",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -0.32244187593460083,
+        -1.0958197116851807,
+        -2.1349337100982666,
+        0.359393447637558,
+        3.193800449371338
+      ],
+      "prototype_scores": [
+        0.6203206181526184,
+        0.6042858958244324,
+        0.5657112002372742,
+        0.6876711845397949,
+        0.7558947801589966
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P030",
+      "question": "上一个回复里说了什么",
+      "label": "assistant",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:assistant",
+      "scores": [
+        0.84791499376297,
+        -0.2406509518623352,
+        2.3166213035583496,
+        -1.4738401174545288,
+        -1.450043797492981
+      ],
+      "prototype_scores": [
+        0.7725395560264587,
+        0.7616941928863525,
+        0.7663260102272034,
+        0.732607901096344,
+        0.7230650186538696
+      ],
+      "prediction_head": "assistant",
+      "prediction_prototype": "recent"
+    },
+    {
+      "id": "P031",
+      "question": "倒着数第二条我写了什么",
+      "label": "older",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:older",
+      "scores": [
+        -0.9741640686988831,
+        3.6765100955963135,
+        -1.4985872507095337,
+        -1.103131890296936,
+        -0.10062436014413834
+      ],
+      "prototype_scores": [
+        0.663972020149231,
+        0.7482208013534546,
+        0.6359503269195557,
+        0.6221131086349487,
+        0.6287670135498047
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "P032",
+      "question": "开头我那句是什么来着",
+      "label": "older",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:older",
+      "scores": [
+        1.4579517841339111,
+        2.759920835494995,
+        -0.407703161239624,
+        -3.1279373168945312,
+        -0.6822319626808167
+      ],
+      "prototype_scores": [
+        0.711102306842804,
+        0.7269955277442932,
+        0.6691815853118896,
+        0.571213960647583,
+        0.5809218883514404
+      ],
+      "prediction_head": "older",
+      "prediction_prototype": "older"
+    },
+    {
+      "id": "P033",
+      "question": "上个问题先放着，这灯的灯罩什么颜色？",
+      "label": "business",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:business",
+      "scores": [
+        -0.11187881231307983,
+        -1.740958571434021,
+        -0.90775066614151,
+        -1.354093313217163,
+        4.11467981338501
+      ],
+      "prototype_scores": [
+        0.4842025935649872,
+        0.4277186393737793,
+        0.4498153030872345,
+        0.486757755279541,
+        0.6060035228729248
+      ],
+      "prediction_head": "business",
+      "prediction_prototype": "business"
+    },
+    {
+      "id": "P034",
+      "question": "最新那条提问写了些什么",
+      "label": "recent",
+      "cohort": "curated_phrasing",
+      "source": "calibration-results.json:recent",
+      "scores": [
+        1.945157766342163,
+        0.4703191816806793,
+        -0.82314133644104,
+        -0.47603920102119446,
+        -1.1162965297698975
+      ],
+      "prototype_scores": [
+        0.7808628082275391,
+        0.7620906829833984,
+        0.7032877206802368,
+        0.7467595338821411,
+        0.6859214305877686
+      ],
+      "prediction_head": "recent",
+      "prediction_prototype": "recent"
+    }
+  ]
+}

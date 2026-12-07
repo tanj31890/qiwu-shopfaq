@@ -125,7 +125,7 @@
   "checks/purchased-semantic-scope.py": "83dcd5e71bd4c71f186210988c0c027cd63e82d1938235719a097a688383258e",
   "checks/purchased-service-routing.py": "041b866edfe7ec9852d3eecde04a537e10294b7262c8d4db9f00efee86aa6dab",
   "checks/quantity-intent-supervision.json": "668dc8881336d8dc08217b04cd5fa93d0b49dad9ee1d3da1271899602bf6ad5e",
-  "checks/quote-mobile.py": "7e47d577310ae80f25ff3a4af6fe2c8c73d736192d3304a88c3ad47c94f7b814",
+  "checks/quote-mobile.py": "06e43a0d588162984e6098c69a1c2b531af8f852ef0edba0e5a754b24779c743",
   "checks/quote-pack-scope.py": "7c73ff10cc03ee5a3c74b5ca5659e33f83d3da217ece2d9ee2d14f500f1ae6ee",
   "checks/receipt-issue-draft.py": "57ce895c2fd1b0bbbd7bb66d56a36e361d7c7cdecbecec9bca36fab9ccba5e68",
   "checks/receipt-issue-shopping.py": "e1c092894ca7fac3339a4c78591a53ab7f4bb448d3e853affdda0e431ad9e838",

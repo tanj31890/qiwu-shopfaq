@@ -57,3 +57,21 @@ python "训练与实验/课程报告复现/rescore_context.py" --out context-loc
 ```
 
 [输入](context-input.json) 为同一面板的全部 22 道四轮及以上题，包括完整查询、候选字段文本、金标准及完整输入的参考字段顺序。脚本校验部署适配器和公开基座，在 256 token 上限下用同一交叉编码器和适配器分别评分。两次输入共享候选字段，一次使用完整查询，另一次从前文标记处截去前文（含近期来话）。[参考输出](context-reference.json) 保存两种设置的逐题字段顺序。完整输入有 17/22 道首位命中，只保留当前子问有 14/22 道，完整输入使 6 道由错转对、3 道由对转错。
+
+## 报告图表与商城交互
+
+[图表索引](../报告图表/README.md)列出八幅报告插图、逐题数据、模型推理入口和绘图命令。商城的交互回放使用独立的本机订单库。在仓库根目录启动测试商城：
+
+```sh
+python 商城系统/start.py --demo-login --port 18849 --state-dir runs/browser-store
+```
+
+另开 PowerShell，使用同一 Python 环境。第一组覆盖报价、数量追问、库存和规格切换；第二组会创建订单、办理退货并核对管理员与顾客的状态。每次完整回放可使用一个新的状态目录，以下两处状态目录须相同。
+
+```powershell
+python -m pip install playwright==1.57.0
+python -m playwright install chromium firefox webkit
+python 商城系统/checks/quote-mobile.py http://127.0.0.1:18849
+$keyFile = python 商城系统/start.py --demo-login --state-dir runs/browser-store --operator-key-path
+python 商城系统/checks/account-admin-workflow.py http://127.0.0.1:18849 --key-file $keyFile
+```

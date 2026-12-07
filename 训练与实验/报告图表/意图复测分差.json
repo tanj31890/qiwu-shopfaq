@@ -1,0 +1,560 @@
+{
+  "head_sha256": "e50a1381580fafd05bc5fe353e5b84acd6c77ed76a3a93372a321e127ee399f3",
+  "encoder_sha256": {
+    "config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
+    "model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",
+    "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+    "tokenizer.json": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+    "tokenizer_config.json": "e6f3b96db926a37d4039995fbf5ad17de158dfb8f6343d607e4dbaad18d75f5a",
+    "vocab.txt": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c"
+  },
+  "labels": [
+    "recent",
+    "older",
+    "assistant",
+    "recheck",
+    "business"
+  ],
+  "rows": [
+    {
+      "question": "上个问题是什么",
+      "label": "recent",
+      "source": "held-out.json:examples",
+      "scores": [
+        1.1466604471206665,
+        0.1503988802433014,
+        -1.306429386138916,
+        -0.4666849374771118,
+        0.4760544002056122
+      ],
+      "prediction": "recent"
+    },
+    {
+      "question": "第四个问题是什么",
+      "label": "older",
+      "source": "held-out.json:examples",
+      "scores": [
+        -1.5785167217254639,
+        2.8487915992736816,
+        -1.7872353792190552,
+        -0.6720683574676514,
+        1.1890286207199097
+      ],
+      "prediction": "older"
+    },
+    {
+      "question": "我上一条发的啥？",
+      "label": "recent",
+      "source": "held-out.json:examples",
+      "scores": [
+        1.9794573783874512,
+        0.3169594705104828,
+        0.3393077254295349,
+        -2.55615496635437,
+        -0.07956647127866745
+      ],
+      "prediction": "recent"
+    },
+    {
+      "question": "能复述一下倒数第二个问题吗",
+      "label": "older",
+      "source": "held-out.json:examples",
+      "scores": [
+        -1.6318414211273193,
+        2.238391876220703,
+        -2.0377449989318848,
+        1.6164926290512085,
+        -0.18529784679412842
+      ],
+      "prediction": "older"
+    },
+    {
+      "question": "最开始我问你的是什么？",
+      "label": "older",
+      "source": "held-out.json:examples",
+      "scores": [
+        0.22909647226333618,
+        1.4484481811523438,
+        0.6947932839393616,
+        -1.6220017671585083,
+        -0.7503348588943481
+      ],
+      "prediction": "older"
+    },
+    {
+      "question": "你刚刚是怎么回答的",
+      "label": "assistant",
+      "source": "held-out.json:examples",
+      "scores": [
+        -0.555290162563324,
+        -0.9004387855529785,
+        3.178743362426758,
+        0.2713700234889984,
+        -1.994383692741394
+      ],
+      "prediction": "assistant"
+    },
+    {
+      "question": "原封不动再说一遍你上条回答",
+      "label": "assistant",
+      "source": "held-out.json:examples",
+      "scores": [
+        0.7202069759368896,
+        -0.49595266580581665,
+        1.3494093418121338,
+        0.5314726829528809,
+        -2.1051318645477295
+      ],
+      "prediction": "assistant"
+    },
+    {
+      "question": "上一个问题能重新查一次吗",
+      "label": "recheck",
+      "source": "held-out.json:examples",
+      "scores": [
+        0.8590352535247803,
+        -1.8909329175949097,
+        -1.9798810482025146,
+        3.3972811698913574,
+        -0.3855019807815552
+      ],
+      "prediction": "recheck"
+    },
+    {
+      "question": "重新回答第4个问题",
+      "label": "recheck",
+      "source": "held-out.json:examples",
+      "scores": [
+        -1.9481377601623535,
+        1.2404401302337646,
+        -1.065637469291687,
+        2.608436346054077,
+        -0.8351004123687744
+      ],
+      "prediction": "recheck"
+    },
+    {
+      "question": "上一个版本的灯柱是什么木头？",
+      "label": "business",
+      "source": "held-out.json:examples",
+      "scores": [
+        0.548833966255188,
+        -1.9722410440444946,
+        -0.25336456298828125,
+        -2.47639536857605,
+        4.153167724609375
+      ],
+      "prediction": "business"
+    },
+    {
+      "question": "第四个配件是什么？",
+      "label": "business",
+      "source": "held-out.json:examples",
+      "scores": [
+        -2.455268383026123,
+        0.40433016419410706,
+        -0.9202708601951599,
+        -1.887681007385254,
+        4.858889102935791
+      ],
+      "prediction": "business"
+    },
+    {
+      "question": "我上次问的订单现在还能退吗？",
+      "label": "business",
+      "source": "held-out.json:examples",
+      "scores": [
+        0.3089156150817871,
+        -1.5472663640975952,
+        -1.6935327053070068,
+        -0.1374753713607788,
+        3.069359302520752
+      ],
+      "prediction": "business"
+    },
+    {
+      "question": "第二项的电池装反了怎么办？",
+      "label": "business",
+      "source": "held-out.json:examples",
+      "scores": [
+        -4.178009033203125,
+        0.8186436891555786,
+        -1.0939996242523193,
+        1.0397173166275024,
+        3.4136481285095215
+      ],
+      "prediction": "business"
+    },
+    {
+      "question": "挨着这句前头我打的那句话，能给我照念吗？",
+      "label": "recent",
+      "source": "held-out.json:held_out",
+      "scores": [
+        3.9984593391418457,
+        -1.5048834085464478,
+        0.43138831853866577,
+        -2.0683794021606445,
+        -0.8565807342529297
+      ],
+      "prediction": "recent"
+    },
+    {
+      "question": "往上数第三条，轮到我说的时候写的原文是啥？",
+      "label": "older",
+      "source": "held-out.json:held_out",
+      "scores": [
+        0.5896626114845276,
+        2.3160431385040283,
+        -0.046206995844841,
+        -2.8468854427337646,
+        -0.01261121779680252
+      ],
+      "prediction": "older"
+    },
+    {
+      "question": "把咱俩开场我写的那句翻给我看看",
+      "label": "older",
+      "source": "held-out.json:held_out",
+      "scores": [
+        2.0372371673583984,
+        1.593148946762085,
+        0.05983059108257294,
+        -2.1132941246032715,
+        -1.5769189596176147
+      ],
+      "prediction": "recent"
+    },
+    {
+      "question": "第六回那件事我想按最新资料再查一遍",
+      "label": "recheck",
+      "source": "held-out.json:held_out",
+      "scores": [
+        -0.6731410622596741,
+        1.298974633216858,
+        -1.7808620929718018,
+        1.312782883644104,
+        -0.1577514410018921
+      ],
+      "prediction": "recheck"
+    },
+    {
+      "question": "第一版和第四版的灯座木材各是什么？",
+      "label": "business",
+      "source": "held-out.json:held_out",
+      "scores": [
+        -1.7209930419921875,
+        -0.2070160210132599,
+        -0.29759398102760315,
+        -2.202124834060669,
+        4.427728652954102
+      ],
+      "prediction": "business"
+    },
+    {
+      "label": "recent",
+      "question": "我刚才问的是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        2.765430450439453,
+        -0.14387181401252747,
+        -1.1663724184036255,
+        -0.8575166463851929,
+        -0.5976705551147461
+      ],
+      "prediction": "recent"
+    },
+    {
+      "label": "assistant",
+      "question": "你上一轮给我的回复呢？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        0.71589595079422,
+        -1.706411361694336,
+        3.3918204307556152,
+        -0.7116984128952026,
+        -1.6896029710769653
+      ],
+      "prediction": "assistant"
+    },
+    {
+      "label": "older",
+      "question": "再上一条我问的是啥",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        1.8642585277557373,
+        -0.0364876389503479,
+        -0.45236146450042725,
+        0.4542538821697235,
+        -1.8296617269515991
+      ],
+      "prediction": "recent"
+    },
+    {
+      "label": "older",
+      "question": "最近记录里的第一轮原话是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        0.7065097093582153,
+        2.3717987537384033,
+        -1.0782207250595093,
+        -1.572389006614685,
+        -0.42769655585289
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "older",
+      "question": "第五轮的原话是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -0.27901631593704224,
+        2.135136365890503,
+        -0.3343319594860077,
+        -2.5859885215759277,
+        1.0642025470733643
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "older",
+      "question": "倒数第六十四轮的原话是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -2.625246524810791,
+        2.9711287021636963,
+        0.2295864373445511,
+        -2.2701382637023926,
+        1.6946724653244019
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "older",
+      "question": "第六十四轮的原话是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -1.4303607940673828,
+        1.9451409578323364,
+        0.5834260582923889,
+        -2.6974105834960938,
+        1.5992066860198975
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "older",
+      "question": "第68轮的原话是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -0.8327401280403137,
+        1.7969459295272827,
+        0.535854697227478,
+        -2.1842517852783203,
+        0.6841935515403748
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "older",
+      "question": "第六十九轮的原话是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -0.7923709750175476,
+        1.839269995689392,
+        0.05980712175369263,
+        -2.209702491760254,
+        1.1029987335205078
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "recent",
+      "question": "倒数第一轮的原话是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -1.9379067420959473,
+        3.9381072521209717,
+        -0.044085606932640076,
+        -2.2031519412994385,
+        0.24703925848007202
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "older",
+      "question": "前面问到尺寸的那条，复述原话。",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        0.8618651032447815,
+        -0.8762873411178589,
+        0.22949688136577606,
+        -1.3624083995819092,
+        1.1473352909088135
+      ],
+      "prediction": "business"
+    },
+    {
+      "label": "older",
+      "question": "第一百零三轮的原话是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -0.21734172105789185,
+        2.181417942047119,
+        -0.9403502941131592,
+        -2.351780652999878,
+        1.3280560970306396
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "older",
+      "question": "第103轮的原话是什么？",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -0.9733081459999084,
+        1.6095746755599976,
+        0.4639164209365845,
+        -1.592124581336975,
+        0.49194544553756714
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "recheck",
+      "question": "上上轮说的是多少钱，再核对一下。",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -1.779895305633545,
+        -1.9342902898788452,
+        -0.07765640318393707,
+        1.562379002571106,
+        2.229464054107666
+      ],
+      "prediction": "business"
+    },
+    {
+      "label": "recheck",
+      "question": "上上轮那条再查一次。",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -0.7816229462623596,
+        -1.7761603593826294,
+        -0.18434448540210724,
+        1.6680904626846313,
+        1.0740400552749634
+      ],
+      "prediction": "recheck"
+    },
+    {
+      "label": "recheck",
+      "question": "回到第一轮再核对",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -3.446537971496582,
+        0.3074966371059418,
+        0.26789283752441406,
+        2.6201395988464355,
+        0.25101131200790405
+      ],
+      "prediction": "recheck"
+    },
+    {
+      "label": "recheck",
+      "question": "最近记录里的第一轮再核对一下",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -1.4704899787902832,
+        -0.020192384719848633,
+        -1.6844160556793213,
+        3.180466651916504,
+        -0.005366064608097076
+      ],
+      "prediction": "recheck"
+    },
+    {
+      "label": "recheck",
+      "question": "最开始那一问，再帮我查一次。",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -0.02211660146713257,
+        -0.06030946969985962,
+        -2.1808621883392334,
+        2.512908935546875,
+        -0.2496187686920166
+      ],
+      "prediction": "recheck"
+    },
+    {
+      "label": "business",
+      "question": "是否还来得及办退货",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -1.356276512145996,
+        -0.8524785041809082,
+        -1.416043758392334,
+        -0.09725823998451233,
+        3.722057819366455
+      ],
+      "prediction": "business"
+    },
+    {
+      "label": "business",
+      "question": "如果已经拆了包装还能退吗",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        0.2335858941078186,
+        -1.8046005964279175,
+        -2.338672161102295,
+        0.09119901061058044,
+        3.8184890747070312
+      ],
+      "prediction": "business"
+    },
+    {
+      "label": "business",
+      "question": "这东西多重",
+      "source": "store-order-dialogue-history.py",
+      "scores": [
+        -0.80599445104599,
+        -1.516898512840271,
+        -2.34167218208313,
+        1.1687339544296265,
+        3.4958343505859375
+      ],
+      "prediction": "business"
+    },
+    {
+      "label": "older",
+      "question": "算了重复一下第一个问题是什么",
+      "source": "store-order-offered-fields.py",
+      "scores": [
+        -0.5640924572944641,
+        1.7035468816757202,
+        -2.437675714492798,
+        1.656622052192688,
+        -0.35839980840682983
+      ],
+      "prediction": "older"
+    },
+    {
+      "label": "recheck",
+      "question": "第一题再答一次",
+      "source": "store-order-offered-fields.py",
+      "scores": [
+        -2.552805185317993,
+        1.0953490734100342,
+        -0.0939280092716217,
+        3.0036020278930664,
+        -1.4522160291671753
+      ],
+      "prediction": "recheck"
+    }
+  ],
+  "excluded_training_overlap": [
+    {
+      "label": "assistant",
+      "question": "你刚才的原话是什么？",
+      "source": "store-order-dialogue-history.py"
+    }
+  ]
+}

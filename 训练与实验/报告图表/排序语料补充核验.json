@@ -1,0 +1,40 @@
+{
+  "multi_turn": {
+    "train": {
+      "groups": 7111,
+      "median_focus_and_full_chars": [
+        34.0,
+        65.0
+      ]
+    },
+    "dev": {
+      "groups": 1059,
+      "median_focus_and_full_chars": [
+        44.0,
+        71.0
+      ]
+    }
+  },
+  "independent_evaluation": {
+    "v169-advantage-panel": {
+      "cases": 72,
+      "unique_normalized_dialogues": 36,
+      "target_supported": 30,
+      "target_missing": 30,
+      "no_target": 12,
+      "candidate_counts": {
+        "5": 72
+      }
+    },
+    "v169-unseen-panel": {
+      "cases": 40,
+      "unique_normalized_dialogues": 20,
+      "target_supported": 16,
+      "target_missing": 16,
+      "no_target": 8,
+      "candidate_counts": {
+        "3": 40
+      }
+    }
+  }
+}

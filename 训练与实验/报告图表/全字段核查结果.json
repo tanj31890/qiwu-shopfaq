@@ -1,0 +1,2007 @@
+{
+  "complete": true,
+  "device": "cpu",
+  "torch_threads": 3,
+  "checkout_commit": "7ff6fc6150c9fc947ef38514c3bff66a9c209786",
+  "transport": "purchased_product_reply_component",
+  "panel_sha256": "c7ae0b98e0277ada3e9caf9c2d7ec22a0b181ce1467639c3f0dba9df301c4624",
+  "purchased_snapshot_sha256": "dd244fdd4b2e588e473ade6828f6c1986fcc647414f08f1beaef55731a5afb4b",
+  "source_sha256": {
+    "start.py": "05940d6acf51343595bdce461a6be7f1981ccc38c19030337932b1590cec3f44",
+    "work/v169-runtime/store_field_roles.py": "a35e41f28a386b0531e3642809b165cf3d84ce6199b53fbf7ea15d361209b095",
+    "work/v169-recovery/purchased_answers.py": "67eb557138314537a01ced97e751e5717da0e85b5051b13f3fdf22090eeb5757",
+    "work/v169-recovery/service_guide.py": "22e7e6e9c3367f0e568c59ed83db62cae78824f31fa207ba6d69124744a4ca43",
+    "work/v169-model/field_suggestions.py": "37199263fffffe3e7a79c8a46a21ff8ef797c0f348cdcf67e0e8a3c1cbbf5662",
+    "work/v169-recovery/field_ranking_cache.py": "c2a8eca0e65cf242126433ee79ee57dd749c2642d57142a54cc4641241db3a66",
+    "work/v169-targeted-panel/selected.pt": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+    "checks/purchased-model-impact.py": "808c9c0ba1d5c5eb49f9d3f64768c69a725d47a6876c4616b9406ca845c55f60",
+    "checks/purchased-model-transfer.py": "19861b53dea1f26da42784aa6649195b2dc3fbea47dc9ec440c98eed637e55be",
+    "checks/purchased-model-impact-panel.tsv": "61e0fdcaafa9463378f23bfa6be782ee464892f3aa13de39ffc1445af7210ee3",
+    "checks/purchased-model-transfer-panel.tsv": "8893cd1a5b88450a5a8e8a6961ffa79ecef70efa3fd15bc2e4d59b808a5203bd",
+    "checks/purchased-model-comparison.py": "cec321af197d03ddfa389addc3158eaacbd49872b5a9e24ad7f9a55fdf00a89a",
+    "checks/purchased-model-coverage.py": "26d3191db2ef7fbe6d84a47b9094818e435f7d2e8387d8aee872265049cd8732",
+    "checks/purchased-model-coverage-panel.tsv": "cbd1f46fdf44e1b8564de3020640f2da3f2bdfb95e593eb77526fda66b7fcce2",
+    "checks/purchased-model-validation.py": "b2cfb6dfb54a3ebc4f796d7d7dda144a7821a2eda9c3965f71794985764d3641",
+    "checks/purchased-model-validation-panel.tsv": "31594cf6269b0ce5ae440aa9be46b07d33a00dad20fa94a2476f084300313a8e",
+    "checks/purchased-model-generalization.py": "52d3b037b49d7f80462e0bc94036a59a6bc40618227a4a04e4cfce4f3c40d6c3",
+    "checks/purchased-model-generalization-panel.tsv": "1373754479ae717e768cd01f81f2ef9cd064e12434b309d3099200184b9365e8",
+    "work/v169-runtime/host.py": "7cd9ea31afdd45bb08a2b8da52e309eda8a39d2a8784a53ed8d8433d3c99d830",
+    "work/v169-recovery/bind_checkpoint.py": "fa0b82a1f9a74f182466445951f3d1d6e49c5f4951cbdbd038bbeaf57db98a03",
+    "work/v169-model/bge.json": "38f6184899dfd8b211b5947f1f81c67e599702dead9d1a5b7d2411ffc3a34473"
+  },
+  "base_sha256": {
+    "config.json": "13dcd6c31d9fec9d1d8e158702072f62d7fa7d312a64b9fe057bec9a08cfe41a",
+    "model.safetensors": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+    "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+    "special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
+    "tokenizer.json": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+    "tokenizer_config.json": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4"
+  },
+  "adapter_sha256": "7982385b480172bb28af80e0f7360c0f876321f23c44aeca2d6ceae50e8bb662",
+  "arms": {
+    "base": {
+      "model_status_before": {
+        "enabled": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "adapter_ablated": true,
+        "ready": true
+      },
+      "model_status_after": {
+        "enabled": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "adapter_ablated": true,
+        "ready": true
+      },
+      "summary": {
+        "all": {
+          "total": 54,
+          "acceptable": 2,
+          "by_verdict": {
+            "wrong_answer": 5,
+            "explicit_abstain": 25,
+            "correct": 2,
+            "implicit_abstain": 22
+          },
+          "by_method": {
+            "model": {
+              "wrong_answer": 5,
+              "correct": 2
+            },
+            "clarify": {
+              "explicit_abstain": 25
+            },
+            "no_answer": {
+              "implicit_abstain": 22
+            }
+          },
+          "median_ms": 5227.15,
+          "p95_ms": 9662.71
+        },
+        "paraphrase": {
+          "total": 54,
+          "acceptable": 2,
+          "by_verdict": {
+            "wrong_answer": 5,
+            "explicit_abstain": 25,
+            "correct": 2,
+            "implicit_abstain": 22
+          },
+          "by_method": {
+            "model": {
+              "wrong_answer": 5,
+              "correct": 2
+            },
+            "clarify": {
+              "explicit_abstain": 25
+            },
+            "no_answer": {
+              "implicit_abstain": 22
+            }
+          },
+          "median_ms": 5227.15,
+          "p95_ms": 9662.71
+        }
+      }
+    },
+    "tuned": {
+      "model_status_before": {
+        "enabled": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "ready": true
+      },
+      "model_status_after": {
+        "enabled": true,
+        "model": "BAAI/bge-reranker-v2-m3",
+        "ready": true
+      },
+      "summary": {
+        "all": {
+          "total": 54,
+          "acceptable": 6,
+          "by_verdict": {
+            "wrong_answer": 17,
+            "explicit_abstain": 23,
+            "correct": 6,
+            "implicit_abstain": 8
+          },
+          "by_method": {
+            "model": {
+              "wrong_answer": 17,
+              "correct": 6
+            },
+            "clarify": {
+              "explicit_abstain": 23
+            },
+            "no_answer": {
+              "implicit_abstain": 8
+            }
+          },
+          "median_ms": 4436.68,
+          "p95_ms": 11150.85
+        },
+        "paraphrase": {
+          "total": 54,
+          "acceptable": 6,
+          "by_verdict": {
+            "wrong_answer": 17,
+            "explicit_abstain": 23,
+            "correct": 6,
+            "implicit_abstain": 8
+          },
+          "by_method": {
+            "model": {
+              "wrong_answer": 17,
+              "correct": 6
+            },
+            "clarify": {
+              "explicit_abstain": 23
+            },
+            "no_answer": {
+              "implicit_abstain": 8
+            }
+          },
+          "median_ms": 4436.68,
+          "p95_ms": 11150.85
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": {
+        "id": "F001",
+        "group": "paraphrase",
+        "order": "RETAIL-alpaka-10391279567010",
+        "line": "RETAIL-alpaka-50867555467426",
+        "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "ALPAKA"
+        ],
+        "missing_detail": null,
+        "product": "Metro Backpack Pro V2 24 升通勤背包",
+        "category": "双肩背包",
+        "brand": "ALPAKA",
+        "source_url": "https://alpakagear.com/products/metro-backpack-pro"
+      },
+      "base": {
+        "verdict": "wrong_answer",
+        "ms": 9404.42,
+        "method": "model",
+        "answered_field": "电脑舱",
+        "answer": "Metro Backpack Pro V2 24 升通勤背包的电脑舱是16 英寸。",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 11180.28,
+        "method": "model",
+        "answered_field": "电脑舱",
+        "answer": "Metro Backpack Pro V2 24 升通勤背包的电脑舱是16 英寸。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F002",
+        "group": "paraphrase",
+        "order": "RETAIL-alpaka-10391279567010",
+        "line": "RETAIL-alpaka-50867555467426",
+        "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "AA010620124"
+        ],
+        "missing_detail": null,
+        "product": "Metro Backpack Pro V2 24 升通勤背包",
+        "category": "双肩背包",
+        "brand": "ALPAKA",
+        "source_url": "https://alpakagear.com/products/metro-backpack-pro"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.24,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.31,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F003",
+        "group": "paraphrase",
+        "order": "RETAIL-alpaka-10391279567010",
+        "line": "RETAIL-alpaka-50867555467426",
+        "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，容量具体写的是什么？",
+        "field": "容量",
+        "need": [
+          "24 升"
+        ],
+        "missing_detail": null,
+        "product": "Metro Backpack Pro V2 24 升通勤背包",
+        "category": "双肩背包",
+        "brand": "ALPAKA",
+        "source_url": "https://alpakagear.com/products/metro-backpack-pro"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 9112.53,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这笔订单列出了“电脑舱”，但无法确认它对应你问的规格。可以从成交规格里选一项核对。",
+        "states_missing": true
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 14071.67,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这笔订单列出了“电脑舱”，但无法确认它对应你问的规格。可以从成交规格里选一项核对。",
+        "states_missing": true
+      }
+    },
+    {
+      "case": {
+        "id": "F004",
+        "group": "paraphrase",
+        "order": "RETAIL-alpaka-10391279567010",
+        "line": "RETAIL-alpaka-50867555467426",
+        "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，电脑舱具体写的是什么？",
+        "field": "电脑舱",
+        "need": [
+          "16 英寸"
+        ],
+        "missing_detail": null,
+        "product": "Metro Backpack Pro V2 24 升通勤背包",
+        "category": "双肩背包",
+        "brand": "ALPAKA",
+        "source_url": "https://alpakagear.com/products/metro-backpack-pro"
+      },
+      "base": {
+        "verdict": "correct",
+        "ms": 8033.83,
+        "method": "model",
+        "answered_field": "电脑舱",
+        "answer": "Metro Backpack Pro V2 24 升通勤背包的电脑舱是16 英寸。",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "correct",
+        "ms": 8642.9,
+        "method": "model",
+        "answered_field": "电脑舱",
+        "answer": "Metro Backpack Pro V2 24 升通勤背包的电脑舱是16 英寸。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F005",
+        "group": "paraphrase",
+        "order": "RETAIL-alpaka-10391279567010",
+        "line": "RETAIL-alpaka-50867555467426",
+        "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，面料具体写的是什么？",
+        "field": "面料",
+        "need": [
+          "Axoflux 400D Ripstop Nylon"
+        ],
+        "missing_detail": null,
+        "product": "Metro Backpack Pro V2 24 升通勤背包",
+        "category": "双肩背包",
+        "brand": "ALPAKA",
+        "source_url": "https://alpakagear.com/products/metro-backpack-pro"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 8065.6,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这笔订单列出了“电脑舱”，但无法确认它对应你问的规格。可以从成交规格里选一项核对。",
+        "states_missing": true
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 7466.43,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这笔订单列出了“电脑舱”，但无法确认它对应你问的规格。可以从成交规格里选一项核对。",
+        "states_missing": true
+      }
+    },
+    {
+      "case": {
+        "id": "F006",
+        "group": "paraphrase",
+        "order": "RETAIL-alpaka-10391279567010",
+        "line": "RETAIL-alpaka-50867555467426",
+        "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，颜色具体写的是什么？",
+        "field": "颜色",
+        "need": [
+          "Black"
+        ],
+        "missing_detail": null,
+        "product": "Metro Backpack Pro V2 24 升通勤背包",
+        "category": "双肩背包",
+        "brand": "ALPAKA",
+        "source_url": "https://alpakagear.com/products/metro-backpack-pro"
+      },
+      "base": {
+        "verdict": "wrong_answer",
+        "ms": 8358.7,
+        "method": "model",
+        "answered_field": "电脑舱",
+        "answer": "Metro Backpack Pro V2 24 升通勤背包的电脑舱是16 英寸。",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 7447.15,
+        "method": "model",
+        "answered_field": "电脑舱",
+        "answer": "Metro Backpack Pro V2 24 升通勤背包的电脑舱是16 英寸。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F007",
+        "group": "paraphrase",
+        "order": "RETAIL-alpaka-10391279567010",
+        "line": "RETAIL-alpaka-50867555467426",
+        "question": "帮我看一下Metro Backpack Pro V2 24 升通勤背包的说明，高 × 宽 × 深具体写的是什么？",
+        "field": "高 × 宽 × 深",
+        "need": [
+          "49 × 28 × 18 厘米"
+        ],
+        "missing_detail": null,
+        "product": "Metro Backpack Pro V2 24 升通勤背包",
+        "category": "双肩背包",
+        "brand": "ALPAKA",
+        "source_url": "https://alpakagear.com/products/metro-backpack-pro"
+      },
+      "base": {
+        "verdict": "wrong_answer",
+        "ms": 8233.87,
+        "method": "model",
+        "answered_field": "电脑舱",
+        "answer": "Metro Backpack Pro V2 24 升通勤背包的电脑舱是16 英寸。",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 7398.81,
+        "method": "model",
+        "answered_field": "电脑舱",
+        "answer": "Metro Backpack Pro V2 24 升通勤背包的电脑舱是16 英寸。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F008",
+        "group": "paraphrase",
+        "order": "RETAIL-blackwing-15449383076212",
+        "line": "RETAIL-blackwing-56736541573492",
+        "question": "帮我看一下Volume 5 迷彩点阵便签本三册组的说明，内页页数具体写的是什么？",
+        "field": "内页页数",
+        "need": [
+          "48 页"
+        ],
+        "missing_detail": null,
+        "product": "Volume 5 迷彩点阵便签本三册组",
+        "category": "书写文具",
+        "brand": "Blackwing",
+        "source_url": "https://blackwing602.com/products/blackwing-volume-5-camo-memo-book-set-of-3"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 4066.0,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "implicit_abstain",
+        "ms": 3443.52,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F009",
+        "group": "paraphrase",
+        "order": "RETAIL-blackwing-15449383076212",
+        "line": "RETAIL-blackwing-56736541573492",
+        "question": "帮我看一下Volume 5 迷彩点阵便签本三册组的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "Blackwing"
+        ],
+        "missing_detail": null,
+        "product": "Volume 5 迷彩点阵便签本三册组",
+        "category": "书写文具",
+        "brand": "Blackwing",
+        "source_url": "https://blackwing602.com/products/blackwing-volume-5-camo-memo-book-set-of-3"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 4162.25,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "implicit_abstain",
+        "ms": 3422.74,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F010",
+        "group": "paraphrase",
+        "order": "RETAIL-blackwing-15449383076212",
+        "line": "RETAIL-blackwing-56736541573492",
+        "question": "帮我看一下Volume 5 迷彩点阵便签本三册组的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "108129"
+        ],
+        "missing_detail": null,
+        "product": "Volume 5 迷彩点阵便签本三册组",
+        "category": "书写文具",
+        "brand": "Blackwing",
+        "source_url": "https://blackwing602.com/products/blackwing-volume-5-camo-memo-book-set-of-3"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.23,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.21,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F011",
+        "group": "paraphrase",
+        "order": "RETAIL-blackwing-15449383076212",
+        "line": "RETAIL-blackwing-56736541573492",
+        "question": "帮我看一下Volume 5 迷彩点阵便签本三册组的说明，纸张定量具体写的是什么？",
+        "field": "纸张定量",
+        "need": [
+          "100 克/平方米"
+        ],
+        "missing_detail": null,
+        "product": "Volume 5 迷彩点阵便签本三册组",
+        "category": "书写文具",
+        "brand": "Blackwing",
+        "source_url": "https://blackwing602.com/products/blackwing-volume-5-camo-memo-book-set-of-3"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 4155.43,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对内页页数、品牌、品牌货号、纸张定量。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 3607.15,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对内页页数、品牌、品牌货号、纸张定量。想查其中哪项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F012",
+        "group": "paraphrase",
+        "order": "RETAIL-eeboo-8882093064390",
+        "line": "RETAIL-eeboo-45853852205254",
+        "question": "帮我看一下圣诞飞行 1000 片拼图的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "eeBoo"
+        ],
+        "missing_detail": null,
+        "product": "圣诞飞行 1000 片拼图",
+        "category": "拼图",
+        "brand": "eeBoo",
+        "source_url": "https://eeboo.com/products/christmas-flight-1000-piece-jigsaw-puzzle"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 5998.81,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、拼成尺寸、插画作者、片数。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 5423.22,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、拼成尺寸、插画作者、片数。想查其中哪项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F013",
+        "group": "paraphrase",
+        "order": "RETAIL-eeboo-8882093064390",
+        "line": "RETAIL-eeboo-45853852205254",
+        "question": "帮我看一下圣诞飞行 1000 片拼图的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "PZT843"
+        ],
+        "missing_detail": null,
+        "product": "圣诞飞行 1000 片拼图",
+        "category": "拼图",
+        "brand": "eeBoo",
+        "source_url": "https://eeboo.com/products/christmas-flight-1000-piece-jigsaw-puzzle"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.25,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.22,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F014",
+        "group": "paraphrase",
+        "order": "RETAIL-eeboo-8882093064390",
+        "line": "RETAIL-eeboo-45853852205254",
+        "question": "帮我看一下圣诞飞行 1000 片拼图的说明，拼成尺寸具体写的是什么？",
+        "field": "拼成尺寸",
+        "need": [
+          "23 × 23 英寸"
+        ],
+        "missing_detail": null,
+        "product": "圣诞飞行 1000 片拼图",
+        "category": "拼图",
+        "brand": "eeBoo",
+        "source_url": "https://eeboo.com/products/christmas-flight-1000-piece-jigsaw-puzzle"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 6057.19,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、拼成尺寸、插画作者、片数。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 5504.88,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、拼成尺寸、插画作者、片数。想查其中哪项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F015",
+        "group": "paraphrase",
+        "order": "RETAIL-eeboo-8882093064390",
+        "line": "RETAIL-eeboo-45853852205254",
+        "question": "帮我看一下圣诞飞行 1000 片拼图的说明，插画作者具体写的是什么？",
+        "field": "插画作者",
+        "need": [
+          "Uta Krogmann"
+        ],
+        "missing_detail": null,
+        "product": "圣诞飞行 1000 片拼图",
+        "category": "拼图",
+        "brand": "eeBoo",
+        "source_url": "https://eeboo.com/products/christmas-flight-1000-piece-jigsaw-puzzle"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 6713.0,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、拼成尺寸、插画作者、片数。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 5682.33,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、拼成尺寸、插画作者、片数。想查其中哪项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F016",
+        "group": "paraphrase",
+        "order": "RETAIL-eeboo-8882093064390",
+        "line": "RETAIL-eeboo-45853852205254",
+        "question": "帮我看一下圣诞飞行 1000 片拼图的说明，片数具体写的是什么？",
+        "field": "片数",
+        "need": [
+          "1000 片"
+        ],
+        "missing_detail": null,
+        "product": "圣诞飞行 1000 片拼图",
+        "category": "拼图",
+        "brand": "eeBoo",
+        "source_url": "https://eeboo.com/products/christmas-flight-1000-piece-jigsaw-puzzle"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 7597.73,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、拼成尺寸、插画作者、片数。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 4948.12,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、拼成尺寸、插画作者、片数。想查其中哪项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F017",
+        "group": "paraphrase",
+        "order": "RETAIL-flybyjing-7562656612410",
+        "line": "RETAIL-flybyjing-41490177622074",
+        "question": "帮我看一下四川香脆辣油刀削面的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "Fly By Jing"
+        ],
+        "missing_detail": null,
+        "product": "四川香脆辣油刀削面",
+        "category": "食品",
+        "brand": "Fly By Jing",
+        "source_url": "https://flybyjing.com/products/original-chili-crisp-noodles"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 6556.73,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 3356.0,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "四川香脆辣油刀削面的尺寸是6-Pack。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F018",
+        "group": "paraphrase",
+        "order": "RETAIL-flybyjing-7562656612410",
+        "line": "RETAIL-flybyjing-41490177622074",
+        "question": "帮我看一下四川香脆辣油刀削面的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "RETAILS_NOODLES_SCC"
+        ],
+        "missing_detail": null,
+        "product": "四川香脆辣油刀削面",
+        "category": "食品",
+        "brand": "Fly By Jing",
+        "source_url": "https://flybyjing.com/products/original-chili-crisp-noodles"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.23,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.19,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F019",
+        "group": "paraphrase",
+        "order": "RETAIL-flybyjing-7562656612410",
+        "line": "RETAIL-flybyjing-41490177622074",
+        "question": "帮我看一下四川香脆辣油刀削面的说明，官网烹调时间具体写的是什么？",
+        "field": "官网烹调时间",
+        "need": [
+          "6 分钟"
+        ],
+        "missing_detail": null,
+        "product": "四川香脆辣油刀削面",
+        "category": "食品",
+        "brand": "Fly By Jing",
+        "source_url": "https://flybyjing.com/products/original-chili-crisp-noodles"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 5267.93,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 3223.51,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "四川香脆辣油刀削面的尺寸是6-Pack。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F020",
+        "group": "paraphrase",
+        "order": "RETAIL-flybyjing-7562656612410",
+        "line": "RETAIL-flybyjing-41490177622074",
+        "question": "帮我看一下四川香脆辣油刀削面的说明，尺寸具体写的是什么？",
+        "field": "尺寸",
+        "need": [
+          "6-Pack"
+        ],
+        "missing_detail": null,
+        "product": "四川香脆辣油刀削面",
+        "category": "食品",
+        "brand": "Fly By Jing",
+        "source_url": "https://flybyjing.com/products/original-chili-crisp-noodles"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 5186.37,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、官网烹调时间、尺寸、面条工艺。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "correct",
+        "ms": 3684.57,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "四川香脆辣油刀削面的尺寸是6-Pack。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F021",
+        "group": "paraphrase",
+        "order": "RETAIL-flybyjing-7562656612410",
+        "line": "RETAIL-flybyjing-41490177622074",
+        "question": "帮我看一下四川香脆辣油刀削面的说明，面条工艺具体写的是什么？",
+        "field": "面条工艺",
+        "need": [
+          "日晒、非油炸"
+        ],
+        "missing_detail": null,
+        "product": "四川香脆辣油刀削面",
+        "category": "食品",
+        "brand": "Fly By Jing",
+        "source_url": "https://flybyjing.com/products/original-chili-crisp-noodles"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 7042.69,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 3373.09,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "四川香脆辣油刀削面的尺寸是6-Pack。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F022",
+        "group": "paraphrase",
+        "order": "RETAIL-gorjana-15466151903363",
+        "line": "RETAIL-gorjana-67988771045507",
+        "question": "帮我看一下Lennox 满圈锆石戒指的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "gorjana"
+        ],
+        "missing_detail": null,
+        "product": "Lennox 满圈锆石戒指",
+        "category": "戒指",
+        "brand": "gorjana",
+        "source_url": "https://www.gorjana.com/products/lennox-eternity-ring"
+      },
+      "base": {
+        "verdict": "wrong_answer",
+        "ms": 7290.76,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "Lennox 满圈锆石戒指的尺寸是5。",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 5689.24,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "Lennox 满圈锆石戒指的尺寸是5。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F023",
+        "group": "paraphrase",
+        "order": "RETAIL-gorjana-15466151903363",
+        "line": "RETAIL-gorjana-67988771045507",
+        "question": "帮我看一下Lennox 满圈锆石戒指的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "2611-3005-02-G"
+        ],
+        "missing_detail": null,
+        "product": "Lennox 满圈锆石戒指",
+        "category": "戒指",
+        "brand": "gorjana",
+        "source_url": "https://www.gorjana.com/products/lennox-eternity-ring"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.18,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.26,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F024",
+        "group": "paraphrase",
+        "order": "RETAIL-gorjana-15466151903363",
+        "line": "RETAIL-gorjana-67988771045507",
+        "question": "帮我看一下Lennox 满圈锆石戒指的说明，尺寸具体写的是什么？",
+        "field": "尺寸",
+        "need": [
+          "5"
+        ],
+        "missing_detail": null,
+        "product": "Lennox 满圈锆石戒指",
+        "category": "戒指",
+        "brand": "gorjana",
+        "source_url": "https://www.gorjana.com/products/lennox-eternity-ring"
+      },
+      "base": {
+        "verdict": "correct",
+        "ms": 5953.43,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "Lennox 满圈锆石戒指的尺寸是5。",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "correct",
+        "ms": 5656.25,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "Lennox 满圈锆石戒指的尺寸是5。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F025",
+        "group": "paraphrase",
+        "order": "RETAIL-gorjana-15466151903363",
+        "line": "RETAIL-gorjana-67988771045507",
+        "question": "帮我看一下Lennox 满圈锆石戒指的说明，金属材质具体写的是什么？",
+        "field": "金属材质",
+        "need": [
+          "18K 镀金"
+        ],
+        "missing_detail": null,
+        "product": "Lennox 满圈锆石戒指",
+        "category": "戒指",
+        "brand": "gorjana",
+        "source_url": "https://www.gorjana.com/products/lennox-eternity-ring"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 5861.63,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这笔订单列出了“尺寸”，但无法确认它对应你问的规格。可以从成交规格里选一项核对。",
+        "states_missing": true
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 8923.96,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这笔订单列出了“尺寸”，但无法确认它对应你问的规格。可以从成交规格里选一项核对。",
+        "states_missing": true
+      }
+    },
+    {
+      "case": {
+        "id": "F026",
+        "group": "paraphrase",
+        "order": "RETAIL-gorjana-15466151903363",
+        "line": "RETAIL-gorjana-67988771045507",
+        "question": "帮我看一下Lennox 满圈锆石戒指的说明，镶石具体写的是什么？",
+        "field": "镶石",
+        "need": [
+          "立方氧化锆"
+        ],
+        "missing_detail": null,
+        "product": "Lennox 满圈锆石戒指",
+        "category": "戒指",
+        "brand": "gorjana",
+        "source_url": "https://www.gorjana.com/products/lennox-eternity-ring"
+      },
+      "base": {
+        "verdict": "wrong_answer",
+        "ms": 5375.88,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "Lennox 满圈锆石戒指的尺寸是5。",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 11135.0,
+        "method": "model",
+        "answered_field": "尺寸",
+        "answer": "Lennox 满圈锆石戒指的尺寸是5。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F027",
+        "group": "paraphrase",
+        "order": "RETAIL-gorjana-15466151903363",
+        "line": "RETAIL-gorjana-67988771045507",
+        "question": "帮我看一下Lennox 满圈锆石戒指的说明，镶石形状具体写的是什么？",
+        "field": "镶石形状",
+        "need": [
+          "椭圆形"
+        ],
+        "missing_detail": null,
+        "product": "Lennox 满圈锆石戒指",
+        "category": "戒指",
+        "brand": "gorjana",
+        "source_url": "https://www.gorjana.com/products/lennox-eternity-ring"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.16,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了镶石、镶石形状。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 120.62,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了镶石、镶石形状。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F028",
+        "group": "paraphrase",
+        "order": "RETAIL-keychron-9679400239193",
+        "line": "RETAIL-keychron-47719961133145",
+        "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "Keychron"
+        ],
+        "missing_detail": null,
+        "product": "V5 8K QMK 有线机械键盘（ISO 布局）",
+        "category": "电脑外设",
+        "brand": "Keychron",
+        "source_url": "https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard-iso-layout"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 7338.11,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 16048.57,
+        "method": "model",
+        "answered_field": "键盘布局",
+        "answer": "V5 8K QMK 有线机械键盘（ISO 布局）的键盘布局是96%。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F029",
+        "group": "paraphrase",
+        "order": "RETAIL-keychron-9679400239193",
+        "line": "RETAIL-keychron-47719961133145",
+        "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "V5W-D1-DE"
+        ],
+        "missing_detail": null,
+        "product": "V5 8K QMK 有线机械键盘（ISO 布局）",
+        "category": "电脑外设",
+        "brand": "Keychron",
+        "source_url": "https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard-iso-layout"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.22,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.3,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F030",
+        "group": "paraphrase",
+        "order": "RETAIL-keychron-9679400239193",
+        "line": "RETAIL-keychron-47719961133145",
+        "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，轴体安装具体写的是什么？",
+        "field": "轴体安装",
+        "need": [
+          "支持热插拔"
+        ],
+        "missing_detail": null,
+        "product": "V5 8K QMK 有线机械键盘（ISO 布局）",
+        "category": "电脑外设",
+        "brand": "Keychron",
+        "source_url": "https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard-iso-layout"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 9692.45,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 10976.8,
+        "method": "model",
+        "answered_field": "键盘布局",
+        "answer": "V5 8K QMK 有线机械键盘（ISO 布局）的键盘布局是96%。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F031",
+        "group": "paraphrase",
+        "order": "RETAIL-keychron-9679400239193",
+        "line": "RETAIL-keychron-47719961133145",
+        "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，轴体选项具体写的是什么？",
+        "field": "轴体选项",
+        "need": [
+          "Keychron Super Red"
+        ],
+        "missing_detail": null,
+        "product": "V5 8K QMK 有线机械键盘（ISO 布局）",
+        "category": "电脑外设",
+        "brand": "Keychron",
+        "source_url": "https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard-iso-layout"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 9646.69,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 6773.05,
+        "method": "model",
+        "answered_field": "键盘布局",
+        "answer": "V5 8K QMK 有线机械键盘（ISO 布局）的键盘布局是96%。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F032",
+        "group": "paraphrase",
+        "order": "RETAIL-keychron-9679400239193",
+        "line": "RETAIL-keychron-47719961133145",
+        "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，键位版本具体写的是什么？",
+        "field": "键位版本",
+        "need": [
+          "ISO-DE"
+        ],
+        "missing_detail": null,
+        "product": "V5 8K QMK 有线机械键盘（ISO 布局）",
+        "category": "电脑外设",
+        "brand": "Keychron",
+        "source_url": "https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard-iso-layout"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 13874.13,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 7377.45,
+        "method": "model",
+        "answered_field": "键盘布局",
+        "answer": "V5 8K QMK 有线机械键盘（ISO 布局）的键盘布局是96%。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F033",
+        "group": "paraphrase",
+        "order": "RETAIL-keychron-9679400239193",
+        "line": "RETAIL-keychron-47719961133145",
+        "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，键盘布局具体写的是什么？",
+        "field": "键盘布局",
+        "need": [
+          "96%"
+        ],
+        "missing_detail": null,
+        "product": "V5 8K QMK 有线机械键盘（ISO 布局）",
+        "category": "电脑外设",
+        "brand": "Keychron",
+        "source_url": "https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard-iso-layout"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 11287.22,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "correct",
+        "ms": 7843.0,
+        "method": "model",
+        "answered_field": "键盘布局",
+        "answer": "V5 8K QMK 有线机械键盘（ISO 布局）的键盘布局是96%。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F034",
+        "group": "paraphrase",
+        "order": "RETAIL-keychron-9679400239193",
+        "line": "RETAIL-keychron-47719961133145",
+        "question": "帮我看一下V5 8K QMK 有线机械键盘（ISO 布局）的说明，颜色具体写的是什么？",
+        "field": "颜色",
+        "need": [
+          "Black"
+        ],
+        "missing_detail": null,
+        "product": "V5 8K QMK 有线机械键盘（ISO 布局）",
+        "category": "电脑外设",
+        "brand": "Keychron",
+        "source_url": "https://www.keychron.com/products/keychron-v5-8k-qmk-wired-custom-mechanical-keyboard-iso-layout"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 7359.79,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、轴体安装、轴体选项、键位版本、键盘布局、颜色。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 7298.42,
+        "method": "model",
+        "answered_field": "键盘布局",
+        "answer": "V5 8K QMK 有线机械键盘（ISO 布局）的键盘布局是96%。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F035",
+        "group": "paraphrase",
+        "order": "RETAIL-kleankanteen-15017930424692",
+        "line": "RETAIL-kleankanteen-54303866159476",
+        "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，不锈钢再生料比例具体写的是什么？",
+        "field": "不锈钢再生料比例",
+        "need": [
+          "90% 消费后再生料"
+        ],
+        "missing_detail": null,
+        "product": "TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）",
+        "category": "随行杯壶",
+        "brand": "Klean Kanteen",
+        "source_url": "https://www.kleankanteen.com/products/20oz-tkwide-insulated-water-bottle-twist-cap-straw-heart-lake-graphic"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.16,
+        "method": "clarify",
+        "answered_field": "成分比例",
+        "answer": "这笔订单所选的TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）资料未列明成分比例。可以查看商品标签或说明书确认。",
+        "states_missing": true
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 107.4,
+        "method": "clarify",
+        "answered_field": "成分比例",
+        "answer": "这笔订单所选的TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）资料未列明成分比例。可以查看商品标签或说明书确认。",
+        "states_missing": true
+      }
+    },
+    {
+      "case": {
+        "id": "F036",
+        "group": "paraphrase",
+        "order": "RETAIL-kleankanteen-15017930424692",
+        "line": "RETAIL-kleankanteen-54303866159476",
+        "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "Klean Kanteen"
+        ],
+        "missing_detail": null,
+        "product": "TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）",
+        "category": "随行杯壶",
+        "brand": "Klean Kanteen",
+        "source_url": "https://www.kleankanteen.com/products/20oz-tkwide-insulated-water-bottle-twist-cap-straw-heart-lake-graphic"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 5945.41,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 6510.44,
+        "method": "model",
+        "answered_field": "盖型",
+        "answer": "TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的盖型是旋转吸管盖。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F037",
+        "group": "paraphrase",
+        "order": "RETAIL-kleankanteen-15017930424692",
+        "line": "RETAIL-kleankanteen-54303866159476",
+        "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "1011834"
+        ],
+        "missing_detail": null,
+        "product": "TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）",
+        "category": "随行杯壶",
+        "brand": "Klean Kanteen",
+        "source_url": "https://www.kleankanteen.com/products/20oz-tkwide-insulated-water-bottle-twist-cap-straw-heart-lake-graphic"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.17,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.26,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F038",
+        "group": "paraphrase",
+        "order": "RETAIL-kleankanteen-15017930424692",
+        "line": "RETAIL-kleankanteen-54303866159476",
+        "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，容量具体写的是什么？",
+        "field": "容量",
+        "need": [
+          "20 液量盎司"
+        ],
+        "missing_detail": null,
+        "product": "TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）",
+        "category": "随行杯壶",
+        "brand": "Klean Kanteen",
+        "source_url": "https://www.kleankanteen.com/products/20oz-tkwide-insulated-water-bottle-twist-cap-straw-heart-lake-graphic"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 5755.89,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对容量。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 6720.0,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这笔订单列出了“盖型”，但无法确认它对应你问的规格。可以从成交规格里选一项核对。",
+        "states_missing": true
+      }
+    },
+    {
+      "case": {
+        "id": "F039",
+        "group": "paraphrase",
+        "order": "RETAIL-kleankanteen-15017930424692",
+        "line": "RETAIL-kleankanteen-54303866159476",
+        "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，杯壶结构具体写的是什么？",
+        "field": "杯壶结构",
+        "need": [
+          "双层真空隔热"
+        ],
+        "missing_detail": null,
+        "product": "TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）",
+        "category": "随行杯壶",
+        "brand": "Klean Kanteen",
+        "source_url": "https://www.kleankanteen.com/products/20oz-tkwide-insulated-water-bottle-twist-cap-straw-heart-lake-graphic"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 8252.47,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 6415.3,
+        "method": "model",
+        "answered_field": "盖型",
+        "answer": "TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的盖型是旋转吸管盖。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F040",
+        "group": "paraphrase",
+        "order": "RETAIL-kleankanteen-15017930424692",
+        "line": "RETAIL-kleankanteen-54303866159476",
+        "question": "帮我看一下TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的说明，盖型具体写的是什么？",
+        "field": "盖型",
+        "need": [
+          "旋转吸管盖"
+        ],
+        "missing_detail": null,
+        "product": "TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）",
+        "category": "随行杯壶",
+        "brand": "Klean Kanteen",
+        "source_url": "https://www.kleankanteen.com/products/20oz-tkwide-insulated-water-bottle-twist-cap-straw-heart-lake-graphic"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 8521.18,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "correct",
+        "ms": 6646.08,
+        "method": "model",
+        "answered_field": "盖型",
+        "answer": "TKWide 水壶（20 液量盎司 · 旋转吸管盖 · 心湖）的盖型是旋转吸管盖。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F041",
+        "group": "paraphrase",
+        "order": "RETAIL-paddywax-7361419837613",
+        "line": "RETAIL-paddywax-42236313338029",
+        "question": "帮我看一下Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "Paddywax"
+        ],
+        "missing_detail": null,
+        "product": "Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）",
+        "category": "香薰蜡烛",
+        "brand": "Paddywax",
+        "source_url": "https://paddywax.com/products/parks-6oz-candle-pacific-moss-mist"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 3116.45,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 3522.34,
+        "method": "model",
+        "answered_field": "标示重量",
+        "answer": "Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的标示重量是6 盎司。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F042",
+        "group": "paraphrase",
+        "order": "RETAIL-paddywax-7361419837613",
+        "line": "RETAIL-paddywax-42236313338029",
+        "question": "帮我看一下Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "PK0607Z"
+        ],
+        "missing_detail": null,
+        "product": "Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）",
+        "category": "香薰蜡烛",
+        "brand": "Paddywax",
+        "source_url": "https://paddywax.com/products/parks-6oz-candle-pacific-moss-mist"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.28,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.22,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F043",
+        "group": "paraphrase",
+        "order": "RETAIL-paddywax-7361419837613",
+        "line": "RETAIL-paddywax-42236313338029",
+        "question": "帮我看一下Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的说明，容器具体写的是什么？",
+        "field": "容器",
+        "need": [
+          "金属罐"
+        ],
+        "missing_detail": null,
+        "product": "Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）",
+        "category": "香薰蜡烛",
+        "brand": "Paddywax",
+        "source_url": "https://paddywax.com/products/parks-6oz-candle-pacific-moss-mist"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 3289.59,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "wrong_answer",
+        "ms": 3638.72,
+        "method": "model",
+        "answered_field": "标示重量",
+        "answer": "Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的标示重量是6 盎司。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F044",
+        "group": "paraphrase",
+        "order": "RETAIL-paddywax-7361419837613",
+        "line": "RETAIL-paddywax-42236313338029",
+        "question": "帮我看一下Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的说明，标示重量具体写的是什么？",
+        "field": "标示重量",
+        "need": [
+          "6 盎司"
+        ],
+        "missing_detail": null,
+        "product": "Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）",
+        "category": "香薰蜡烛",
+        "brand": "Paddywax",
+        "source_url": "https://paddywax.com/products/parks-6oz-candle-pacific-moss-mist"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 3129.67,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "correct",
+        "ms": 3349.64,
+        "method": "model",
+        "answered_field": "标示重量",
+        "answer": "Parks 奥林匹克国家公园金属罐香薰蜡烛（6 盎司）的标示重量是6 盎司。",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F045",
+        "group": "paraphrase",
+        "order": "RETAIL-tuftandpaw-6554449379401",
+        "line": "RETAIL-tuftandpaw-39272448229449",
+        "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "Tuft & Paw"
+        ],
+        "missing_detail": null,
+        "product": "Dock 陶瓷猫碗与增高架",
+        "category": "猫用餐具",
+        "brand": "Tuft & Paw",
+        "source_url": "https://www.tuftandpaw.com/products/dock-bowl-and-stand"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 3809.54,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "implicit_abstain",
+        "ms": 4421.68,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F046",
+        "group": "paraphrase",
+        "order": "RETAIL-tuftandpaw-6554449379401",
+        "line": "RETAIL-tuftandpaw-39272448229449",
+        "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "ME-DSB-O-GE"
+        ],
+        "missing_detail": null,
+        "product": "Dock 陶瓷猫碗与增高架",
+        "category": "猫用餐具",
+        "brand": "Tuft & Paw",
+        "source_url": "https://www.tuftandpaw.com/products/dock-bowl-and-stand"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.14,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.26,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F047",
+        "group": "paraphrase",
+        "order": "RETAIL-tuftandpaw-6554449379401",
+        "line": "RETAIL-tuftandpaw-39272448229449",
+        "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，护理具体写的是什么？",
+        "field": "护理",
+        "need": [
+          "陶瓷碗可用洗碗机"
+        ],
+        "missing_detail": null,
+        "product": "Dock 陶瓷猫碗与增高架",
+        "category": "猫用餐具",
+        "brand": "Tuft & Paw",
+        "source_url": "https://www.tuftandpaw.com/products/dock-bowl-and-stand"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 3960.66,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "implicit_abstain",
+        "ms": 4591.27,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F048",
+        "group": "paraphrase",
+        "order": "RETAIL-tuftandpaw-6554449379401",
+        "line": "RETAIL-tuftandpaw-39272448229449",
+        "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，支架具体写的是什么？",
+        "field": "支架",
+        "need": [
+          "金属"
+        ],
+        "missing_detail": null,
+        "product": "Dock 陶瓷猫碗与增高架",
+        "category": "猫用餐具",
+        "brand": "Tuft & Paw",
+        "source_url": "https://www.tuftandpaw.com/products/dock-bowl-and-stand"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 3963.57,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "implicit_abstain",
+        "ms": 4451.69,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F049",
+        "group": "paraphrase",
+        "order": "RETAIL-tuftandpaw-6554449379401",
+        "line": "RETAIL-tuftandpaw-39272448229449",
+        "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，碗体具体写的是什么？",
+        "field": "碗体",
+        "need": [
+          "陶瓷"
+        ],
+        "missing_detail": null,
+        "product": "Dock 陶瓷猫碗与增高架",
+        "category": "猫用餐具",
+        "brand": "Tuft & Paw",
+        "source_url": "https://www.tuftandpaw.com/products/dock-bowl-and-stand"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 3763.6,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "implicit_abstain",
+        "ms": 4627.42,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F050",
+        "group": "paraphrase",
+        "order": "RETAIL-tuftandpaw-6554449379401",
+        "line": "RETAIL-tuftandpaw-39272448229449",
+        "question": "帮我看一下Dock 陶瓷猫碗与增高架的说明，颜色具体写的是什么？",
+        "field": "颜色",
+        "need": [
+          "Mint"
+        ],
+        "missing_detail": null,
+        "product": "Dock 陶瓷猫碗与增高架",
+        "category": "猫用餐具",
+        "brand": "Tuft & Paw",
+        "source_url": "https://www.tuftandpaw.com/products/dock-bowl-and-stand"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 4084.47,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、护理、支架、碗体、颜色。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 4212.48,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对品牌、品牌货号、护理、支架、碗体、颜色。想查其中哪项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F051",
+        "group": "paraphrase",
+        "order": "RETAIL-ugreen-10393387565275",
+        "line": "RETAIL-ugreen-51032339316955",
+        "question": "帮我看一下MagFlow Air 10000 mAh 磁吸移动电源的说明，品牌具体写的是什么？",
+        "field": "品牌",
+        "need": [
+          "UGREEN"
+        ],
+        "missing_detail": null,
+        "product": "MagFlow Air 10000 mAh 磁吸移动电源",
+        "category": "移动电源",
+        "brand": "UGREEN",
+        "source_url": "https://www.ugreen.com/products/usa-16884"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 3363.09,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "implicit_abstain",
+        "ms": 3020.3,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F052",
+        "group": "paraphrase",
+        "order": "RETAIL-ugreen-10393387565275",
+        "line": "RETAIL-ugreen-51032339316955",
+        "question": "帮我看一下MagFlow Air 10000 mAh 磁吸移动电源的说明，品牌货号具体写的是什么？",
+        "field": "品牌货号",
+        "need": [
+          "usa-16884"
+        ],
+        "missing_detail": null,
+        "product": "MagFlow Air 10000 mAh 磁吸移动电源",
+        "category": "移动电源",
+        "brand": "UGREEN",
+        "source_url": "https://www.ugreen.com/products/usa-16884"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 0.17,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 0.24,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "这句提到了品牌、品牌货号。想先核对哪一项？",
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F053",
+        "group": "paraphrase",
+        "order": "RETAIL-ugreen-10393387565275",
+        "line": "RETAIL-ugreen-51032339316955",
+        "question": "帮我看一下MagFlow Air 10000 mAh 磁吸移动电源的说明，标示功率具体写的是什么？",
+        "field": "标示功率",
+        "need": [
+          "25 W"
+        ],
+        "missing_detail": null,
+        "product": "MagFlow Air 10000 mAh 磁吸移动电源",
+        "category": "移动电源",
+        "brand": "UGREEN",
+        "source_url": "https://www.ugreen.com/products/usa-16884"
+      },
+      "base": {
+        "verdict": "implicit_abstain",
+        "ms": 3121.74,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "implicit_abstain",
+        "ms": 3276.41,
+        "method": "no_answer",
+        "answered_field": null,
+        "answer": null,
+        "states_missing": false
+      }
+    },
+    {
+      "case": {
+        "id": "F054",
+        "group": "paraphrase",
+        "order": "RETAIL-ugreen-10393387565275",
+        "line": "RETAIL-ugreen-51032339316955",
+        "question": "帮我看一下MagFlow Air 10000 mAh 磁吸移动电源的说明，标示容量具体写的是什么？",
+        "field": "标示容量",
+        "need": [
+          "10000 mAh"
+        ],
+        "missing_detail": null,
+        "product": "MagFlow Air 10000 mAh 磁吸移动电源",
+        "category": "移动电源",
+        "brand": "UGREEN",
+        "source_url": "https://www.ugreen.com/products/usa-16884"
+      },
+      "base": {
+        "verdict": "explicit_abstain",
+        "ms": 3176.75,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对标示容量。想查其中哪项？",
+        "states_missing": false
+      },
+      "tuned": {
+        "verdict": "explicit_abstain",
+        "ms": 3099.39,
+        "method": "clarify",
+        "answered_field": "核对字段",
+        "answer": "当前成交资料无法确认你问的是哪项规格。目前可核对标示容量。想查其中哪项？",
+        "states_missing": false
+      }
+    }
+  ]
+}

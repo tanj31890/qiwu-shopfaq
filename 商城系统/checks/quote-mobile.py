@@ -49,7 +49,7 @@ def verify(origin, engine, width, shots):
         if shots:
             page.locator("#consult-question-record").evaluate("el => el.scrollIntoView({block:'start'})")
             page.screenshot(path=shots / f"quote-{width}.png")
-        assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+        assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth")
         posts_before_selection = len(posts)
         before = page.evaluate("JSON.stringify(localStorage)")
         apply.click()

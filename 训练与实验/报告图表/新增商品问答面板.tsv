@@ -1,0 +1,28 @@
+# 每题基于发布评测已经固化的同一商品、规格及字段快照；缺项指该快照未提供所问信息。
+# id	brand	group	question	field	missing_detail
+N01	Paddywax	paraphrase	朋友想照着买一罐，牌子给这款蜡烛编的货号是什么？	品牌货号	
+N02	Paddywax	unsupported	打算放在浅盘里，这个罐底的直径有多大？	-	罐底直径
+N03	eeBoo	paraphrase	我想找这幅图的原画，商品资料里署名的是谁？	插画作者	
+N04	eeBoo	paraphrase	店里圣诞拼图重名了，能报一下厂商货号吗？	品牌货号	
+N05	eeBoo	unsupported	还没拆封，包装盒的长宽高各是多少？	-	包装盒长宽高
+N06	Keychron	paraphrase	这块键盘寄来的是哪一国的键位版本？	键位版本	
+N07	Keychron	paraphrase	朋友在问手感，我订单里选的轴具体叫什么？	轴体选项	
+N08	Keychron	unsupported	我装在键盘托上，想知道键盘不接线时机身净重多少？	-	机身净重
+N09	Klean Kanteen	paraphrase	上下班路上怕水变温，瓶身靠什么结构隔热？	杯壶结构	
+N10	Klean Kanteen	paraphrase	钢材里用过后再回收的那部分，占不锈钢原料的几成？	不锈钢再生料比例	
+N11	Klean Kanteen	unsupported	我手头有个替换盖，想先量一下，瓶口内径是几毫米？	-	瓶口内径
+N12	Blackwing	paraphrase	文具店让我抄具体款号，迷彩这套的品牌货号在哪儿能查到？	品牌货号	
+N13	Blackwing	unsupported	画小草图时我想用点当格子，纸上相邻两个点离几毫米？	-	点阵间距
+N14	gorjana	paraphrase	我这一单下的是几号戒圈？	尺寸	
+N15	gorjana	paraphrase	那圈小石头从正面看，轮廓都是哪种形状？	镶石形状	
+N16	gorjana	unsupported	我想配成对的耳饰，这只戒指绕一圈一共嵌了几颗石头？	-	镶石总数
+N17	UGREEN	paraphrase	我在对照说明书，想核一下厂商给这款磁吸电源编的型号代码。	品牌货号	
+N18	UGREEN	unsupported	不用磁吸那面的话，机身上有几个 USB-C 口？	-	USB-C 接口数
+N19	ALPAKA	paraphrase	通勤带饭盒和书，包的标称容积有几升？	容量	
+N20	ALPAKA	paraphrase	我先量一下柜子，背包本体的高宽深分别是多少？	高 × 宽 × 深	
+N21	ALPAKA	unsupported	背包空着系上肩带以后，肩带最长可以放到多少厘米？	-	肩带最长长度
+N22	Fly By Jing	paraphrase	我当时买的是几包一组的规格？	尺寸	
+N23	Fly By Jing	unsupported	存进柜子之前想贴标签，一袋装面的净含量是多少克？	-	单袋净含量
+N24	Tuft & Paw	paraphrase	我想找个类似质感的水碗，这套里盛猫粮的碗本身用的什么材料？	碗体	
+N25	Tuft & Paw	paraphrase	我结账时挑的是哪个配色？想给旁边也摆个同色水碗。	颜色	
+N26	Tuft & Paw	unsupported	我家的猫脸比较宽，碗沿内侧从这一边到那一边有多大？	-	碗口内径
