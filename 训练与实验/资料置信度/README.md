@@ -1,18 +1,7 @@
-# 资料置信度
+# 判断首选资料能否支持回答
 
-用候选分数及词组覆盖判断首选资料能否支持回答。训练记录、拟合程序和推理参数按文件分列。
+候选资料总能排出第一名，但首位字段未必包含顾客要核实的信息。报告方法图在字段排序之后设置了证据核对环节。本目录为该环节拟合参数：输入包括首位分、领先分差以及文本覆盖特征，输出用于判断能否采用该字段。
 
-## 本目录结构
+`field-support-training.json` 保存训练问题及候选资料；`fit_field_support.py` 按商品族分为五折，在留出的一折产生预测，用汇总分数选择阈值，最后用全部训练样本拟合参数。`field_support.json` 保存部署参数，`field_support.py` 提供推理逻辑。
 
-| 文件或目录 | 用途 |
-| --- | --- |
-| `field-support-training.json` | 拟合资料置信度的训练样本，包含问题、候选字段和正确字段。 |
-| `field_support.json` | 字段置信度模型的参数与通过阈值，供推理读取。 |
-| `field_support.py` | 对候选资料计算支持度，判断能否据此回答。 |
-| `fit_field_support.py` | 从评分记录拟合参数与阈值，将结果写入指定 JSON。 |
-
-## 配置与使用
-
-训练按商品族分成五折，每一折用其余商品族拟合参数，再为该折产生分数。程序汇总各折结果选择阈值，最后用全部训练样本拟合部署参数。
-
-拟合脚本依次接收训练 JSON、排序权重和输出 JSON。从本目录运行 `python fit_field_support.py field-support-training.json <排序权重路径> field-support-local.json`，比较输出中的 threshold 和 parameters。
+在本目录执行 `python fit_field_support.py field-support-training.json <排序权重路径> field-support-local.json`。最后一个参数指定本机输出。与随附参数比较时，可分别读取 `threshold` 和 `parameters`，从而区分通过门槛与各项特征的作用。

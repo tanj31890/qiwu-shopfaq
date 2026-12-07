@@ -4,7 +4,7 @@
 
 逐题响应保存在 `baseline.json`。
 
-在附件目录运行以下命令。将端口改为使用 `--demo-login` 和独立状态目录启动的候选实例端口，等待模型就绪后执行。
+在本目录运行以下命令。将端口改为使用 `--demo-login` 和独立状态目录启动的候选实例端口，等待模型就绪后执行。
 
 ```powershell
 python -B -X utf8 evaluate.py http://127.0.0.1:8903 --output candidate.json
@@ -13,12 +13,7 @@ python -B -X utf8 evaluate.py --compare baseline.json candidate.json --output co
 
 首条命令在终端只输出汇总。对照命令会检查题集、问题顺序、成交快照和评测附件文件指纹。`comparison.json` 包含逐题回执。
 
-## 本目录结构
 
-| 文件或目录 | 用途 |
-| --- | --- |
-| `baseline.json` | 对照记录。可查看 `origin`、`access_isolation_verified`、`model_status_before`、`complete`。 |
-| `evaluate.py` | Evaluate packaging questions in the authenticated purchased-item HTTP flow. |
-| `panel.tsv` | 按制表符分列。 |
-| `purchased-model-coverage.py` | Score new purchased-item questions across both example customers over loopback HTTP. |
-| `purchased-model-impact.py` | Measure first-answer quality on the frozen purchased-item panel over loopback HTTP. |
+## 题目与结果怎样对应
+
+报告的包装解析实验按问法检查类型、对象和单位；本目录把包装问题放回已购商品，用 `panel.tsv` 固定问题，从商城接口读取实际回答。`evaluate.py` 负责执行和比较，配套的 `purchased-model-coverage.py` 提供已购商品评测逻辑。阅读 `baseline.json` 和本机结果时，应逐题核对同一顾客与同一成交规格。

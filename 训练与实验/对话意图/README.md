@@ -1,18 +1,7 @@
-# 对话意图
+# 区分回看对话与继续咨询
 
-顾客回看自己的问题、回看客服答复和发起新咨询时，需要读取不同内容。这里训练区分这些意图的分类头。
+“把我刚才的问题再说一遍”和“把你刚才的回答再说一遍”共享大量词语，要读取的发言却来自不同角色。报告的意图实验把问法区分为顾客原话、客服原答、较早提问、重新核对、业务咨询五类。这里负责训练和评估这个选择，随后由商城按当前账号和商品读取内容。
 
-## 本目录结构
+`训练意图分类.py` 在中文编码器上拟合分类头；`训练角色区分.py` 使用角色对照，`续训意图分类.py` 对应后续拟合环节。两个起始参数文件保留训练所需的初始化。“实验”目录中的 `calibration-results.json` 给出问句、标签、预测及类别分数，`conversation-memory-live.json` 则记录实际问句和回复。前者可定位意图混淆，后者可检查系统选对意图后读出的内容。
 
-| 文件或目录 | 用途 |
-| --- | --- |
-| `实验/` | 实验。包含 9 个 JSON 文件。 |
-| `初轮意图头.json` | 初轮意图头记录。可查看 `labels`、`center`、`weight`、`bias`。 |
-| `续训意图分类.py` | 续训意图分类的 Python 实现。 可从 `passed`、`report` 读取具体处理过程。 |
-| `角色训练起点.json` | 角色训练起点记录。可查看 `labels`、`center`、`weight`、`bias`。 |
-| `训练意图分类.py` | 在随包的中文编码器上重建售后问句的五类意图分类头。 |
-| `训练角色区分.py` | Fit speaker contrasts while retaining how the dialogue head handles other questions. |
-
-## 配置与使用
-
-在仓库根目录运行 `python -m pip install -r 商城系统/requirements-model.txt`，运行 `python prepare_models.py`，再运行 `python reproduce.py dialogue --out dialogue-local.json`。脚本重新拟合分类头，可与商城使用的 intent.json 对照。
+从仓库根目录准备公开权重后，执行 `python reproduce.py dialogue --out dialogue-local.json`。报告意图分布图同时观察训练问法和独立问法；解释图中的差异时，要看相邻的两个类别分别要求系统读取什么。

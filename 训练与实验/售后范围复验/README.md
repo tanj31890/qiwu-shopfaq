@@ -1,18 +1,13 @@
-# 售后问题范围识别
+# 售后咨询的证据范围
 
-本包提供独立训练、校准和盲测语料、续训起点、源程序及参考实验报告。`environment.json` 记录参考 CPU 环境。`encoder.json` 固定基座的提交和文件摘要。
+顾客在售后页既可能问商品规格，也可能问当前订单能否退换。两种回答所需的证据范围不同。本实验固定编码器、训练材料和独立盲测题，考查系统能否选对取证范围。它补充了报告中的商城接口实验，可用于解释回答流程中的分流环节。
 
-在仓库根目录运行 `python prepare_models.py` 后，进入本目录。在已安装参考依赖的 Python 3.12 环境运行 `python -B after_scope_reproduce.py run --encoder 本地中文BGE目录`。程序先校验全部输入，再离线续训并重跑 160 条盲测。基座目录须包含 `encoder.json` 列出的文件。
+`modules/问答模型/` 提供训练程序、语料和分类参数；`encoder.json` 指定中文编码器，`environment.json` 给出参考 CPU 环境及依赖。`reference-report.json` 保存参考成绩，`file-manifest.json` 由复现程序读取。
 
-结果写入 实验工作目录的 `after-scope-report.json`，并用 `reproduction-result.json` 报告指标和权重摘要的对比。参考指标有差异时程序返回失败；不同平台产生的权重逐字节差异单独列出。用户数据均为模拟话术，不需要店铺账号。
+先在仓库根目录运行 `python prepare_models.py`。按 `environment.json` 准备 Python 3.12 CPU 环境，在本目录运行：
 
-## 本目录结构
+```sh
+python after_scope_reproduce.py run --encoder ../../商城系统/models/bge-small-zh-dialogue
+```
 
-| 文件或目录 | 用途 |
-| --- | --- |
-| `modules/` | 功能模块。按问答模型等内容分目录查看。 |
-| `after_scope_reproduce.py` | 售后范围复现的 Python 实现。 可从 `json_bytes`、`build` 读取具体处理过程。 |
-| `encoder.json` | 复验所用中文编码器及其文件清单。 |
-| `environment.json` | 参考训练环境的 Python、操作系统和依赖配置。 |
-| `file-manifest.json` | 运行材料清单，用于核对分发文件的完整性。 |
-| `reference-report.json` | 售后范围盲测的参考成绩，供独立运行逐项比较。 |
+程序离线训练并评估 160 条盲测题。查看 `reproduction-result.json` 中的 `metrics_match` 可比对本机指标；逐项参考值在 `reference-report.json`。
