@@ -17,3 +17,11 @@
 管理员入口提供物流更新、退换申请处理、运单和待办。顾客可以从原订单查看处理进度。启动商城时，终端会提示本机管理员密钥文件的位置。
 
 [模型与训练](../训练指南.md)
+
+## 从界面找到实现
+
+| 阅读对象 | 源文件 |
+| --- | --- |
+| 电脑版入口与手机窗口 | [商城首页](modules/购物界面/storefront/store.html) · [手机预览](modules/购物界面/storefront/mobile.html) |
+| 商品咨询怎样选择资料字段 | [字段排序](modules/问答模型/field-ranker/field_suggestions.py) · [成交商品回答](modules/问答模型/order-evidence/purchased_answers.py) |
+| 顾客如何查看自己的售后记录 | [售后界面](modules/购物界面/after-sales-interface/after-sales.html) |
