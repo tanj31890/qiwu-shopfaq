@@ -6,6 +6,26 @@
 
 实际训练数据位于 `modules/问答模型/order-evidence/conversation-fit/`。`train.jsonl` 和 `dev.jsonl` 每行一组，分别有 56,628 和 1,506 组。`turns` 给出对话，`focus` 是本轮要回答的问题，`ids` 列出候选编号，`gold` 指向支持回答的证据。用 `cards.json` 查候选正文，用 `descriptions.json` 查字段说明。统计样本组数时一行算一组；统计问句与证据配对数时应累加每行的候选数。报告的语料结构图同时呈现这两个量。
 
+### 顺着一条真实样本找到字段
+
+在仓库根目录用 Python 标准库运行下面的代码。它读取训练文件首行，再用正确候选的编号取回证据卡和字段说明，整个过程无需下载模型。
+
+```python
+import json
+from pathlib import Path
+
+data = Path("训练与实验/深度排序/modules/问答模型/order-evidence/conversation-fit")
+with (data / "train.jsonl").open(encoding="utf-8") as rows:
+    sample = json.loads(next(rows))
+cards = json.loads((data / "cards.json").read_bytes())
+descriptions = json.loads((data / "descriptions.json").read_bytes())
+target = sample["gold"]
+print(sample["turns"], len(sample["ids"]))
+print(cards[target], descriptions[target], sep="\n")
+```
+
+这条样本先给出打印机型号 Brother HL-L2405W，再问“外纸箱长宽高？”，共有 16 个候选。正确证据卡的字段名是 `Carton Dimensions`，字段说明是“用于包裹货品的运输外箱的各边尺寸”。候选中也有同一型号的机身尺寸。模型需要同时理解“尺寸”这个属性和“外纸箱”这个对象，才能区分两张卡。
+
 ## 从训练到报告
 
 `modules/训练语料与学习/` 保存样本构建和训练程序，`modules/实验评估/` 保存按任务组织的评估材料，其余对照目录保留相应输入与评分脚本。统一训练入口为仓库根目录的 `reproduce.py`。在 Linux 上安装 `requirements-training.txt`，准备公开模型后，执行 `python reproduce.py train --out runs/ranker`。参考配置为单张 A100 80 GB、BF16、有效批量 24、学习率 0.00001。
