@@ -8,7 +8,7 @@
 | --- | --- |
 | `delonghi-ecam29043sb.html` | 浏览器页面，内容对应delonghiecam29043sb。 |
 | `delonghi-ecam29084sb.html` | 浏览器页面，内容对应delonghiecam29084sb。 |
-| `osprey-workbook.pdf` | 报告插图，可直接排入正文。 |
+| `osprey-workbook.pdf` | 厂商产品资料原文，用于核对规格、功能和适用型号。 |
 
 ## 配置与使用
 

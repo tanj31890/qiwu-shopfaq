@@ -6,8 +6,8 @@
 
 | 文件或目录 | 用途 |
 | --- | --- |
-| `haworth-fern-product-sheet.pdf` | 报告插图，可直接排入正文。 |
-| `humanscale-freedom-brochure.pdf` | 报告插图，可直接排入正文。 |
+| `haworth-fern-product-sheet.pdf` | 厂商产品资料原文，用于核对规格、功能和适用型号。 |
+| `humanscale-freedom-brochure.pdf` | 厂商产品资料原文，用于核对规格、功能和适用型号。 |
 
 ## 配置与使用
 

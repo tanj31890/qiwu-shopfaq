@@ -6,8 +6,8 @@
 
 | 文件或目录 | 用途 |
 | --- | --- |
-| `canon-eos-r50-specifications.pdf` | 报告插图，可直接排入正文。 |
-| `makita-xph14-overview.pdf` | 报告插图，可直接排入正文。 |
+| `canon-eos-r50-specifications.pdf` | 厂商产品资料原文，用于核对规格、功能和适用型号。 |
+| `makita-xph14-overview.pdf` | 厂商产品资料原文，用于核对规格、功能和适用型号。 |
 | `makita-xph14t.html` | 浏览器页面，内容对应makitaxph14t。 |
 | `makita-xph14z.html` | 浏览器页面，内容对应makitaxph14z。 |
 

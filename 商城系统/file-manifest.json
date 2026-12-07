@@ -234,7 +234,7 @@
   "models/bge-reranker-v2-m3/special_tokens_map.json": "8c785abebea9ae3257b61681b4e6fd8365ceafde980c21970d001e834cf10835",
   "models/bge-reranker-v2-m3/tokenizer.json": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
   "models/bge-reranker-v2-m3/tokenizer_config.json": "7e4c1cc848840aeccdd763458c18dd525eb0f795c992e00ebe9c28554e7db2d4",
-  "models/bge-small-zh-dialogue/README.md": "9c84bca8cbe1c4af0bbc0673b49d1302d70b25ba608cf38887bb6d21aaacb746",
+  "models/bge-small-zh-dialogue/README.md": "0eee3b17dddc1015b79607234bd270180707f49fd4746a2ea64b0af7e4622709",
   "models/bge-small-zh-dialogue/config.json": "3853a7979202c348751b753e36f579c41d8da7d36af617d3d907e1fc9b441f2a",
   "models/bge-small-zh-dialogue/intent.json": "e50a1381580fafd05bc5fe353e5b84acd6c77ed76a3a93372a321e127ee399f3",
   "models/bge-small-zh-dialogue/model.safetensors": "354763b9b1357bc9c44f62c6be2276321081ed2567773608c0d0785b61d5a026",

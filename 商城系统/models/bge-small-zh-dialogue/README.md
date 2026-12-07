@@ -8,7 +8,7 @@
 | --- | --- |
 | `config.json` | 模型结构或模块配置，具体参数保存在文件中。 |
 | `intent.json` | 商城识别五类对话意图所用的分类头及编码器配置。 |
-| `MODEL-CARD.md` | 中文编码器作者提供的模型卡与引用说明。 |
+| `MODEL-CARD.md` | 中文编码器与意图分类头的分工、复现命令及上游模型卡。 |
 | `special_tokens_map.json` | 输入序列中特殊词元的名称映射。 |
 | `tokenizer.json` | 分词器词表与处理规则。 |
 | `tokenizer_config.json` | 分词器加载配置。 |

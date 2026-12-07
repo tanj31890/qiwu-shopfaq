@@ -6,10 +6,10 @@
 
 | 文件或目录 | 用途 |
 | --- | --- |
-| `cisco-cbw150ax.pdf` | 报告插图，可直接排入正文。 |
+| `cisco-cbw150ax.pdf` | 厂商产品资料原文，用于核对规格、功能和适用型号。 |
 | `sony-ilce-6400-help.html` | 浏览器页面，内容对应sonyilce6400辅助。 |
-| `steelcase-seating-2022-04.pdf` | 报告插图，可直接排入正文。 |
-| `steelcase-seating-2026-10.pdf` | 报告插图，可直接排入正文。 |
+| `steelcase-seating-2022-04.pdf` | 厂商产品资料原文，用于核对规格、功能和适用型号。 |
+| `steelcase-seating-2026-10.pdf` | 厂商产品资料原文，用于核对规格、功能和适用型号。 |
 | `steelcase-series1-ap.html` | 浏览器页面，内容对应steelcaseseries1ap。 |
 
 ## 配置与使用
